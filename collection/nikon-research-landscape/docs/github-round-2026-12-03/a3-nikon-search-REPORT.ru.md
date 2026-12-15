@@ -2,7 +2,7 @@
 
 [English version](a3-nikon-search-REPORT.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-github-round\a3-nikon-search, 2026-12-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-github-round\a3-nikon-search`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md), 2026-12-03.
 
 Под-исследование A3 серии сканов GitHub от 2026-12-03. Проект: модификация прошивки Nikon Z50 (EG C2.60, EXPEED 6 = Socionext Milbeaut M-10V / SC2000A, 2×Cortex-A7).
 

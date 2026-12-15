@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-Архивные досье-исследования из дерева первоисточников `mv10/docs`: RU-файл — дословная копия
+Архивные досье-исследования из дерева первоисточников [`mv10/docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs): RU-файл — дословная копия
 первоисточника с минимальной редактурой (метки, ссылки, блок «Первоисточники»), EN-файл — полный перевод
 (каждый раздел, число и URL сохранены). Даты в текстах — даты исходных исследований.
 
@@ -17,6 +17,6 @@
 
 ## Первоисточники
 
-- workspace: Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md, 2026-11-20.
-- workspace: Z:\proshivka\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md, 2026-11-20.
-- workspace: Z:\proshivka\mv10\docs\40-SONY-ZVE10-USB-REPOS-RU.md, 2026-11-22.
+- workspace: [`mv10/docs/30-PATENTS-EXPEED-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/30-PATENTS-EXPEED-DOSSIER-RU.md), 2026-11-20.
+- workspace: [`mv10/docs/31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md), 2026-11-20.
+- workspace: [`mv10/docs/40-SONY-ZVE10-USB-REPOS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/40-SONY-ZVE10-USB-REPOS-RU.md), 2026-11-22.

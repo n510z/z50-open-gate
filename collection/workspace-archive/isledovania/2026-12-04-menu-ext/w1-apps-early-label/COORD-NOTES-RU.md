@@ -42,7 +42,7 @@
    0xc201a8c6 + (слот − 0x36)*0x33 (порядок выдачи, не формула прошивки; адрес буфера брать из записи слота).
    Запись слота 0x3f — 0xc201dcbc (длина, указатель, стиль). Записи слотов 0x353/0x354/0x3e0 в QEMU нулевые
    (меню не открывалось — ресурс строк не загружен).
-8. Кадры настоящей камеры 16.11 (WL, русский интерфейс): `Z:\proshivka\mv10\apps\out\remote-camera\`,
+8. Кадры настоящей камеры 16.11 (WL, русский интерфейс): [`Z:\proshivka\mv10\apps\out\remote-camera\`](https://github.com/n510z/z50-apps-menu/tree/main/images/remote-camera),
    в т.ч. `n4.png` (страница размера), `n5full.png`/`n5crop.png` (наша строка: жёлтый курсор +
    оранжевый маркер «действующее значение» в клетке значка, текста нет; верхние 5 строк страницы тоже
    пустые — возможно промежуточный кадр перерисовки/анимации). Контактные листы:
@@ -60,7 +60,7 @@
 
 `python -I -B -X utf8 C:\tmp\z50-r3\work\coord\ram_probe.py --settle 40 --out <json>`:
 WO + копия карты `C:\tmp\z50-r3\work\m3-qemu-menus\sd-lab-copy.img`, контрольная точка `0x10035708`
-(27 с), чтение `session.remote.memory(addr, n)`. Результат: `ram-probe.json`, `ram-probe.log`.
+(27 с), чтение `session.remote.memory(addr, n)`. Результат: [`ram-probe.json`](ram-probe.json), [`ram-probe.log`](ram-probe.log).
 
 ## D. Уточнение отчётов агентов (вносить в итоговый MD)
 
@@ -84,7 +84,7 @@ WO + копия карты `C:\tmp\z50-r3\work\m3-qemu-menus\sd-lab-copy.img`, �
   диагностическом прогоне QEMU), оставили только init.
 Следствие для проекта «меню из карты»: подписи динамических строк должны быть в слотах ДО открытия
 страницы (ранняя заливка + ensure), init годится только для числа строк.
-Исправление Apps: вернуть раннюю заливку 0x3f — сборка WO-A1 (`build_apps_early_label.py`, образ и стенд в
+Исправление Apps: вернуть раннюю заливку 0x3f — сборка WO-A1 ([`build_apps_early_label.py`](build_apps_early_label.py), образ и стенд в
 `C:\tmp\z50-r3\work\w1-apps-early-label\`, копия на Z: в `2026-12-04-menu-ext\w1-apps-early-label\`):
 одно BL по адресу 0x11e16d7c → 0x11e1942c (+144 Б), sha256 aed06ed4…94cc7. Стенд Unicorn 9/9.
 QEMU (`ram_probe.py --allow-concurrent`, прогон параллельно с чужой виртуальной машиной сборки ядра —

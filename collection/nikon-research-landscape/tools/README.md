@@ -37,5 +37,5 @@ Historical research scripts of the 2026-12-03 series (GitHub scans and mirror do
 
 ## Provenance
 
-workspace: `Z:\proshivka` (the sources mirror `Z:\proshivka\mv10\sources` — see the "Provenance" section of the repository README; the exact workspace folders of the scripts are not recorded in [`FILES.tsv`](FILES.tsv)).
+workspace: [`collection`](../../README.md) (the sources mirror [Source index (`sources`)](../docs/sources-mirror-index.md) — see the "Provenance" section of the repository README; the exact workspace folders of the scripts are not recorded in [`FILES.tsv`](FILES.tsv)).
 File dates per [`FILES.tsv`](FILES.tsv): 2026-12-03 — 2026-12-04.

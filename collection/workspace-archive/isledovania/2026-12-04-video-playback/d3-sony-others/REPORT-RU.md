@@ -380,7 +380,7 @@ UI = Go+Xvfb→YYUV в OSD0 (GR-слой), VLC — программно, дек�
 **Дальше по убыванию:**
 
 4. **DTS `sc2000*.dtsi` (GPL-2.0)** GR III/IV — эталонные узлы mlb01-клоков, USIO-UART, eSDHCI/eMMC,
-   HDMA, IPCU, dwc3 для чистки нашего DTS в Linux 6.1 (`Z:\proshivka\линукс\` — только сверка имён
+   HDMA, IPCU, dwc3 для чистки нашего DTS в Linux 6.1 ([`Z:\proshivka\линукс\`](../../../linux-r1-r102/) — только сверка имён
    совместимостей; `[S]`). Напрямую: `socionext,mlb01-*` клоки и `socionext,m8m-usio-uart` уже
    в mainline; наша выгода — согласовать имена узлов/фантомные тактирования.
 5. **Sony A7M4: UVC-gadget-стек (GPL-2.0)** — `CONFIG_USB_F_UVC=m` + dwc3 в defconfig

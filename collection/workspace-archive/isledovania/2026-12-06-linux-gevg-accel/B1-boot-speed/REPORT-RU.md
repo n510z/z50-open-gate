@@ -1,7 +1,7 @@
 # B1: приоритизированный план ускорения загрузки Linux и запуска программ (Nikon Z50, 2026-12-06)
 
-**База фактов.** Дерево `Z:\proshivka\линукс\` на 6 декабря (kit r102, boot_id 60908bd3 у последней камеры-сессии),
-камерные логи `линукс\out\camera-runs\` (r99/r100 — 4–5 декабря, h264/gevg-пробы — 6 декабря), прежние анализы
+**База фактов.** Дерево [`Z:\proshivka\линукс\`](../../../linux-r1-r102/) на 6 декабря (kit r102, boot_id 60908bd3 у последней камеры-сессии),
+камерные логи [`линукс\out\camera-runs\`](../../../linux-r1-r102/out/camera-runs/) (r99/r100 — 4–5 декабря, h264/gevg-пробы — 6 декабря), прежние анализы
 4 декабря ([`2026-12-04-perf-overclock\COORD-SUMMARY-RU.md`](../../2026-12-04-perf-overclock/COORD-SUMMARY-RU.md), [`ui-perf\REPORT-RU.md`](../../2026-12-04-perf-overclock/ui-perf/REPORT-RU.md),
 [`2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](../../2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md)).
 
@@ -260,10 +260,10 @@ r98-плана; часть его уже реализована п.1–2 таб�
   `r100-physical-ede0ca49-….log` (тот же boot), `r99-sd-close.log` (QEMU-репер X-фазы 38,8 с),
   `r102-usb-install.txt` (размеры INITRD.GZ и пр.), `h264-usb-20261206-101513.txt` (транскрипт 6 дек, не загрузка),
   `gevg-baseline-60908bd3.txt` (6 дек, boot_id 60908bd3).
-- Дерево: `линукс\build_lcd_release.py` (сборка kit'а, bootargs), `линукс\release.py` (старый паковщик),
-  `линукс\kernel\z50-sd-handover-time.patch`, `линукс\kernel\z50-sapp.config`,
-  `линукс\out\linux-r102\release\kernel.config` (фактический конфиг r102), `линукс\xdesktop_linux.go`,
-  `линукс\main_linux.go`, `линукс\lcd_pixels.go`, `линукс\journal_linux.go`, `линукс\debugshell_linux.go`,
+- Дерево: [`линукс\build_lcd_release.py`](../../../linux-r1-r102/build_lcd_release.py) (сборка kit'а, bootargs), [`линукс\release.py`](../../../linux-r1-r102/release.py) (старый паковщик),
+  [`линукс\kernel\z50-sd-handover-time.patch`](../../../linux-r1-r102/kernel/z50-sd-handover-time.patch), [`линукс\kernel\z50-sapp.config`](../../../linux-r1-r102/kernel/z50-sapp.config),
+  [`линукс\out\linux-r102\release\kernel.config`](../../../linux-r1-r102/out/linux-r102/release/kernel.config) (фактический конфиг r102), [`линукс\xdesktop_linux.go`](../../../linux-r1-r102/xdesktop_linux.go),
+  [`линукс\main_linux.go`](../../../linux-r1-r102/main_linux.go), [`линукс\lcd_pixels.go`](../../../linux-r1-r102/lcd_pixels.go), [`линукс\journal_linux.go`](../../../linux-r1-r102/journal_linux.go), [`линукс\debugshell_linux.go`](../../../linux-r1-r102/debugshell_linux.go),
   `линукс\out\linux-r102\src-desktop\{session.sh,mount.sh,launch.sh,input.py,build-rootfs.sh}`.
 - Прошлый раунд: `isledovania\2026-12-04-perf-overclock\{COORD-SUMMARY-RU.md, ui-perf\REPORT-RU.md,
   ui-perf\candidates\APPLY.txt}`, [`isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](../../2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md) (§0.3, §1).

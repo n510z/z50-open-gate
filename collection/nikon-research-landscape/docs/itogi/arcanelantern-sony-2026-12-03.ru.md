@@ -2,7 +2,7 @@
 
 [English version](arcanelantern-sony-2026-12-03.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-github-round (отчёты A1/A2), 2026-12-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-github-round`](../../../workspace-archive/isledovania/2026-12-03-github-round/README.ru.md) (отчёты A1/A2), 2026-12-03.
 
 Дата: 2026-12-03. Составил координатор по финальным отчётам агентов A1 и A2
 ([`isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md) — 43 КБ, разбор всех 18 репо org ArcaneLantern;

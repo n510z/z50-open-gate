@@ -31,17 +31,17 @@ of the **older** material never reached `github`. These scripts cover the initia
 ## 2. Old gaps (already present before Dec 07)
 
 - Series S113–S125 and S132–S153 "absent from logs": the stage index now gives rows for 35 of them with primary sources → [`project-state-2026-12-16/11-Z50-STAGES-RU.md`](project-state-2026-12-16/11-Z50-STAGES-RU.md).
-- S157/S162/S164–S166 "raw logs only": analysed in `mv10/docs` and `emulator/reports` → `z50-firmware-re/mv10-workspace/docs/`, `z50-qemu-emulator/workspace-2026-12-16/reports/`.
+- S157/S162/S164–S166 "raw logs only": analysed in [`mv10/docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) and [`emulator/reports`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports) → `z50-firmware-re/mv10-workspace/docs/`, `z50-qemu-emulator/workspace-2026-12-16/reports/`.
 - Emulator chronicle stopped at S167; `S158…S230-STATUS-RU.md` → `z50-qemu-emulator/workspace-2026-12-16/`.
 - QEMU overlay in `patches/` was the November version (9 files) → Dec 15 overlay and 14 model headers.
-- `emulator/docs` (106), `mv10/docs` (50), `mv10/*.md`, raw research rounds `isledovania` (793), Linux r1–r102 history (483), `linux2` (31), `firewere/docs`, `zf-research` → `workspace-archive/` and the repo folders above.
+- [`emulator/docs`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/docs) (106), [`mv10/docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) (50), `mv10/*.md`, raw research rounds `isledovania` (793), Linux r1–r102 history (483), `linux2` (31), [`firewere/docs`](workspace-archive/firewere-docs/), `zf-research` → `workspace-archive/` and the repo folders above.
 - Releases: `github` had only `make_release.py` scripts and descriptions → `releases/`.
 
 ## 3. Deliberately NOT included
 
 Stock Nikon firmware and extracted stock EG; commercial game ROMs (only our own `SCROLL.NES`); personal card
 data (`Z50LINUX/` Wi-Fi passwords, Bluetooth pairings, home image; `card-backup`; `DCIM`); third-party mirrors
-(`mv10/sources`, `mv10/external`, Socionext PDFs, TRON forum dumps); build caches; camera videos (except two
+([`mv10/sources`](nikon-research-landscape/docs/sources-mirror-index.md), `mv10/external`, Socionext PDFs, TRON forum dumps); build caches; camera videos (except two
 short owner clips); files > 5 MB in source trees (> 2 MB in research folders).
 
 ## 4. Open as of Dec 16

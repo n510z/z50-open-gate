@@ -38,9 +38,9 @@
 - Итог по GEVG: 2D-блок на стадии «проверенный примитив + тесты в QEMU»; platform-драйвера и userspace-потребителя нет [О].
 
 ## b. Что изменено недавно (mtime >= 2026-12-05 00:00)
-Скрипт: `list_recent.py` в этой папке, запуск `python -I list_recent.py <depth:path>…` (depth 0 = только папка, 99 = рекурсия). Полные списки им получены; ниже — суть.
+Скрипт: [`list_recent.py`](list_recent.py) в этой папке, запуск `python -I list_recent.py <depth:path>…` (depth 0 = только папка, 99 = рекурсия). Полные списки им получены; ниже — суть.
 
-- Верх `линукс\` (9 файлов): `main_linux.go`, `lcd_linux.go`, `xdesktop_linux.go` (12-05 05:41), `build_lcd_release.py` (05:42), `video_plane_linux.go`, `video_plane_pixels.go`, `video_plane_pixels_test.go`, `lcd_sequence.txt` (05:43), `bt_console.py` (12-05 23:34) — всё ДО аудита [К].
+- Верх [`линукс\`](../../../linux-r1-r102/) (9 файлов): `main_linux.go`, `lcd_linux.go`, `xdesktop_linux.go` (12-05 05:41), `build_lcd_release.py` (05:42), `video_plane_linux.go`, `video_plane_pixels.go`, `video_plane_pixels_test.go`, `lcd_sequence.txt` (05:43), `bt_console.py` (12-05 23:34) — всё ДО аудита [К].
 - `out\linux-r102\src\` (9): те же Go-файлы + bt_console.py — копии в кит [К].
 - `out\linux-r102\src-desktop\` (10): `test_browser_arm.py`, `video_timing.py`, `browser.py`, `pack_youtube.py`, `launch.sh`, `smoke.py`, `lcd_video.py`, `youtube.py`, `jwmrc`, `mount.sh` (12-05) — YouTube/LCD-видео/лаунчеры; `input.py`, `session.sh`, `build-rootfs.sh` НЕ менялись [К].
 - `kernel\` (13): `z50_gevg_submit.c/.h`, `h264_reference.py`, `h264_memory_check.py` (12-05 вечер); `buildvm\h264-probe.sh` (12-06 11:45); `build_h264_memory_probe.py` (17:24), `z50_h264_regs.h/.c` (19:05), `test_z50_h264_regs.py` (19:06), `z50_h264_platform.c` (19:25), `test_h264_pool_arm.py` (19:26), `test_h264_power_usb.py` (19:28) [К].
@@ -93,11 +93,11 @@
 - Прямой `.config` ВМ (`/w/r85-wifi-out/.config`) не читался; вывод о конфиге H.264-ядра — из совпадения sha Image и лога сборки [К,О].
 
 ## Файлы-доказательства
-- `Z:\proshivka\линукс\out\linux-r102\release\board.dts` (стр. 9 — bootargs), `kernel.config`, `manifest.json`, `zImage`, `System.map`
-- `Z:\proshivka\линукс\main_linux.go`, `xdesktop_linux.go`, `lcd_linux.go`, `lcd_diagnostic_linux.go`, `video_plane_linux.go`, `video_plane_pixels.go`, `build_lcd_release.py`, `menu_render_linux.go` (стр. 120), `debugshell_linux.go` (стр. 124)
-- `Z:\proshivka\линукс\out\linux-r102\src-desktop\input.py`, `session.sh`, `build-rootfs.sh`, `mount.sh`, `launch.sh`, `jwmrc`, `lcd_video.py`, `youtube.py`
-- `Z:\proshivka\линукс\kernel\z50_gevg_submit.c`, `z50_gevg_submit.h`, `z50_h264_platform.c`, `z50_h264_regs.c/.h`, `test_z50_h264_regs.py`, `build_h264_memory_probe.py`, `buildvm\h264-probe.sh`, `buildvm\build.sh`, `buildvm\rebuild.sh`, `buildvm\post.sh`
-- `Z:\proshivka\линукс\out\h264-linux-sequence8\manifest.json`, `out\h264-linux-sequence8\qemu-pool-test.log`, `out\h264-linux-first-picture\manifest.json`
-- `Z:\proshivka\линукс\out\camera-runs\first-picture-857fbbba.txt`, `h264-core-60908bd3-confirmed.txt`, `gevg-baseline-60908bd3.txt`
-- `Z:\proshivka\линукс\desktop\h264_feed.py`
-- Скрипт листинга: `Z:\proshivka\isledovania\2026-12-06-dsp-status\ST2-linux-tree\list_recent.py`
+- [`Z:\proshivka\линукс\out\linux-r102\release\board.dts`](../../../linux-r1-r102/out/linux-r102/release/board.dts) (стр. 9 — bootargs), `kernel.config`, `manifest.json`, `zImage`, `System.map`
+- [`Z:\proshivka\линукс\main_linux.go`](../../../linux-r1-r102/main_linux.go), `xdesktop_linux.go`, `lcd_linux.go`, `lcd_diagnostic_linux.go`, `video_plane_linux.go`, `video_plane_pixels.go`, `build_lcd_release.py`, `menu_render_linux.go` (стр. 120), `debugshell_linux.go` (стр. 124)
+- [`Z:\proshivka\линукс\out\linux-r102\src-desktop\input.py`](../../../linux-r1-r102/out/linux-r102/src-desktop/input.py), `session.sh`, `build-rootfs.sh`, `mount.sh`, `launch.sh`, `jwmrc`, `lcd_video.py`, `youtube.py`
+- [`Z:\proshivka\линукс\kernel\z50_gevg_submit.c`](../../../linux-r1-r102/kernel/z50_gevg_submit.c), `z50_gevg_submit.h`, `z50_h264_platform.c`, `z50_h264_regs.c/.h`, `test_z50_h264_regs.py`, `build_h264_memory_probe.py`, `buildvm\h264-probe.sh`, `buildvm\build.sh`, `buildvm\rebuild.sh`, `buildvm\post.sh`
+- [`Z:\proshivka\линукс\out\h264-linux-sequence8\manifest.json`](../../../linux-r1-r102/out/h264-linux-sequence8/manifest.json), `out\h264-linux-sequence8\qemu-pool-test.log`, `out\h264-linux-first-picture\manifest.json`
+- [`Z:\proshivka\линукс\out\camera-runs\first-picture-857fbbba.txt`](https://github.com/n510z/z50-linux/blob/main/out/camera-runs/first-picture-857fbbba.txt), `h264-core-60908bd3-confirmed.txt`, `gevg-baseline-60908bd3.txt`
+- [`Z:\proshivka\линукс\desktop\h264_feed.py`](../../../linux-r1-r102/desktop/h264_feed.py)
+- Скрипт листинга: [`Z:\proshivka\isledovania\2026-12-06-dsp-status\ST2-linux-tree\list_recent.py`](list_recent.py)

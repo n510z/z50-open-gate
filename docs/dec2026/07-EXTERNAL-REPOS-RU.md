@@ -24,7 +24,7 @@
 ## Что применимо к Z50
 
 ### 1. SIGMA fp (fpSup): SoC XZ01 = Socionext Milbeaut — ближайший к Z50 открыто изученный чип
-- Ядро класса Cortex-A7, код ARM+Thumb (компилятор IAR), RTOS в стиле µITRON (eSOL) и два сопроцессора ARM926. Это та же линия, что EXPEED 6 и M10V из `mv10\sources`.
+- Ядро класса Cortex-A7, код ARM+Thumb (компилятор IAR), RTOS в стиле µITRON (eSOL) и два сопроцессора ARM926. Это та же линия, что EXPEED 6 и M10V из [`mv10\sources`](../../collection/nikon-research-landscape/docs/sources-mirror-index.ru.md).
 - Полезные заметки:
   - `research\firmware\notes\FIRMWARE_INVENTORY.md`, `FORMAT.md` — формат прошивки: секции с суммой байтов, таблица `@DFI`, сжатие LZSS;
   - `CPU_GLOBAL_CONFIG.md` — диспетчер IRQ (таблица обработчиков в RAM `0xC30000AC + n*4`), таблица страниц, функции обслуживания кэша;

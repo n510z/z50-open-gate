@@ -2,7 +2,7 @@
 
 [English version](b3-lut-static-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b3-lut-static\REPORT-RU.md, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b3-lut-static\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b3-lut-static/REPORT-RU.md), 2026-12-04.
 
 
 Дата: 2026-12-04. Образ: `eg1630_026000.bi` C2.60, база 0x10020000 (локальная копия
@@ -237,4 +237,4 @@ P[0x17] → наши кривые, P[0]+0x26…+0x2b → BASE (или нули),
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](../../../collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

@@ -60,5 +60,5 @@ B7 — Unicorn (`[UNI]`). The working converter is `b5/cube_fit_v2.py`; its main
 
 ## Provenance
 
-- workspace: `Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\` (the working folders of the
+- workspace: [`isledovania/2026-12-03-round2-lut-opengate`](../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.md) (the working folders of the
   series), files dated 2026-12-03…2026-12-04 per [FILES.tsv](FILES.tsv).

@@ -2,7 +2,7 @@
 
 [Русская версия](nikon-search-2026-12-03.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-03-github-round (the A3 report), 2026-12-03.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-03-github-round`](../../../workspace-archive/isledovania/2026-12-03-github-round/README.md) (the A3 report), 2026-12-03.
 
 Date: 2026-12-03. Compiled by the coordinator from the final report of agent A3
 ([`isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md); artifacts: `data-top200-ru.md`

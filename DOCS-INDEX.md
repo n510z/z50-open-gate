@@ -96,7 +96,7 @@ emulator upgrades, engineering log S168–S169, overclocking audit
 
 | Document | Title |
 |---|---|
-| [03-EMULATOR-UPGRADES-AND-GUIDE-RU.md](docs/dec2026/03-EMULATOR-UPGRADES-AND-GUIDE-RU.md) | Эмулятор Nikon Z50 (Z:\proshivka\emulator): внедрённые улучшения, верификация и инструкция |
+| [03-EMULATOR-UPGRADES-AND-GUIDE-RU.md](docs/dec2026/03-EMULATOR-UPGRADES-AND-GUIDE-RU.md) | Эмулятор Nikon Z50 ([`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16)): внедрённые улучшения, верификация и инструкция |
 | [05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md](docs/dec2026/05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md) | Глубокий инженерный журнал эмулятора Nikon Z50 (S168–S169): что доказано, что опровергнуто, как всё устроено |
 | [13-Z50-OVERCLOCK-GAPS-REPORT-RU.md](docs/dec2026/13-Z50-OVERCLOCK-GAPS-REPORT-RU.md) | Nikon Z50 (C2.60 / EXPEED 6): максимально полный аудит упущенного по разгону и ускорению видео/CPU |
 

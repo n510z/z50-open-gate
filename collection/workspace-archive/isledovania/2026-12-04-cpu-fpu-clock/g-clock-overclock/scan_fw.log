@@ -1,0 +1,256 @@
+image size 31404090 (0x1DF303A), base 0x10020000
+== STRINGS (clock-related) ==
+1005FDE3  cpG1HT0
+100613FD  CpG|
+10063821  cAcpG
+100983D1  cpG-
+100988B3  cpG8
+1009E295  cpG-
+100A95CD  cpG-
+100C692E  HcpGxI
+100C693B  cpGuI
+100C6947  cpGrI
+100D9CE1  cpG`H
+100DB427  cpG(I
+10110492  PLl4"`
+1011D936  %pAcpG-
+10120D1A  %pAcpG
+10148CF7   HcpG
+10148D0D  cpG-
+10181D0E  ClK`
+101822AE  cLkFI
+10183F5B  cpG-
+101AA344  @CpGO
+101AAE3D  CpG0
+101B6EC1   HcpG
+101C2814  HCpG
+101C2A14  HCpGA
+101C2A90  HCpGA
+101C2B26  HCpG
+101CFB50  AudApMu0
+101CFB5C  AudApMu1
+101E12E8  aNpmU
+101EE432  !PLL
+101EE784  LsBlowfish.c
+101F6DED  cpG4I
+1020F060  DIHppGCH@xpGAIHcpG@H@kpG>I
+1020F07B  cpG=H
+10240199  hAcpG
+1026F657  1AcpGp
+1026FA12  AcpGR
+10295375   pGAOSCRPT.TXT
+1029E3BD  cpG-
+102D7581  IHcpGp
+102EF9F5  cpG-
+102F0E79   PcpG-
+102F70D4  cropping
+102F70FC  <croppingArea>
+102F7120  </croppingArea>
+1030EFF7  cpG-
+103B18D1  9HcpG
+103B5AA1  IHcpG
+103BA299  IHcpG
+103CD56A  HCpGp
+103D1213  cpG-
+103E7D7D  IHcpG
+103F2ABC  WFIh
+103F4221  IHcpG
+103F5271  cpGJH
+103F9B1B  cpGp
+1040DBDF  cpGp
+10412283   HcpG
+1041665D  IHcpG
+10418547  cpG=H
+1044E1F6  oPp6
+1046E6A4  NPmUX[^madgmj
+10484E55  cpG-
+104C2A4D  cpGp
+104DDF3F  cpG-
+104F51A4  HCpG
+104F51E4  HCpG
+104F7E7B  CpG@
+104FC43D  cpG0
+104FCA04  HCpGB
+10569910  cgUaP
+106BB7DE  -15?CGU
+10832956  BPmUUU
+10834F45  BPmUUU
+108369D2  PmUUUU
+1083917A  PmUUUU
+10A7B539  !!!###%%%'''(((---///444888:::DDDEEEGGGLLLSSSXXX\\\```aaabbbdddiiilllooopppqqqssstttwwwxxxzzz{{{
+10A7DADE  !!!(((+++222333<<<DDDKKKNNNOOOPPPVVV```aaahhhkkkrrrsss|||}}}
+10A849B2  oooppp
+10A87DD2  444+++ooopppAAA===
+10A97009  oPPF/d
+10B2DD52  cGuA)
+10BE1620  &PLL
+10C371AB   aWfI
+10C40074  cLkp
+10C74CF2  OSCHTs
+113FAADB   %),02579;<>@ABCEFGHIJKLLMNOPPQRRSSTUUVVWWXXYYZZ[[\\\]]^^^__```aaabbbccccdddeeeffffgggghhhhiiiijjjjjkkkklllllmmmmmnnnnno
+113FB6AD  !$'*-03568:<=?@ACDEFGIJKLMNNOPQRSTTUVWWXYYZ[[\]]^^__`aabbccddeefffgghhiijjjkklllmmmnnooopppqqqrrrssstttuuuuvvvwwwwxxxyyy
+1156E6ED  zvoPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+119E3898  Moscow,Nairobi,Riyadh        
+119EA49C  croppings
+119EFFBD  ihIHcpG
+119F5BE5  iQIHcpG
+119F5C39  CpG;I
+119F934B  IHcpG
+119FEED1  iTIHcpG
+119FEF25  CpG>I
+11A18F24  CAM_LE_ADVERT_STOPPED
+11A197E0  LE Advertising Stopped.
+11A1F3B0  ! CAM_GattcDiscoverService(uuidLen=0) return=%d(%s)
+11A1F3EC  ! CAM_GattcDiscoverService(uuidLen=1) return=%d(%s)
+11A1F428  ! CAM_GattcDiscoverService(uuidLen=3) return=%d(%s)
+11A1F46C  ! CAM_GattcDiscoverService(uuidLen=4) return=%d(%s)
+11A1F4A8  ! CAM_GattcDiscoverService(uuidLen=15) return=%d(%s)
+11A1F4E4  ! CAM_GattcDiscoverService(uuidLen=17) return=%d(%s)
+11A1F520  ! CAM_GattcDiscoverService(uuidLen=0xFF) return=%d(%s)
+11A1F61C  ! CAM_GattcDiscoverCharacteristic(uuidLen=0) return=%d(%s)
+11A1F65C  ! CAM_GattcDiscoverCharacteristic(uuidLen=1) return=%d(%s)
+11A1F69C  ! CAM_GattcDiscoverCharacteristic(uuidLen=3) return=%d(%s)
+11A1F6E0  ! CAM_GattcDiscoverCharacteristic(uuidLen=4) return=%d(%s)
+11A1FA40  ! CAM_GattcDiscoverCharacteristic(uuidLen=15) return=%d(%s)
+11A1FA94  ! CAM_GattcDiscoverCharacteristic(uuidLen=17) return=%d(%s)
+11A1FAD8  ! CAM_GattcDiscoverCharacteristic(uuidLen=0xFF) return=%d(%s)
+11A23CAC  ! CAM_GattsInitService(uuidLen=0) return=%d(%s)
+11A23CE8  ! CAM_GattsInitService(uuidLen=1) return=%d(%s)
+11A23D20  ! CAM_GattsInitService(uuidLen=3) return=%d(%s)
+11A23D58  ! CAM_GattsInitService(uuidLen=4) return=%d(%s)
+11A23D90  ! CAM_GattsInitService(uuidLen=15) return=%d(%s)
+11A23DC4  ! CAM_GattsInitService(uuidLen=17) return=%d(%s)
+11A23ED0  ! CAM_GattsInitService(uuidLen=0xFF) return=%d(%s)
+11A26147  Cpg/t
+11A2AEAF  CpGp
+11A2B90B  CpGp
+11A32D6F  cpGpGpGpGpGpG
+11A32DF3  IAcpG
+11A32FAD  IAcpG
+11A32FFF  cpGpGpGpGpGpGpGpG
+11A330A3  IAcpGx
+11A331FF  IAcpG
+11A3324F  cpGpGpGpGpGpG
+11A332FD  IAcpG
+11A3349F  IAcpG
+11A3357F  IAcpG
+11A335CB  cpGpGpG
+11A33675  IAcpG
+11A336D3  cpGpGpGpGpGpGpG
+11A33785  IAcpG
+11A33907  IAcpG
+11A33ADB  IAcpG
+11A33B2B  cpGpGpGpGpGpG
+11A33BB9  IAcpG
+11A33C0B  cpGpGpG
+11A33D07  IAcpG
+11A34073  cpGpGpGpGpGpG
+11A3411D  IAcpG
+11A3416B  cpGpGpGpGpGpGpGp
+11A3427B  IAcpG
+11A34455  IAcpG
+11A349B4  CMEVENTEX_LE_ADVERT_STOPPED
+11A4478F  CpGAx
+11A5A280  ProcessChannelData(%04x) ** DROPPED Data ** Invalid CID!
+11A5A2BC  ProcessChannelData(%04x) ** DROPPED Data ** No Channel!
+11A67470  %s command clock offset = 0x%x allowRoleChange = %d
+11A6EBDC  Inquiry result clockOffset = %x
+11A7E198  CAM_LE_ADVERT_STOPPED
+11A87625  CpG^
+11A87A71  CpGd
+11A87EEB  CpGd
+11A89DBF  CpG@jB
+11A953F5  cAcpG
+11A96503  CpGp
+11A9A38F  CpGzK[i
+11A9B101  CpGT#$
+11AA3D5F  CpGfHHb
+11AA6930  dhcpd_daemon_sub: dhcpd has stopped
+11AA73AD  CpGp
+11AA91A5  CpG@ipGp
+11AAC2CB  CpGp
+11AACA29  CpGcI
+11AB4670  ret = UBI_MDNS_NG_ALREADY_STOPPED
+11AC2A79  CpGp
+11AD07EF  CpG0
+11AD12B0  [WIFI@] sd clock : [%d] 
+11AE68D4  xtalfreq=%d
+11AEB325   Entry wfaStaSetOpportunisticPsReq... 
+11AEB6BB  CpGH@P@pG
+11B146A5  CpG-
+11B54157  %s: dropped pkt
+11B560C1  si_pmu_enb_slow_clk
+11B561C8  %s: xtalfreq is not supported, %d
+11B563B5  si_doattach: si_core_clk_prep failed %d
+11B56770  %s() Dropping %d bytes data
+11B569E3  wl%d: qi(%p) stopped changed from 0x%x to 0x%x, exit %s
+11B58021  wl%d: %s: dropping a frame with invalid src mac address %s
+11B59089  %s: wl_init_timer for radio powersave timer failed
+11B5D00C  wlc_phy_chan2freq_20691
+11B5D651  Invalid sub-band return value %d for functionwlc_phy_get_chan_freq_range_acphy.
+11B5D708  wl%d: %s: Invalid chan_freq_range %d
+11B5EA88  wl%d.%d: %s ICV error using key index %d, dropping %scast frame %u ividx %d from %s
+11B687A1  cpG8
+11B78214  xtalfreq=%d
+11B787CA  Invalid/Unsupported xtal value %d
+11B788AC  pll%d
+11B78951  xtalfreq
+11B789D7  xtalfreq
+11B792B9  xtal_xt_res_bpass
+11B79633  lowpowerrange2g
+11B7966F  xtal_swcapio
+11B79696  rssi_cal_freq_grp_2g
+11B797E3  lowpowerrange5g
+11B992CD  CpG-
+11BD9EDB  %s: dropped pkt
+11BDBE45  si_pmu_enb_slow_clk
+11BDBF4C  %s: xtalfreq is not supported, %d
+11BDC139  si_doattach: si_core_clk_prep failed %d
+11BDC4F4  %s() Dropping %d bytes data
+11BDC763  wl%d: qi(%p) stopped changed from 0x%x to 0x%x, exit %s
+11BDDDA1  wl%d: %s: dropping a frame with invalid src mac address %s
+11BDEE23  %s: wl_init_timer for radio powersave timer failed
+11BE2F7C  wlc_phy_chan2freq_20691
+11BE35C1  Invalid sub-band return value %d for functionwlc_phy_get_chan_freq_range_acphy.
+11BE3678  wl%d: %s: Invalid chan_freq_range %d
+11BE49F8  wl%d.%d: %s ICV error using key index %d, dropping %scast frame %u ividx %d from %s
+11BEE5DD  cpG8
+11BFE044  xtalfreq=%d
+11BFE5FA  Invalid/Unsupported xtal value %d
+11BFE61C  pll%d
+11BFE641  xtalfreq
+11BFE6C2  xtalfreq
+11BFEFA5  xtal_xt_res_bpass
+11BFF31F  lowpowerrange2g
+11BFF35B  xtal_swcapio
+11BFF382  rssi_cal_freq_grp_2g
+11BFF4CF  lowpowerrange5g
+11C12FB0  xtalfreq=37400
+11C134D2  lowpowerrange2g=0
+11C134E4  lowpowerrange5g=0
+11C13784  xtal_swcapio=0x8855
+11C16B0A  wfaStopPing
+11C18400  Idle
+11C1CE7C  IDLE
+11C1DCB0  ps_off                            : Set PowerSave Mode Off
+11C1E258  ps_on                             : Set PowerSave Mode On
+11C200E4  sdclk [clk]                       : Set SD clock 
+11C20117                                      [clk]      -> 1-25 
+11C20D2C  sdclk
+11E0B3A7  CGuiService
+11E0C548  APPIDLE
+== WORD LITERALS ==
+0x04280000 clock-block candidate (CLKSEL/PLLCNT/CLKSTOP family): 48 hits: 10020910 10054FF9 1007601B 100C2633 100FC8D9 100FD94B 1015D012 101635B3 1040C7E2 104F4AA1 1057C073 1063CE86 10679FEE 10CCAB5C 111263AA 111C1004
+0x04280024 CLKSEL-like: 1 hits: 11A2B0D3
+0x04280078 CLKSTOP-like: 11 hits: 10168C85 10276127 11A26E15 11A497D9 11A49FD3 11A61189 11A7B503 11AACB29 11AD889B 11ADB62B 11AE1BC5
+0x04281030 domain strobe: 1 hits: 11D14318
+0x04280080 CLKSTOP3-like: 1 hits: 10886FE0
+0x04281238 unpark: 2 hits: 11C2BCC0 11D1432C
+0x04281138 park: 2 hits: 11C2BCBC 11D14328
+0x04260000 block: 42 hits: 100B35A7 1013E147 1040BF7E 1057A4C2 1057A51E 1066D7DA 10679FE6 1069A298 106AFDAB 106D032F 10708785 10753CBF 107661D3 107BE22D 107E51BD 1086139F
+0x04266000 block: 3 hits: 10053964 119ED04C 11D0D614
+0x04287000 power island controller: 2 hits: 10053980 10117C20
+0x1B110000: 4 hits: 11125EBA 113943C6 113943DA 11DCC23A
+0x2B100000: 3 hits: 10330B5C 1067C2C6 108C8DD7
+0x1A4 RATE164<<2 pattern: 52 hits: 10629B8E 10655D5C 1066C5FC 1066C724 106739FC 10683248 10686CE8 10713514 1071799A 107209A8 10722E48 107237E9 10725041 10731E32 1073AB16 1088D72D
+== MOVW/MOVT PAIRS (block bases) ==

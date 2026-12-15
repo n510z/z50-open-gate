@@ -68,7 +68,7 @@ The same die (verified across firmwares): **Nikon Z50, Z30, Z6**. Per Nikon, EXP
 
 Real donors are mods for the Z30, Z5, Z6, Z7 — not GoPro or Ricoh. The logic transfers with address recomputation; nothing of it was verified on the Z50.
 
-| Source (locally in `emulator/upstream` or `zf-research`) | What it has | Z50 transfer |
+| Source (locally in [`emulator/upstream`](https://github.com/n510z/z50-qemu-emulator/blob/main/docs/upstream-repos.md) or `zf-research`) | What it has | Z50 transfer |
 |---|---|---|
 | `wonder-lantern-z30` (Z30 C1.20) | `bitrate-slowmo-uncap`: bitrate profiles to 400 Mbps, slow-mo 3→25 min, FAT32 file splitting | Yes — table edits; in code the table is 1080p-only |
 | `wonder-lantern-z30` | `module-host`: an SD module loader + a 2-core cache | Yes |

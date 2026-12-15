@@ -7,7 +7,7 @@
 
 - Видеорежим, страница «Разм. кадра/част. кадров», строка 16 `Apps: SNAKE.NKA` (позиция 15, последняя):
   при первом открытии страницы названия нет, строка выглядит как белое поле, даже не подсвечена [К, слова хозяина].
-- Кадры USB-консоли (WL, 2026-11-16, `Z:\proshivka\mv10\apps\out\remote-camera\`): `n4.png` — сразу после
+- Кадры USB-консоли (WL, 2026-11-16, [`Z:\proshivka\mv10\apps\out\remote-camera\`](https://github.com/n510z/z50-apps-menu/tree/main/images/remote-camera)): `n4.png` — сразу после
   открытия курсор и маркер «действующее значение» на штатных строках, наша строка вне экрана; `n5full/n5crop.png`
   — конец страницы после пролистывания: наша строка = жёлтая полоса курсора + оранжевый блок в клетке значка
   на всю высоту, БЕЗ ТЕКСТА; `n6-app.png` (через 2 мин) — приложение VDLAB уже запущено, т.е. выбор строки
@@ -89,7 +89,7 @@ QEMU-прогоне код по этому адресу исполнялся п�
 
 ## 3. Стенд Unicorn (протокол)
 
-Скрипт `m2_stand.py` (в папке M2). Образ WO, инициализация страницы `0x11e17d84` (наша S138-обёртка
+Скрипт [`m2_stand.py`](m2_stand.py) (в папке M2). Образ WO, инициализация страницы `0x11e17d84` (наша S138-обёртка
 `label(1)` → копия S136-init → штатный хвост) исполняется нативно; SET_TEXT/UI_GET/MODE_QUERY/SELECT_CURSOR/
 SELECT_CURRENT/ROW_STATE/ROW_ENABLE — пишущие заглушки; SIZE_KEY и TABLE_FIND исполняются нативно; тройка
 текущего режима {2,5,0} (2160 25p, как на кадрах n4/n5 [К]). Результаты [U]:
@@ -182,6 +182,6 @@ put('rows', rows + struct.pack('<7I', slot, 0xffff, 0xffff, 1, 0x1201, 0x818, ro
 ## Файлы
 
 - `Z:\proshivka\isledovania\2026-12-04-menu-ext\m2-apps-row-glitch\REPORT-RU.md` — этот отчёт
-- `C:\tmp\z50-r3\work\m2-apps-row-glitch\m2_stand.py` — стенд Unicorn (случаи A-D)
-- `C:\tmp\z50-r3\work\m2-apps-row-glitch\zat.py` — дизасемблер/скан литералов
-- `C:\tmp\z50-r3\work\m2-apps-row-glitch\blscan.py` — скан BL/BLX/b.w по образу
+- [`C:\tmp\z50-r3\work\m2-apps-row-glitch\m2_stand.py`](m2_stand.py) — стенд Unicorn (случаи A-D)
+- [`C:\tmp\z50-r3\work\m2-apps-row-glitch\zat.py`](zat.py) — дизасемблер/скан литералов
+- [`C:\tmp\z50-r3\work\m2-apps-row-glitch\blscan.py`](blscan.py) — скан BL/BLX/b.w по образу

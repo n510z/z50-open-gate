@@ -118,12 +118,12 @@ These statuses apply to early versions. [The player later used GEVG](https://git
 ## Provenance
 
 - workspace: [`Z:\proshivka\emulator\AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) — the emulator session journal (S-series, dates).
-- workspace: [`Z:\proshivka\линукс\README.md`](workspace-archive/linux-r1-r102/README.md) and `Z:\proshivka\линукс\out\camera-runs\` — the r1–r102 history and the decoder logs of Dec 06–07.
-- workspace: `Z:\proshivka\linux2\` — sources and documents of the r103-ui kit, the QEMU stand (Dec 06–07).
-- workspace: `Z:\proshivka\isledovania\` — the series summary documents of Nov 24–25, Dec 03, Dec 04.
-- workspace: `Z:\proshivka\firewere\` — the EG module reconstruction project (series of 2026-11-06…11-12).
-- workspace: `Z:\proshivka\mv10\docs\` — dossiers on LCD, USB, ARM926, SAPP, the encoder.
-- workspace: `Z:\proshivka\zf-research\`, `Z:\proshivka\firewere\docs\`, `Z:\proshivka\z50-work\` — related research.
+- workspace: [`Z:\proshivka\линукс\README.md`](workspace-archive/linux-r1-r102/README.md) and [`линукс/out/camera-runs`](workspace-archive/linux-r1-r102/out/camera-runs/) — the r1–r102 history and the decoder logs of Dec 06–07.
+- workspace: [`linux2`](https://github.com/n510z/z50-linux/tree/main/research-2026-12/linux2-r103) — sources and documents of the r103-ui kit, the QEMU stand (Dec 06–07).
+- workspace: [`isledovania`](workspace-archive/isledovania/README.md) — the series summary documents of Nov 24–25, Dec 03, Dec 04.
+- workspace: [EG reconstruction](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.md) — the EG module reconstruction project (series of 2026-11-06…11-12).
+- workspace: [`mv10/docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) — dossiers on LCD, USB, ARM926, SAPP, the encoder.
+- workspace: [`zf-research`](workspace-archive/zf-research/), [`firewere/docs`](workspace-archive/firewere-docs/), [`z50-work`](workspace-archive/z50-work/) — related research.
 
 ## December 2026, continued (Dec 07–16, added in github2)
 

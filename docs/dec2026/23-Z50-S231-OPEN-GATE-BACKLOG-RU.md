@@ -64,7 +64,7 @@
 
 Порог прерывания тот же, что в S230: pending или depth ≥ 11, либо ошибка, либо нет прогресса AVC.
 
-Команды запускаются из `Z:\proshivka\open+lut\s174-tools`.
+Команды запускаются из [`Z:\proshivka\open+lut\s174-tools`](../../tools/s174-tools/).
 
 **E1 — Guard с телеметрией S230:**
 ```

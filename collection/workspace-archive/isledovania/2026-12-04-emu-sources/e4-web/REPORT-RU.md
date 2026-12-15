@@ -6,7 +6,7 @@
 подтверждено), [Г] — гипотеза. Дата проверки каждой ссылки указана как «откр. 2026-12-04»;
 «не открывал» = взято из поисковой выдачи без перехода.
 
-Существующее (уже в `Z:\proshivka\mv10\sources\`, не рекомендуется к повторному скачиванию, если не сказано иное):
+Существующее (уже в [`Z:\proshivka\mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md), не рекомендуется к повторному скачиванию, если не сказано иное):
 `abaeyens_qemu-expeed`, `WonderLantern_{z7,z7ii,z30,z63,z8,z9,zr,z5}-qemu` и др., `new-Beginner_nikon-z62-qemu`,
 `nightglasses_z7ii-qemu`, `Fly-beep-256_z62_qemu`, `LuoStickmin_{D750,D780,D850}-QEMU`, `cokeenet_zve10-qemu`,
 `DavidBuchanan314_--_{ILCE-7M4-RE,Sony-ILCE-7M4-Linux}`, `ma1co_OpenMemories-Docs`, `ma1co_Sony-PMCA-RE`,
@@ -574,7 +574,7 @@ LuoStickmin, ни Canon/ML, ни Sony-проекты) до собственно�
 
 ## Итог: скачать в первую очередь (ранжировано)
 
-Сверено со списком `Z:\proshivka\mv10\sources\` (247 папок, один `ls` от 2026-12-04): ни одного из
+Сверено со списком [`Z:\proshivka\mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md) (247 папок, один `ls` от 2026-12-04): ни одного из
 перечисленного ниже в sources нет. Ничего не скачивалось в sources — только рекомендации.
 
 | № | Что скачать (репо/файл/архив) | Куда | Почему (обоснование) | Оценка объёма |

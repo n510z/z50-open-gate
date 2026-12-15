@@ -1,5 +1,35 @@
 # z50-open-gate — Open Gate 3840×2560 and Video LUTs for the Nikon Z50
 
+<!-- quick-start -->
+## Open Gate и LUT · Open Gate and LUTs
+
+| Русский | English |
+|---|---|
+| **XZ.** Скачайте [z50-sd-mods](https://github.com/n510z/z50-sd-mods) рядом с этой папкой под именем `z50-sd-mods`. Нужны Python 3.12 и свой пакет Nikon Z50 C2.60 `Z_50_0260.bin` в корне `z50-open-gate`. | **XZ.** Place [z50-sd-mods](https://github.com/n510z/z50-sd-mods) beside this folder as `z50-sd-mods`. You need Python 3.12 and your own Nikon Z50 C2.60 `Z_50_0260.bin` in the `z50-open-gate` root. |
+| `latest` собирает XZ. Ожидайте `PASS 99 files` для `out-XZ/XZ-card.zip`. Сборка на ПК не проверяет загрузку камеры. Изменённая прошивка может нарушить запуск. | `latest` builds XZ. Expect `PASS 99 files` for `out-XZ/XZ-card.zip`. A PC build does not test the camera. Modified firmware can prevent booting. |
+| **Только LUT.** Второй блок работает без прошивки и создаёт `out/EMBER-report.json`. Для экспорта NKC нужна исходная таблица LUTLAB. | **LUT only.** The second block works without firmware and writes `out/EMBER-report.json`. NKC export needs the original LUTLAB table. |
+
+**PowerShell · из корня проекта / from the repository root**
+
+```powershell
+py -3.12 -B ..\z50-sd-mods\tools\z50fw\z50fw.py latest --package .\Z_50_0260.bin -o .\out-XZ
+py -3.12 -B ..\z50-sd-mods\tools\z50fw\check_xz.py .\out-XZ\XZ-card.zip
+```
+
+**LUT · без камеры / offline**
+
+```powershell
+py -3.12 -m pip install numpy
+py -3.12 tools/cube-fit/cube_fit.py collection/releases/luts-and-sd-addons/cube-sources/EMBER.cube --out out --no-png
+```
+
+**RU** · [Режимы Open Gate](GUIDE.ru.md) · [Сборка](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.ru.md) · [Карта и меню](https://github.com/n510z/z50-sd-mods/blob/main/GUIDE.ru.md) · [Подгонка LUT](docs/cube-fit.ru.md)
+
+**EN** · [Open Gate modes](GUIDE.md) · [Build](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md) · [Card and menus](https://github.com/n510z/z50-sd-mods/blob/main/GUIDE.md) · [LUT fitting](docs/cube-fit.md)
+
+[Опыты по теме / Related tests (reports in Russian)](collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.md) · [Все 12 серий / All 12 series](collection/workspace-archive/isledovania/README.md)
+<!-- /quick-start -->
+
 [Русская версия](README.ru.md)
 
 [Open Gate guide](GUIDE.md) · [Firmware, apps and LUTs](https://github.com/n510z/z50-sd-mods/blob/main/YA.md) · [Download Linux](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) · [All projects](collection/README.md)
@@ -187,8 +217,8 @@ repositories and projects listed in the Credits section.
 
 ## Provenance
 
-Workspace: the research series of 2026-11…12-04 (`Z:\proshivka\emulator`,
-`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\`), which holds the extracted firmware
+Workspace: the research series of 2026-11…12-04 ([`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16),
+[`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\`](collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.md)), which holds the extracted firmware
 images, the emulator, the build and test scratch folders; none of it is part of the repository.
 Details per document — in the "Provenance" sections at the end of each document.
 

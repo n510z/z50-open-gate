@@ -1,0 +1,27 @@
+UI-кандидаты r98 -> следующий комплект. 2026-12-04. Агент UI.
+
+Что менять в дереве сборки (в чистых исходниках это src/ комплекта linux-r98-responsive):
+
+  ИЗМЕНИТЬ (файлы из этой папки поверх src/):
+    lcd_pixels.go          C2: lcdYCbCrPair (бит-в-бит как stdlib) + encodeXRows (прямой BGRA->YYUV)
+    menu_render_linux.go   C2: encodeMenuRect использует lcdYCbCrPair (результат тот же, вызовов вдвое меньше)
+    xdesktop_linux.go      C1: скан X-кадра без полной зеркальной копии RGBA; f.rgba живёт только под курсором
+    lcd_linux.go           C4: пауза реплея из bootargs z50.pokedelay_us=N (по умолчанию 2000 мкс - поведение прежнее)
+    journal_linux.go       C3: после init.enter консоль printk переводится в уровень 4 (z50.loud возвращает как было)
+    xdesktop_linux_test.go обновлён: золотой тест через независимую модель старого поведения
+
+  ДОБАВИТЬ (новые тесты):
+    lcd_pixels_pair_test.go   байт-в-байт сверка парного энкодера с image/color.RGBToYCbCr
+    lcd_pokedelay_test.go     разбор z50.pokedelay_us
+
+  Порядок применения: скопировать 8 файлов в src/, собрать как обычно (build_lcd_release.py).
+  Хост-проверка логики выполнялась на C:\tmp\z50-perf\ui\app (go test всех файлов - PASS, 10 тестов);
+  крос-сборка всего приложения GOOS=linux GOARCH=arm GOARM=7,softfloat CGO_ENABLED=0 - ok,
+  ELF ARMv7 soft-float (flags 0x5000002, бит hard-float 0x400 сброшен).
+
+  Единый диф: r98-ui-candidates.diff (a/src/... -> b/src/..., применяется patch -p1 из папки с src/).
+
+  Включение ускорений (без пересборки, через bootargs в release/board.dts):
+    z50.pokedelay_us=300   - реплей LCD быстрее (смотреть lcd.scanout-ready; при сбое вернуть 2000)
+    z50.loud               - вернуть подробную консоль printk на карту
+  C1/C2/C3 действуют сразу после пересборки.

@@ -1,0 +1,23 @@
+00:14:09 og_run tag=ogrows firmware=C:\tmp\z50-r2\fw\eg1630_026000.og-rows.bi
+00:15:24 og_run tag=ogrows firmware=C:\tmp\z50-r2\fw\eg1630_026000.og-rows.bi
+00:15:26 trust-patch: resolve_image заменён на lenient (только размер+CRC; дифф со стоком сверен офлайн)
+00:15:29 SESSION_DIR C:\tmp\z50-r2\qemu\ogrows\session\ogrows
+00:15:29 CHECKPOINT after 3.9 s
+00:18:00 OSD configured=False after 154.8 s
+00:18:12 RECORDER_PID 22372 -> C:\tmp\z50-r2\qemu\ogrows\rec\ogrows.mp4
+00:18:12 CMD snap boot
+00:18:12   ERROR FileNotFoundError: [Errno 2] No such file or directory: 'C:\\tmp\\z50-r2\\qemu\\ogrows\\session\\ogrows\\graphics\\gui-latest.ppm'
+00:18:12 PLAN 6 commands
+00:18:12 CMD state
+00:18:12   -> {"power": 0, "battery_result": 1, "settings_restored": 1, "pending_mask": 2, "initialization_ready": 0, "calibration": {"raw": "0239", "version": 35, "predicted_native_error": 0, "version_accepted": true, "full_calibration_verified": false, "buffer_address": "0xcaf7ed80"}, "setup_state": 2, "display
+00:18:12 CMD mask
+00:18:12   -> {"value": "0x0", "bits": []}
+00:18:12 CMD mem 10645BFC 70 vtable-ogrows
+00:18:12 CMD key menu
+00:18:13   -> {"key": "menu", "edge": true, "press_copied": true, "release_copied": true}
+00:18:13 CMD run 3
+00:18:16 CMD snap menu1
+00:18:16   ERROR FileNotFoundError: [Errno 2] No such file or directory: 'C:\\tmp\\z50-r2\\qemu\\ogrows\\session\\ogrows\\graphics\\gui-latest.ppm'
+00:18:29 CMD quit
+00:18:29   -> "quit"
+00:18:33 DONE outcome=completed error= wall=187.6 s

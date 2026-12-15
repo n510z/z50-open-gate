@@ -35,5 +35,5 @@
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\mv10\evidence\` — оригиналы таблиц (ноябрь 2026); канонические
+- workspace: [`mv10/evidence`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/evidence) — оригиналы таблиц (ноябрь 2026); канонические
   копии — в репозитории z50-firmware-re.

@@ -2,7 +2,7 @@
 
 [English version](11-lut-log-plugins.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\11-LUT-LOG-PLUGINS-RU.md, 2026-11-15.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\11-LUT-LOG-PLUGINS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/11-LUT-LOG-PLUGINS-RU.md), 2026-11-15.
 
 Обозначения (теги оригинала приведены к латинским): Классы доказательств — как в [../DEV-GUIDE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (сам документ легенды не содержит): [CAM] — проверено на камере; [STATIC] — статический разбор стокового образа и атласа; [CODE] — сведения из разобранного кода прошивки; [UNI] — исполнено в Unicorn на коде штатного образа; [HYP] — гипотеза; [EMU] — исполнено в эмуляторе (Unicorn с заглушками); [CALC] — расчёт; [CAM, per operator] — проверено на камере, по словам оператора.
 
@@ -281,7 +281,7 @@ S136 правил её в образе; то же можно делать на �
   подменой кривых только у одного из них. Не проверено: какой процессор что кормит и работают ли в видео оба.
   Проверка — подмена с условием по `[handle+4]`.
 - Приложениям доступны чтение файлов и список папки (`z50_open_read`, `z50_read`, `z50_list` в
-  `emulator/tools/nka/z50.h`, ими пользуется эмулятор NES) — список `A:\LUT\` и разбор `.cube` на камере возможны.
+  [`emulator/tools/nka/z50.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/z50.h), ими пользуется эмулятор NES) — список `A:\LUT\` и разбор `.cube` на камере возможны.
 
 ### Файлы кривых
 

@@ -1,6 +1,6 @@
 # Linux r41 на камере (2026-11-22): бит 6 не помог
 
-Журналы: `линукс/out/camera-runs/run41-20261122-235409/` (KERNLOG.TXT, Z50REPORT.TXT).
+Журналы: [`линукс/out/camera-runs/run41-20261122-235409/`](./) (KERNLOG.TXT, Z50REPORT.TXT).
 
 ## Что произошло
 

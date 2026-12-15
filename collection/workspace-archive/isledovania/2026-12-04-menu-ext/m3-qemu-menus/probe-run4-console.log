@@ -1,0 +1,27 @@
+{"step": "start", "session": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3", "t": 8076.8}
+{"step": "w00-wait", "error": "gui-latest.ppm missing", "t": 8092.5}
+{"step": "w01-wait", "error": "gui-latest.ppm missing", "t": 8097.5}
+{"step": "w02-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3\\frames\\w02-wait.png", "nonblack": 0, "sha256": "66013e80092da4bc", "t": 8102.8}
+C:\tmp\z50-r3\work\m3-qemu-menus\menu_probe3.py:94: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  item['changed_vs_prev'] = sum(1 for v in diff.getdata() if v > 12)
+{"step": "w03-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3\\frames\\w03-wait.png", "nonblack": 0, "sha256": "66013e80092da4bc", "changed_vs_prev": 0, "t": 8107.9}
+{"step": "w04-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3\\frames\\w04-wait.png", "nonblack": 0, "sha256": "66013e80092da4bc", "changed_vs_prev": 0, "t": 8113.0}
+{"step": "w05-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3\\frames\\w05-wait.png", "nonblack": 17922, "sha256": "e6d69245d3c08364", "changed_vs_prev": 17966, "t": 8118.2}
+{"step": "screen", "up": true, "t": 8123.3}
+{"step": "mgr-global", "lit": "0x1009127c", "g": "0xc18172d4", "g_words": ["0x10058fa5", "0x0", "0x0", "0x0", "0xc0200", "0x0", "0x20000", "0x0", "0xc181b090", "0x2000009"], "t": 8123.3}
+{"step": "app-object", "obj": "0xc1824ef8", "words": ["0x10000d4", "0x10208c8b", "0x1c", "0x2000", "0x1", "0x0", "0x4c505041", "0x56", "0x1000187", "0x4c697547", "0x31764576", "0x10058d9f", "0x0", "0x3", "0x102f12ed", "0x102f12fd", "0x102f15ed", "0x102f1627", "0x102f1637", "0x102f17d1", "0x102f18f7", "0x102f1911", "0x102f1913", "0x102f1923", "0x102f19d3", "0x102f19d7", "0x102f19db", "0x102f19df", "0x102f19e3", "0x1", "0x102f43fd", "0x102f5659", "0x102f5729", "0x102f5729", "0x102f5759", "0x0"], "
+{"step": "appctl", "state": [4, 2, 3246504300], "t": 8123.3}
+{"step": "input-handler", "slot_4c": "0x102f17d1", "index": "boot FUN_102f17d0", "t": 8123.3}
+{"step": "slot30-before", "value": "0x0", "t": 8123.3}
+{"step": "press-observed", "watch": ["0x10208d02", "0x1038449a", "0x102f17d0"], "t": 8123.3}
+{"step": "press-r0", "r0": "0x0", "t": 8123.3}
+{"step": "observe-after-press", "total": 1, "hits": [{"stage": "app input handler", "lr": "0x10090f0f", "r0": "0xc1f94a34", "r1": "0xc1f94a34", "r2": "0x102f17d1", "r3": null}], "t": 8129.3}
+{"step": "c03-after-menu-key", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3\\frames\\c03-after-menu-key.png", "nonblack": 17922, "sha256": "e6d69245d3c08364", "changed_vs_prev": 0, "t": 8131.5}
+{"step": "slot30-after-key", "value": "0x0", "t": 8131.5}
+{"step": "d00-before-direct-open", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3\\frames\\d00-before-direct-open.png", "nonblack": 17922, "sha256": "e6d69245d3c08364", "changed_vs_prev": 0, "t": 8131.6}
+{"step": "direct-open-menu", "r0": "0x00000000", "completed": true, "t": 8133.1}
+{"step": "d01-after-direct-open", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3\\frames\\d01-after-direct-open.png", "nonblack": 17440, "sha256": "7347b0481713bae8", "changed_vs_prev": 482, "t": 8136.2}
+{"step": "current-page", "r0": "0x00000000", "t": 8137.3}
+{"step": "d02-after-current-page", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-100016\\a2emu-menu3\\frames\\d02-after-current-page.png", "nonblack": 17440, "sha256": "7347b0481713bae8", "changed_vs_prev": 0, "t": 8139.4}
+{"step": "menu-object-after", "words": ["0x10000d2", "0x10208c8b", "0x1c", "0x2200", "0x1", "0x0", "0x4d505041", "0x554e45", "0x1000185", "0x4d697547", "0x31764565", "0x10058d9f", "0x1", "0x1", "0x10384063", "0x103840ab", "0x1038424d", "0x10384287", "0x10384297", "0x10384299"], "t": 8139.4}
+{"step": "done", "outcome": "done", "wall": 68.9, "t": 8139.5}

@@ -59,7 +59,7 @@
   `pypdf`, `PyPDF2`, `pdfminer`, `pdfplumber`, `pikepdf` — отсутствуют. `pdftotext` есть в PATH
   (`/c/Users/admin/.zcode/preinstalled-tools/production/bin/pdftotext`) — запасной вариант.
 - `requests`, `bs4`, `lxml` отсутствуют → скрипты пишутся только на стандартной библиотеке.
-- Существующие загрузки (для защиты от дублей) прочитаны списком: 30 файлов в `mv10\socionext-docs\downloads\`,
+- Существующие загрузки (для защиты от дублей) прочитаны списком: 30 файлов в [`mv10\socionext-docs\downloads\`](../../../../../../nikon-research-landscape/docs/socionext-docs/),
   18 в `mv10\socionext-docs\pdf\`. В их числе уже есть `fujitsu-find-24-1e-milbeaut-m4-mb91680.pdf`,
   `LI-M10V-*-USB30-camera-datasheet-Leopard.pdf`, брифы AD04 по SC2000/MB86S27/MB86M31.
 - Прежний обзор `mv10\socionext-docs\WEB-RESEARCH-RU.md` прочитан: домены из моего списка в прежних

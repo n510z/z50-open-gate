@@ -2,7 +2,7 @@
 
 [Русская версия](local-mirror-map.ru.md)
 
-`Z:\proshivka\mv10` is the project's "chip/external world" working folder. This document explains what lives where, what has been copied into this repository, and what is only indexed. The source of truth is [`mv10/DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (copy: [guides/dev-guide.md](guides/dev-guide.md)).
+[`Z:\proshivka\mv10`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) is the project's "chip/external world" working folder. This document explains what lives where, what has been copied into this repository, and what is only indexed. The source of truth is [`mv10/DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (copy: [guides/dev-guide.md](guides/dev-guide.md)).
 
 ## Top level: our guides (copied verbatim → [guides/](guides))
 

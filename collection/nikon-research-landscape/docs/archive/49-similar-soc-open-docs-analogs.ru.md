@@ -2,7 +2,7 @@
 
 [English version](49-similar-soc-open-docs-analogs.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md, 2026-11-24.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md), 2026-11-24.
 
 
 Идея пользователя: даже если процессор не тот же самый, у похожих (те же ядра ARM, тот же класс блоков)

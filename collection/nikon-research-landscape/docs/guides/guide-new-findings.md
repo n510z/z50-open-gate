@@ -3,7 +3,7 @@
 [Русская версия](guide-new-findings.ru.md)
 
 Date: 2026-11-13. Base image: `emulator/firmware/extracted/z50-eg-stock.bin` (C2.60, loaded at `0x10020000`).
-Sources — clones in `mv10/sources/`, project notes — `mv10/notes/`, image checks — `mv10/evidence/`.
+Sources — clones in [`mv10/sources/`](../sources-mirror-index.md), project notes — [`mv10/notes/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/notes), image checks — [`mv10/evidence/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/evidence).
 Classes: **[STATIC]** verified against the bytes of the Z50 image, **[DOC]** from an external repo/document (named),
 **[HYP]** an estimate or assumption, not verified. What the project already describes is not repeated here — links only
 (`emulator/docs/...`). The documents of this repo ([../landscape-map.md](../landscape-map.md)) continue this line
@@ -205,7 +205,7 @@ ISP; the ISP then applies them to every frame in hardware.**
 
 ### 7.1 What was found in the Z50 — [STATIC]
 - A `PictureControlService.c` (`0x101e6ddc`, 56 functions in `0x101e605e..0x101e77ac`, per the atlas
-  `emulator/reports/eg-atlas`) and `SettingDataService_PictureControl.c`; creative style names (`DREAM`,
+  [`emulator/reports/eg-atlas`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/eg-atlas)) and `SettingDataService_PictureControl.c`; creative style names (`DREAM`,
   `BLEACH`, `MELANCHOLIC`, `DENIM`, `CHARCOAL`, `GRAPHITE` at `0x103439e8..`, `Camera Dream` etc. at
   `0x119eb5d8..`), the `Creative Picture Control` string (function `0x1047de30`), `D-LIGHTING`, `CLARITY`.
 - The service references **style records** at `0x11384c1c..0x1138747c`: records of 0xB0 bytes (`AUTO`,

@@ -6,7 +6,7 @@
 
 It complements `README-RU.md` (the analysis of the source folder of Socionext documents) and `CORES-2-OR-4-RU.md`.
 The checks were done by separate sub-investigations opening every link (WebFetch/HTTP headers/real downloads).
-The downloaded files are in `mv10/socionext-docs/downloads/` (22+ files) and `mv10/socionext-docs/pdf/`.
+The downloaded files are in [`mv10/socionext-docs/downloads/`](../) (22+ files) and `mv10/socionext-docs/pdf/`.
 
 Markers: **[DOC]** — verified against live files, **[CALC]** — a conclusion, **[HYP]** — a hypothesis.
 

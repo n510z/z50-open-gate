@@ -6,7 +6,7 @@
 координатора и общий план.
 
 Метки: **[К]** — камера (реальные журналы, в том числе старые, прочитанные и сверенные), **[S]** — статика прошивки
-EG C2.60 / наш код и конфиги, **[SDK]** — вендорские исходники того же IP в `Z:\proshivka\mv10\sources\`,
+EG C2.60 / наш код и конфиги, **[SDK]** — вендорские исходники того же IP в [`Z:\proshivka\mv10\sources\`](../../nikon-research-landscape/docs/sources-mirror-index.ru.md),
 **[W]** — веб-источник, **[Q]** — QEMU, **[U]** — Unicorn, **[Г]** — гипотеза или оценка.
 **Ни один новый опыт на камере не выполнялся: камера, карта и сборочная ВМ не трогались.**
 
@@ -99,7 +99,7 @@ Debian armel (после решения о загрузке); HDMI шаги 4–
 
 # L1: локальный аудит Linux-части проекта Z50 (2026-12-04)
 
-Аудит выполнен только по локальным материалам: исходники Z:\proshivka\линукс\, декомпиляция прошивки Z:\proshivka\firewere\ (INDEX.csv и firmware\auto\), документация Z:\proshivka\mv10\docs\, журналы камер линукс\out\camera-runs\, предыдущие сводки isledovania\, входы сборки ядра. Внешние данные (браузеры, чужие камеры) - задача L2, здесь не рассматриваются.
+Аудит выполнен только по локальным материалам: исходники [`Z:\proshivka\линукс\`](../linux-r1-r102/), декомпиляция прошивки [`Z:\proshivka\firewere\`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) (INDEX.csv и firmware\auto\), документация [`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs), журналы камер линукс\out\camera-runs\, предыдущие сводки isledovania\, входы сборки ядра. Внешние данные (браузеры, чужие камеры) - задача L2, здесь не рассматриваются.
 
 Классы доказательств: [К] - камера (реальные логи), [S] - статический анализ штатной прошивки/декомпиляция, [SDK] - вендорские исходники того же IP, [Q] - модель QEMU, [U] - Unicorn, [Г] - гипотеза/оценка.
 
@@ -120,7 +120,7 @@ Debian armel (после решения о загрузке); HDMI шаги 4–
 
 | Что | Значение | Источник |
 |---|---|---|
-| Новейший комплект | **linux-r95-touch-desktop** (рабочий стол + bluetoothd + HID + сенсорная панель), из него r94-desktop-hid и r93-desktop-webkit | `линукс\out\linux-r95-touch-desktop\manifest.json`, `build_lcd_release.py:314-318` [S] |
+| Новейший комплект | **linux-r95-touch-desktop** (рабочий стол + bluetoothd + HID + сенсорная панель), из него r94-desktop-hid и r93-desktop-webkit | [`линукс\out\linux-r95-touch-desktop\manifest.json`](../linux-r1-r102/out/linux-r95-touch-desktop/manifest.json), `build_lcd_release.py:314-318` [S] |
 | Последний **камера-проверенный** | **linux-r92-wifi-http** (2026-12-04 10:05: DNS+HTTP через wlan0 подтверждены на камере) | `линукс\out\camera-runs\r92-internet-20261204-100529.txt` [К] |
 | Ядро | Linux 6.1.176 (fdb6fcb41cc7), патчи [`milbeaut-smp-bounds.patch`](../linux-r1-r102/milbeaut-smp-bounds.patch), [`kernel-stages.patch`](../linux-r1-r102/kernel-stages.patch), `z50-stage-led.patch`, [`z50-wifi-sdhci.patch`](../linux-r1-r102/kernel/z50-wifi-sdhci.patch) | `build-kernel.sh:9-19`, `manifest.json` [S] |
 | Профиль | sapp2 + 2 ГиБ DDR ( Regions: kernel 0x80080000, DTB/initramfs 0xA8xxxxxx, radio 0xC1000000, boot-service 0xA0000000, bt-config 0xC509D000) | `build_lcd_release.py:218-279`, `manifest.json` [S] |
@@ -297,7 +297,7 @@ Debian armel (после решения о загрузке); HDMI шаги 4–
 
 ## §4. Аппаратные медиаблоки SoC
 
-Источники: `firewere\firmware\include\hw\hw_map.h` + `hw_map_ext.h` [S/К/М], таблица IRQ SoC из трёх образов (`mv10\evidence\irq-name-table-z50-z6-z30.txt`) [S], стенд кодера `isledovania\2026-11-24-socionext-lcd\a2-emulator\out\enc\encoder-lab.json` [U], docs/47 §6-7 [К/S/U], вендорский SDK `mv10\sources\m10v_ca7_rtos\target\cpu_tkernel\basefw\{MILB_API,fj}` [SDK].
+Источники: `firewere\firmware\include\hw\hw_map.h` + `hw_map_ext.h` [S/К/М], таблица IRQ SoC из трёх образов ([`mv10\evidence\irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt)) [S], стенд кодера [`isledovania\2026-11-24-socionext-lcd\a2-emulator\out\enc\encoder-lab.json`](2026-11-24-socionext-lcd/a2-emulator/out/enc/encoder-lab.json) [U], docs/47 §6-7 [К/S/U], вендорский SDK `mv10\sources\m10v_ca7_rtos\target\cpu_tkernel\basefw\{MILB_API,fj}` [SDK].
 
 | Блок | База | IRQ (SPI) | Класс | Известный интерфейс / состояние | SDK-исходники для Linux-драйвера |
 |---|---|---|---|---|---|
@@ -351,7 +351,7 @@ Debian armel (после решения о загрузке); HDMI шаги 4–
 
 Гипотезы [Г - все требуют read-only пробы]:
 - В школе M10V частота CPU = собственная PLL (PL01/PL02), кодировка `PLLCNT6.P01RATE ≈ МГц x 10 / 40`; SC2000 в SDK пишет 0x10A410A4 → 656 МГц при 4 x A7 (docs/13 §1.2). CGU школы - 0x1D021000-семейство; на Z50 база может быть другой (25-я страница passes не подтверждена).
-- У MB86S7x частоту PLL1 запрашивают через IPCU-mailbox у вспомогательного ядра (команда 0x0B2); у Z50 карта команд IPCU/ARM926 (`mv10\evidence\arm926-ipcu-command-map.txt`) содержит только Bluetooth CAM_* - группа clock/PM не размечена [Г: там и может сидеть API частоты].
+- У MB86S7x частоту PLL1 запрашивают через IPCU-mailbox у вспомогательного ядра (команда 0x0B2); у Z50 карта команд IPCU/ARM926 ([`mv10\evidence\arm926-ipcu-command-map.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-command-map.txt)) содержит только Bluetooth CAM_* - группа clock/PM не размечена [Г: там и может сидеть API частоты].
 - Порядок безопасных проб (docs/13 §1.5): (1) чтение кандидатов CGU по пропускам page table; (2) разметка IPCU-команд по обработчикам ARM926 (`arm926-ipcu-handlers.txt`); (3) тест протокола записи на делителе 400→200 (ACLK400 - только 400/200 по mainline clk-mlb01.c); (4) корреляция PLLCNT с бенчмарком; (5) только затем retune. Риски: напряжение ведёт ARM926 (таблиц у Z50 в EG не найдено), DRAM-домен сидит рядом (CLKSEL10).
 - Честная оценка: путь «прочитать - найти - аккуратно поднять» - недели работы с риском батарейки; выгоднее всего на текущий момент C6 (+3x память, уже включено под Linux) и C1.
 
@@ -482,7 +482,7 @@ Debian armel (после решения о загрузке); HDMI шаги 4–
 - Дисплей: стандартный Milbeaut "JDS DISP" (MAIN/DCORE/OSD), фреймбуфер, VSYNC IRQ; HDMI есть.
 - Никакого GPU-драйвера, X11/Wayland нет; userland на Go; UI на фреймбуфере.
 
-Обозначения источников: [W] — веб-источник (URL в тексте/§7); [SDK] — файл из Z:\proshivka\mv10\sources\ (путь указан); [Г] — моя оценка/гипотеза (с арифметикой, если это числа).
+Обозначения источников: [W] — веб-источник (URL в тексте/§7); [SDK] — файл из [`Z:\proshivka\mv10\sources\`](../../nikon-research-landscape/docs/sources-mirror-index.ru.md) (путь указан); [Г] — моя оценка/гипотеза (с арифметикой, если это числа).
 
 ---
 
@@ -666,10 +666,10 @@ RAM/вкладка и «юзабилити на 2xA7@400 без GPU» — мои
 
 | Кто | Сенсор/ISP ведёт | Кадры в user space | Что копируем для Z50 | Источник |
 |---|---|---|---|---|
-| **(a) Sony Alpha** (BIONZ X/XR: Linux + µITRON на тех же ядрах; X-поколение = ARM64 CXD90057, предыдущее = ARMv7 CXD90045 — «двухмировая» архитектура как у нас) | RTOS-мир (µITRON); Linux-мир крутит camera-app runtime | наружу кадры не выходят: только PTP (Sony-PMCA-RE), service-протокол USB; у ArcaneLantern — временные RAM-патчи параметров конвейера (5-шаговая анатомия open gate), НЕ драйверы | методика RAM-патчей + guards/undo/SHA-256 идентификация; порт-адреса между прошивками (port_addr.py); QEMU-моделирование подсистем; категории дампов fx2read | [SDK] Z:\proshivka\mv10\sources\ma1co_OpenMemories-Docs\ (hardware.rst — таблица SoC, включая Milbeaut MB8AC102 в Sony-camcorder'ах 2009); [SDK] ma1co_Sony-PMCA-RE; [SDK] arcanelantern_fx2-open-gate-test (PORT_NOTES, designs/*.json); [SDK] DavidBuchanan314_--_Sony-ILCE-7M4-Linux (GPL-ядро BIONZ XR); сводка Z:\proshivka\isledovania\2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md |
+| **(a) Sony Alpha** (BIONZ X/XR: Linux + µITRON на тех же ядрах; X-поколение = ARM64 CXD90057, предыдущее = ARMv7 CXD90045 — «двухмировая» архитектура как у нас) | RTOS-мир (µITRON); Linux-мир крутит camera-app runtime | наружу кадры не выходят: только PTP (Sony-PMCA-RE), service-протокол USB; у ArcaneLantern — временные RAM-патчи параметров конвейера (5-шаговая анатомия open gate), НЕ драйверы | методика RAM-патчей + guards/undo/SHA-256 идентификация; порт-адреса между прошивками (port_addr.py); QEMU-моделирование подсистем; категории дампов fx2read | [SDK] Z:\proshivka\mv10\sources\ma1co_OpenMemories-Docs\ (hardware.rst — таблица SoC, включая Milbeaut MB8AC102 в Sony-camcorder'ах 2009); [SDK] ma1co_Sony-PMCA-RE; [SDK] arcanelantern_fx2-open-gate-test (PORT_NOTES, designs/*.json); [SDK] DavidBuchanan314_--_Sony-ILCE-7M4-Linux (GPL-ядро BIONZ XR); сводка [`Z:\proshivka\isledovania\2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md`](2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md) |
 | Публичный Linux-драйвер сенсора/ISP для BIONZ | — | — | **не найден**: в GPL-выкладке ZV-E10 (kernel 3.0.27, mach-cxd900x0, копирайты Fujitsu/Socionext) сенсорных драйверов нет — проверены верхние уровни дерева (arch/drivers/include) и разбор A2 | [SDK] Z:\proshivka\mv10\sources\sony-zve10-gpl-2.02\ ; [SDK-сводка] [2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md](2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md) §2.1 |
 | **(b) Canon** | RTOS (DryOS/VxWorks) — Magic Lantern/CHDK живут ПОВЕРХ RTOS как доп. задачи; Linux-камер в массовом хаке нет | ML: общий RAM-буфер + overlay-UI через DUP; наружу — PTP/host | модель «доп. процесс поверх RTOS-мира» и overlay UI; у нас Linux уже есть, поэтому уровень CHDK нам не нужен | [W] https://www.magiclantern.fm/ (сайт проекта; детали архитектуры в их документации) |
-| **(c) Nikon Z (EXPEED 6, наш кремний)** | RTOS-мир EXPEED; внешние моды = патчи прошивки/данные | кадры наружу не идут; есть вендорный PTP-опкод 0x90D0 — read-only peek RAM 384 МиБ из стока [Ч-чужой] | карточные модули (CRC16, XOR-маски универсальны Z5…Z8 — включая Z50); PTP 0x90D0 как канал туленга; RAW12/CinemaDNG-путь на Z7II = прецедент «RAW-кадры на карту» на EXPEED 6; **загрузка Linux на Milbeaut-Z кроме нашего SAPP публично не найдена** (ближайшее — bare-metal SAPP-среда z30-sapp; их код отозван, остались методология и Unicorn-стенд) | [SDK] 11ly322_nextz5-fw; [SDK] Origami-Forever_nikon-z50-3x3-grid; [SDK] JKWTCN_z7ii-extensions; [SDK] papepopa_d7200fw; [SDK] WonderLantern_z30-sapp; [SDK-сводка] Z:\proshivka\isledovania\2026-12-03-NIKON-SEARCH-ITOGI-RU.md |
+| **(c) Nikon Z (EXPEED 6, наш кремний)** | RTOS-мир EXPEED; внешние моды = патчи прошивки/данные | кадры наружу не идут; есть вендорный PTP-опкод 0x90D0 — read-only peek RAM 384 МиБ из стока [Ч-чужой] | карточные модули (CRC16, XOR-маски универсальны Z5…Z8 — включая Z50); PTP 0x90D0 как канал туленга; RAW12/CinemaDNG-путь на Z7II = прецедент «RAW-кадры на карту» на EXPEED 6; **загрузка Linux на Milbeaut-Z кроме нашего SAPP публично не найдена** (ближайшее — bare-metal SAPP-среда z30-sapp; их код отозван, остались методология и Unicorn-стенд) | [SDK] 11ly322_nextz5-fw; [SDK] Origami-Forever_nikon-z50-3x3-grid; [SDK] JKWTCN_z7ii-extensions; [SDK] papepopa_d7200fw; [SDK] WonderLantern_z30-sapp; [SDK-сводка] [`Z:\proshivka\isledovania\2026-12-03-NIKON-SEARCH-ITOGI-RU.md`](2026-12-03-NIKON-SEARCH-ITOGI-RU.md) |
 | **(d) Samsung NX1/NX500** (DRIMe5, Tizen/Linux) | RTOS-сервис; из Linux user space — утилита `st` (ST_CAP_* / DFMS-команды) и вендорные .so | кадры внутри вендорного стека; приложения компилируются ПРОТИВ вендорных библиотек (arm-linux-gnueabihf, sysroot из rootfs камеры); контроль AF/экспозиции — команды (`st cap iq af mv`) | модель «пользовательский процесс + вендорные библиотеки + CLI-фасад» = наш уровень 1-2 (§4.3); список настраиваемых функций (битрейт, silent shutter, focus steps) — чек-лист функций для нашего RPC | [SDK] Z:\proshivka\mv10\sources\ottokiksmaler_nx500_nx1_modding\ (doc/Compile_against_camera_library.md, Working with focus.md, ST Commands.md, DFMS Commands.md) |
 | **(e) Fujifilm** (µITRON-мир; fujihack) | RTOS; хак даёт USB read/write/exec, заголовки RTOS API, POSIX/Graphics слои поверх RTOS | через хуки RTOS | приёмы RTOS-хуков; лимит записи/ремап кнопок — как «флаги конфига» | [SDK] Z:\proshivka\mv10\sources\fujihack_fujihack\ ; [SDK-сводка] ARCANELANTERN-ITOGI §2.3 |
 | **Panasonic** (UniPhier: проприетарный медиа-CPU «IPP») | IPP = отдельный instruction set; clean-room дизассемблер уже существует (e_machine 0x1040) | н/д публично | доказательство «медиа-CPU камер реверсится»; методика восстановления ISA | [SDK] Z:\proshivka\mv10\sources\19h_ida-uniphier-ipp\README.md |
@@ -678,7 +678,7 @@ RAM/вкладка и «юзабилити на 2xA7@400 без GPU» — мои
 | **Ricoh GR III/IV** (M10V-семейство) | RTOS; вендор GPL-ядро 5.15 (GR IV 1.21) / 1.21-сборка (GR III) — БЕЗ drivers/media | нет публичного канала кадров; моды = прошивочные патчи (GR IV 4K: включение WAVE5xx HEVC, гейты RB_InitParam_Set_Decode/Encode; in-camera декод = PlaybackH264Process с 4K-буфером 12,53 МБ) | препцедент: вендор отдаёт kernel GPL на нашей SoC-линии, но не сенсор; патч-методика на родственном кремнии; WAVE5xx как семейный кодек | [SDK] Z:\proshivka\mv10\sources\ricoh-imaging_oss\GRIV_121\ и \GRIII_221\ ; [SDK] cqkking_ricoh-gr4-4k-mod\docs\FEAT_4K_K3_PORT_HEVC.md ; [SDK] zhaoo_m10v (парсинг/подпись прошивок GR) |
 | **Sigma fp/fp L** (TruePhoto/Milbeaut) | RTOS; open-gate = правки прошивки (пропорции 1:1/4:3/6:5, 48/50p, аспект дисплея) | нет публичного канала кадров | ближайший по кремнию прецедент open-gate мода; методология патчей | [SDK] gueipul_--_sigma-fp-l-opengate-cinemod ; [SDK] lachgil_sigma-fp-lab; [SDK] wjhrdy_fpl-modkit; [SDK] charlatanshost_fp-codec-lab |
 | **Hasselblad** (X2D II — Android-класс) | Android camera HAL (вендорные blobs) | HAL → приложения камеры; хаки: включение ADB, «source»-выкладки | пример «vendor HAL + приложения сверху» = аналог нашего уровня 2 (V4L2-фасад) | [SDK] derrickyau9_--_Hasselblad-X2DII-ADB-Enable ; [SDK] Jimmy6Smiles_--_Hasselblad-X2DII-400MP-Source ; [SDK] Sputik1290 X1D toolkit (папка Soptik1290_--_Hasselblad-X1D-50c-Firmware-Toolkit) |
-| Pentax K-3 III (по нашему прошлому проходу — Linux + T-Kernel двухмирность) | RTOS-мир T-Kernel | — | подтверждение «двухмирности» как индустриального паттерна на камерах | [SDK-сводка] Z:\proshivka\isledovania\2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md §2.1; [SDK] tron-forum_* (T-Kernel 2/EXT исходники) |
+| Pentax K-3 III (по нашему прошлому проходу — Linux + T-Kernel двухмирность) | RTOS-мир T-Kernel | — | подтверждение «двухмирности» как индустриального паттерна на камерах | [SDK-сводка] [`Z:\proshivka\isledovania\2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md`](2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md) §2.1; [SDK] tron-forum_* (T-Kernel 2/EXT исходники) |
 | Leica M10/M11 | Maestro-SoC; toolkit'ы сообщества | — | методика firmware-инструментария | [SDK] Issue421_leica-m10-toolkit ; [SDK] matnetik_m11-firmware-notes |
 | Generic: libcamera / OpenIPC / Android HAL | (см. §4.1–4.2) | V4L2 MC / Majestic поверх вендорных SDK / HAL | структура userland'а, когда появится наш V4L2-фасад | [W] https://docs.libcamera.org ; [W] https://openipc.org |
 | Прочее из наших источников (host-side, не on-camera): TruongStream (PTP-вебкам-студия Canon/Sony/Nikon/Fuji), NikonLink/AIControl, USB_Export | хост управляет камерой по PTP | — | пригодится для «Z50 как вебкам для ПК» (отдельная фича, не на камере) | [SDK] iant4093_TruongStream\README.md ; [SDK] AchooLuv_NikonLink; [SDK] Thresher1861_NikonAIControl; [SDK] Maiengelei_Nikon_USB_Export |
@@ -783,11 +783,11 @@ NetSurf GPL-2.0; WebKitGTK LGPL-2.1+; mpv GPL-2.0+ (отдельный проц�
 
 ### Сводки проекта [SDK-сводки]
 
-- Z:\proshivka\isledovania\2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md
-- Z:\proshivka\isledovania\2026-12-03-NIKON-SEARCH-ITOGI-RU.md
+- [`Z:\proshivka\isledovania\2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md`](2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md)
+- [`Z:\proshivka\isledovania\2026-12-03-NIKON-SEARCH-ITOGI-RU.md`](2026-12-03-NIKON-SEARCH-ITOGI-RU.md)
 - Z:\proshivka\mv10\sources\GITHUB-M10V-ARMV7-2026-11-22-RU.md
 - Z:\proshivka\mv10\sources\GITHUB-NIKON-2026-11-15-RU.md и Z:\proshivka\mv10\sources\GITHUB-NIKON-2026-11-20-RU.md (в тексте не цитировались напрямую)
-- Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony\REPORT-RU.md , a3-nikon-search\REPORT-RU.md (использованы через ITOGI-сводки)
+- [`Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony\REPORT-RU.md`](2026-12-03-github-round/a2-sony/REPORT-RU.md) , a3-nikon-search\REPORT-RU.md (использованы через ITOGI-сводки)
 
 ### Что проверено и «не найдено» (негативные результаты, по правилам — со списком проверенного)
 

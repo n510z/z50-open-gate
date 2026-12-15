@@ -1,0 +1,9 @@
+cat /proc/sys/kernel/random/boot_id
+ls /run/z50-log/Z50LINUX
+dmesg 200
+cat /proc/uptime
+perf
+mcu
+ls /run
+cat /run/lcd.log
+cat /proc/uptime

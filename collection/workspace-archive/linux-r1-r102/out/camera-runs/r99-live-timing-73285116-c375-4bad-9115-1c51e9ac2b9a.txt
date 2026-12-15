@@ -1,0 +1,84 @@
+cat /proc/cmdline
+rdinit=/init loglevel=3 printk.devkmsg=on z50log=00119f00,001,200 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=3000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1
+
+cat /run/z50-log/Z50LINUX/boot-73285116-c375-4bad-9115-1c51e9ac2b9a.log
+1970/01/01 00:00:06 stage=init.enter
+1970/01/01 00:00:06 stage=filesystems.ready
+z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+z50-init: stage=init.led-done
+z50-init: stage=modules.begin
+z50-init: open /modules/order: no such file or directory
+z50-init: stage=modules.done
+z50-init: stage=bluetooth.core socket=ready controllers=0
+z50-init: Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 81 / 1998 MiB used
+z50-init: stage=display.open width=720 height=480
+z50-init: stage=sd.journal-attached
+z50-init: stage=desktop.base-open elapsed=1.021120374s assembled=false
+z50-init: stage=sd.kernel-log-synced
+z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.pass cpus=2 high_pages=0
+z50-init: stage=display.first-frame desktop-splash
+z50-init: stage=usb.console /dev/ttyGS0
+stage=usb.state state="not attached"
+z50-init: stage=desktop.image-verified elapsed=47.650442163s
+z50-init: stage=desktop.media-ready elapsed=1m9.221925143s
+z50-init: stage=desktop.mount-ready elapsed=1m13.115931951s
+z50-init: stage=desktop.x11-ready elapsed=1m55.818262119s
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+
+cat /proc/uptime
+405.92 101.39
+
+perf
+frames=319 cursor_frames=247 last_cursor_us=179518 max_cursor_us=192045
+perf sd
+direct SD read: 16777216 bytes in 1.489516749s, 10999 KiB/s
+cat /proc/loadavg
+6.83 5.65 2.79 5/116 613
+
+cat /proc/meminfo
+MemTotal:        2046272 kB
+MemFree:         1256688 kB
+MemAvailable:    1761536 kB
+Buffers:             920 kB
+Cached:           669036 kB
+SwapCached:            0 kB
+Active:           125848 kB
+Inactive:         644420 kB
+Active(anon):      11696 kB
+Inactive(anon):   200476 kB
+Active(file):     114152 kB
+Inactive(file):   443944 kB
+Unevictable:          32 kB
+Mlocked:              32 kB
+HighTotal:       1284048 kB
+HighFree:         511416 kB
+LowTotal:         762224 kB
+LowFree:          745272 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:        100344 kB
+Mapped:           150036 kB
+Shmem:            111860 kB
+KReclaimable:       3976 kB
+Slab:               9448 kB
+SReclaimable:       3976 kB
+SUnreclaim:         5472 kB
+KernelStack:         928 kB
+PageTables:         2968 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     1023136 kB
+Committed_AS:     601628 kB
+VmallocTotal:     245760 kB
+VmallocUsed:         132 kB
+VmallocChunk:          0 kB
+Percpu:               96 kB
+
+dmesg 250

@@ -234,7 +234,7 @@ SoC-родство: **у всех нулевое** (BIONZ ≠ Milbeaut). Ран�
 - README: все 18 через raw.githubusercontent.com/HEAD (без лимитов).
 - Углубление: shallow-клоны 4 ключевых китов (fx2, a7iv, a6700, zve1) в локальную папку `~/al_clones` (НЕ в sources); изучены PORT_NOTES.md, designs/*.json, fx2read.c, build_og_fx2.py, port_addr.py, AGENTS.md, структура tools/.
 - Контекст: WebSearch (SonyAlphaRumors, YouTube, зависимые репо).
-- Файлы исследования: [`INTERIM-RU.md`](INTERIM-RU.md) (промежуточный), `REPORT-RU.md` (этот файл) в `Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\`.
+- Файлы исследования: [`INTERIM-RU.md`](INTERIM-RU.md) (промежуточный), `REPORT-RU.md` (этот файл) в [`Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\`](./).
 - Клоны в `~/al_clones` можно удалить после скачивания координатором (локальный диск, не сетевой).
 
 ## 9. Источники

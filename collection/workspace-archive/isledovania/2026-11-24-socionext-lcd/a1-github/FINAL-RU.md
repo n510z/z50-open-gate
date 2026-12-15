@@ -1,9 +1,9 @@
 # ФИНАЛЬНЫЙ ОТЧЁТ A1: экосистема Socionext/Milbeaut — GitHub, веб, даташиты, GPL (для Nikon Z50 / EXPEED 6 / M10V)
 
 Дата: 2026-11-24…25. Агент A1. Файл — финальный отчёт; хронология работы в [INTERIM-RU.md](INTERIM-RU.md). Промежуточная история и все «шаги» — в [`INTERIM-RU.md`](INTERIM-RU.md) (не удалялся).
-Артефакты: `a1-github\` (web — 25 статей, api — JSON всех поисков, datasheets — 36 PDF, extracts — заголовки драйверов, notes, scripts), `mv10\sources\` (было ~121 папка на старте — стало **191**), `a6-docs\lists\` (CDX и gap-отчёт; сами PDF — в `a1-github\datasheets\` по указанию координатора).
+Артефакты: `a1-github\` (web — 25 статей, api — JSON всех поисков, datasheets — 36 PDF, extracts — заголовки драйверов, notes, scripts), [`mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md) (было ~121 папка на старте — стало **191**), `a6-docs\lists\` (CDX и gap-отчёт; сами PDF — в `a1-github\datasheets\` по указанию координатора).
 
-**Правила соблюдены**: ничего не удалено и не изменено вне `a1-github\`, `a6-docs\lists\` и новых папок `mv10\sources\`; `RdWing/z8-qemu` (= `WonderLantern_z8-qemu`) не клонировался; железо не трогалось; все тяжёлые операции — через `%USERPROFILE%\AppData\Local\Temp` (Z: медленный: git-чекаут ~1–2 файла/с, robocopy /MT:16 ~40 файлов/с).
+**Правила соблюдены**: ничего не удалено и не изменено вне `a1-github\`, `a6-docs\lists\` и новых папок [`mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md); `RdWing/z8-qemu` (= `WonderLantern_z8-qemu`) не клонировался; железо не трогалось; все тяжёлые операции — через `%USERPROFILE%\AppData\Local\Temp` (Z: медленный: git-чекаут ~1–2 файла/с, robocopy /MT:16 ~40 файлов/с).
 
 ---
 
@@ -111,7 +111,7 @@
 
 ## 5. Скачанное и не-скачанное
 
-* **Скачано**: 70 новых папок в `mv10\sources\` (полный список с размерами — INTERIM «Шаг B», clone-log.txt, sparse-log.txt; итог 191 папка); 36 PDF в `a1-github\datasheets\`; 2 GPL-тарболла Ricoh (433,8 МБ) + выборочная распаковка (389 файлов: stubby×2, ядра×2, списки); 25 веб-статей; 10 README.
+* **Скачано**: 70 новых папок в [`mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md) (полный список с размерами — INTERIM «Шаг B», clone-log.txt, sparse-log.txt; итог 191 папка); 36 PDF в `a1-github\datasheets\`; 2 GPL-тарболла Ricoh (433,8 МБ) + выборочная распаковка (389 файлов: stubby×2, ядра×2, списки); 25 веб-статей; 10 README.
 * **Не смог скачать / 404**: GRIIIx_141 и K3mkIII_220 по `/resources/…` (на странице ведут на `/japan/…` — при необходимости докачать с japan-пути); 3 зашифрованных MB86M24/25/26; буклет Milbeaut_Final (обрезан в Wayback); gopro.com GP3-press и panasonic history (403 — тексты есть в других сохранённых статьях); dpreview ×3 (403; факты из них уже отражены в нашем docx-документе).
 * **Осознанно не клонировано** (мусор/дубли/размер): GoPro-хост-утилиты (~30 репо), LUT/film-приложения GR/Pentax (~25), эмуляторы-дубли Z8, `thrains0220-byte/ep5-fw-reverse` (1,29 ГБ — только README), `twang2218/pentax-firmware` (145 МБ бинарников), `crciuperca/Ricoh-GR-IIIX-HDR` (174 МБ), `maxxponyata-sys/tasrecovery` (Qualcomm), zhaoo/gremote, RdWing/nev2nef (форк без своих изменений).
 
@@ -127,4 +127,4 @@
 
 ## 7. Файлы этого раунда (всё в `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a1-github\`)
 
-[`INTERIM-RU.md`](INTERIM-RU.md) (полная хронология, 91 КБ) · [`LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md) (32 КБ) · [`datasheets\DATASHEETS-RU.md`](datasheets/DATASHEETS-RU.md) + 36 PDF + txt · `web\`×25 + `ricoh_oss_links.txt` · `api\` (JSON 77 поисков + search-log.txt) · `notes\` (clone-log, sparse-log, regmap-*, snip-*, ricoh-oss-log) · `extracts\` (9 заголовков) · `scripts\` (gh.py, fetch.py, clone_run.sh, sparse_job.sh, datasheets_fetch*.py/sh, ricoh_oss_pack.sh, make_regmap*.py, readme_peek.py, peek_md.py, html2txt_local.py, baseline.py, known-repos.txt). Новое в `mv10\sources\`: 70 папок + `ricoh-imaging_oss\`.
+[`INTERIM-RU.md`](INTERIM-RU.md) (полная хронология, 91 КБ) · [`LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md) (32 КБ) · [`datasheets\DATASHEETS-RU.md`](datasheets/DATASHEETS-RU.md) + 36 PDF + txt · `web\`×25 + `ricoh_oss_links.txt` · `api\` (JSON 77 поисков + search-log.txt) · `notes\` (clone-log, sparse-log, regmap-*, snip-*, ricoh-oss-log) · `extracts\` (9 заголовков) · `scripts\` (gh.py, fetch.py, clone_run.sh, sparse_job.sh, datasheets_fetch*.py/sh, ricoh_oss_pack.sh, make_regmap*.py, readme_peek.py, peek_md.py, html2txt_local.py, baseline.py, known-repos.txt). Новое в [`mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md): 70 папок + `ricoh-imaging_oss\`.

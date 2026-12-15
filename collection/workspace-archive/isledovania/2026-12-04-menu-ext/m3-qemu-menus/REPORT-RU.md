@@ -1,7 +1,7 @@
 # M3: родные меню камеры в QEMU — проба с вводом (2026-12-04)
 
-Агент M3. Папка: `Z:\proshivka\isledovania\2026-12-04-menu-ext\m3-qemu-menus\`.
-Локальная рабочая: `C:\tmp\z50-r3\work\m3-qemu-menus\`.
+Агент M3. Папка: [`Z:\proshivka\isledovania\2026-12-04-menu-ext\m3-qemu-menus\`](./).
+Локальная рабочая: [`C:\tmp\z50-r3\work\m3-qemu-menus\`](./).
 Вопрос: может ли эмулятор открывать родные меню камеры и водить по ним курсор; галерея кадров;
 как выглядит строка `Apps: SNAKE.NKA` при первом открытии страницы размера кадра.
 Все кадры — экран (ОСД) ЭМУЛЯТОРА (720×480, модель scanout в QEMU), а не кадры камеры.
@@ -22,7 +22,7 @@
 - Вехи загрузки каждый прогон [Q]: питание 4 (объект `0xc181b96c`, предыдущее 2 — как на камере),
   батарея 1, настройки восстановлены, `pending_mask=0`, `initialization_ready=1`, калибровка
   принята (версия 35), `setup_state=2`.
-- Скрипты: `menu_probe.py` (прогон 2), `menu_probe3.py` (прогоны 3–4), `menu_probe5.py`
+- Скрипты: [`menu_probe.py`](menu_probe.py) (прогон 2), [`menu_probe3.py`](menu_probe3.py) (прогоны 3–4), [`menu_probe5.py`](menu_probe5.py)
   (прогоны 5–6, параметр `--mode`).
 
 ## 2. Заметка 25.11 «клавиши не водят меню в QEMU» — поиск
@@ -30,7 +30,7 @@
 В указанных папках (`a2-emulator\notes`, `main\emu-video`, соседние папки `2026-11-24-socionext-lcd`)
 заметки с такой формулировкой НЕ НАЙДЕНО (просмотрено: `FINAL-RU.md`, `INTERIM-RU.md`, `README-RU.md`
 папки main, `TEST-LOG-*.txt`, `_doc47/48`, сводные 25.11). Ближайшие первоисточники:
-- `emulator\emulator\z50_input.py` (шапка, опыт 16.11 [S]): «whether a UI reacts depends on the UI
+- [`emulator\emulator\z50_input.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/z50_input.py) (шапка, опыт 16.11 [S]): «whether a UI reacts depends on the UI
   running (it does not yet)»;
 - [`mv10\docs\15-EMULATOR-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/15-EMULATOR-RU.md) §7.3 [S]: «Реакцию интерфейса проверить нельзя, пока он не запущен»;
 - сводка 25.11 [`2026-11-25-OSTALNYE-OTKRYTIYA-ITOGI-RU.md`](../../2026-11-25-OSTALNYE-OTKRYTIYA-ITOGI-RU.md) §Б [S]: «REC экран не меняет».
@@ -167,7 +167,7 @@
 
 - `REPORT-RU.md` — этот отчёт.
 - `frames\*.png` — галерея (§9), имена `r<прогон>-…`.
-- Локально `C:\tmp\z50-r3\work\m3-qemu-menus\`: `menu_probe.py`, `menu_probe3.py`, `menu_probe5.py`,
+- Локально [`C:\tmp\z50-r3\work\m3-qemu-menus\`](./): [`menu_probe.py`](menu_probe.py), [`menu_probe3.py`](menu_probe3.py), [`menu_probe5.py`](menu_probe5.py),
   `sd-lab-copy.img` (карта с `SNAKE.NKA`), `probe-run{1..6}-console.log`;
   JSONL-логи сеансов: `%USERPROFILE%\AppData\Local\Temp\a2emu\menu*\a2emu-menu*\menu-probe*-log.jsonl`
   и отчёты сеансов (`session.json`, `audit`).

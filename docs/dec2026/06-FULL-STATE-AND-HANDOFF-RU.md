@@ -9,12 +9,12 @@
 
 Проект объединяет три взаимосвязанных направления для **Nikon Z50 (прошивка C2.60 `EG1630WO.BIN`, SoC Socionext Milbeaut M10V / EXPEED 6, 2× ARM Cortex-A7)**:
 
-1. **Полноценный QEMU-эмулятор камеры (`Z:\proshivka\emulator`)**, в котором:
+1. **Полноценный QEMU-эмулятор камеры ([`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16))**, в котором:
    - оригинальная прошивка Z50 (сток и патчи Open Gate) загружается автономно до Live View с реальной графикой/меню/OSD;
    - на виртуальную матрицу подаётся **живое видео (`.z50vid`) или фото**;
    - работают **настоящие кнопки камеры** (`MENU`, `i`, `REC`, `OK`, стрелки, `DISP`, `INFO`, `SHUTTER`, `Fn1/Fn2`) через штатный EXMCU-протокол без подмены графики и без «фейковой» правки RAM;
    - при нажатии `REC` прошивка сама пишет **валидный `.MOV` (`qt  niko`)** на виртуальную FAT32 SD-карту, чтобы проверять патчи (Open Gate, 4K/5K, битрейт, LUT) **до заливки на реальную камеру**.
-2. **Улучшенный Open Gate (максимальное использование 100% матрицы 5568×3712, 3:2, вплоть до 4K/5K)** — на базе уже существующей ветки `S144` (`3216×2160` 3:2) + анализа исходников Socionext M10V (`Z:\proshivka\mv10\sources`) и практик Sony Open Gate (`ArcaneLantern`).
+2. **Улучшенный Open Gate (максимальное использование 100% матрицы 5568×3712, 3:2, вплоть до 4K/5K)** — на базе уже существующей ветки `S144` (`3216×2160` 3:2) + анализа исходников Socionext M10V ([`Z:\proshivka\mv10\sources`](../../collection/nikon-research-landscape/docs/sources-mirror-index.ru.md)) и практик Sony Open Gate (`ArcaneLantern`).
 3. **Реальные многобитные LUT (Real-LUT) + снятие ограничений Picture Control**:
    - применение `.cube` LUT **в 15-битном линейном/YCC пространстве аппаратного блока EXPEED 6 MIPU (`0x20380000`)** до рендеринга в 8-бит/H.264/LCD;
    - в перспективе: чтение кастомных Picture Control / `.mipulut` / `.NCP`/`.NP3` прямо с SD-карты камерой и снятие ограничений на применение в видео/4K/Open Gate.
@@ -28,7 +28,7 @@
 
 ### 2.1. Инфраструктура и сборка (S168)
 - Установлен и настроен полный Windows-тулчейн: **MSYS2 / MinGW64 GCC, Python 3.12 (с `Pillow`, `numpy`, `capstone`), FFmpeg/FFprobe**.
-- Настроен быстрый инкрементальный пересборщик QEMU: `Z:\proshivka\emulator\emulator\rebuild_fast.py` (~25–30 сек на правку `prepare_z50.py` / `models/*.h`, автоматически обновляет `z50-build.json` и SHA256).
+- Настроен быстрый инкрементальный пересборщик QEMU: [`Z:\proshivka\emulator\emulator\rebuild_fast.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/rebuild_fast.py) (~25–30 сек на правку `prepare_z50.py` / `models/*.h`, автоматически обновляет `z50-build.json` и SHA256).
 - **Обязательный `PATH` для каждой новой PowerShell-сессии:**
   ```powershell
   $env:PATH = "%USERPROFILE%\AppData\Local\Programs\Python\Python312;C:\msys64\mingw64\bin;C:\msys64\usr\bin;C:\msys64\mingw64\bin;%USERPROFILE%\AppData\Local\Microsoft\WinGet\Links;$env:PATH"
@@ -42,7 +42,7 @@
 - **View-LUT дисплея (JDSDISP3A `0x24052000` / `0x201444C0`):** базовая 8-битная ветка LUT дисплея.
 - **Интерактивное меню `MENU` (`APPMENU 0xc1833138`):** работает чисто через физическое нажатие `MENU` (S169 исправлен opaque-OSD bridge guard — live-bridge не затирает непрозрачный фон меню; перерисовка меню видна визуально).
 - **Аппаратная модель H.264-кодера (`0x24070000`, IRQ 110):** реализована и проверена (`models/nikon-z50-h264.h`).
-- **3 реальных `.MOV`, записанных самой прошивкой на виртуальную FAT32 SD (S169, архив `Z:\proshivka\emulator\reports\s169-evidence\`):**
+- **3 реальных `.MOV`, записанных самой прошивкой на виртуальную FAT32 SD (S169, архив [`Z:\proshivka\emulator\reports\s169-evidence\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/s169-evidence)):**
   1. Сток 1080p29.97 (`IDR_PCM`, SMPTE color bars, 3.18 MB, кадр декодирован и проверен визуально);
   2. Сток 4K `3840×2160` (98 KB, `ffprobe -v error`: 0 ошибок, `qt  niko`);
   3. **Open Gate S144 `3216×2160` (3:2)** (87.5 KB, `ffprobe -v error`: 0 ошибок, `qt  niko`).
@@ -60,11 +60,11 @@
   - `Y2Y/Y2C_GAIN_TABLE_A/B` (`0x20385134 / 533c / 5544 / 574c`): 257 узлов Q12 (`1/4096`), `Y2X_WEIGHT` (`0x20380bac`) Q8
   - `HSL` (`0x20381f90`): 36 секторов по 10°
 - **Реализованы и интегрированы:**
-  - `Z:\proshivka\emulator\emulator\models\nikon-z50-mipu-lut.h` (opt-in `Z50_MIPU_LUT_MODEL=1`, `Z50_MIPU_LUT_FILE=<path.mipulut>`, наблюдает реальные MMIO-записи прошивки в `0x20380b00..0x2038594c` и прогоняет 15-bit linear `CMAT → 3×205 TONE_LUT → RGB2YCC → 257 Y2Y/Y2C → 36-sector HSL → 8-bit sRGB` до наложения OSD).
-  - `Z:\proshivka\emulator\emulator\cube_to_expeed6_mipu.py` (конвертер `.cube` → `.mipulut` размером 3,494 байта с damped Gauss-Newton в sRGB MSE + 36-секторным HSL). Проверен на реальном Hasselblad HNCS (`C:\tmp\hncs_z50.cube`): `ΔE76` снизилась `5.00 → 4.87` (без HSL) → **`3.95`** (с 36-секторным HSL), `PSNR 28.53 dB`.
+  - [`Z:\proshivka\emulator\emulator\models\nikon-z50-mipu-lut.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/models/nikon-z50-mipu-lut.h) (opt-in `Z50_MIPU_LUT_MODEL=1`, `Z50_MIPU_LUT_FILE=<path.mipulut>`, наблюдает реальные MMIO-записи прошивки в `0x20380b00..0x2038594c` и прогоняет 15-bit linear `CMAT → 3×205 TONE_LUT → RGB2YCC → 257 Y2Y/Y2C → 36-sector HSL → 8-bit sRGB` до наложения OSD).
+  - [`Z:\proshivka\emulator\emulator\cube_to_expeed6_mipu.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/cube_to_expeed6_mipu.py) (конвертер `.cube` → `.mipulut` размером 3,494 байта с damped Gauss-Newton в sRGB MSE + 36-секторным HSL). Проверен на реальном Hasselblad HNCS (`C:\tmp\hncs_z50.cube`): `ΔE76` снизилась `5.00 → 4.87` (без HSL) → **`3.95`** (с 36-секторным HSL), `PSNR 28.53 dB`.
   - Проброшено в `prepare_z50.py`, `session_z50.py`, `live_camera.py`, `run-live-camera.ps1` (`-LutFile`).
   - **50/50 юнит- и интеграционных тестов пройдены**, включая `test_s170_mipu_lut.py` (`gcc -Wall -Wextra -Werror`, совпадение C и NumPy ≤ 1/255).
-  - Визуальные доказательства сохранены в `Z:\proshivka\emulator\reports\s170-evidence\` (`01-liveview-hncs-15bit-mipu.png`, `02-imenu-real-after-12s.png`, `hncs_z50.mipulut`).
+  - Визуальные доказательства сохранены в [`Z:\proshivka\emulator\reports\s170-evidence\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/s170-evidence) (`01-liveview-hncs-15bit-mipu.png`, `02-imenu-real-after-12s.png`, `hncs_z50.mipulut`).
 
 ### 2.4. Прорывы текущей фазы S171 (автономный `StartLV`, снятие блокировки кнопок `i`/`REC`/`SHUTTER`)
 До S171 кнопки `i` (`i-MENU`), `REC`, `SHUTTER`, `Fn1`, `Fn2` в `APPLV` (`0xc1824ef8`) игнорировались прошивкой без ручного сброса RAM. В S171 мы **дошли до самого дна причины** и исправили 2 реальных бага эмулятора:
@@ -129,14 +129,14 @@
 ### 5.1. Документация и инженерные логи (`Z:\proshivka\open+lut\` и `Z:\proshivka\emulator\`)
 - **`Z:\proshivka\open+lut\06-FULL-STATE-AND-HANDOFF-RU.md`** — ЭТОТ файл (полная точка сохранения).
 - **[`Z:\proshivka\open+lut\05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`](05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md)** — подробнейший инженерный лог «что доказано ВЕРНО / что оказалось ЛОЖЬЮ / тупики» по S168–S170 (обязателен к чтению перед правками QEMU!).
-- **`Z:\proshivka\open+lut\01-OPEN-GATE-FULL-SENSOR-PLAN-RU.md`** — план реализации улучшенного Open Gate (полная 100% матрица, 4K/5K, сравнение с Sony `ArcaneLantern` и M10V).
+- **[`Z:\proshivka\open+lut\01-OPEN-GATE-FULL-SENSOR-PLAN-RU.md`](01-OPEN-GATE-100PCT-4K-5K-PLAN-RU.md)** — план реализации улучшенного Open Gate (полная 100% матрица, 4K/5K, сравнение с Sony `ArcaneLantern` и M10V).
 - **[`Z:\proshivka\open+lut\02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/docs/02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md)** — архитектура многобитных Real-LUT в EXPEED 6 MIPU (`0x20380000`), снятие ограничений Picture Control, результаты `LUT-Replica-Lab` (Hasselblad HNCS).
-- **`Z:\proshivka\open+lut\03-EMULATOR-UPGRADE-REPORT-RU.md`** — отчёт по апгрейду эмулятора (S168).
+- **[`Z:\proshivka\open+lut\03-EMULATOR-UPGRADE-REPORT-RU.md`](03-EMULATOR-UPGRADES-AND-GUIDE-RU.md)** — отчёт по апгрейду эмулятора (S168).
 - **[`Z:\proshivka\open+lut\04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md`](04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md)** — выжимка по GitHub-репозиториям (Sony `ArcaneLantern`, Nikon, `mv10` sources/docs, §6 `abaeyens/qemu-expeed`, §7 `TIMESTICKING/LUT-Replica-Lab`).
 - **[`Z:\proshivka\emulator\TZ-EMULATOR-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/TZ-EMULATOR-RU.md)** — строгие правила и ТЗ эмулятора (opt-in, никакой фабрикации).
 - **[`Z:\proshivka\emulator\S169-STATUS-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/S169-STATUS-RU.md)** и **[`Z:\proshivka\emulator\S170-STATUS-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/S170-STATUS-RU.md)** — статусы и списки артефактов S169 и S170.
-- **`Z:\proshivka\emulator\reports\s169-evidence\`** — 4 PNG + 3 валидных `.MOV` (сток 1080p, сток 4K, Open Gate S144 3216×2160).
-- **`Z:\proshivka\emulator\reports\s170-evidence\`** — `01-liveview-hncs-15bit-mipu.png`, `02-imenu-real-after-12s.png`, `hncs_z50.mipulut`.
+- **[`Z:\proshivka\emulator\reports\s169-evidence\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/s169-evidence)** — 4 PNG + 3 валидных `.MOV` (сток 1080p, сток 4K, Open Gate S144 3216×2160).
+- **[`Z:\proshivka\emulator\reports\s170-evidence\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/s170-evidence)** — `01-liveview-hncs-15bit-mipu.png`, `02-imenu-real-after-12s.png`, `hncs_z50.mipulut`.
 
 ### 5.2. Код эмулятора (`Z:\proshivka\emulator\emulator\`)
 - **`prepare_z50.py`** — главный генератор/патчер QEMU overlay (`nikon-z50-display.c` и др.). Все правки QEMU-устройств вносятся **СЮДА** (или в `models/*.h`), а не в `.build/qemu-10.2.4/...` напрямую!
@@ -148,14 +148,14 @@
 - **`session_z50.py`**, **`z50_input.py`**, **`boot_z50.py`**, **`boot_health.py`** — Python-обвязка сессий, кнопок, EXMCU boot frames, FAT32 SD копирования.
 - **`live_camera.py`** + **`run-live-camera.ps1`** — интерактивное GUI-окно живой камеры (поддерживает `-LutFile`, `-FrameVideo`, кнопки клавиатуры/мыши).
 - **`record_mov_demo.py`** — воспроизводимое демо записи реального `.MOV` прошивкой (сток 1080p / 4K / Open Gate S144).
-- **Тесты (`python -m unittest ...` из `Z:\proshivka\emulator\emulator`):**
+- **Тесты (`python -m unittest ...` из [`Z:\proshivka\emulator\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/emulator)):**
   `test_s170_mipu_lut`, `test_s169_upgrades`, `test_s168_upgrades`, `test_z50_c_models`, `test_lcd_camera_layout`, `test_boot_battery`, `test_boot_lens`, `test_boot_health`, `test_boot_calibration`, `test_orientation_device`, `test_orientation_variant`, `test_z50_device_dispatch`, `test_camera_input`, `test_camera_console`, `test_frame_device`.
 
 ### 5.3. Прошивки, исходники M10V и временные файлы
 - Сток ROM (распакованный, base `0x10020000`): `Z:\proshivka\emulator\firmware\extracted\z50-eg-stock.bin`
 - Сток ROM (с USBW-обёрткой для загрузки): `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN`
 - Open Gate S144 прошивка: `Z:\proshivka\emulator\output\open-gate-s144\EG1630WE.BIN`
-- Исходники/доки Socionext M10V: `Z:\proshivka\mv10\sources\m10v_ca7_rtos`, `Z:\proshivka\mv10\sources\m10v_mono`, `Z:\proshivka\mv10\socionext-docs`, `Z:\proshivka\mv10\tron-forum-extra`
+- Исходники/доки Socionext M10V: `Z:\proshivka\mv10\sources\m10v_ca7_rtos`, `Z:\proshivka\mv10\sources\m10v_mono`, [`Z:\proshivka\mv10\socionext-docs`](../../collection/nikon-research-landscape/docs/socionext-docs/), `Z:\proshivka\mv10\tron-forum-extra`
 - Временные файлы на `C:\tmp\`:
   - `C:\tmp\sd-4gb.img` — чистый 4 GiB FAT32 SDHC образ (копировать через `sd_copy()`, не портить оригинал!)
   - `C:\tmp\hncs_z50.cube` — исходный 65³ `.cube` Hasselblad HNCS из `LUT-Replica-Lab`
@@ -256,14 +256,14 @@
 2. Дизассемблировать хвост после установки блокировки (`0x103396f8`, `0x1040cf26`, `0x1040d310(1)`, `0x102f0bf4`): кто должен перезапросить LV при входе в `APPLV` и почему запрос не доходит до `0x10135a00`.
 3. Только после этого — автономные `i` и `REC`.
 
-Инструменты (Z:\proshivka\open+lut\s172-tools\): `z50dis.py` (capstone + литералы), `z50calls.py` (поиск BL-вызовов), `z50tab.py`/`z50map.py` (таблица ch10 `0x11391fd0` + tx/rx карты), `s172_trace*.py` (многоточечная трасса soft-BP).
+Инструменты ([`Z:\proshivka\open+lut\s172-tools\`](../../tools/s172-tools/)): `z50dis.py` (capstone + литералы), `z50calls.py` (поиск BL-вызовов), `z50tab.py`/`z50map.py` (таблица ch10 `0x11391fd0` + tx/rx карты), `s172_trace*.py` (многоточечная трасса soft-BP).
 
 
 ---
 
 ## S172b (2026-12-11): кто должен снять `lv_lock` — цепочка событий LV → APP
 
-> Уточняет раздел S172. Трассы лежат в `Z:\proshivka\open+lut\s172-tools\traces\` (`s172-trace6..9.txt`).
+> Уточняет раздел S172. Трассы лежат в [`Z:\proshivka\open+lut\s172-tools\traces\`](../../tools/s172-tools/traces/) (`s172-trace6..9.txt`).
 
 ### Факты (живые прогоны, soft-BP `Z0`)
 1. **Поведение без отладчика стабильно** (`s172_probe2`): LV стартует один раз примерно на 1 с, дальше `lvsvc=01/01`. `lv_lock=1` с ~20 с. Флаг события 1 (`0xc20115b0`) всё время `0`. Объект `0xc2387c80` нулевой.
@@ -291,7 +291,7 @@
 
 ## S172c (2026-12-11): почему `LV_STARTED` (`0x04100009`) не доходит до APP — цепочка до сервиса `0x20`
 
-> Продолжение S172b. Инструменты: `Z:\proshivka\open+lut\s172-tools\` (`s172_trace10..17.py`, `s172_sample*.py`, `s172_probe3.py`), логи в `traces\`.
+> Продолжение S172b. Инструменты: [`Z:\proshivka\open+lut\s172-tools\`](../../tools/s172-tools/) (`s172_trace10..17.py`, `s172_sample*.py`, `s172_probe3.py`), логи в `traces\`.
 > Под отладчиком прогоны иногда уходят в `pwr=8/2/0`: soft-BP сильно меняют тайминг. Каждый вывод ниже подтверждён минимум одним «чистым» прогоном или probe без BP.
 
 ### Цепочка (сверху вниз)

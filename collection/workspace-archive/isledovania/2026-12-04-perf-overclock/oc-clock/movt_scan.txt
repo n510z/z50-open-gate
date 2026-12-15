@@ -1,0 +1,18 @@
+======================================================================
+REGION EG main code (10020000-10660000)
+movt #0x0426/27/28 hits: 0
+======================================================================
+REGION ARM926 firmware (119ec030-11c32ef0)
+movt #0x0426/27/28 hits: 0
+======================================================================
+REGION EG append (11d00000-11e20000)
+Traceback (most recent call last):
+  File "C:\tmp\z50-perf\oc\scan_movt.py", line 70, in <module>
+    main()
+  File "C:\tmp\z50-perf\oc\scan_movt.py", line 55, in main
+    hits = thumb_hits(data, EG_BASE, lo, hi) + arm_hits(data, EG_BASE, lo, hi)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\tmp\z50-perf\oc\scan_movt.py", line 22, in thumb_hits
+    h1 = struct.unpack_from('<H', data, o)[0]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+struct.error: unpack_from requires a buffer of at least 31404092 bytes for unpacking 2 bytes at offset 31404090 (actual buffer size is 31404090)

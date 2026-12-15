@@ -2,7 +2,7 @@
 
 [Русская версия](a2-sony-REPORT.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony, 2026-12-03.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/REPORT-RU.md), 2026-12-03.
 
 Date: 2026-12-03. Sub-investigation A2 of the GitHub scan series of 2026-12-03. Interim notes: INTERIM-RU.md.
 Scope: the GitHub hacking/modding ecosystem of Sony (excluding the ArcaneLantern org — it is covered by sub-investigation A1), Sigma, Fujifilm; checking the SoC-kinship thesis; portability to the Z50 (EXPEED 6 = Socionext Milbeaut M-10V).
@@ -214,5 +214,5 @@ Do NOT download: stoutput/xperia-camera-mod (phones), xanderlzy/fx30-open-gate-m
 
 ## Provenance
 
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony\INTERIM-RU.md (the interim notes)
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony\REPORT-RU.md (this document), 2026-12-03
+- workspace: [`isledovania/2026-12-03-github-round/a2-sony/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/INTERIM-RU.md) (the interim notes)
+- workspace: [`isledovania/2026-12-03-github-round/a2-sony/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/REPORT-RU.md) (this document), 2026-12-03

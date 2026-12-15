@@ -100,5 +100,5 @@ ran. [`analysis/impdump.py`](analysis/impdump.py), `repsnap.py`, `srodiff.py` ha
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator` (transport, the S149 builder, images), files dated
+- workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) (transport, the S149 builder, images), files dated
   2026-11-15…2026-12-06 per [FILES.tsv](FILES.tsv).

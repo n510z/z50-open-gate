@@ -2,7 +2,7 @@
 
 [Русская версия](b4a-og-unicorn-report.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b4a-og-unicorn\REPORT-RU.md, 2026-12-03.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b4a-og-unicorn\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b4a-og-unicorn/REPORT-RU.md), 2026-12-03.
 
 Tags (the tags of the original are given in Latin form): Document tags: [UNI] — execution of native firmware code on Unicorn; [STATIC] — statics/SDK; [CALC] (from [P]/[Р]) — calculation by the model (doc 25 §1.2); [CAM] — proven on the camera (from docs 25/12/09/02 and the plan); [HYP] — hypothesis; compounds: [CAM, doc 12 §12.6] — proven on the camera, doc 12 §12.6; [HYP until camera] — hypothesis until checked on the camera.
 Date: 2026-12-03..04. Assistant B4a. QEMU was not run (another assistant is in charge of it), there was no camera.
@@ -169,4 +169,4 @@ stays 0, the 29:59 limit is preserved. It was not checked on the camera [HYP].
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](../../../collection/README.md) (not included in the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.

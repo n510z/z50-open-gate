@@ -2,7 +2,7 @@
 
 [English version](b7-bitdepth-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b7-bitdepth\REPORT-RU.md, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b7-bitdepth\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b7-bitdepth/REPORT-RU.md), 2026-12-04.
 
 Обозначения (теги оригинала приведены к латинским): Методы документа: [STATIC] — статика (декомпил исходников); [UNI] — Unicorn родного кода; [HYP] — гипотеза; [EXT] — чужое заявление (авторов Z6ModKit); [CAM] — доказано на камере; [STATIC]+[UNI] — подтверждено и статикой, и исполнением.
 
@@ -142,4 +142,4 @@ ctx+0x964 в ОЗУ** (аналог `job+7CC` Z6 II): вся обвязка — 
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](../../../collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

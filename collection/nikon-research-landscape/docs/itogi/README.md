@@ -19,5 +19,5 @@ The texts are our own; the mentioned third-party repositories belong to their au
 
 ## Provenance
 
-workspace: Z:\proshivka\isledovania (2026-11-24-socionext-lcd, 2026-12-03-github-round),
+workspace: [`isledovania`](../../../workspace-archive/isledovania/README.md) (2026-11-24-socionext-lcd, 2026-12-03-github-round),
 2026-11-25…12-03.

@@ -1,6 +1,6 @@
 # B4q: QEMU-прогоны патчей open gate (раунд «LUT + open gate», 2026-12-03/04)
 
-Агент B4q. Папка: `Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b4q-og-qemu\`.
+Агент B4q. Папка: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b4q-og-qemu\`](./).
 Все сеансы QEMU — на локальном диске `C:\tmp\z50-r2\qemu\`; в `out\` — только итоговые артефакты.
 QEMU запускал только я, строго по одному (guard `qemu_running()` в `src\og_run.py`). Подробный
 журнал — [`INTERIM-RU.md`](INTERIM-RU.md). Метки: [Q] QEMU/модель, [П] расчёт, [К] камера (из доков проекта).
@@ -47,7 +47,7 @@ emu_watch уже был; в og_run он обязателен, плюс доба�
   (вся матрица 5568×3712). Схемы: рамка сенсора/чтение 0..3780 строк, окно = поле зрения, фазовые
   строки 3453,5/3465 [К], чисто до 3753 / яркая ~3756 / чёрные с ~3758 [К], пропорции, мегапиксели,
   макроблоки на кадр против L5.1 (36 864) и в секунду против 983 040/≈1,28 млн [К]. Фон — нейтральная
-  сетка: JPEG/MOV кадры камеры в `emulator\reports\` и `mv10\apps\live\reports\` не найдены (ls без
+  сетка: JPEG/MOV кадры камеры в [`emulator\reports\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports) и [`mv10\apps\live\reports\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/live/reports) не найдены (ls без
   рекурсии, 426+40 файлов — только json/log/txt и один PNG экрана эмулятора).
   Числа карточек: D/K1 38 400 МБ/кадр (выше L5.1 на кадр, декодируется [К]), 0,92/1,15 млн МБ/с;
   K2 43 200 и 1,08 млн; K3 43 776 и 1,09 млн; K2: T2-вход 4225>3780, окно до строки ~4214 — рецепта

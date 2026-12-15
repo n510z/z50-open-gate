@@ -1,0 +1,192 @@
+[
+ {
+  "width": 3840,
+  "aspect": 1,
+  "outcome": "native_return",
+  "horizontal_step": 1.0354156494140625,
+  "vertical_step": 1.0356597900390625,
+  "coefficient_words": [
+   "0xc0509",
+   "0x1005e9",
+   "0x10911",
+   "0x0",
+   "0x0",
+   "0x10921",
+   "0x8700f00",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 3840,
+  "aspect": 0,
+  "outcome": "native_return",
+  "horizontal_step": 1.0354156494140625,
+  "vertical_step": 1.0351715087890625,
+  "coefficient_words": [
+   "0xc0509",
+   "0x100849",
+   "0x10911",
+   "0x0",
+   "0x0",
+   "0x10901",
+   "0x8700f00",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 3856,
+  "aspect": 1,
+  "outcome": "native_return",
+  "horizontal_step": 1.0354156494140625,
+  "vertical_step": 1.0351715087890625,
+  "coefficient_words": [
+   "0x3bc81",
+   "0x100849",
+   "0x10911",
+   "0x0",
+   "0x0",
+   "0x10901",
+   "0x8700f10",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 3856,
+  "aspect": 0,
+  "outcome": "native_return",
+  "horizontal_step": 1.0311126708984375,
+  "vertical_step": 1.0351715087890625,
+  "coefficient_words": [
+   "0xc07c4",
+   "0x100849",
+   "0x107f7",
+   "0x0",
+   "0x0",
+   "0x10901",
+   "0x8700f10",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 4096,
+  "aspect": 1,
+  "outcome": "native_return",
+  "horizontal_step": 1.0354156494140625,
+  "vertical_step": 1.0351715087890625,
+  "coefficient_words": [
+   "0x7f877c89",
+   "0x100849",
+   "0x10911",
+   "0x0",
+   "0x0",
+   "0x10901",
+   "0x8701000",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 4096,
+  "aspect": 0,
+  "outcome": "native_return",
+  "horizontal_step": 0.9706878662109375,
+  "vertical_step": 1.035186767578125,
+  "coefficient_words": [
+   "0xc0440",
+   "0x100411",
+   "0xf87f",
+   "0x0",
+   "0x0",
+   "0x10902",
+   "0x8701000",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 4224,
+  "aspect": 1,
+  "outcome": "native_return",
+  "horizontal_step": 1.0354156494140625,
+  "vertical_step": 1.0351715087890625,
+  "coefficient_words": [
+   "0x7f453849",
+   "0x100849",
+   "0x10911",
+   "0x0",
+   "0x0",
+   "0x10901",
+   "0x8701080",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 4224,
+  "aspect": 0,
+  "outcome": "native_return",
+  "horizontal_step": 0.9412689208984375,
+  "vertical_step": 1.035186767578125,
+  "coefficient_words": [
+   "0xc02bc",
+   "0x100411",
+   "0xf0f7",
+   "0x0",
+   "0x0",
+   "0x10902",
+   "0x8701080",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 4800,
+  "aspect": 1,
+  "outcome": "native_return",
+  "horizontal_step": 1.0354156494140625,
+  "vertical_step": 1.0351715087890625,
+  "coefficient_words": [
+   "0x7e1b0529",
+   "0x100849",
+   "0x10911",
+   "0x0",
+   "0x0",
+   "0x10901",
+   "0x87012c0",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ },
+ {
+  "width": 4800,
+  "aspect": 0,
+  "outcome": "native_return",
+  "horizontal_step": 0.8282928466796875,
+  "vertical_step": 1.035186767578125,
+  "coefficient_words": [
+   "0xc02e6",
+   "0x100411",
+   "0xd40b",
+   "0x0",
+   "0x0",
+   "0x10902",
+   "0x87012c0",
+   "0x0"
+  ],
+  "command_hex": "086a8bc107000000",
+  "error": null
+ }
+]

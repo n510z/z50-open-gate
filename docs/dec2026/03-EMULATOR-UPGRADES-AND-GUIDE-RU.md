@@ -1,6 +1,6 @@
 # Эмулятор Nikon Z50 (`Z:\proshivka\emulator`): внедрённые улучшения, верификация и инструкция
 
-**Дата:** 10.12.2026 | **Репозиторий:** `Z:\proshivka\emulator` | **Этап:** S168–S169 (пересобрано и верифицировано на Windows-хосте)
+**Дата:** 10.12.2026 | **Репозиторий:** [`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) | **Этап:** S168–S169 (пересобрано и верифицировано на Windows-хосте)
 
 ---
 
@@ -10,7 +10,7 @@
 - **MSYS2 + MinGW64** (`C:\msys64\mingw64\bin`): `gcc 16.2.0`, `ninja 1.13.2`, `glib2 2.90.2`, `pixman`, `pkgconf`, `tk 8.6.18` (`wish.exe`), `zlib`, `zstd`, `make`.
 - **Python 3.12.10** (`%USERPROFILE%\AppData\Local\Programs\Python\Python312\python.exe`): `pillow 13.0.0`, `numpy 2.5.5`, `unicorn 2.1.4`, `capstone 5.0.9`, `keystone-engine 0.9.2`, `pyelftools 0.33`.
 - **FFmpeg 9.1** (`ffmpeg`, `ffprobe`, `ffplay`).
-- **Пересобран `qemu-system-arm.exe`** (быстрый инкрементальный сборщик `emulator/rebuild_fast.py`, ~50 с):
+- **Пересобран `qemu-system-arm.exe`** (быстрый инкрементальный сборщик [`emulator/rebuild_fast.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/rebuild_fast.py), ~50 с):
   - SHA-256 (S169): `9ed10b3fb1db7a92f6929e4345cd7d3a527d99780d1c47fe37a6149cdb09f040`
   - Манифест `emulator/.build/build/z50-build.json`: `source_matches_build_manifest: true`, `binary_matches_build_manifest: true`.
   - Предыдущий бинарник S167 сохранён как `emulator/.build/build/qemu-system-arm-s167-backup.exe`.
@@ -44,14 +44,14 @@
 
 Все новые устройства реализованы строго по [`TZ-EMULATOR-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/TZ-EMULATOR-RU.md) (**100 % opt-in через `Z50_*`**, без флагов поведение побайтно прежнее).
 
-1. **Кодер H.264 EXPEED 6 — `emulator/models/nikon-z50-h264.h` (`Z50_H264_MODEL=1`):**
+1. **Кодер H.264 EXPEED 6 — [`emulator/models/nikon-z50-h264.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/models/nikon-z50-h264.h) (`Z50_H264_MODEL=1`):**
    - База `0x24070000`, **исправлен GIC IRQ `106 → 110`** (`0x6E`).
    - Динамическая геометрия SPS/PPS/slice из `0xE00`/`0xE04` с точным `frame_cropping_flag` (1080p, 4K, 3840×2560 Open Gate, 2070×1380, 5K), отражение макроблоков в `0xD08`, fallback банка 1 на `0x498`, защита от переполнения банка (`IDR_PCM` либо бит-точный `IDR_DC` с CAVLC `Intra16x16DCLevel = '1'`), опция `Z50_H264_ALL_INTRA=1`, контроль кремниевого бюджета EXPEED 6 (`1.31M MB/s` и `width > 3840`).
    - **Верифицировано `ffprobe -v error` (0 ошибок/предупреждений):** 1920×1080, 3840×2160 и 3840×2560 Open Gate.
-2. **Движущееся видео на виртуальную матрицу — `emulator/models/nikon-z50-frame-device.h` + `emulator/video_source.py` (`Z50_FRAME_VIDEO`, `Z50_LCD_LIVE_BRIDGE=1`):**
+2. **Движущееся видео на виртуальную матрицу — [`emulator/models/nikon-z50-frame-device.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/models/nikon-z50-frame-device.h) + [`emulator/video_source.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/video_source.py) (`Z50_FRAME_VIDEO`, `Z50_LCD_LIVE_BRIDGE=1`):**
    - Формат `.z50vid` (32 Б заголовок `Z50V` + кадры RGGB12 LE16) из любого `.mp4`/`.mov`/`.mkv` (через `ffmpeg`), папки PNG/JPG или встроенной анимированной таблицы **`synthetic`** (с контрастными верхними/нижними полосами зоны 3:2 Open Gate и серой шкалой для оценки LUT).
    - Поддержка полноэкранного **3:2 `720×480` NV16/NV12** и 16:9 `720×404` в `z50_lcd_present_camera` + прямой мост `Z50_LCD_LIVE_BRIDGE=1` в видеослой ЖК с автоматическим кропом `3:2` vs `16:9` под реальным OSD.
-3. **Аппаратный View-LUT JDSDISP3A — `emulator/prepare_z50.py` (`Z50_DISP_LUT_MODEL=1`):**
+3. **Аппаратный View-LUT JDSDISP3A — [`emulator/prepare_z50.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/prepare_z50.py) (`Z50_DISP_LUT_MODEL=1`):**
    - Читает реальную 3×32 12-битную SRAM дисплея `0x24052000` (GTBLA) / `0x24052100` (GTBLB), управляемую `LTBLASET` (`0x201444C0`, биты `GMEN=0x200`, `GMTSL=0x400`), и применяет кривую **только к видеослою ДО альфа-композитинга OSD**.
    - **Визуально доказано в живом QEMU** (`reports/s168-evidence/01-stock-before-lut.png` → `02-stock-after-viewlut.png`): видеослой перекрасился в тёплый киношный LUT (голубой `(1,212,212) → (3,151,65)`), а весь интерфейс Nikon Z50 остался чисто белым!
 4. **Проверка Open Gate прошивки (`output/open-gate-s144/EG1630WE.BIN`):**
@@ -104,8 +104,8 @@ python Z:\proshivka\emulator\emulator\record_mov_demo.py --preset opengate-s144 
 - `test_s168_upgrades.py` (4/4), `test_s169_upgrades.py` (4/4), `test_z50_c_models.py` (11/11, `gcc -Werror`), `test_lcd_camera_layout.py` (4/4), `test_boot_battery.py` (2/2), `test_boot_lens.py` (2/2), `test_boot_health.py` (3/3), `test_boot_calibration.py` (4/4), `test_camera_input.py` (6/6), `test_camera_console.py` (4/4), `test_orientation_device.py` (1/1), `test_orientation_variant.py` (1/1), `test_z50_device_dispatch.py` (1/1), `test_frame_device.py` (1/1).
 
 **Сохранённые доказательства (реальные кадры и `.MOV` из QEMU):**
-- `Z:\proshivka\emulator\reports\s168-evidence\01-stock-before-lut.png` / `02-stock-after-viewlut.png` / `03-opengate-s144.png` — штатный Live View, аппаратный View-LUT `LTBLASET=0x200` + `0x24052000` (видео перекрашено, OSD не тронут) и Open Gate S144 Live View.
-- `Z:\proshivka\emulator\reports\s169-evidence\02-menu-playback-clean.png` и `03-menu-photo-shooting-clean.png` — реальное интерактивное меню Nikon Z50 (`PLAYBACK MENU`, `PHOTO SHOOTING MENU`, переключение кнопками `MENU`/`LEFT`/`DOWN`/`RIGHT`, **нулевое** просвечивание Live View).
+- [`Z:\proshivka\emulator\reports\s168-evidence\01-stock-before-lut.png`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/reports/s168-evidence/01-stock-before-lut.png) / `02-stock-after-viewlut.png` / `03-opengate-s144.png` — штатный Live View, аппаратный View-LUT `LTBLASET=0x200` + `0x24052000` (видео перекрашено, OSD не тронут) и Open Gate S144 Live View.
+- [`Z:\proshivka\emulator\reports\s169-evidence\02-menu-playback-clean.png`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/reports/s169-evidence/02-menu-playback-clean.png) и `03-menu-photo-shooting-clean.png` — реальное интерактивное меню Nikon Z50 (`PLAYBACK MENU`, `PHOTO SHOOTING MENU`, переключение кнопками `MENU`/`LEFT`/`DOWN`/`RIGHT`, **нулевое** просвечивание Live View).
 - `Z:\proshivka\emulator\reports\s169-evidence\DSC_0001_1080p_colorbars.MOV` (**3.18 МБ**, `1920×1080`, `29.97p`, `IDR_PCM`, `qt  niko`, `ffprobe -v error`: 0 ошибок) + декодированный `04-mov-1080p-colorbars-frame0.png` (чёткие SMPTE-полосы из DRAM).
 - `Z:\proshivka\emulator\reports\s169-evidence\DSC_0001_4k_stock_firmware.MOV` (**98 КБ**, `3840×2160` 4K, `29.97p`, 30 кадров, `qt  niko`, `ffprobe -v error`: 0 ошибок).
 - `Z:\proshivka\emulator\reports\s169-evidence\DSC_0001_opengate_s144_3216x2160.MOV` (**87.5 КБ**, **`3216×2160` 3:2 Open Gate S144**, `29.97p`, 30 кадров, `qt  niko`, `ffprobe -v error`: 0 ошибок).

@@ -51,7 +51,7 @@ Running at 600MHz» [В: gethypoxic.com]. Cortex-A7 на 28 нм в смартф
 
 ## 2. Что измерено на камере
 
-Источник: `Z:\proshivka\mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT` и разбор док 08 §7–8.6.
+Источник: [`Z:\proshivka\mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/camera/HWPROBE-4-2026-11-14.TXT) и разбор док 08 §7–8.6.
 
 | Что | Значение | Класс |
 |---|---|---|
@@ -74,14 +74,14 @@ Running at 600MHz» [В: gethypoxic.com]. Cortex-A7 на 28 нм в смартф
 
 ### 3.1 Что показала статика образа (переоткрыто и подтверждено)
 
-- Скрипт `scan_fw.py` (лог `scan_fw.log`): все строки с `clk/clock/pll/freq/powersave/lowpower/idle` в
+- Скрипт [`scan_fw.py`](scan_fw.py) (лог [`scan_fw.log`](scan_fw.log)): все строки с `clk/clock/pll/freq/powersave/lowpower/idle` в
   `z50-eg-stock.bin` (31,4 МБ) принадлежат коду Wi-Fi BCM43455 (область `0x11A…–0x11C…`: `si_pmu_enb_slow_clk`,
   `xtalfreq`, `sdclk`, `ps_on/ps_off` и т. п.). **Строк про PLL/DVFS главного процессора нет** [S].
 - Слов-литералов CGU-семейства школы M10V (`0x1D021000`) и магии SC2000 `0x10A410A4` (PLLCNT6 при
   656 МГц, `boot.c:561`) — **0 попаданий**; movw/movt-пар на кандидатов-базы тоже нет [S].
 - Байтовые совпадения вида `0x04280000`/`0x0426xxxx` в образе — литеральные пулы функций, которые
-  работают с дисплеем/GPIO/RAM_PD (владельцы не в индексе декомпиляции — `find_clk_owners.py`,
-  `owners.log`: NO OWNER), это не CGU-константы [S].
+  работают с дисплеем/GPIO/RAM_PD (владельцы не в индексе декомпиляции — [`find_clk_owners.py`](find_clk_owners.py),
+  [`owners.log`](owners.log): NO OWNER), это не CGU-константы [S].
 - В «DSC BootLoader» (первые 128 КБ выгрузки, [К] HWPROBE-3) записей множителей PLL процессора тоже
   нет: он поднимает контроллеры памяти `0x2002xxxx`/`0x2004xxxx` (+PHY `0x20030000/0x20050000`),
   SD-блок `0x2A100000`, TOP «Exs» `0x2B200000` (однобитные разрешения), сбросы импульсом по `0x2B000000`,
@@ -190,7 +190,7 @@ BootLoader», сам «DSC BootLoader» или ARM926 по команде — н
 
 ### 5.3 Готовый этап read-only зонда (подготовлено, не запускалось)
 
-Файлы: `clkprobe.c`, `build_clkprobe.py`, бинарь `CLKPROBE.NKA` (2360 байт,
+Файлы: [`clkprobe.c`](clkprobe.c), [`build_clkprobe.py`](build_clkprobe.py), бинарь `CLKPROBE.NKA` (2360 байт,
 sha256 `7bbf81a1a063a47c8b2f9411ff13cbb8cf8e1146ca167f8f60dfbff4c74e5269`), собран проектным
 `build_nka.py` с arm-none-eabi-gcc 15.2.1 [U]. Проверено на объектном уровне: `ldrex/strex` отсутствуют,
 все записи — только свой стек/лог-буфер/файл отчёта [U].
@@ -285,11 +285,11 @@ I-кэш включены [К]. Честный вывод: **кроме L1PCTL, 
 
 ## 9. Файлы
 
-Эта папка (`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\`):
+Эта папка ([`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\`](./)):
 - `REPORT-RU.md` — этот отчёт;
-- `scan_fw.py`, `scan_fw.log` — сканер образа (строки + литералы + movw/movt) и его лог;
-- `find_clk_owners.py`, `owners.log` — поиск владельцев литеральных пулов по INDEX.csv;
-- `clkprobe.c`, `build_clkprobe.py`, `CLKPROBE.NKA` — read-only зонд (подготовлен и собран,
+- [`scan_fw.py`](scan_fw.py), [`scan_fw.log`](scan_fw.log) — сканер образа (строки + литералы + movw/movt) и его лог;
+- [`find_clk_owners.py`](find_clk_owners.py), [`owners.log`](owners.log) — поиск владельцев литеральных пулов по INDEX.csv;
+- [`clkprobe.c`](clkprobe.c), [`build_clkprobe.py`](build_clkprobe.py), `CLKPROBE.NKA` — read-only зонд (подготовлен и собран,
   **на камере не запускался**; устанавливать только по решению владельца);
 - рабочая копия всего — `C:\tmp\z50-r3\work\g-clock-overclock\`.
 
@@ -297,23 +297,23 @@ I-кэш включены [К]. Честный вывод: **кроме L1PCTL, 
 [`Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) (§7–8.6), [`13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md) (§1),
 [`16-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/16-LINUX-RU.md), [`19-BRICK-RECOVERY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/19-BRICK-RECOVERY-RU.md), [`35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md),
 [`47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md) (§4), [`48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md),
-[`49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md); `mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`,
-`mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt`;
+[`49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md); [`mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/camera/HWPROBE-4-2026-11-14.TXT),
+[`mv10\evidence\arm926-ipcu-command-map.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-command-map.txt), `arm926-ipcu-handlers.txt`;
 `mv10\socionext-docs\README-RU.md`, `WEB-RESEARCH-RU.md`, `CORES-2-OR-4-RU.md`;
 `mv10\sources\m10v_mono\linux-bsp\linux-4.4.15\drivers\clk\clk-m8m.c`,
 `...\arch\arm\boot\dts\{mb86s27,sc2000}-clk.h`, `mb86s27.dtsi`,
 `mv10\sources\m10v_ca7_rtos\...\basefw\fj\system\src\boot.c`,
 `mv10\sources\m10v_mono\...\basefw\include\fj_arm.h`,
 `mv10\sources\linux-mainline-milbeaut\clk-milbeaut.c`;
-`Z:\proshivka\emulator\emulator\qemu\nikon-z50-display.c`, `nikon-z50-v6-models.h`;
-`Z:\proshivka\линукс\z50-bringup.dts`, `C:\tmp\z50-r76-build\share\r85-sdhci-milbeaut.c`,
+[`Z:\proshivka\emulator\emulator\qemu\nikon-z50-display.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-display.c), `nikon-z50-v6-models.h`;
+[`Z:\proshivka\линукс\z50-bringup.dts`](../../../linux-r1-r102/z50-bringup.dts), `C:\tmp\z50-r76-build\share\r85-sdhci-milbeaut.c`,
 `r87-sdhci-milbeaut.c`, `z50-stage-led.patch`;
 `Z:\proshivka\firewere\firmware\auto\...` (декомпиляция `10330a30`, `10330fae`, `10331470`,
 `101d93d2/418/444/4f8`, `1024d00c`, `1024a8b0`, `1005392e`, `10117b5a`).
 
 Веб-источники [В]:
 - Пресс-релиз Socionext M10V/SC2000 (4×A7, 660 МГц): https://www.eu.socionext.com/assets/files/pr2017055-socionext-m10v.pdf
-- Спека SC2000 `AD04-00113-3E` (650 МГц, 28 нм) — локально `mv10/socionext-docs/downloads/`
+- Спека SC2000 `AD04-00113-3E` (650 МГц, 28 нм) — локально [`mv10/socionext-docs/downloads/`](../../../../nikon-research-landscape/docs/socionext-docs/)
 - GoPro GP1 = SC2000a, «Quad ARM Cortex-A7 Running at 600MHz», «ASV gets lowered»: https://gethypoxic.com/blogs/technical/socionext-gp1-sc2000a-study
 - Expeed без официальных частот: https://en.wikipedia.org/wiki/Expeed , https://www.dslrbodies.com/newsviews-2/nikon-2013-dslr-news/september-2013-nikon-news/milbeaut-and-expeed.html
 - Cortex-A7 диапазон частот и 28 нм практика: https://phonedb.net/index.php?m=processor&s=query&d=detailed_specs&bus2_if=130

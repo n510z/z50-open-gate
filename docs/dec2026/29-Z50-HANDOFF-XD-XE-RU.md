@@ -1,6 +1,6 @@
 # Z50: сводка для следующего агента (XD → XE, 15.12.2026)
 
-Рабочие папки: `Z:\proshivka\emulator` (эмулятор, USB-инструменты) и `Z:\proshivka\open+lut` (прошивки, отчёты). Камера: Nikon Z 50, C2.60, подключается по USB.
+Рабочие папки: [`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) (эмулятор, USB-инструменты) и [`Z:\proshivka\open+lut`](https://github.com/n510z/z50-sd-mods/tree/main/docs) (прошивки, отчёты). Камера: Nikon Z 50, C2.60, подключается по USB.
 
 ## 1. Что просил пользователь
 
@@ -51,7 +51,7 @@
 
 ### Камера по USB (S235, на установленной тогда XD)
 - `tools/z50_usb/z50_record_test.py` нужен ключ `--app-mode` (D1F0 = 1). Без него StartMovieRecord отвечает `0xA004` (MovRecProhibitCondition = `0x00400000`).
-- Обычный UHD 25p: DSC_0043.MOV, 3840×2160, 126 кадров, 5,04 с, ~128 Мбит/с, **без отмены**. Файл и кадры LV лежат в `emulator/reports/usb-probe/s235-uhd25b/`.
+- Обычный UHD 25p: DSC_0043.MOV, 3840×2160, 126 кадров, 5,04 с, ~128 Мбит/с, **без отмены**. Файл и кадры LV лежат в [`emulator/reports/usb-probe/s235-uhd25b/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/usb-probe/s235-uhd25b).
 - `DebugClient.probe` отвечает `0x201D`: в XD и XE нет отладчика S70R, память по USB не читается.
 
 ## 4. Вывод на сейчас: гипотеза о кольце, скорее всего, неверна
@@ -70,17 +70,17 @@
 2. **Мусор внизу в Play 3840×2560.** Не исправлено. Найти настройку высоты в тракте воспроизведения: декодер или окно вывода, где жёстко стоит 2160. Нужен замер во время Play. Отладчик есть только в прошивках WT/WV.
 3. **Live View OG25 до первого REC.** В XE откат к XB. Результат на камере неизвестен (сообщение пользователя оборвано). Вторая версия: выбор в VIDEO PROFILES не перезапускает тракт (защёлка ACT из S135).
 4. **Битрейт в кастомных режимах.** В XE OG30 берёт пары из «Качества видео». Работает ли это на камере, не проверено. Битрейт по каждому качеству можно сравнить через ffprobe.
-5. **Главная цель 3984–4320 / 4K 40p.** Не достигнута. Порог пропускной способности памяти 387–407 МБ/с. 4096×2304 25p (≈366 МБ/с) легче Guard (≈382 МБ/с, держал 60 с). 4K 40p (≈516 МБ/с) требует разгона. Широкие дубли запускаются через `open+lut/s174-tools/s228_wide.py` (добавлен ключ `--long` до 60 с для 4096s `--lean` `--gap>=1.9`) и требуют отладочной прошивки WT/WV. Ставить ли WV, решает пользователь, ответа пока нет. План S234 описан в [26-Z50-S232-OPEN-GATE-CAMERA-RU.md](26-Z50-S232-OPEN-GATE-CAMERA-RU.md).
+5. **Главная цель 3984–4320 / 4K 40p.** Не достигнута. Порог пропускной способности памяти 387–407 МБ/с. 4096×2304 25p (≈366 МБ/с) легче Guard (≈382 МБ/с, держал 60 с). 4K 40p (≈516 МБ/с) требует разгона. Широкие дубли запускаются через [`open+lut/s174-tools/s228_wide.py`](../../tools/s174-tools/s228_wide.py) (добавлен ключ `--long` до 60 с для 4096s `--lean` `--gap>=1.9`) и требуют отладочной прошивки WT/WV. Ставить ли WV, решает пользователь, ответа пока нет. План S234 описан в [26-Z50-S232-OPEN-GATE-CAMERA-RU.md](26-Z50-S232-OPEN-GATE-CAMERA-RU.md).
 
 ## 6. Команды
 
-Из `Z:\proshivka\emulator`, камера на USB в режиме видео, нужный режим выбран на камере:
+Из [`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16), камера на USB в режиме видео, нужный режим выбран на камере:
 
     python -B tools\z50_usb\z50_record_test.py --seconds 5 --app-mode --out-dir reports\usb-probe\s236-og30
     python -B tools\z50_usb\z50_fetch_object.py ...      (скачать новый MOV)
     %USERPROFILE%\AppData\Local\Microsoft\WinGet\Links\ffprobe.exe -count_frames -show_streams <MOV>
 
-Сборка и тесты XE из `Z:\proshivka\open+lut\sd-menu-xe`:
+Сборка и тесты XE из [`Z:\proshivka\open+lut\sd-menu-xe`](https://github.com/n510z/z50-sd-mods/tree/main/builds/sd-menu-xe):
 
     python -B build_xe.py
     python -B test_xe.py
@@ -108,7 +108,7 @@
 | DSC_0045 | пользователь | XE | OG30 | 30 | 1,001 с | 124,2 | 18 555 371 |
 | DSC_0046 | агент, USB, REC 10 с | XE | OG30 | 30 | 1,001 с | 123,9 | 18 518 674 |
 
-Файлы: `emulator/reports/usb-probe/s236-xe-current/` (DSC_0046 и кадры LV) и `s236-user-xe/` (DSC_0044, DSC_0045). Размеры остальных файлов прочитаны по USB через GetObjectInfo.
+Файлы: [`emulator/reports/usb-probe/s236-xe-current/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/usb-probe/s236-xe-current) (DSC_0046 и кадры LV) и `s236-user-xe/` (DSC_0044, DSC_0045). Размеры остальных файлов прочитаны по USB через GetObjectInfo.
 
 Выводы:
 1. **XE действительно установлена.** Видео OG30 идёт около 124 Мбит/с, а в XD был потолок 120/100. Значит, правка битрейта работает.
@@ -123,7 +123,7 @@
 7. **Play 3840×2560.** Не исправлено ни в XD, ни в XE: правку для него никто не делал. Пользователь подтвердил, что мусор внизу остался.
 ### S236b: время отмены OG30 по USB (опрос каждые 0,15 с)
 
-Скрипт `%USERPROFILE%\AppData\Local\Temp\claude\s\108898925804\scratchpad\cancel_trace.py`, журнал `emulator/reports/usb-probe/s236-og30-trace/trace.json`, файл DSC_0047.MOV.
+Скрипт `%USERPROFILE%\AppData\Local\Temp\claude\s\108898925804\scratchpad\cancel_trace.py`, журнал [`emulator/reports/usb-probe/s236-og30-trace/trace.json`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/reports/usb-probe/s236-og30-trace/trace.json), файл DSC_0047.MOV.
 
 - StartMovieRecord ответил через ~1,36 с. D0A4 во время записи = `0x00040000`.
 - Около 3,8–4,0 с от начала опроса меняются D0E0…D0E7, D1F1 и 500D. Это камера сама начинает закрывать файл.
@@ -143,7 +143,7 @@
 - **Режим сенсора OG30.** В XD его не меняли. Он наследуется из WX, правки WX смотреть в `sd-menu-wy` и `sd-menu-xa`/`xb`. Это главное, что надо сверить с WW для гипотезы о нагрузке (раздел S236b, п. 4).
 ## 9. S237: обычный 4K на XE перезагрузил камеру (15.12.2026)
 
-Пользователь переключил камеру с VIDEO PROFILES на обычный режим. Запись по USB со скриптом `cancel_trace.py`, журнал `emulator/reports/usb-probe/s237-uhd30-xe/`.
+Пользователь переключил камеру с VIDEO PROFILES на обычный режим. Запись по USB со скриптом `cancel_trace.py`, журнал [`emulator/reports/usb-probe/s237-uhd30-xe/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/usb-probe/s237-uhd30-xe).
 
 - Сначала в событиях пришёл последний тест пользователя в OG30: DSC_0048, 3216×2160, **30 кадров**, 1,0 с, 126 Мбит/с.
 - Затем по USB: StartMovieRecord 0x2001, D0A4 = 0x00040000 (идёт запись). Примерно через 1 с после старта менялись свойства, как при остановке записи. Примерно через 2,5 с WPD ответил `0x800703E3`, и **камера перезагрузилась** (слова пользователя). После перезагрузки D1F0 = 0, D0A0 = 01. **Нового файла нет**, последний на карте DSC_0048.
@@ -156,5 +156,5 @@
 Пользователь согласился поставить отладочную прошивку.
 - Файл: `Z:\proshivka\open+lut\sd-menu-wv\out\EG1630WV.BIN`, SHA-256 `a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8` (проверено 15.12.2026), 31 455 142 байта. На камере WV ещё не ставилась (README WV). Это развитие WU, на которой USB-чтение памяти на камере уже работало.
 - После установки: `DebugClient.probe` должен ответить, а не дать 0x201D.
-- Порядок тестов широкого кадра (план S234, отчёт 26). `open+lut/s174-tools/s228_wide.py` 4096s `--lean`, `--gap` ≥ 1,9: сначала 10 с, затем `--long` 30 с и 60 с, каждый следующий только после чистого предыдущего.
+- Порядок тестов широкого кадра (план S234, отчёт 26). [`open+lut/s174-tools/s228_wide.py`](../../tools/s174-tools/s228_wide.py) 4096s `--lean`, `--gap` ≥ 1,9: сначала 10 с, затем `--long` 30 с и 60 с, каждый следующий только после чистого предыдущего.
 - На WV можно в Play читать память и найти, где плеер задаёт высоту 2160 для кадра 3840×2560.

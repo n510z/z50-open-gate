@@ -1,6 +1,6 @@
 # X2. Linux на других камерах на Milbeaut и в mainline: драйверы-ускорители и приёмы, которых нет у нашего Z50
 
-Дата: 2026-12-06. Репозитории: `Z:\proshivka\mv10\sources\`. Метод: только локальные исходники, только чтение.
+Дата: 2026-12-06. Репозитории: [`Z:\proshivka\mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md). Метод: только локальные исходники, только чтение.
 Статусы: [из исходников] — прочитано в файлах; [из документации репо] — README/заметки самих репо; [оценка] — мой вывод из прочитанного; [гипотеза] — требует проверки.
 
 Наш контекст (для сравнения): Nikon Z50, EXPEED 6 = Socionext Milbeaut M-10V/SC2000A, 2×Cortex-A7 @400 МГц без FPU/NEON/L2; наш Linux 4.19, DTS bring-up содержит только память/GIC/timer (`Z:\proshivka\линукс\z50-bringup.dts:1-33`). GEVG, H.264-кодек (0x24070000), LCH (0x20144000), HDMI, звук, DMA не используются. Прежние итоги: [`Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (разделы D1/D2/D4).

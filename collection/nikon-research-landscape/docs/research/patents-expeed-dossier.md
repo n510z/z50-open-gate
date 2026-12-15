@@ -2,7 +2,7 @@
 
 [Русская версия](patents-expeed-dossier.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md, 2026-11-20.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/30-PATENTS-EXPEED-DOSSIER-RU.md), 2026-11-20.
 
 Date: 2026-11-20. Two patent sweeps (ISP/video/codecs + system/boot/Socionext/Sony/AF), searched with
 English and Japanese keys (applicants **株式会社ニコン**, ソニー(セミコンダクタ), ソシオネクスト, 富士通,
@@ -261,12 +261,12 @@ windows/TG as such. Socionext: IPCU/HDMAC/XDMAC by name (the buses/bridge — US
 
 ## Provenance
 
-- workspace: Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md (this document), 2026-11-20.
-- workspace: Z:\proshivka\mv10\tmp\patents-access-RU.md — the method of accessing patents.google.com
+- workspace: [`mv10/docs/30-PATENTS-EXPEED-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/30-PATENTS-EXPEED-DOSSIER-RU.md) (this document), 2026-11-20.
+- workspace: Z:\proshivka\mv10\tmp\patents-access-RU.md (local only) — the method of accessing patents.google.com
   (a SOCKS pool, rotation, a JP mini-dictionary; document not included in this repository).
 - The saved patent HTML files and search scripts — in the author's home directory (`%USERPROFILE%\gp_scratch\`).
 
-Document numbers of the source tree used in the text (the numbering of Z:\proshivka\mv10\docs; the files
+Document numbers of the source tree used in the text (the numbering of [`Z:\proshivka\mv10\docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs); the files
 themselves are not part of this collection):
 
 | Number in the text | Source file |

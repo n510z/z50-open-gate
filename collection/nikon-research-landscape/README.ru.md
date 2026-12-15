@@ -4,7 +4,7 @@
 
 > **[Поддержать проект](https://donatr.ee/zondst/)** · Разработка заняла почти два месяца. Ваша поддержка поможет продолжить исследования Nikon Z50, тестировать новые функции на камере и выпускать обновления.
 
-Дата среза: **2026-12-03** (сканы GitHub), зеркало `mv10/sources` — **247 позиций** (~240 git-клонов).
+Дата среза: **2026-12-03** (сканы GitHub), зеркало [`mv10/sources`](docs/sources-mirror-index.ru.md) — **247 позиций** (~240 git-клонов).
 
 Этот репозиторий — **не код, а карта**: он индексирует мировую сцену взлома прошивок камер Nikon (и соседей по кремнию Sony/Sigma/Fujifilm/Pentax/GoPro), объясняет, кто что доказал, какие папки нашего локального зеркала исходников к чему относятся, как всё это перекачать заново, и какие находки легли в наши репозитории-результаты.
 
@@ -55,7 +55,7 @@
 | Путь | Что это |
 |---|---|
 | [docs/landscape-map.ru.md](docs/landscape-map.ru.md) | **Главная карта**: темы сцены (open gate, контейнер/XOR, QEMU, SAPP, RAW-видео, PTP/диагностика, Sony/Sigma-аналоги) → какие папки зеркала к чему → что ушло в наши репо |
-| [docs/sources-mirror-index.ru.md](docs/sources-mirror-index.ru.md) | **Указатель зеркала**: все 247 позиций `mv10/sources` — тема, почему интересно |
+| [docs/sources-mirror-index.ru.md](docs/sources-mirror-index.ru.md) | **Указатель зеркала**: все 247 позиций [`mv10/sources`](docs/sources-mirror-index.ru.md) — тема, почему интересно |
 | [docs/local-mirror-map.ru.md](docs/local-mirror-map.ru.md) | Что лежит в `mv10` вокруг `sources/`: наши гайды, evidence, заметки о чужих проектах, документы Socionext/Milbeaut, T-Kernel |
 | [docs/methodology.ru.md](docs/methodology.ru.md) | Методика сканов GitHub (API-лимиты, без gh CLI), как докачивать зеркало, фильтр SEO-фейков, дисциплина |
 | [docs/itogi/](docs/itogi) | Итоговые документы серий исследований 2026-11-25 и 2026-12-03 (RU — копия-первоисточник, EN — перевод) |
@@ -69,7 +69,7 @@
 | [docs/archive/](docs/archive/README.ru.md) | архив исходных отчётов исследований: дословные русские оригиналы и полные английские переводы (адреса, журналы экспериментов, пробы) |
 | [tools/](tools/README.ru.md) | Рабочие скрипты докачки зеркала (серия сканов GitHub 2026-12-03), сборщики таблиц поиска A3 и хост-стенд под-исследования expeed6 (2026-12-04) |
 
-Индексом покрыты, но **не копируются**: сами ~240 клонов (read-only зеркало исходников), код приложений `mv10/apps` (уходит в репо [z50-apps-menu](https://github.com/n510z/z50-apps-menu) и [z50-linux](https://github.com/n510z/z50-linux)), сырые JSON сканов.
+Индексом покрыты, но **не копируются**: сами ~240 клонов (read-only зеркало исходников), код приложений [`mv10/apps`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps) (уходит в репо [z50-apps-menu](https://github.com/n510z/z50-apps-menu) и [z50-linux](https://github.com/n510z/z50-linux)), сырые JSON сканов.
 
 ## Как это читать «по задаче»
 
@@ -120,5 +120,5 @@ PDF Socionext/Leopard Imaging — у вендоров). Репозиторий �
 
 ## Первоисточники
 
-workspace: Z:\proshivka (зеркало исходников: Z:\proshivka\mv10\sources,
+workspace: Z:\proshivka (зеркало исходников: [Указатель исходников (`sources`)](docs/sources-mirror-index.ru.md),
 247 позиций, срез 2026-12-03).

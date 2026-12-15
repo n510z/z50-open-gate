@@ -14,6 +14,6 @@
 
 ## Первоисточники
 
-Первоисточник каждого документа указан в его архивной пометке (рабочее пространство `Z:\proshivka`, 2026).
+Первоисточник каждого документа указан в его архивной пометке (рабочее пространство [`Z:\proshivka`](../../../collection/README.ru.md), 2026).
 
 <!-- index generated mechanically from the files of the folder; do not edit by hand -->

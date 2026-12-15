@@ -2,7 +2,7 @@
 
 [Русская версия](a1-arcanelantern-REPORT.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md, 2026-12-03.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md), 2026-12-03.
 
 **Date:** 2026-12-03 | **Sub-investigation:** A1 of the GitHub scan series of 2026-12-03 | **Goal:** portability of the ArcaneLantern work to the Nikon Z50 (EXPEED 6 / Milbeaut M-10V)
 
@@ -258,5 +258,5 @@ Note: the total size of priority 1 ≈ 123MB, priorities 1+2 ≈ 220MB, everythi
 
 ## Provenance
 
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\INTERIM-RU.md (the interim report)
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md (this document), 2026-12-03
+- workspace: [`isledovania/2026-12-03-github-round/a1-arcanelantern/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/INTERIM-RU.md) (the interim report)
+- workspace: [`isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md) (this document), 2026-12-03

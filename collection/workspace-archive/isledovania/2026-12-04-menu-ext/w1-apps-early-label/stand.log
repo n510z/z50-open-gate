@@ -1,0 +1,10 @@
+PASS A1: six empty slots -> six labels, OG then Apps then S13 three [(b'3216x2160 30p OG', 61, 0), (b'3216x2160 25p OG', 62, 0), (b'Apps: SNAKE.NKA', 63, 0), (b'High 4K180 FHD84/48', 58, 0), (b'Normal 4K144 FHD28/14', 59, 0), (b'Low 4K72 FHD20/10', 60, 0)]
+PASS A1: the BL lands in the appended routine (>= 0x11e19000) 0x11e1942c
+PASS A1: all labels present -> nothing written []
+PASS A1: slot 0x3f has no buffer -> Apps skipped, others written [(b'3216x2160 30p OG', 61, 0), (b'3216x2160 25p OG', 62, 0), (b'High 4K180 FHD84/48', 58, 0), (b'Normal 4K144 FHD28/14', 59, 0), (b'Low 4K72 FHD20/10', 60, 0)]
+PASS A1: Apps label present -> only the five empty ones written [(b'3216x2160 30p OG', 61, 0), (b'3216x2160 25p OG', 62, 0), (b'High 4K180 FHD84/48', 58, 0), (b'Normal 4K144 FHD28/14', 59, 0), (b'Low 4K72 FHD20/10', 60, 0)]
+PASS A1: a foreign text in a slot is left alone (force = 0) [(b'3216x2160 25p OG', 62, 0), (b'Apps: SNAKE.NKA', 63, 0), (b'High 4K180 FHD84/48', 58, 0), (b'Normal 4K144 FHD28/14', 59, 0), (b'Low 4K72 FHD20/10', 60, 0)]
+PASS control WO: Apps label is NOT written early [(b'3216x2160 30p OG', 61, 0), (b'3216x2160 25p OG', 62, 0), (b'High 4K180 FHD84/48', 58, 0), (b'Normal 4K144 FHD28/14', 59, 0), (b'Low 4K72 FHD20/10', 60, 0)]
+PASS body differs in exactly the four bytes of the BL [31419772, 31419773, 31419774, 31419775]
+PASS image grows only by the appended routine 144
+9 of 9 checks passed

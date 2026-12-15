@@ -30,7 +30,7 @@
 2. OG 2160 30p: число кадров и событие C105 (MovieRecordInterrupted).
 3. OG 2560 25p: кадр Live View до первого REC.
 
-Средства: `emulator/tools/z50_usb/z50_record_test.py`, `z50_fetch_object.py`.
+Средства: [`emulator/tools/z50_usb/z50_record_test.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/z50_usb/z50_record_test.py), `z50_fetch_object.py`.
 
 ## Остальное из запроса
 
@@ -63,7 +63,7 @@
 ## S235: камера на USB (15.12.2026)
 
 - По USB: Z 50, V2.60, заряд 100 %, режим видео. Без `--app-mode` команда StartMovieRecord отвечает `A004` (MovRecProhibitCondition = 0x00400000). С D1F0 = 1 запись стартует.
-- Обычный UHD 25p, запись по USB 7,2 с: DSC_0043.MOV, 3840×2160, 25p, 126 кадров, 5,04 с, ~128 Мбит/с, без отмены. Файл и кадры LV: `emulator/reports/usb-probe/s235-uhd25b/`.
+- Обычный UHD 25p, запись по USB 7,2 с: DSC_0043.MOV, 3840×2160, 25p, 126 кадров, 5,04 с, ~128 Мбит/с, без отмены. Файл и кадры LV: [`emulator/reports/usb-probe/s235-uhd25b/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/usb-probe/s235-uhd25b).
 - Отладочное чтение памяти (DebugClient.probe) на установленной прошивке отвечает `0x201D`. Значит, по USB не отличить XD от XE: прочитать слово пула 0x1136a950 нельзя.
 - Если установлена XD, целая запись UHD опровергает гипотезу, что пул на 40 мест сам по себе обрывает запись. Тогда причину отмены OG30 надо искать в другом месте, а не только в пуле. Если установлена XE, результат согласуется с 55 местами.
 - Широкие дубли 4096×2304 (`s228_wide.py`) требуют отладочной прошивки WT/WV. На XD и XE они не запускаются. Чтобы проверить цель 3984–4320, нужно поставить WV. Это решает пользователь.

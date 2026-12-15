@@ -15,7 +15,7 @@
 
 ## 1. Прерывания: есть ли обработчики DSP_0/1/2, TL4_0/1?
 
-**Источник таблицы имён IRQ** [К]: `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`, строки 1–3: таблица извлечена из **`eg1630_026000.bi.payload`** (Z50 C2.60), смещение 0x532296, записи по 0x20 байт. В файле три таблицы — Z50, Z6, Z30; состав одинаков, у Z6/Z30 добавлены только `TM` и `CD` → один кристалл на три камеры [S: [REPORT-EXPEED6-HARDWARE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md):29].
+**Источник таблицы имён IRQ** [К]: [`Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt), строки 1–3: таблица извлечена из **`eg1630_026000.bi.payload`** (Z50 C2.60), смещение 0x532296, записи по 0x20 байт. В файле три таблицы — Z50, Z6, Z30; состав одинаков, у Z6/Z30 добавлены только `TM` и `CD` → один кристалл на три камеры [S: [REPORT-EXPEED6-HARDWARE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md):29].
 - `195:DSP_0`, `196:DSP_1`, `197:DSP_2` — строки 165–167; те же в Z6 (348–350) и Z30 (531–533). [К]
 - `215:TL4_0`, `216:TL4_1` — строки 181–182; те же в Z6/Z30 (364–365, 547–548). [К]
 
@@ -49,7 +49,7 @@
 - Только IRQ-таблицы: `DSP_0..2`, `TL4_0..1` у Z50/Z6/Z30; и **`XM6_SEN_IPCU_0..3`, `XM6_CV_IPCU_0..3`, `TL4_IPCU_0..3` в таблице Z8/EXPEED 7** (`irq-name-table-z8-expeed7.txt:47–58`). Вывод: Nikon в своих IRQ-таблицах называет CEVA-ядра именами CEVA (XM6), когда они есть; на Z50 вместо XM6 — нейтральные `DSP_0..2` (три линии — как у XM6 SEN/CV групп). [К→Г]
 - Ложные срабатывания, исключённые: PictBridge `DPS.h`/`DPS_DATA.c`/`dpsPrintServiceStatus` (Digital Print Service, USB-печать; `m10v-sdk-vs-z50-common-identifiers.txt:39,228–293`), подстроки display/dispatch (отфильтрованы). [К]
 
-**Документы** (`Z:\proshivka\mv10\docs\`, шаблон + `neural|teak`) [К]:
+**Документы** ([`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs), шаблон + `neural|teak`) [К]:
 - `01-HARDWARE-LIMITS-RU.md:82–83,138`: DSP_0..2, TL4_0..1 — «назначение не разобрано». [S]
 - [`31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md):
   - §1.2:77 — в EG Z50 только «DSP-хвосты»: строка **`M3DSPEV1` @0x100DE648**, capability-строки **`CapIsDsp`/`CapIsTrk` @~0x10170B10**; **DspService/CEVA/CDNN — 0 находок**. [S]
@@ -101,7 +101,7 @@
 
 ## 5. Образ прошивки: DSP-программа или загрузчик?
 
-`Z:\proshivka\firewere\` = реконструкция: `Makefile, README.md, build, docs, firmware, symbols, third_party, tools, verify.cmd`; `firmware\` = `INDEX-arm926.csv, INDEX.csv, auto, auto-arm926, auto.prev…, image, include, platform, protos, protos-arm926, src` [К]. `image\` — пересобираемый EG-RECON из своих исходников, не сток [К: [README.md](../../../../../README.md):23]. Сток — один декодированный EG-модуль (base 0x10020000), декомпилирован **целиком**: 47 052 функции [К: [README.md](../../../../../README.md):4–6].
+[`Z:\proshivka\firewere\`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) = реконструкция: `Makefile, README.md, build, docs, firmware, symbols, third_party, tools, verify.cmd`; `firmware\` = `INDEX-arm926.csv, INDEX.csv, auto, auto-arm926, auto.prev…, image, include, platform, protos, protos-arm926, src` [К]. `image\` — пересобираемый EG-RECON из своих исходников, не сток [К: [README.md](../../../../../README.md):23]. Сток — один декодированный EG-модуль (base 0x10020000), декомпилирован **целиком**: 47 052 функции [К: [README.md](../../../../../README.md):4–6].
 
 Проверки:
 1. **Имена всех функций** (INDEX.csv 51 616 строк + INDEX-arm926.csv) — 0 DSP-функций (§2). [К]
@@ -138,8 +138,8 @@
 
 ## Файлы-доказательства
 
-- `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt` (стр. 1–3, 165–167, 181–182, 348–350, 364–365, 531–533, 547–548)
-- `Z:\proshivka\mv10\evidence\irq-name-table-z8-expeed7.txt` (стр. 47–58: XM6_*, TL4_IPCU)
+- [`Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt) (стр. 1–3, 165–167, 181–182, 348–350, 364–365, 531–533, 547–548)
+- [`Z:\proshivka\mv10\evidence\irq-name-table-z8-expeed7.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z8-expeed7.txt) (стр. 47–58: XM6_*, TL4_IPCU)
 - `Z:\proshivka\firewere\firmware\INDEX.csv` (51 616 функций; поиск: 4 dispatcher-ложных + 1 SPP-ложное; ISR-имена)
 - `Z:\proshivka\firewere\firmware\INDEX-arm926.csv` (0 совпадений)
 - `Z:\proshivka\firewere\firmware\auto\kernel\syscalls\10051888_FUN_10051888.c` (tk_def_int 0/2)
@@ -153,6 +153,6 @@
 - [`Z:\proshivka\isledovania\2026-12-06-linux-gevg-accel\H1-hw-blocks\REPORT-RU.md`](../../2026-12-06-linux-gevg-accel/H1-hw-blocks/REPORT-RU.md) (стр. 170–171, 175, 206)
 - [`Z:\proshivka\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md) (стр. 77, 98–111, 143–145)
 - [`Z:\proshivka\mv10\docs\01-HARDWARE-LIMITS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/01-HARDWARE-LIMITS-RU.md) (стр. 82–83, 138)
-- `Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt` (BT-команды; DSP-грузчика нет)
-- `Z:\proshivka\isledovania\2026-12-06-dsp-status\DS1-stock\tk_def_int_files.txt`, `clk-callers.txt` (сырые результаты моих поисков)
+- [`Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-command-map.txt), `arm926-ipcu-handlers.txt` (BT-команды; DSP-грузчика нет)
+- [`Z:\proshivka\isledovania\2026-12-06-dsp-status\DS1-stock\tk_def_int_files.txt`](tk_def_int_files.txt), [`clk-callers.txt`](clk-callers.txt) (сырые результаты моих поисков)
 - `Z:\proshivka\firewere\README.md` (состав проекта, 47 052 функции)

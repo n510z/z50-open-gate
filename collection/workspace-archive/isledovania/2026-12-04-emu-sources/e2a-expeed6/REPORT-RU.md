@@ -15,7 +15,7 @@
 QEMU-эмулятор Nikon Z6II (два EXPEED 6, прошивка 1.70). По README [Док: [README.md](../../../../../README.md):17-20, 42-64]:
 live view, меню, воспроизведение, снимки (тихий затвор), запись видео «частично, файл с пустыми
 кадрами». База QEMU — 9.1.0 [Код: qemu/apply_and_build.sh:3]; наш эмулятор — 10.2.4
-[Док: Z:\proshivka\emulator\README-AI.md:18, AGENTS.md:1087]. Сборка: модельные файлы копируются
+[Док: [`Z:\proshivka\emulator\README-AI.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/README-AI.md):18, AGENTS.md:1087]. Сборка: модельные файлы копируются
 в `hw/arm/` чистого дерева QEMU + 13 патчей (GIC/icount/nvme/…) [Код: apply_and_build.sh:34-58].
 
 Машина `z6ii` [Код: qemu/z6ii.c]:

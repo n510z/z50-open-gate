@@ -10,7 +10,7 @@
 
 Также восстановлены [заметки о загрузчике NKA1](https://github.com/n510z/z50-apps-menu/blob/main/docs/01-nka-format-and-loader.md) и [ранние опыты Linux](https://github.com/n510z/z50-linux/blob/main/EARLY.ru.md). Прежние числа ниже относятся к первому срезу XM.
 
-Коллекция `github` собрана 05–07.12.2026. За 9 дней после этого рабочая папка `Z:\proshivka` выросла на
+Коллекция `github` собрана 05–07.12.2026. За 9 дней после этого рабочая папка [`Z:\proshivka`](README.ru.md) выросла на
 десятки гигабайт: новые сборки эмулятора S168–S239, Open Gate до 4096×2560, платформа SD-дополнений с LUT
 (прошивки WO…XM), Linux v3d → v4 → v32 → 33A/33B/33B.2 → SEGA/SEGA2/RETRO3 со звуком и эмуляторами
 приставок. Кроме того, при сверке выяснилось, что часть **старых** материалов (до 07.12) в `github` так и не
@@ -40,10 +40,10 @@
 | Оверлей QEMU в [`patches/`](../patches/) — версия ноября (display.c 241 КБ, 9 файлов) | версия 15.12: display.c 325 КБ + модели h264, iip-video, jpeg, lens, lens-dma, mipu-lut, readout, m3-ipcu, jdsdisp, isp-stats, usb-idle | [`z50-qemu-emulator/patches/qemu-overlay-2026-12-15/`](https://github.com/n510z/z50-qemu-emulator/tree/main/patches/qemu-overlay-2026-12-15), `models-2026-12-15/` |
 | [`emulator/docs`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/docs) (106 документов: S1–S108, IMP-2000, покрытие 11.12, V11, Open-Gate roadmap…) — в github только переведённый отбор | все исходные документы | [`z50-qemu-emulator/workspace-2026-12-16/docs/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/docs) |
 | [`mv10/docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) (50 документов: LCD, USB, ARM926, SAPP, кодер, EX-MCU co-sim, S161) и `mv10/*.md` (ARM926-BT-LAB, DEV-GUIDE, GAMEPAD-8BITDO, REPORT-EXPEED6-HARDWARE) — не входили | все | [`z50-firmware-re/mv10-workspace/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) |
-| Серии исследований `isledovania/2026-11-24…2026-12-06` — в github только итоговые документы (переведённые) | 793 исходных документа раундов (Socionext-LCD, GitHub-раунды, LUT/OG round2, CPU/FPU, emu-sources, linux-plan, menu-ext, perf, video-playback, DSP, GEVG, UI-speed) + [`2026-12-07-Z50-CAMERA-UI-FAST-PATHS-RU.md`](workspace-archive/isledovania/2026-12-07-Z50-CAMERA-UI-FAST-PATHS-RU.md) (не входил вовсе) | [`workspace-archive/isledovania/`](workspace-archive/isledovania/) |
+| Серии исследований [`isledovania/2026-11-24…2026-12-06`](workspace-archive/isledovania/README.ru.md) — в github только итоговые документы (переведённые) | 793 исходных документа раундов (Socionext-LCD, GitHub-раунды, LUT/OG round2, CPU/FPU, emu-sources, linux-plan, menu-ext, perf, video-playback, DSP, GEVG, UI-speed) + [`2026-12-07-Z50-CAMERA-UI-FAST-PATHS-RU.md`](workspace-archive/isledovania/2026-12-07-Z50-CAMERA-UI-FAST-PATHS-RU.md) (не входил вовсе) | [`workspace-archive/isledovania/`](workspace-archive/isledovania/) |
 | История Linux r1–r102 (`линукс`) — 483 документа не входили | все текстовые документы и малые улики ≤1 МБ | [`workspace-archive/linux-r1-r102/`](workspace-archive/linux-r1-r102/) |
 | `linux2` (r103-ui) — 31 документ не входил | дерево с документами | [`z50-linux/research-2026-12/linux2-r103/`](https://github.com/n510z/z50-linux/tree/main/research-2026-12/linux2-r103) |
-| `firewere/docs` (12), `zf-research` (61), `z50-work`, `from-c-desktop` | документы и скрипты | [`workspace-archive/`](workspace-archive/) |
+| [`firewere/docs`](workspace-archive/firewere-docs/) (12), `zf-research` (61), `z50-work`, `from-c-desktop` | документы и скрипты | [`workspace-archive/`](workspace-archive/) |
 | Релизы: в github только `make_release.py` и описания, самих файлов не было | готовые карты и образы | [`releases/`](releases/) |
 
 ## 3. Что сознательно НЕ включено
@@ -51,7 +51,7 @@
 - Стоковая прошивка Nikon (`Z_50_0260.bin`, `Z_30_0120.bin`, Z6) и извлечённые стоковые EG — берутся с сайта Nikon.
 - Коммерческие ROM игр (Super Mario World, Sonic и т. д.), папки `ROMS`; включён только собственный `SCROLL.NES`.
 - Личные данные карты: `Z50LINUX/` (пароли Wi-Fi, пары Bluetooth, домашний образ), `card-backup`, `DCIM`.
-- Сторонние зеркала: `mv10/sources` (245 тыс. файлов GitHub-проектов, 5,5 ГБ), `mv10/external` (8,8 ГБ),
+- Сторонние зеркала: [`mv10/sources`](nikon-research-landscape/docs/sources-mirror-index.ru.md) (245 тыс. файлов GitHub-проектов, 5,5 ГБ), `mv10/external` (8,8 ГБ),
   `socionext-docs` (PDF производителя), `tron-forum-extra` — у них свои лицензии; список источников остаётся в
   [nikon-research-landscape](nikon-research-landscape/README.ru.md).
 - Кеши и временные сборки (`.build`, `work`, `output` промежуточных сборок, `__pycache__`), файлы видео

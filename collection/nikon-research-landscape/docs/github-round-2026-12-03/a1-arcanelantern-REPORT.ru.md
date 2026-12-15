@@ -2,7 +2,7 @@
 
 [English version](a1-arcanelantern-REPORT.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md, 2026-12-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md), 2026-12-03.
 
 **Дата:** 2026-12-03 | **Под-исследование:** A1 серии сканов GitHub от 2026-12-03 | **Цель исследования:** переносимость наработок ArcaneLantern на Nikon Z50 (EXPEED 6 / Milbeaut M-10V)
 
@@ -258,5 +258,5 @@ SoC-родство: **у всех нулевое** (BIONZ ≠ Milbeaut). Ран�
 
 ## Первоисточники
 
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\INTERIM-RU.md (промежуточный отчёт)
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md (этот документ), 2026-12-03
+- workspace: [`isledovania/2026-12-03-github-round/a1-arcanelantern/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/INTERIM-RU.md) (промежуточный отчёт)
+- workspace: [`isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md) (этот документ), 2026-12-03

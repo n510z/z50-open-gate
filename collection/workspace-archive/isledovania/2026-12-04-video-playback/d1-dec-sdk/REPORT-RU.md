@@ -90,7 +90,7 @@ CPU. [SDK] target/cpu_tkernel/media_meta/mp4/demux/src/demux.c: читает avc
 
 ### 3.2 Конкретные регистры L-слоя на Z50 (LCD-инстанс 0x20144000)
 
-Свёрка: [SDK] `MILB_Header/include/Image/__jdsdisp_lch.h` (полная карта, строки 10-563) с нашим реплеем [S] `Z:\proshivka\линукс\out\linux-r98-responsive\src\lcd_sequence.txt` (строки 98-129) и [S] `Z:\proshivka\линукс\lcd_sequence.txt`. Смещения на Z50 совпадают с SDK начиная с +0x400; блок IDT на Z50 на слово плотнее (LIDT один, LISIZE +0x204):
+Свёрка: [SDK] `MILB_Header/include/Image/__jdsdisp_lch.h` (полная карта, строки 10-563) с нашим реплеем [S] [`Z:\proshivka\линукс\out\linux-r98-responsive\src\lcd_sequence.txt`](../../../linux-r1-r102/out/linux-r98-responsive/src/lcd_sequence.txt) (строки 98-129) и [S] [`Z:\proshivka\линукс\lcd_sequence.txt`](https://github.com/n510z/z50-linux/blob/main/lcd_sequence.txt). Смещения на Z50 совпадают с SDK начиная с +0x400; блок IDT на Z50 на слово плотнее (LIDT один, LISIZE +0x204):
 
 | Z50 адрес | SDK имя (offset) | поля | значение в нашем реплее / что писать |
 |---|---|---|---|
@@ -146,7 +146,7 @@ CPU. [SDK] target/cpu_tkernel/media_meta/mp4/demux/src/demux.c: читает avc
 
 ### 4.4 IRQ-нумерация (проверка гипотезы)
 
-Таблица имён (`Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`, секция eg1630_026000) против нашего DTS [S]:
+Таблица имён ([`Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt), секция eg1630_026000) против нашего DTS [S]:
 
 | имя в таблице | № в таблице | DTS | вывод |
 |---|---|---|---|
@@ -284,7 +284,7 @@ EG-декодер = тонкий слой над блоком: подать ка
 
 ## §8. Что измерить в стоке ДО написания драйвера (спецификация CODECSNAP, только чтение)
 
-По образцу NKA-щупа `lcdref.c` (`Z:\proshivka\линукс\nka\lcdref.c`: app читает регистры+планы и пишет `A:\LCDREFxx.BIN` с magic/version/header). Код не пишем — только спецификация:
+По образцу NKA-щупа `lcdref.c` ([`Z:\proshivka\линукс\nka\lcdref.c`](../../../linux-r1-r102/nka/lcdref.c): app читает регистры+планы и пишет `A:\LCDREFxx.BIN` с magic/version/header). Код не пишем — только спецификация:
 
 **Файл**: `A:\CODECSNAPxx.BIN`, magic «CDSC», version 1, header: counts+state-tag+timestamp. Один прогон = один снапшот; запускать в 5 состояниях: (S0) меню стока, (S1) play 1080p MOV, (S2) play 4K MOV, (S3) пауза, (S4) после стоп (возврат в меню). Каждый снапшот — дважды подряд (расстояние ~0.5 c) для наблюдения свапа банков.
 
@@ -302,7 +302,7 @@ EG-декодер = тонкий слой над блоком: подать ка
 
 Ожидания/что это даёт: (1) какие слова 0x490/0x494 — адреса (похожи на 0x4xxxxxxx-0xDxxxxxxx) vs размеры; (2) таблица 0x438/0x43C даст полную карту портов моста; (3) 34 слова параметров; (4) бит клока кодека (сравнение 0x04280088 в S0 против S1); (5) доказательство NV12M-формата (секция E); (6) адреса VDPB-банков и их число.
 
-Аналогичное уже готово для наблюдения под стоком из PC: `Z:\proshivka\emulator\tools\z50_usb\z50_h264_playback.py` (только чтение) — кольцо/индексы совпадают с нашими находками (0xC1D44808, +0x80/+0x84) [S].
+Аналогичное уже готово для наблюдения под стоком из PC: [`Z:\proshivka\emulator\tools\z50_usb\z50_h264_playback.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/z50_usb/z50_h264_playback.py) (только чтение) — кольцо/индексы совпадают с нашими находками (0xC1D44808, +0x80/+0x84) [S].
 
 ---
 
@@ -336,6 +336,6 @@ EG-декодер = тонкий слой над блоком: подать ка
 ## Файлы
 
 - Отчёт: `Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md` (этот файл)
-- Скрипты: `dis.py` (дизасемблирование диапазона), `lit.py` (дамп слов), `scanlit.py` (поиск 32-бит слова), `scanstr.py` (поиск строк) — python `-I -B -X utf8`, аргументы.
+- Скрипты: [`dis.py`](dis.py) (дизасемблирование диапазона), [`lit.py`](lit.py) (дамп слов), [`scanlit.py`](scanlit.py) (поиск 32-бит слова), [`scanstr.py`](scanstr.py) (поиск строк) — python `-I -B -X utf8`, аргументы.
 - Лог: `dis_log_thumb.txt` (дизасемблирование 0x102BED0A-0x102BED64, 0x102BECA4-0x102BECDE, FUN_10053884 + литералы).
 - Локальные рабочие копии (не переносятся): `C:\tmp\z50-video\d1\{eg.bin, h264_decode.c, h264_movie.c, h264_if_play.c, h264_if.h, h264_user.h, RB.h.copy, RB_nonSlice.h.copy, im_disp.h, disp.c, _jdsdisp_lch.h, fj_top.h, dd_top.h, _chiptop.h, dd_pmu.h, sdram_map_movie_play_define.h, irq-name-table.txt, INDEX.csv, nka_lcdref.c}`.

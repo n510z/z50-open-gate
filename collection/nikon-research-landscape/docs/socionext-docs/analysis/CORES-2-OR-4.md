@@ -7,8 +7,8 @@
 Date: 2026-11-13. It complements [`mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (sections 1–3).
 Method: static analysis of the decrypted Z50 image only
 (`emulator/firmware/extracted/z50-eg-stock.bin`, base 0x10020000) plus official Socionext documentation
-from `mv10/socionext-docs/`. The camera was not touched.
-Scripts: `mv10/tools/find_secondary_core_start.py`, `mv10/tools/find_bl_xrefs.py`, `mv10/tools/dump_ranges.py`.
+from [`mv10/socionext-docs/`](../). The camera was not touched.
+Scripts: [`mv10/tools/find_secondary_core_start.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/find_secondary_core_start.py), [`mv10/tools/find_bl_xrefs.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/find_bl_xrefs.py), [`mv10/tools/dump_ranges.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/dump_ranges.py).
 
 Markers: **[STATIC]** — proven by image bytes (reproducible with a script), **[CALC]** — a conclusion, **[HYP]** — a hypothesis.
 

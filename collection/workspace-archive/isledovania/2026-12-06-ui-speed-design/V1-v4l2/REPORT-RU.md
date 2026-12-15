@@ -2,7 +2,7 @@
 
 Дата: 2026-12-06. Автор: агент V1 (дизайн-раунд). Задача: спроектировать стандартный V4L2 stateful-интерфейс
 над драйвером декодера `nikon,z50-h264` (0x24070000). Создан один файл: этот отчёт; ничего вне
-`Z:\proshivka\isledovania\2026-12-06-ui-speed-design\V1-v4l2\`.
+[`Z:\proshivka\isledovania\2026-12-06-ui-speed-design\V1-v4l2\`](./).
 Пометки: [К] — подтверждено камерным логом/файлом (путь:строка); [S] — из исходников (путь:строка);
 [О] — оценка с арифметикой; [Г] — гипотеза/не проверено.
 
@@ -587,13 +587,13 @@ static const struct v4l2_m2m_ops z50_m2m_ops = {
 
 ## Файлы-доказательства
 
-- Драйвер (read-only): `Z:\proshivka\линукс\kernel\z50_h264_regs.c` (317), `z50_h264_regs.h` (81),
-  `z50_h264_platform.c` (733), `Z:\proshivka\линукс\kernel\buildvm\h264-probe.sh`.
-- DT: `Z:\proshivka\линукс\out\h264-linux-sequence8\board.dts` (узел 63-70, пул 14-21).
+- Драйвер (read-only): [`Z:\proshivka\линукс\kernel\z50_h264_regs.c`](../../../linux-r1-r102/kernel/z50_h264_regs.c) (317), `z50_h264_regs.h` (81),
+  `z50_h264_platform.c` (733), [`Z:\proshivka\линукс\kernel\buildvm\h264-probe.sh`](../../../linux-r1-r102/kernel/buildvm/h264-probe.sh).
+- DT: [`Z:\proshivka\линукс\out\h264-linux-sequence8\board.dts`](../../../linux-r1-r102/out/h264-linux-sequence8/board.dts) (узел 63-70, пул 14-21).
 - Отчёты: [`Z:\proshivka\isledovania\2026-12-06-dsp-status\ST1-h264-state\REPORT-RU.md`](../../2026-12-06-dsp-status/ST1-h264-state/REPORT-RU.md) (ссылки на все
   камерные логи `линукс\out\camera-runs\*`; успех 19:22 — first-picture-857fbbba.txt:48-77) и
   [`Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (протокол SDK/стока, L-слой, IRQ 78).
-- Userspace: `Z:\proshivka\линукс\out\linux-r102\src-desktop\lcd_video.py`.
+- Userspace: [`Z:\proshivka\линукс\out\linux-r102\src-desktop\lcd_video.py`](../../../linux-r1-r102/out/linux-r102/src-desktop/lcd_video.py).
 - Референс ядра (только Read): `Z:\proshivka\mv10\sources\hypoxic_GP2-linux-4.19.124\` —
   `drivers\media\Kconfig`, `drivers\media\v4l2-core\Kconfig`, `drivers\media\common\videobuf2\Kconfig`,
   `include\media\v4l2-mem2mem.h`, `drivers\media\platform\coda\coda-common.c`,

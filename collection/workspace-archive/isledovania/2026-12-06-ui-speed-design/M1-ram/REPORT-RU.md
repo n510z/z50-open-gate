@@ -1,6 +1,6 @@
 # M1 — «Всё в RAM»: теория быстрого открытия программ на Nikon Z50 (дизайн-раунд)
 
-Дата: 2026-12-06. Только чтение дерева `Z:\proshivka\линукс\` и логов; ничего на камере и в дереве не менялось.
+Дата: 2026-12-06. Только чтение дерева [`Z:\proshivka\линукс\`](../../../linux-r1-r102/) и логов; ничего на камере и в дереве не менялось.
 Метки: **[К]** — подтверждено камерным логом/файлом (файл:строка); **[S]** — из исходников (файл:строка); **[О]** — оценка с арифметикой от измеренных чисел; **[Г]** — гипотеза, не проверено.
 
 ## Резюме (рекомендация)
@@ -292,19 +292,19 @@ DDR 2046 МБ [К r99:42]
 
 ## Файлы-доказательства (все пути от `Z:\proshivka\`)
 
-- `линукс\out\camera-runs\r99-live-timing-73285116-c375-4bad-9115-1c51e9ac2b9a.txt` — хронология загрузки :5-27, loadavg :38-39, meminfo :41-83, perf sd :37.
-- `линукс\out\camera-runs\r100-live-focus.txt` — холодный Settings 18,1 с :14-15; активация открытых окон :34-39; `polls=0` :3.
-- `линукс\out\camera-runs\r98-live-cpu.txt` — фон в простое :2-21.
+- [`линукс\out\camera-runs\r99-live-timing-73285116-c375-4bad-9115-1c51e9ac2b9a.txt`](../../../linux-r1-r102/out/camera-runs/r99-live-timing-73285116-c375-4bad-9115-1c51e9ac2b9a.txt) — хронология загрузки :5-27, loadavg :38-39, meminfo :41-83, perf sd :37.
+- [`линукс\out\camera-runs\r100-live-focus.txt`](../../../linux-r1-r102/out/camera-runs/r100-live-focus.txt) — холодный Settings 18,1 с :14-15; активация открытых окон :34-39; `polls=0` :3.
+- [`линукс\out\camera-runs\r98-live-cpu.txt`](../../../linux-r1-r102/out/camera-runs/r98-live-cpu.txt) — фон в простое :2-21.
 - `линукс\out\camera-runs\r99-live-processes.txt` — RSS/CPU срез после старта X :1.
-- `линукс\out\linux-r102\src-desktop\mount.sh` — tmpfs 192 МБ :8, squashfs-маунты :11-18, overlay :19, YT и карта :73-99.
-- `линукс\out\linux-r102\src-desktop\session.sh` — Xvfb/JWM/риders/xfsettingsd :7-33, маркер готовности :27.
-- `линукс\out\linux-r102\src-desktop\launch.sh` — один инстанс/flock :30-33, `--cold` :4-11,34-38, Settings :23, поиск окна :39-51.
-- `линукс\out\linux-r102\src-desktop\focus.py` — WindowLauncher, WM_CLASS, `_NET_ACTIVE_WINDOW`, cold-Popen :51-73.
-- `линукс\out\linux-r102\src-desktop\input.py` — диспетчер `open`, маркер `input-ready` :53-73, задержки клика :79-80.
+- [`линукс\out\linux-r102\src-desktop\mount.sh`](../../../linux-r1-r102/out/linux-r102/src-desktop/mount.sh) — tmpfs 192 МБ :8, squashfs-маунты :11-18, overlay :19, YT и карта :73-99.
+- [`линукс\out\linux-r102\src-desktop\session.sh`](../../../linux-r1-r102/out/linux-r102/src-desktop/session.sh) — Xvfb/JWM/риders/xfsettingsd :7-33, маркер готовности :27.
+- [`линукс\out\linux-r102\src-desktop\launch.sh`](../../../linux-r1-r102/out/linux-r102/src-desktop/launch.sh) — один инстанс/flock :30-33, `--cold` :4-11,34-38, Settings :23, поиск окна :39-51.
+- [`линукс\out\linux-r102\src-desktop\focus.py`](../../../linux-r1-r102/out/linux-r102/src-desktop/focus.py) — WindowLauncher, WM_CLASS, `_NET_ACTIVE_WINDOW`, cold-Popen :51-73.
+- [`линукс\out\linux-r102\src-desktop\input.py`](../../../linux-r1-r102/out/linux-r102/src-desktop/input.py) — диспетчер `open`, маркер `input-ready` :53-73, задержки клика :79-80.
 - `линукс\out\linux-r102\src-desktop\build-rootfs.sh:8` — список пакетов base; `build-app-layer.sh:8-17` — media-слой и mksquashfs.
 - `линукс\out\linux-r102\src-desktop\jwmrc:4-14,21` — ярлыки и их команды.
-- `линукс\xdesktop_linux.go` — верификация :401-428, assembleDesktop :238-302 (tmpfs-файл :242), media :439-456, маунт :457-461, сессия :480-481, фоновые горутины :462-479.
+- [`линукс\xdesktop_linux.go`](../../../linux-r1-r102/xdesktop_linux.go) — верификация :401-428, assembleDesktop :238-302 (tmpfs-файл :242), media :439-456, маунт :457-461, сессия :480-481, фоновые горутины :462-479.
 - `линукс\build_lcd_release.py:357-371` — DESK93/YT и нарезка media на 16 МиБ.
-- `линукс\out\linux-r102\release\kernel.config` — PREEMPT_NONE :100-101, `-Os` :167, PERF_EVENTS off :203, VMSPLIT_3G :378, HZ_100 :388, HIGHMEM :403, SWAP off :625, COMPACTION off :648, MMC_SDHCI_MILBEAUT :1564, SQUASHFS-блок (FILE_CACHE/DECOMP_SINGLE/zlib+xz).
+- [`линукс\out\linux-r102\release\kernel.config`](../../../linux-r1-r102/out/linux-r102/release/kernel.config) — PREEMPT_NONE :100-101, `-Os` :167, PERF_EVENTS off :203, VMSPLIT_3G :378, HZ_100 :388, HIGHMEM :403, SWAP off :625, COMPACTION off :648, MMC_SDHCI_MILBEAUT :1564, SQUASHFS-блок (FILE_CACHE/DECOMP_SINGLE/zlib+xz).
 - `линукс\out\linux-r102\release\board.dts:14` — reserved-memory без 320-МБ пула; max-frequency 25 МГц в узле SD.
 - [`isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md`](../../2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md) — §0.2 (хронология :47-58), §0.3 (статусы :88-104), §0.8 (первоочередные :258-282), часть IV (L1-L8 :1386-1477, U1-U10 :1490-1501, замеры :1529-1538), состав комплекта r102 :34-44, «нет NEON/VFP в кремнии» :368, браузер 46,8 с :1485.

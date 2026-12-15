@@ -2,7 +2,7 @@
 
 [English version](b4a-og-unicorn-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b4a-og-unicorn\REPORT-RU.md, 2026-12-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b4a-og-unicorn\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b4a-og-unicorn/REPORT-RU.md), 2026-12-03.
 
 Обозначения (теги оригинала приведены к латинским): Метки документа: [UNI] — исполнение родного кода прошивки на Unicorn; [STATIC] — статика/SDK; [CALC] и [CALC] — расчёт по модели (док 25 §1.2); [CAM] — доказано на камере (из доков 25/12/09/02 и плана); [HYP] — гипотеза; составные: [CAM, doc 12 §12.6] — доказано на камере, док 12 §12.6; [HYP until camera] — гипотеза до проверки на камере.
 
@@ -170,4 +170,4 @@
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](../../../collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

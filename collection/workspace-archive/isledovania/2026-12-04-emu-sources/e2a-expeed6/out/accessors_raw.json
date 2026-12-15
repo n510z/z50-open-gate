@@ -1,0 +1,2192 @@
+[
+ {
+  "file": "lib\\efiutils\\102aa77a_FUN_102aa77a.c",
+  "fn": "FUN_102aa77a",
+  "kind": "write",
+  "site_line": 16,
+  "args": [
+   "0x440",
+   "((uint)(byte)param_2[3] << 0x18 | (uint)(byte)param_2[2] << 0x10 |\n                      param_3 << 0xc | param_1 << 8 | (uint)(byte)param_2[1] << 2 |\n                     (uint)(*param_2 != '\\0') << 1) + 1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 23,
+  "args": [
+   "0xe00",
+   "(uint)*(ushort *)(param_1 + 2) | (uint)(*param_1 == '\\x01') << 0xf"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 24,
+  "args": [
+   "0xe04",
+   "(uint)*(ushort *)(param_1 + 4) | (uint)(param_1[0x2a] == '\\x01') << 0xd"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 25,
+  "args": [
+   "0xe0c",
+   "(uint)*(ushort *)(param_1 + 6)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 26,
+  "args": [
+   "0xe10",
+   "(uint)*(ushort *)(param_1 + 10) | (uint)(byte)param_1[8] << 0xc"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0xe14",
+   "(uint)*(ushort *)(param_1 + 0x28)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 28,
+  "args": [
+   "0xe18",
+   "*(int *)(param_1 + 0x2c) << 0xf | *(int *)(param_1 + 0x30) << 0xe |\n                     (uint)(param_1[0x34] == '\\x01') << 0xd | (uint)(param_1[0x35] == '\\x01') << 0xc\n                     | (uint)(param_1[0x36] == '\\x01') << 0xb | (uint)*(ushort *)(param_1 + 0x38)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 31,
+  "args": [
+   "0xe1c",
+   "(uint)*(ushort *)(param_1 + 0x40) | *(int *)(param_1 + 0x3c) << 10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 32,
+  "args": [
+   "0xe20",
+   "(uint)*(ushort *)(param_1 + 0x42)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 33,
+  "args": [
+   "0xe30",
+   "(uint)(byte)param_1[0x44] << 0xe | *(int *)(param_1 + 0x5c) << 0xd |\n                     *(int *)(param_1 + 0x58) << 0xc | *(int *)(param_1 + 0x54) << 0xb |\n                     *(int *)(param_1 + 0x50) << 10 | *(int *)(param_1 + 0x4c) << 9 |\n                     *(int *)(param_1 + 0x48) << 8 | (uint)(byte)param_1[0x60]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 37,
+  "args": [
+   "0xe34",
+   "(uint)(byte)param_1[0x61]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 38,
+  "args": [
+   "0xe38",
+   "(uint)*(ushort *)(param_1 + 0x68) | *(int *)(param_1 + 100) << 0xf"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 39,
+  "args": [
+   "0xe3c",
+   "(uint)*(ushort *)(param_1 + 0x6a)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 40,
+  "args": [
+   "0xe40",
+   "(uint)*(ushort *)(param_1 + 0x6c)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 41,
+  "args": [
+   "0xe44",
+   "(uint)*(ushort *)(param_1 + 0x6e)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 42,
+  "args": [
+   "0xe48",
+   "*(int *)(param_1 + 0x70) << 0xf | *(int *)(param_1 + 0x74) << 10 |\n                     ((byte)param_1[0x78] & 0x1f) << 5 | (byte)param_1[0x79] & 0x1f"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 44,
+  "args": [
+   "0xe4c",
+   "(uint)(byte)param_1[0xc] << 8 | ((byte)param_1[0x7a] & 0xf) << 4 |\n                     (byte)param_1[0x7b] & 0xf"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 46,
+  "args": [
+   "0xe50",
+   "(uint)(byte)param_1[0xd] << 8 | ((byte)param_1[0x7c] & 0xf) << 4 |\n                     (byte)param_1[0x7d] & 0xf"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 48,
+  "args": [
+   "0xe54",
+   "(uint)(byte)param_1[0xe] << 8 | ((byte)param_1[0x7e] & 0xf) << 4 |\n                     (byte)param_1[0x7f] & 0xf"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 50,
+  "args": [
+   "0xe58",
+   "*(undefined4 *)(param_1 + 0x80)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 51,
+  "args": [
+   "0xe5c",
+   "(uint)(byte)param_1[0x88] | *(int *)(param_1 + 0x84) << 8"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 52,
+  "args": [
+   "0xe60",
+   "(uint)*(ushort *)(param_1 + 0x8a)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 53,
+  "args": [
+   "0xe64",
+   "(uint)*(ushort *)(param_1 + 0x8c)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 54,
+  "args": [
+   "0xe68",
+   "*(int *)(param_1 + 0x90) << 0xf | *(int *)(param_1 + 0x94) << 0xe |\n                     *(int *)(param_1 + 0x98) << 0xd | (uint)(byte)param_1[0xf] << 10 |\n                     *(int *)(param_1 + 0x10) << 9 | *(int *)(param_1 + 0x9c) << 8 |\n                     (uint)(byte)param_1[0x14]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 58,
+  "args": [
+   "0xe6c",
+   "(*(ushort *)(param_1 + 0x15) & 0xff) << 8 |\n                     (uint)(*(ushort *)(param_1 + 0x15) >> 8)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 60,
+  "args": [
+   "0xe70",
+   "*(int *)(param_1 + 0xa0) << 6 | (uint)(byte)param_1[0xa4] << 3 |\n                     (uint)(byte)param_1[0xa5]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 62,
+  "args": [
+   "0xe74",
+   "(uint)(param_1[0xa6] == '\\x01') << 2 | *(int *)(param_1 + 0xa8) << 1 |\n                     *(uint *)(param_1 + 0xac)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 64,
+  "args": [
+   "0xe78",
+   "(uint)*(ushort *)(param_1 + 0xb0)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 65,
+  "args": [
+   "0xe7c",
+   "*(uint *)(param_1 + 0xb0) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 66,
+  "args": [
+   "0xe80",
+   "(uint)*(ushort *)(param_1 + 0xb4)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 67,
+  "args": [
+   "0xe84",
+   "*(uint *)(param_1 + 0xb4) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 68,
+  "args": [
+   "0xe88",
+   "*(int *)(param_1 + 0xb8) << 0xf | *(int *)(param_1 + 0xbc) << 0xe |\n                     *(int *)(param_1 + 0xc0) << 0xd | *(int *)(param_1 + 0xc4) << 0xc |\n                     *(int *)(param_1 + 200) << 0xb | *(int *)(param_1 + 0xcc) << 10 |\n                     (uint)(byte)param_1[0xd0] << 5 | (uint)(byte)param_1[0xd1]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 72,
+  "args": [
+   "0xe8c",
+   "(uint)(byte)param_1[0xd2] << 10 | (uint)(byte)param_1[0xd3] << 5 |\n                     (uint)(byte)param_1[0xd4]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 74,
+  "args": [
+   "0xe90",
+   "(uint)(byte)param_1[0xd5]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 75,
+  "args": [
+   "0xe98",
+   "(uint)(byte)param_1[0xe0]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 79,
+  "args": [
+   "0xea0",
+   "*(int *)(param_1 + 0x104) << 7 | *(int *)(param_1 + 0x100) << 6 |\n                       *(int *)(param_1 + 0xfc) << 5 | *(int *)(param_1 + 0xf8) << 4 |\n                       *(int *)(param_1 + 0xf4) << 3 | *(int *)(param_1 + 0xf0) << 2 |\n                       *(int *)(param_1 + 0xec) << 1 | *(uint *)(param_1 + 0xe8) | 0x100"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 86,
+  "args": [
+   "iVar1",
+   "uVar5"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 87,
+  "args": [
+   "0xd4c",
+   "(uint)(byte)param_1[0x16e] | *(int *)(param_1 + 0x168) << 0xd |\n                     (uint)(byte)param_1[0x16c] << 8 | (uint)(byte)param_1[0x16d] << 4"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 89,
+  "args": [
+   "0xd50",
+   "(uint)*(ushort *)(param_1 + 0x170)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 90,
+  "args": [
+   "0xd54",
+   "*(uint *)(param_1 + 0x170) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 91,
+  "args": [
+   "0xd58",
+   "(uint)*(ushort *)(param_1 + 0x174)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 92,
+  "args": [
+   "0xd5c",
+   "*(uint *)(param_1 + 0x174) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 93,
+  "args": [
+   "0xd60",
+   "(uint)(byte)param_1[0x17e] | *(int *)(param_1 + 0x178) << 0xd |\n                     (uint)(byte)param_1[0x17c] << 8 | (uint)(byte)param_1[0x17d] << 4"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 95,
+  "args": [
+   "0xd64",
+   "(uint)*(ushort *)(param_1 + 0x180)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 96,
+  "args": [
+   "0xd68",
+   "*(uint *)(param_1 + 0x180) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 97,
+  "args": [
+   "0xd6c",
+   "(uint)(byte)param_1[0x17e]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 98,
+  "args": [
+   "0xd70",
+   "*(uint *)(param_1 + 0x184) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 99,
+  "args": [
+   "0xd74",
+   "*(uint *)(param_1 + 0x120) | (uint)(byte)param_1[0x188] << 5"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 100,
+  "args": [
+   "0xd78",
+   "(uint)(byte)param_1[0x18b] | (uint)(byte)param_1[0x18a] << 5"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 101,
+  "args": [
+   "0xd7c",
+   "(uint)*(ushort *)(param_1 + 0x18c)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 102,
+  "args": [
+   "0xd80",
+   "(uint)*(ushort *)(param_1 + 0x18e)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 103,
+  "args": [
+   "0xd84",
+   "(uint)*(ushort *)(param_1 + 400)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 108,
+  "args": [
+   "0xe94",
+   "(uint)*(ushort *)(param_1 + 0xde) | *(int *)(param_1 + 0xd8) << 0xf |\n                     uVar2 << 9 | 0x1000"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 110,
+  "args": [
+   "0xea8",
+   "(uint)*(ushort *)(param_1 + 0x110)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 111,
+  "args": [
+   "0xeac",
+   "*(uint *)(param_1 + 0x110) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 112,
+  "args": [
+   "0xeb0",
+   "(uint)*(ushort *)(param_1 + 0x114)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 113,
+  "args": [
+   "0xeb4",
+   "*(uint *)(param_1 + 0x114) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 114,
+  "args": [
+   "0xeb8",
+   "0"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 115,
+  "args": [
+   "0xebc",
+   "*(uint *)(param_1 + 0x118) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 116,
+  "args": [
+   "0xec0",
+   "(uint)*(ushort *)(param_1 + 0x11c)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 117,
+  "args": [
+   "0xec4",
+   "*(uint *)(param_1 + 0x11c) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 118,
+  "args": [
+   "0xec8",
+   "(uint)*(ushort *)(param_1 + 0x120)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 119,
+  "args": [
+   "0xecc",
+   "*(uint *)(param_1 + 0x120) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 120,
+  "args": [
+   "0xed0",
+   "(uint)*(ushort *)(param_1 + 0x124)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 121,
+  "args": [
+   "0xed4",
+   "*(uint *)(param_1 + 0x124) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 122,
+  "args": [
+   "0xed8",
+   "(uint)(byte)param_1[0x128] << 0xc | (uint)(byte)param_1[0x129] << 9 |\n                     (uint)(byte)param_1[0x12a] << 7 | *(int *)(param_1 + 300) << 6 |\n                     (uint)(byte)param_1[0x130] << 1 | *(uint *)(param_1 + 0x134)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 125,
+  "args": [
+   "0xedc",
+   "*(int *)(param_1 + 0x138) << 9 | *(int *)(param_1 + 0x13c) << 8 |\n                     (uint)(byte)param_1[0x140]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 127,
+  "args": [
+   "0xee0",
+   "(uint)(byte)param_1[0x142] | (uint)(byte)param_1[0x141] << 6"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 128,
+  "args": [
+   "0xee4",
+   "*(uint *)(param_1 + 0x14c) | (uint)(byte)param_1[0x143] << 3 |\n                     *(int *)(param_1 + 0x144) << 2 | *(int *)(param_1 + 0x148) << 1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 130,
+  "args": [
+   "0xee8",
+   "(uint)*(ushort *)(param_1 + 0x150)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 131,
+  "args": [
+   "0xeec",
+   "*(uint *)(param_1 + 0x150) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 132,
+  "args": [
+   "0xef0",
+   "0"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 133,
+  "args": [
+   "0xef4",
+   "0"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 134,
+  "args": [
+   "0xef8",
+   "5"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 135,
+  "args": [
+   "0xefc",
+   "200"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 136,
+  "args": [
+   "0xd40",
+   "0"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 137,
+  "args": [
+   "0xd44",
+   "*(int *)(param_1 + 0x154) << 0xf | *(int *)(param_1 + 0x158) << 0xe |\n                     *(int *)(param_1 + 0x15c) << 3 | *(int *)(param_1 + 0x160) << 2 |\n                     (uint)(byte)param_1[0x164] | 0x2000"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 140,
+  "args": [
+   "0xd48",
+   "(uint)*(ushort *)(param_1 + 0x166)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 141,
+  "args": [
+   "0xb78",
+   "0"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 142,
+  "args": [
+   "0xa80",
+   "(uint)(ushort)*(uint *)(param_1 + 0x18)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 143,
+  "args": [
+   "0xa84",
+   "(*(uint *)(param_1 + 0x18) & 0xfffff) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 144,
+  "args": [
+   "0xa88",
+   "(uint)*(ushort *)(param_1 + 0x1c)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 145,
+  "args": [
+   "0xa8c",
+   "(*(uint *)(param_1 + 0x1c) & 0xfffff) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 146,
+  "args": [
+   "0xdc8",
+   "(uint)(byte)param_1[0x24] | *(int *)(param_1 + 0x20) << 6"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 147,
+  "args": [
+   "0xdcc",
+   "(uint)(byte)param_1[0x192]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 148,
+  "args": [
+   "0xdec",
+   "(uint)*(ushort *)(param_1 + 0x194)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 149,
+  "args": [
+   "0xdf0",
+   "*(uint *)(param_1 + 0x194) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 157,
+  "args": [
+   "0xc80",
+   "uVar2 / uVar3 << 1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 160,
+  "args": [
+   "0xc84",
+   "uVar2 & 0xffff"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102aac10_FUN_102aac10.c",
+  "fn": "FUN_102aac10",
+  "kind": "write",
+  "site_line": 161,
+  "args": [
+   "0xc88",
+   "(uVar2 & 0x3fffff) >> 0x10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab2fa_FUN_102ab2fa.c",
+  "fn": "FUN_102ab2fa",
+  "kind": "write",
+  "site_line": 46,
+  "args": [
+   "0x438",
+   "uVar3 | uVar6"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab2fa_FUN_102ab2fa.c",
+  "fn": "FUN_102ab2fa",
+  "kind": "write",
+  "site_line": 47,
+  "args": [
+   "0x43c",
+   "uVar5"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab2fa_FUN_102ab2fa.c",
+  "fn": "FUN_102ab2fa",
+  "kind": "write",
+  "site_line": 48,
+  "args": [
+   "0x438",
+   "uVar3 + 1 | uVar6"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab2fa_FUN_102ab2fa.c",
+  "fn": "FUN_102ab2fa",
+  "kind": "write",
+  "site_line": 49,
+  "args": [
+   "0x43c",
+   "uVar7"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab374_FUN_102ab374.c",
+  "fn": "FUN_102ab374",
+  "kind": "write",
+  "site_line": 49,
+  "args": [
+   "iVar1",
+   "param_3[1]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab374_FUN_102ab374.c",
+  "fn": "FUN_102ab374",
+  "kind": "read",
+  "site_line": 51,
+  "args": [
+   "iVar1",
+   "&local_18"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab374_FUN_102ab374.c",
+  "fn": "FUN_102ab374",
+  "kind": "write",
+  "site_line": 53,
+  "args": [
+   "iVar2",
+   "*param_3"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab3d6_FUN_102ab3d6.c",
+  "fn": "FUN_102ab3d6",
+  "kind": "write",
+  "site_line": 20,
+  "args": [
+   "0x404",
+   "*(undefined4 *)param_1[2]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab3d6_FUN_102ab3d6.c",
+  "fn": "FUN_102ab3d6",
+  "kind": "write",
+  "site_line": 21,
+  "args": [
+   "0x408",
+   "*(undefined4 *)(param_1[2] + 4)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab3d6_FUN_102ab3d6.c",
+  "fn": "FUN_102ab3d6",
+  "kind": "write",
+  "site_line": 29,
+  "args": [
+   "0x480",
+   "(uint)*(ushort *)(param_1[3] + 0x50) | (uint)(iVar1 != 0) << 0x1d |\n                     uVar2 | 0x40000000"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab3d6_FUN_102ab3d6.c",
+  "fn": "FUN_102ab3d6",
+  "kind": "write",
+  "site_line": 33,
+  "args": [
+   "0x4a4",
+   "0"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab3d6_FUN_102ab3d6.c",
+  "fn": "FUN_102ab3d6",
+  "kind": "write",
+  "site_line": 34,
+  "args": [
+   "0x4b0",
+   "param_1[0xd]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab3d6_FUN_102ab3d6.c",
+  "fn": "FUN_102ab3d6",
+  "kind": "write",
+  "site_line": 35,
+  "args": [
+   "0x4c4",
+   "param_1[0xb]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab3d6_FUN_102ab3d6.c",
+  "fn": "FUN_102ab3d6",
+  "kind": "write",
+  "site_line": 36,
+  "args": [
+   "0x4b4",
+   "param_1[0x10]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab3d6_FUN_102ab3d6.c",
+  "fn": "FUN_102ab3d6",
+  "kind": "write",
+  "site_line": 37,
+  "args": [
+   "0x4c8",
+   "param_1[0xe]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102ab4c0_FUN_102ab4c0.c",
+  "fn": "FUN_102ab4c0",
+  "kind": "write",
+  "site_line": 20,
+  "args": [
+   "0x440",
+   "iVar1 << 0xc"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bed0a_FUN_102bed0a.c",
+  "fn": null,
+  "kind": "read",
+  "site_line": 6,
+  "args": [
+   "auto)\n * Signature: undefined __stdcall FUN_102bed0a(int param_1",
+   "undefined4 * param_2)\n * Callees:   0   Callers: 0\n * Source:    z50-ghidra/export3l/c/102b/102bed0a_FUN_102bed0a.c\n */\n\n\nundefined4 FUN_102bed0a(int param_1",
+   "undefined4 *param_2)\n\n{\n  *param_2 = *(undefined4 *)(param_1 + 0x24070000"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf410_FUN_102bf410.c",
+  "fn": "FUN_102bf410",
+  "kind": "read",
+  "site_line": 20,
+  "args": [
+   "0x4f0",
+   "&local_10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf410_FUN_102bf410.c",
+  "fn": "FUN_102bf410",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0x4f0",
+   "uVar1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf43a_FUN_102bf43a.c",
+  "fn": "FUN_102bf43a",
+  "kind": "read",
+  "site_line": 20,
+  "args": [
+   "0x4f0",
+   "&local_10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf43a_FUN_102bf43a.c",
+  "fn": "FUN_102bf43a",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0x4f0",
+   "uVar1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf464_FUN_102bf464.c",
+  "fn": "FUN_102bf464",
+  "kind": "read",
+  "site_line": 20,
+  "args": [
+   "0x4f0",
+   "&local_10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf464_FUN_102bf464.c",
+  "fn": "FUN_102bf464",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0x4f0",
+   "uVar1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf48e_FUN_102bf48e.c",
+  "fn": "FUN_102bf48e",
+  "kind": "read",
+  "site_line": 20,
+  "args": [
+   "0x4f0",
+   "&local_10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf48e_FUN_102bf48e.c",
+  "fn": "FUN_102bf48e",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0x4f0",
+   "uVar1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf4b8_FUN_102bf4b8.c",
+  "fn": null,
+  "kind": "read0x4f0_ptr",
+  "site_line": 6,
+  "args": [
+   "auto)\n * Signature: undefined __stdcall FUN_102bf4b8(undefined4 * param_1)\n * Callees:   1   Callers: 1\n * Source:    z50-ghidra/export3l/c/102b/102bf4b8_FUN_102bf4b8.c\n */\n\n\nundefined4 FUN_102bf4b8(undefined4 *param_1)\n\n{\n  thunk_102bf616_FUN_102bed0a(0x4f0",
+   "param_1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf4c4_FUN_102bf4c4.c",
+  "fn": "FUN_102bf4c4",
+  "kind": "write",
+  "site_line": 21,
+  "args": [
+   "0x454",
+   "2"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf4e8_FUN_102bf4e8.c",
+  "fn": "FUN_102bf4e8",
+  "kind": "write",
+  "site_line": 22,
+  "args": [
+   "0x454",
+   "1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf51c_FUN_102bf51c.c",
+  "fn": "FUN_102bf51c",
+  "kind": "write",
+  "site_line": 16,
+  "args": [
+   "0xc24",
+   "0x1ffeb0"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf526_FUN_102bf526.c",
+  "fn": "FUN_102bf526",
+  "kind": "write",
+  "site_line": 16,
+  "args": [
+   "0x4fc",
+   "0"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf530_FUN_102bf530.c",
+  "fn": "FUN_102bf530",
+  "kind": "read0x4f0_ptr",
+  "site_line": 21,
+  "args": [
+   "&local_10"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf530_FUN_102bf530.c",
+  "fn": "FUN_102bf530",
+  "kind": "write",
+  "site_line": 22,
+  "args": [
+   "0xc00",
+   "0x800"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf616_thunk_102bf616_FUN_102bed0a.c",
+  "fn": null,
+  "kind": "read",
+  "site_line": 7,
+  "args": [
+   "void"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf616_thunk_102bf616_FUN_102bed0a.c",
+  "fn": null,
+  "kind": "read",
+  "site_line": 8,
+  "args": [
+   "int param_1",
+   "undefined4 * param_2)\n * Callees:   0   Callers: 11\n * Source:    z50-ghidra/export3l/c/102b/102bf616_thunk_FUN_102bed0a.c\n */\n\n\nundefined4 thunk_102bf616_FUN_102bed0a(int param_1",
+   "undefined4 *param_2)\n\n{\n  *param_2 = *(undefined4 *)(param_1 + 0x24070000"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 19,
+  "args": [
+   "0x4b8",
+   "*(undefined4 *)(param_1 + 0x22)"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 20,
+  "args": [
+   "0xc00",
+   "0x400"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "read",
+  "site_line": 22,
+  "args": [
+   "0xc20",
+   "&local_18"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 24,
+  "args": [
+   "0xa40",
+   "(uint)*param_1"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 25,
+  "args": [
+   "0xa44",
+   "(uint)param_1[1]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 26,
+  "args": [
+   "0xa48",
+   "(uint)param_1[2]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0xa4c",
+   "(uint)param_1[3]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 28,
+  "args": [
+   "0xa50",
+   "(uint)param_1[4]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 29,
+  "args": [
+   "0xa54",
+   "(uint)param_1[5]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 30,
+  "args": [
+   "0xa58",
+   "(uint)param_1[6]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 31,
+  "args": [
+   "0xa5c",
+   "(uint)param_1[7]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 32,
+  "args": [
+   "0xa60",
+   "(uint)param_1[8]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 33,
+  "args": [
+   "0xa64",
+   "(uint)param_1[9]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 34,
+  "args": [
+   "0xa68",
+   "(uint)param_1[10]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 35,
+  "args": [
+   "0xa6c",
+   "(uint)param_1[0xb]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 36,
+  "args": [
+   "0xa70",
+   "(uint)param_1[0xc]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 37,
+  "args": [
+   "0xa74",
+   "(uint)param_1[0xd]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 38,
+  "args": [
+   "0xa78",
+   "(uint)param_1[0xe]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 39,
+  "args": [
+   "0xa7c",
+   "(uint)param_1[0xf]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 40,
+  "args": [
+   "0xc40",
+   "(uint)param_1[0x10]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 41,
+  "args": [
+   "0xc44",
+   "(uint)param_1[0x11]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 42,
+  "args": [
+   "0xc48",
+   "(uint)param_1[0x12]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 43,
+  "args": [
+   "0xc4c",
+   "(uint)param_1[0x13]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 44,
+  "args": [
+   "0xc50",
+   "(uint)param_1[0x14]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 45,
+  "args": [
+   "0xc54",
+   "(uint)param_1[0x15]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 46,
+  "args": [
+   "0xc58",
+   "(uint)param_1[0x16]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 47,
+  "args": [
+   "0xc5c",
+   "(uint)param_1[0x17]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 48,
+  "args": [
+   "0xc60",
+   "(uint)param_1[0x18]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 49,
+  "args": [
+   "0xc64",
+   "(uint)param_1[0x19]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 50,
+  "args": [
+   "0xc68",
+   "(uint)param_1[0x1a]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 51,
+  "args": [
+   "0xc6c",
+   "(uint)param_1[0x1b]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 52,
+  "args": [
+   "0xc70",
+   "(uint)param_1[0x1c]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 53,
+  "args": [
+   "0xc74",
+   "(uint)param_1[0x1d]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 54,
+  "args": [
+   "0xc78",
+   "(uint)param_1[0x1e]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 55,
+  "args": [
+   "0xc7c",
+   "(uint)param_1[0x1f]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 56,
+  "args": [
+   "0xce0",
+   "(uint)param_1[0x20]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf7d0_FUN_102bf7d0.c",
+  "fn": "FUN_102bf7d0",
+  "kind": "write",
+  "site_line": 57,
+  "args": [
+   "0xddc",
+   "(uint)param_1[0x21]"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf91c_FUN_102bf91c.c",
+  "fn": "FUN_102bf91c",
+  "kind": "write",
+  "site_line": 16,
+  "args": [
+   "0xbd0",
+   "0x46"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf91c_FUN_102bf91c.c",
+  "fn": "FUN_102bf91c",
+  "kind": "write",
+  "site_line": 17,
+  "args": [
+   "0xbd4",
+   "0x45"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf91c_FUN_102bf91c.c",
+  "fn": "FUN_102bf91c",
+  "kind": "write",
+  "site_line": 18,
+  "args": [
+   "0xbd8",
+   "0x4c"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf91c_FUN_102bf91c.c",
+  "fn": "FUN_102bf91c",
+  "kind": "write",
+  "site_line": 19,
+  "args": [
+   "0xbdc",
+   "0x53"
+  ]
+ },
+ {
+  "file": "lib\\efiutils\\102bf91c_FUN_102bf91c.c",
+  "fn": "FUN_102bf91c",
+  "kind": "write",
+  "site_line": 20,
+  "args": [
+   "0xbe0",
+   "0x54"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5356_FUN_104d5356.c",
+  "fn": "FUN_104d5356",
+  "kind": "read",
+  "site_line": 60,
+  "args": [
+   "0x4fc",
+   "&local_f0"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5356_FUN_104d5356.c",
+  "fn": "FUN_104d5356",
+  "kind": "write",
+  "site_line": 62,
+  "args": [
+   "0x4fc",
+   "local_f0"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5356_FUN_104d5356.c",
+  "fn": "FUN_104d5356",
+  "kind": "read",
+  "site_line": 139,
+  "args": [
+   "0xea4",
+   "local_64"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5356_FUN_104d5356.c",
+  "fn": "FUN_104d5356",
+  "kind": "read",
+  "site_line": 188,
+  "args": [
+   "0x4ac",
+   "local_dc"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5356_FUN_104d5356.c",
+  "fn": "FUN_104d5356",
+  "kind": "read",
+  "site_line": 189,
+  "args": [
+   "0x4a4",
+   "&local_e4"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5356_FUN_104d5356.c",
+  "fn": "FUN_104d5356",
+  "kind": "write",
+  "site_line": 198,
+  "args": [
+   "0xc30",
+   "local_2c"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5842_FUN_104d5842.c",
+  "fn": "FUN_104d5842",
+  "kind": "read",
+  "site_line": 49,
+  "args": [
+   "0x4fc",
+   "&local_5c"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5842_FUN_104d5842.c",
+  "fn": "FUN_104d5842",
+  "kind": "write",
+  "site_line": 52,
+  "args": [
+   "0x4fc",
+   "local_5c"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5842_FUN_104d5842.c",
+  "fn": "FUN_104d5842",
+  "kind": "read",
+  "site_line": 70,
+  "args": [
+   "0xfc0",
+   "&local_40"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5842_FUN_104d5842.c",
+  "fn": "FUN_104d5842",
+  "kind": "read",
+  "site_line": 74,
+  "args": [
+   "0xd08",
+   "&local_3c"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5842_FUN_104d5842.c",
+  "fn": "FUN_104d5842",
+  "kind": "read",
+  "site_line": 78,
+  "args": [
+   "0x4d4",
+   "&local_68"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5842_FUN_104d5842.c",
+  "fn": "FUN_104d5842",
+  "kind": "write",
+  "site_line": 122,
+  "args": [
+   "0xc30",
+   "local_28"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5af8_FUN_104d5af8.c",
+  "fn": "FUN_104d5af8",
+  "kind": "write",
+  "site_line": 38,
+  "args": [
+   "0xc00",
+   "0x80"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5af8_FUN_104d5af8.c",
+  "fn": "FUN_104d5af8",
+  "kind": "read",
+  "site_line": 41,
+  "args": [
+   "0xfc0",
+   "local_28"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5af8_FUN_104d5af8.c",
+  "fn": "FUN_104d5af8",
+  "kind": "read",
+  "site_line": 46,
+  "args": [
+   "0xd08",
+   "local_28 + 1"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5af8_FUN_104d5af8.c",
+  "fn": "FUN_104d5af8",
+  "kind": "read",
+  "site_line": 50,
+  "args": [
+   "0x4d4",
+   "&local_48"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5af8_FUN_104d5af8.c",
+  "fn": "FUN_104d5af8",
+  "kind": "write",
+  "site_line": 56,
+  "args": [
+   "0xc00",
+   "0x1000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5bb8_FUN_104d5bb8.c",
+  "fn": "FUN_104d5bb8",
+  "kind": "write",
+  "site_line": 36,
+  "args": [
+   "0xc30",
+   "param_1"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5bb8_FUN_104d5bb8.c",
+  "fn": "FUN_104d5bb8",
+  "kind": "write",
+  "site_line": 61,
+  "args": [
+   "0xc24",
+   "0x80"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5bb8_FUN_104d5bb8.c",
+  "fn": "FUN_104d5bb8",
+  "kind": "write",
+  "site_line": 86,
+  "args": [
+   "0xc30",
+   "param_1"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5bb8_FUN_104d5bb8.c",
+  "fn": "FUN_104d5bb8",
+  "kind": "write",
+  "site_line": 93,
+  "args": [
+   "0xc24",
+   "0x80"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5bb8_FUN_104d5bb8.c",
+  "fn": "FUN_104d5bb8",
+  "kind": "write",
+  "site_line": 97,
+  "args": [
+   "0x464",
+   "uVar3"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5ddc_FUN_104d5ddc.c",
+  "fn": "FUN_104d5ddc",
+  "kind": "write",
+  "site_line": 38,
+  "args": [
+   "0x464",
+   "SUB14(local_20[0] == 2,0)"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5e3c_FUN_104d5e3c.c",
+  "fn": "FUN_104d5e3c",
+  "kind": "write",
+  "site_line": 34,
+  "args": [
+   "0x4b0",
+   "param_4"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5e3c_FUN_104d5e3c.c",
+  "fn": "FUN_104d5e3c",
+  "kind": "write",
+  "site_line": 38,
+  "args": [
+   "0x4b4",
+   "param_4"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5e3c_FUN_104d5e3c.c",
+  "fn": "FUN_104d5e3c",
+  "kind": "write",
+  "site_line": 41,
+  "args": [
+   "iVar1",
+   "param_3"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5e92_FUN_104d5e92.c",
+  "fn": "FUN_104d5e92",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0x464",
+   "SUB14((char)local_20 == '\\x02',0) | 0x10"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5ef4_FUN_104d5ef4.c",
+  "fn": "FUN_104d5ef4",
+  "kind": "write",
+  "site_line": 24,
+  "args": [
+   "0x464",
+   "SUB14((char)local_18 == '\\x02',0)"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5ef4_FUN_104d5ef4.c",
+  "fn": "FUN_104d5ef4",
+  "kind": "write",
+  "site_line": 25,
+  "args": [
+   "0x438",
+   "param_2"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5ef4_FUN_104d5ef4.c",
+  "fn": "FUN_104d5ef4",
+  "kind": "write",
+  "site_line": 26,
+  "args": [
+   "0x43c",
+   "param_3"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5f3e_FUN_104d5f3e.c",
+  "fn": "FUN_104d5f3e",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0xc00",
+   "0x1000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5f3e_FUN_104d5f3e.c",
+  "fn": "FUN_104d5f3e",
+  "kind": "write",
+  "site_line": 28,
+  "args": [
+   "0x464",
+   "SUB14((char)local_10 == '\\x02',0)"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5f3e_FUN_104d5f3e.c",
+  "fn": "FUN_104d5f3e",
+  "kind": "write",
+  "site_line": 30,
+  "args": [
+   "0xc00",
+   "0x4000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5f92_FUN_104d5f92.c",
+  "fn": "FUN_104d5f92",
+  "kind": "write",
+  "site_line": 36,
+  "args": [
+   "0xc00",
+   "0x1000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5f92_FUN_104d5f92.c",
+  "fn": "FUN_104d5f92",
+  "kind": "write",
+  "site_line": 37,
+  "args": [
+   "0x464",
+   "SUB14((char)local_10 == '\\x02',0) | 0x10"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5ffc_FUN_104d5ffc.c",
+  "fn": "FUN_104d5ffc",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0x440",
+   "0x7f000000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5ffc_FUN_104d5ffc.c",
+  "fn": "FUN_104d5ffc",
+  "kind": "write",
+  "site_line": 28,
+  "args": [
+   "0xc00",
+   "0x1000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5ffc_FUN_104d5ffc.c",
+  "fn": "FUN_104d5ffc",
+  "kind": "write",
+  "site_line": 29,
+  "args": [
+   "0xc24",
+   "0x1ffeb0"
+  ]
+ },
+ {
+  "file": "services\\network\\104d5ffc_FUN_104d5ffc.c",
+  "fn": "FUN_104d5ffc",
+  "kind": "write",
+  "site_line": 30,
+  "args": [
+   "0x464",
+   "SUB14((char)local_10 == '\\x02',0)"
+  ]
+ },
+ {
+  "file": "services\\network\\104d6062_FUN_104d6062.c",
+  "fn": "FUN_104d6062",
+  "kind": "write",
+  "site_line": 27,
+  "args": [
+   "0xc00",
+   "0x1000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d6062_FUN_104d6062.c",
+  "fn": "FUN_104d6062",
+  "kind": "write",
+  "site_line": 28,
+  "args": [
+   "0x464",
+   "SUB14((char)local_10 == '\\x02',0) | 0x10"
+  ]
+ },
+ {
+  "file": "services\\network\\104d6062_FUN_104d6062.c",
+  "fn": "FUN_104d6062",
+  "kind": "write",
+  "site_line": 30,
+  "args": [
+   "0xc00",
+   "0x8000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d60ba_FUN_104d60ba.c",
+  "fn": "FUN_104d60ba",
+  "kind": "write",
+  "site_line": 33,
+  "args": [
+   "0xc00",
+   "0x2000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d60ba_FUN_104d60ba.c",
+  "fn": "FUN_104d60ba",
+  "kind": "write",
+  "site_line": 35,
+  "args": [
+   "0x464",
+   "SUB14((char)local_10 == '\\x02',0) | 0x10"
+  ]
+ },
+ {
+  "file": "services\\network\\104d6152_FUN_104d6152.c",
+  "fn": "FUN_104d6152",
+  "kind": "write",
+  "site_line": 34,
+  "args": [
+   "0xc00",
+   "0x1000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d6152_FUN_104d6152.c",
+  "fn": "FUN_104d6152",
+  "kind": "write",
+  "site_line": 42,
+  "args": [
+   "0xc00",
+   "0x8000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d61ce_FUN_104d61ce.c",
+  "fn": "FUN_104d61ce",
+  "kind": "write",
+  "site_line": 49,
+  "args": [
+   "0x464",
+   "0x11"
+  ]
+ },
+ {
+  "file": "services\\network\\104d61ce_FUN_104d61ce.c",
+  "fn": "FUN_104d61ce",
+  "kind": "write",
+  "site_line": 57,
+  "args": [
+   "0x464",
+   "0x10"
+  ]
+ },
+ {
+  "file": "services\\network\\104d61ce_FUN_104d61ce.c",
+  "fn": "FUN_104d61ce",
+  "kind": "write",
+  "site_line": 63,
+  "args": [
+   "0xc00",
+   "0x8000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d629c_FUN_104d629c.c",
+  "fn": "FUN_104d629c",
+  "kind": "write",
+  "site_line": 40,
+  "args": [
+   "0x464",
+   "0x11"
+  ]
+ },
+ {
+  "file": "services\\network\\104d629c_FUN_104d629c.c",
+  "fn": "FUN_104d629c",
+  "kind": "write",
+  "site_line": 50,
+  "args": [
+   "0xc00",
+   "0x1000"
+  ]
+ },
+ {
+  "file": "services\\network\\104d629c_FUN_104d629c.c",
+  "fn": "FUN_104d629c",
+  "kind": "write",
+  "site_line": 51,
+  "args": [
+   "0x464",
+   "0"
+  ]
+ },
+ {
+  "file": "services\\network\\104d629c_FUN_104d629c.c",
+  "fn": "FUN_104d629c",
+  "kind": "write",
+  "site_line": 55,
+  "args": [
+   "0xc00",
+   "0x4000"
+  ]
+ }
+]

@@ -2,7 +2,7 @@
 
 [English version](patents-expeed-dossier.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md, 2026-11-20.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/30-PATENTS-EXPEED-DOSSIER-RU.md), 2026-11-20.
 
 Дата: 2026-11-20. Два патентных прогона (ISP/видео/кодеки + система/бут/Socionext/Sony/AF), поиск
 англ. и японскими ключами (заявители **株式会社ニコン**, ソニー(セミコンダクタ), ソシオネクスト, 富士通,
@@ -222,12 +222,12 @@ Socionext: IPCU/HDMAC/XDMAC поимённо (шины/мост — US11563985B2
 
 ## Первоисточники
 
-- workspace: Z:\proshivka\mv10\docs\30-PATENTS-EXPEED-DOSSIER-RU.md (этот документ), 2026-11-20.
-- workspace: Z:\proshivka\mv10\tmp\patents-access-RU.md — методика доступа к patents.google.com
+- workspace: [`mv10/docs/30-PATENTS-EXPEED-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/30-PATENTS-EXPEED-DOSSIER-RU.md) (этот документ), 2026-11-20.
+- workspace: Z:\proshivka\mv10\tmp\patents-access-RU.md (только локально) — методика доступа к patents.google.com
   (SOCKS-пул, ротация, JP-словарик; документ не входит в репозиторий).
 - Сохранённые HTML патентов и скрипты поиска — в домашнем каталоге автора (`%USERPROFILE%\gp_scratch\`).
 
-Номера документов исходного дерева в тексте (нумерация Z:\proshivka\mv10\docs; сами файлы в коллекцию
+Номера документов исходного дерева в тексте (нумерация [`Z:\proshivka\mv10\docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs); сами файлы в коллекцию
 не входят):
 
 | Номер в тексте | Файл первоисточника |

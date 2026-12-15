@@ -65,7 +65,7 @@
 
 ### 1.2. Что делает сток с CP15 (состояние, в котором окажется NKA-приложение) [S]
 
-`Z:\proshivka\mv10\evidence\z50-boot-sequence.txt`:
+[`Z:\proshivka\mv10\evidence\z50-boot-sequence.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/z50-boot-sequence.txt):
 - `1002bcc4-1002bcd4`: сброс MMU/D-cache/I-cache (биты 0, 2, 12) в 0;
 - `1002bcdc-1002bce8`: ACTLR `|= 0x40` (SMP), `&= ~0x6000`;
 - `1002bcf0-1002bcfc`: `TTBR0 = 0x10030000`, `DACR = 0x55555555` (все домены = client);
@@ -212,7 +212,7 @@
   номер 4 на 0x100350a8 = возврат из исключения без действий → перезапустить камеру через tm_exit нельзя.
   Имена INTID 0–9 (SGI) заняты ядром (`evidence\irq-name-table-z50-z6-z30.txt:4-13`: CA7_CPU0/1_COM_RX/TX,
   CROSSTRIGGER, SYSMET, A926_COM_RX/TX); кандидат на «парковочный» IPI — SGI 15 [Г].
-- [R3] найден готовый снимок состояния стока **с камеры** (`mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`), он закрывает
+- [R3] найден готовый снимок состояния стока **с камеры** ([`mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/camera/HWPROBE-4-2026-11-14.TXT)), он закрывает
   вопросы §3 о L2, кэшах и таймере: CPSR=60000013 (задача в SVC), CLIDR=09200003 → **L2 нет** (L1D 32 КБ, 64 Б, 4 пути;
   L1I 32 КБ), SCTLR=00C5187D (M=1, C=1, A=0, I=1, RGN=WB), ACTLR=40, TTBR0=C29A4000 (рабочая копия таблицы), VBAR=10034140,
   DACR=55555555, CNTFRQ=48 МГц, ядро 400 МГц; GICD_CTLR=1, GICD_TYPER=FC27, IGROUPR=0, ISENABLER0=2000FFFF (бит 29 = CNTP),
@@ -236,5 +236,5 @@
   anything — the "failure = no changes" part works. The cause: crc32_file_start()=0xffffffff with double inversion at
   entry/exit; correct: start 0 with the same form. Fixing, rebuilding, running the test.
 - [R9] per to the coordinator's directive: the question of the EX MCU session timeout is REMOVED (A3: no timeout,
-  see Z:\proshivka\isledovania\2026-11-25-LINUX-Z50-ITOGI-RU.md §7) — in LINUXAPP there is no keep-alive task,
+  see [`Z:\proshivka\isledovania\2026-11-25-LINUX-Z50-ITOGI-RU.md`](../../2026-11-25-LINUX-Z50-ITOGI-RU.md) §7) — in LINUXAPP there is no keep-alive task,
   the risk is excluded by the investigation.

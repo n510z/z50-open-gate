@@ -10,7 +10,7 @@ pages 1–10 (10 per page = **100 entries**; fetched with a single GitHub API qu
 Raw JSON: `mv10/tmp/github-scan/p1.json`, the list extract: `mv10/tmp/github-scan/list1.txt`.
 
 Method: all 100 entries reviewed manually (descriptions + structure + the README of every downloaded repo),
-cross-checked against our set in `mv10/sources/` (35 repos at the time of the scan). Downloaded: **26 new
+cross-checked against our set in [`mv10/sources/`](../sources-mirror-index.md) (35 repos at the time of the scan). Downloaded: **26 new
 from the sample + 2 base repos found via links inside the sample** (WonderLantern/z9-qemu and
 WonderLantern/Fenestra — the bases of the two top Z8 ports). Everything — `git clone --depth 1` into
 `mv10/sources/<author>_<repo>`, per the existing convention. Nothing outside `mv10` was changed.
@@ -209,7 +209,7 @@ Legend: **✓dl** = downloaded today; **have** = already in mv10/sources; otherw
 
 Downloaded from the sample: **26**. Plus, via links from the sample (outside the top-100): `WonderLantern_z9-qemu`,
 `WonderLantern_Fenestra` — both bases are named as primary sources in the READMEs of the downloaded repos.
-`mv10/sources/` now holds 63 repos in total; `git clone --depth 1`, no binaries or firmware.
+[`mv10/sources/`](../sources-mirror-index.md) now holds 63 repos in total; `git clone --depth 1`, no binaries or firmware.
 
 ## 9. Licenses and boundaries
 

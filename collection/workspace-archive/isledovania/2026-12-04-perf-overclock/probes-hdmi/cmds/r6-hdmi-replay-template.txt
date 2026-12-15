@@ -1,0 +1,37 @@
+# HDMI replay template (R6) - format of lcd_sequence.txt (lines "poke ADDR VAL", "delay N"; "#" = comment).
+# Executed by our code "/init hdmi-replay" (future hdmi_linux.go), NOT by the z50> console.
+# Source: stock firmware trace emu-lcd-sequence.txt lines 13-38 (EG writes this at every display init).
+# RISK: these are the FIRST-EVER writes into the HDMI blocks.
+# Preconditions (do not run without ALL of them):
+#   1) R5 steps 0-3 succeeded: domains unparked, whitelist reads answered, HPD observed;
+#   2) CAPSNAP-HDMI taken and reviewed;
+#   3) owner's explicit approval.
+# Abort on any bad sign = power off the camera (everything is in RAM, flash is never touched).
+# Domain unpark is done by hdmiPokeDomains() with read-backs before this file starts.
+poke 0x2016c000 0x00000006
+poke 0x2016c018 0x000000f2
+poke 0x2016c0a4 0x00000000
+poke 0x2016c0cc 0x00000008
+poke 0x2016c0ac 0x00000000
+poke 0x2016c0b0 0x00000060
+poke 0x2016c0b4 0x00000000
+poke 0x2016c0b8 0x00000071
+poke 0x2016c0a8 0x00000000
+poke 0x2017f81c 0x00000000
+poke 0x2017f84c 0x00000008
+poke 0x2017f82c 0x00000000
+poke 0x2017f830 0x00000060
+poke 0x2017f834 0x00000000
+poke 0x2017f838 0x00000071
+poke 0x2017f824 0x00000000
+poke 0x20160600 0x000000ff
+poke 0x20160604 0x000000ff
+poke 0x20160608 0x00000013
+poke 0x2016060c 0x0000000b
+poke 0x20160610 0x0000003d
+poke 0x20160614 0x00000000
+poke 0x20160618 0x0000007f
+poke 0x2016061c 0x000000ff
+poke 0x20160620 0x00000000
+poke 0x201607fc 0x00000000
+# end of stock words; next stages (instance-1 DCORE, IFS=2, timings, OSD) are added in code, not here.

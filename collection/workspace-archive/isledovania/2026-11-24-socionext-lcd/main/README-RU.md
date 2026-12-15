@@ -2,8 +2,8 @@
 
 Итоговые документы: [`Z:\proshivka\mv10\docs\47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md),
 [`Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md), [`Z:\proshivka\mv10\docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md).
-Правки отчётов вносились сценариями `patch_doc48_v2.py`, `patch_doc48_v3.py`, `patch_doc47_v2.py`,
-`patch_doc47_v3.py` (копии до правок — `_doc4x-before-*.md`).
+Правки отчётов вносились сценариями [`patch_doc48_v2.py`](patch_doc48_v2.py), [`patch_doc48_v3.py`](patch_doc48_v3.py), [`patch_doc47_v2.py`](patch_doc47_v2.py),
+[`patch_doc47_v3.py`](patch_doc47_v3.py) (копии до правок — `_doc4x-before-*.md`).
 
 | Папка | Состояние | Что там |
 |---|---|---|

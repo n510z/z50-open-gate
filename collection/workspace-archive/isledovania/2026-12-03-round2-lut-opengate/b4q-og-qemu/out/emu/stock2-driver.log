@@ -1,0 +1,38 @@
+00:10:08 og_run tag=stock2 firmware=C:\tmp\z50-r2\fw\EG1630WO.BIN
+00:10:16 SESSION_DIR C:\tmp\z50-r2\qemu\stock2\session\stock2
+00:10:16 CHECKPOINT after 6.3 s
+00:10:54 OSD configured=True after 44.6 s
+00:11:06 RECORDER_PID 3580 -> C:\tmp\z50-r2\qemu\stock2\rec\stock.mp4
+00:11:06 CMD snap boot
+00:11:06 PLAN 6 commands
+00:11:06 CMD state
+00:11:06   -> {"power": 4, "battery_result": 1, "settings_restored": 1, "pending_mask": 0, "initialization_ready": 1, "calibration": {"raw": "0239", "version": 35, "predicted_native_error": 0, "version_accepted": true, "full_calibration_verified": false, "buffer_address": "0xcaf7ed80"}, "setup_state": 2, "display
+00:11:06 CMD mask
+00:11:06   -> {"value": "0x4000", "bits": ["not in application mode (PTP)"]}
+00:11:06 CMD mem 10645BFC 70 vtable-stock
+00:11:06 CMD key menu
+00:11:07   -> {"key": "menu", "edge": true, "press_copied": true, "release_copied": true}
+00:11:07 CMD run 3
+00:11:10 CMD snap menu1
+00:11:31 CMD run 3
+00:11:34 CMD snap menu2
+00:11:34 CMD key ok
+00:11:35   -> {"key": "ok", "edge": true, "press_copied": true, "release_copied": true}
+00:11:35 CMD run 2
+00:11:37 CMD snap ok1
+00:11:37 CMD dial main 1
+00:11:37   -> {"sent": ["0x200", "0x0", "0x0", "0x0", "0x1", "0x0", "0x0", "0x0", "0x3", "0x10000", "0x0", "0x0"], "r0": 0, "copied": true, "released": true}
+00:11:37 CMD run 2
+00:11:39 CMD snap dial1
+00:11:39 CMD tap 360 240
+00:11:39   -> {"number": 2, "publish_r0": [0, 0], "log_count": 2, "panel": [720, 480]}
+00:11:39 CMD run 2
+00:11:41 CMD snap tap1
+00:11:41 CMD mem 1041E094 4 page-stock
+00:11:41 CMD key up
+00:11:41   -> {"key": "up", "edge": true, "press_copied": true, "release_copied": true}
+00:11:41 CMD run 2
+00:11:43 CMD snap up1
+00:13:34 CMD quit
+00:13:34   -> "quit"
+00:13:35 DONE outcome=completed error= wall=205.0 s

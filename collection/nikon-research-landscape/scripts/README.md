@@ -11,4 +11,4 @@ After growing the mirror: extend ROWS and regenerate the pair. The growth method
 
 ## Provenance
 
-workspace: Z:\proshivka\mv10\sources (the snapshot of 247 entries, 2026-12-03).
+workspace: [Source index (`sources`)](../docs/sources-mirror-index.md) (the snapshot of 247 entries, 2026-12-03).

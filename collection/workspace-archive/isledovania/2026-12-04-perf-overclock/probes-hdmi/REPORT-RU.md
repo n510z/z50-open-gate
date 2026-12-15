@@ -3,7 +3,7 @@
 Дата: 2026-12-04. Составил агент PB по заданию координатора (проект «perf-overclock»).
 Ничего на камере не запускалось и не собиралось: исполнение — только за владельцем.
 Смежные агенты: OC (клоки/разгон), HW (ускорители в SDK), UI (медлительность UI). Дерево
-`Z:\proshivka\линукс\` правит другая сессия — этот отчёт его не изменяет.
+[`Z:\proshivka\линукс\`](../../../linux-r1-r102/) правит другая сессия — этот отчёт его не изменяет.
 
 Классы доказательств: **[К]** — камера (реальные журналы прочитаны и сверены), **[S]** — наш код /
 статика прошивки EG C2.60 / документация проекта, **[SDK]** — вендорские исходники того же IP,
@@ -253,7 +253,7 @@ REGGROUP 04280080
 ### Предпосылки
 
 - Комплект r98 уже на карте (если нет — `prepare-card.ps1` или `bt_console.py install`).
-- ПК: Python + pyserial, `Z:\proshivka\линукс\bt_console.py`; камера видна как COM-порт VID 0525 / PID a4a7.
+- ПК: Python + pyserial, [`Z:\proshivka\линукс\bt_console.py`](../../../linux-r1-r102/bt_console.py); камера видна как COM-порт VID 0525 / PID a4a7.
 - Порядок файлов в `/run/z50-log/Z50LINUX/`: по файлу на загрузку, имя `boot-<boot_id>.log`
   [S: `journal_linux.go:50`; К: r98-live-baseline].
 
@@ -881,7 +881,7 @@ CLOCK-ITOGI-RU.md` §2/3/7; `mv10\docs\08-…-RU.md`; `mv10\docs\48-…-RU.md` �
 (часть I §3, §6, §7); `firewere\firmware\include\hw\hw_map.h:72-92`;
 `линукс\{debugshell_linux.go, lcd_linux.go, lcd_sequence.txt, journal_linux.go, bt_console.py,
 verify_kit.py, README.md, build_lcd_release.py, kernel/z50-stage-led.patch,
-out\linux-r98-responsive\release\board.dts}`; `линукс\out\camera-runs\r98-live-baseline.txt`;
+out\linux-r98-responsive\release\board.dts}`; [`линукс\out\camera-runs\r98-live-baseline.txt`](../../../linux-r1-r102/out/camera-runs/r98-live-baseline.txt);
 `линукс\usbtrace\runs\lcd-probe-20261123\{emu-lcd-sequence.txt, 57-2016-peek.log}`;
 `mv10\apps\lcdsnap\{lcdsnap.c, README-RU.txt}`; `mv10\apps\` и `main\lcd\` (командные файлы u0/t1).
 

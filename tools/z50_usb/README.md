@@ -55,5 +55,5 @@ S137 (not verified). The evidence tags of the described results are `[CAM]`.
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator` (the emulator tools folder), files dated 2026-11-05…2026-11-14
+- workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) (the emulator tools folder), files dated 2026-11-05…2026-11-14
   per [FILES.tsv](FILES.tsv).

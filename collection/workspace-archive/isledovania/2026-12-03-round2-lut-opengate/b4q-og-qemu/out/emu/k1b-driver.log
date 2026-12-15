@@ -1,0 +1,16 @@
+00:23:08 og_run tag=k1b firmware=C:\tmp\z50-r2\fw\k1b-3840x2560-23976-N15.bi
+00:23:10 trust-patch: resolve_image заменён на lenient (только размер+CRC; дифф со стоком сверен офлайн)
+00:23:12 SESSION_DIR C:\tmp\z50-r2\qemu\k1b\session\k1b
+00:23:13 CHECKPOINT after 2.8 s
+00:23:49 OSD configured=True after 39.0 s
+00:23:59 CMD snap boot
+00:23:59 PLAN 5 commands
+00:23:59 CMD state
+00:23:59   -> {"power": 4, "battery_result": 1, "settings_restored": 1, "pending_mask": 0, "initialization_ready": 1, "calibration": {"raw": "0239", "version": 35, "predicted_native_error": 0, "version_accepted": true, "full_calibration_verified": false, "buffer_address": "0xcaf7ed80"}, "setup_state": 2, "display
+00:23:59 CMD mask
+00:23:59   -> {"value": "0x4000", "bits": ["not in application mode (PTP)"]}
+00:23:59 CMD mem 10645BFC 70 vtable-k1b
+00:23:59 CMD snap boot
+00:23:59 CMD quit
+00:23:59   -> "quit"
+00:23:59 DONE outcome=completed error= wall=49.2 s

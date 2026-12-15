@@ -1,0 +1,9 @@
+cat /proc/uptime
+peek 0x04281028 2
+peek 0x04281030 1
+peek 0x04281038 5
+peek 0x04287000 8
+peek 0x04280070 4
+peek 0x0426a000 4
+peek 0x04281270 7
+cat /proc/uptime

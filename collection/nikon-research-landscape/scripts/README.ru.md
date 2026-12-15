@@ -11,4 +11,4 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\mv10\sources (срез 247 позиций, 2026-12-03).
+workspace: [Указатель исходников (`sources`)](../docs/sources-mirror-index.ru.md) (срез 247 позиций, 2026-12-03).

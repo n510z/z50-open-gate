@@ -2,7 +2,7 @@
 
 [English version](a3-data-top200.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-github-round\a3-nikon-search, 2026-12-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-github-round\a3-nikon-search`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md), 2026-12-03.
 
 Метод: GitHub REST API `search/repositories?q=nikon&sort=updated&order=desc&per_page=100&page=1..2` (эквивалент поисковых страниц 1–20). total_count=1998. Сырой JSON: `raw/page1.json`, `raw/page2.json`.
 

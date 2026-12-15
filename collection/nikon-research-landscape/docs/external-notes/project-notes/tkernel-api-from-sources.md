@@ -673,4 +673,4 @@ TK2 has neither `assprc`, nor domains, nor `tk_get_prc`; in `T_CTSK` there is `d
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](../../../../README.md) (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.

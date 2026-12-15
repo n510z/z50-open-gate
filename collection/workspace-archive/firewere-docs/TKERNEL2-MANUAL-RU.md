@@ -764,7 +764,7 @@ API `A:\…` поверх контекста из 12 слов (`+0` путь, `+
 | закрыть `file_close(ctx)` | `0x102e36d2` | [К] S20 |
 | низкоуровневое чтение по хэндлу (опкод 8) | `0x102924ca` | [S] — напрямую не использовать, брать `0x102e37b8` |
 
-Готовые помощники: `z50_open_read`, `z50_read` в `emulator/tools/nka/z50.h`
+Готовые помощники: `z50_open_read`, `z50_read` в [`emulator/tools/nka/z50.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/z50.h)
 (читают порциями по 16 КБ в память из `malloc`). Правила чтения — §17.4.
 
 ### 10.3 Загрузка программ (`pm_*`, PM = 14) и календарь (`dt_*`, DT = 15)
@@ -1249,7 +1249,7 @@ Archive по реальным снимкам (`tools/tron_fetch_wayback.py`: CDX
 | `touch` | `0xc18171a4` | [К] чтением по USB |
 | `stop_request`, `log` | служебные | [U] |
 
-**Заголовок `emulator/tools/nka/z50.h`** (прямые адреса C2.60, перепрошивка не
+**Заголовок [`emulator/tools/nka/z50.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/z50.h)** (прямые адреса C2.60, перепрошивка не
 нужна):
 
 | что | как |
@@ -1321,7 +1321,7 @@ Archive по реальным снимкам (`tools/tron_fetch_wayback.py`: CDX
 приостанавливает шесть задач интерфейса (имена сняты с камеры по USB):
 `APPIDLE`, `APPMENU`, `APPPLAY`, `APPLV`, `APPMSG`, `APPTHUMB`.
 
-Порядок (`emulator/tools/nka/snake_x.c`):
+Порядок ([`emulator/tools/nka/snake_x.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/snake_x.c)):
 
 ```
 tk_dly_tsk(300)            ← обработчик меню вернулся
@@ -1412,12 +1412,12 @@ int32_t my_main(const app_api_t *api, uint32_t argc, const char *arg)
 ### 17.8 Сборка и порядок проверки
 
 1. Исходник `emulator/tools/nka/<имя>.c`, строка в словаре `APPS` в
-   `emulator/tools/build_nka.py`; сборка `build_nka.py <имя> --output <файл>`
+   [`emulator/tools/build_nka.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/build_nka.py); сборка `build_nka.py <имя> --output <файл>`
    (arm-none-eabi-gcc, Thumb, адрес 0, образ и bss — не больше 512 КБ каждый).
 2. Логику без камеры — отдельным файлом и тестом на ПК (как `snake_core.c` и
    `tools/test_snake_host.py`).
 3. Приложение целиком — в Unicorn с подставными сервисами
-   (`emulator/test_apps_s140.py`, класс `Machine`).
+   ([`emulator/test_apps_s140.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/test_apps_s140.py), класс `Machine`).
 4. Новый вызов прошивки или ядра — сначала в QEMU на настоящем ядре: проба
    пишет результат в файл на карте (`sustest.c`, `emulator/diag_task_probe.py
    --mounted-sd`; на занятом компьютере — `emulator/slow_host.py K …`).

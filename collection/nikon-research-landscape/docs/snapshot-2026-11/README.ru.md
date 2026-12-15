@@ -21,6 +21,6 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\mv10\sources (скан-документы GITHUB-*-RU.md,
+workspace: [Указатель исходников (`sources`)](../sources-mirror-index.ru.md) (скан-документы GITHUB-*-RU.md,
 gh-search-2026-11-20), Z:\proshivka\mv10\tmp\github-scan
 (сырые JSON), 2026-11-15…22.

@@ -1,0 +1,50 @@
+{
+  "step": "WO-A1",
+  "base": "exact WO EG1630WO.BIN",
+  "source_sha256": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+  "sha256": "aed06ed4dcc32881b6512f4e25bc991e88dc9e57aae994d5984cac0688849cc7",
+  "bytes": 31429822,
+  "appended": 144,
+  "labels3": "0x11e1942c",
+  "labels3_bytes": 144,
+  "edit": {
+    "address": "0x11e16d7c",
+    "bytes": 4,
+    "old_target": "0x11e16d14",
+    "new_target": "0x11e1942c"
+  },
+  "camera_verified": false,
+  "qemu_verified": true,
+  "purpose": "early label for text slot 0x3f (Apps row): the page draws before its init runs",
+  "patch": {
+    "source_sha256": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+    "sha256": "aed06ed4dcc32881b6512f4e25bc991e88dc9e57aae994d5984cac0688849cc7",
+    "size": 31429822,
+    "crc_residue": 0,
+    "append_address": "0x11e1942c",
+    "append_length": 144,
+    "offset_space": "decoded_eg_module",
+    "edits": [
+      {
+        "name": "early labels: three slots",
+        "offset": "0x1df6d7c",
+        "size": 4,
+        "expected_hex": "fff7caff",
+        "replacement_hex": "02f056fb"
+      }
+    ]
+  },
+  "qemu": {
+    "probe": "ram_probe.py, checkpoint 0x10035708, settle 40 s, read-only memory reads",
+    "outcome": "completed",
+    "checkpoint_seconds": 8.9,
+    "wall_seconds": 49.5,
+    "power_state": 4,
+    "slot_0x3f": "Apps: SNAKE.NKA (len 15) filled before the page is opened; empty in WO",
+    "unchanged_vs_wo": "page descriptors, registry node 0xd5 and page object pointers are identical to WO",
+    "concurrent_qemu": [
+      "qemu-system-arm.exe"
+    ],
+    "caveat": "run concurrently with an unrelated QEMU VM (kernel build); timings not representative. QEMU does not open the menu, so the row on first open is camera-only."
+  }
+}

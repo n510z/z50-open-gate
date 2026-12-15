@@ -1,7 +1,7 @@
 # GAPS-AND-IMPROVEMENT-PLAN — пробелы реконструкции и максимальный план
 
-Дата: 2026-11-09. Основание: полный обход дерева `firewere/` (47 065 функций,
-19 курированных модулей, 125 модулей `auto/`), эмулятора `emulator/` и исходной
+Дата: 2026-11-09. Основание: полный обход дерева [`firewere/`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) (47 065 функций,
+19 курированных модулей, 125 модулей `auto/`), эмулятора [`emulator/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) и исходной
 документации `%USERPROFILE%\Desktop\ori\work\nikon-z50`. Дополняет
 [GAPS-AND-ANSWERS.md](GAPS-AND-ANSWERS.md) и [ROADMAP-FULL-FIRMWARE.md](ROADMAP-FULL-FIRMWARE.md),
 ничего в них не отменяя.

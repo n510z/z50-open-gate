@@ -64,6 +64,6 @@ Rules:
 ## 4. Documentation and safety discipline
 
 - Evidence classes in all our documents: **[CAM]** on camera, **[QEMU]** QEMU, **[UNI]** Unicorn, **[STATIC]** firmware bytes, **[CALC]** calculation, **[HYP]** hypothesis; other people's results are **[EXT-CAM]** (according to their words).
-- The workspace is read-only by agreement: growing the sources mirror (`mv10/sources`) is the only permitted write.
+- The workspace is read-only by agreement: growing the sources mirror ([`mv10/sources`](sources-mirror-index.md)) is the only permitted write.
 - No Nikon firmware binaries or keys in public repositories; authors' policies are respected: AGPL (z63-patch) — read-only, Fenestra CC BY-NC-SA + "do not flash" — ideas only, FReLIT PolyForm NC, iAnywhere Blue SDK headers "Confidential" — constants/names only.
 - The rule learned from ArcaneLantern: **never write persistent (flash-surviving) components from the forbidden categories**; the forbidden lists live in [z50-sapp](https://github.com/n510z/z50-sapp) (our adaptation of their AGENTS.md).

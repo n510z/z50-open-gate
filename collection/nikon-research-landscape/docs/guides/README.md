@@ -2,7 +2,7 @@
 
 [Русская версия](README.ru.md)
 
-Here are the five key project documents (copies from the root of the workspace `mv10/` folder, snapshot 2026-11-13/14). Format: **`.ru.md` — a verbatim copy of the source (full detail, the authoritative version)**; **`.md` — the English translation/adaptation**.
+Here are the five key project documents (copies from the root of the workspace [`mv10/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) folder, snapshot 2026-11-13/14). Format: **`.ru.md` — a verbatim copy of the source (full detail, the authoritative version)**; **`.md` — the English translation/adaptation**.
 
 | Topic | RU (original) | EN (translation) |
 |---|---|---|

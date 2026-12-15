@@ -1,0 +1,14 @@
+cat /proc/uptime
+peek 0x20061230 24
+peek 0x20065000 4
+peek 0x20065500 16
+peek 0x20068500 8
+peek 0x20068210 1
+peek 0x20068140 1
+peek 0x20069d00 2
+peek 0x20069e70 4
+peek 0x20069ee8 2
+peek 0x20069548 1
+peek 0x20069a00 32
+peek 0x20069300 32
+cat /proc/uptime

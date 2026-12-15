@@ -19,7 +19,7 @@
 чтение [S]), образ приложения начинается с того же смещения, где ожидался, CRC считается по образу
 как раньше. Блок «в конце образа» отвергнут именно из-за отсутствия seek: каждый файл пришлось бы
 читать целиком при скане. Отдельный файл-описатель отвергнут как второй источник истины
-(рассинхрон при переименовании); ярлыки пунктов и так живут в `MENU.TXT` (п. 2).
+(рассинхрон при переименовании); ярлыки пунктов и так живут в [`MENU.TXT`](MENU.TXT) (п. 2).
 
 Раскладка файла, hdr_size = 128 (все слова little-endian):
 
@@ -41,7 +41,7 @@
 Флаги (`EXT_FLAG_*`): 0x01 RESIDENT (п. 4), 0x02 BACKGROUND (подсказка меню), 0x04 HIDDEN
 (не показывать в списке), 0x30 маска режима (0x00 ANY, 0x10 PHOTO, 0x20 VIDEO, 0x30 VIEW);
 допустимая маска 0x37, неизвестные биты = файл бракуется [Г]. Смещения блока — `EXT_O_*` и
-структура записи списка — в `ext_mail.h`; Python-сборщик повторяет числа, синхронизация руками.
+структура записи списка — в [`ext_mail.h`](ext_mail.h); Python-сборщик повторяет числа, синхронизация руками.
 
 Совместимость (определено и проверено):
 - Старый файл (hdr_size 52) новым загрузчиком грузится как раньше, дисплей-имя из `name[16]`,
@@ -64,11 +64,11 @@
 файл — 1..8 имённых символа `[A-Z0-9_~^]` + `.NKA` (регистр свободный, хранится верхним);
 аргумент 0..31 знак 32..126, может быть пустым. Неверная строка пропускается и считается
 в счётчик; строка длиннее 160 символов пропускается целиком; строк-пунктов не больше,
-чем передан буфер (лишние в счётчик пропущенных). Образец — `MENU.TXT` в папке.
+чем передан буфер (лишние в счётчик пропущенных). Образец — [`MENU.TXT`](MENU.TXT) в папке.
 
-Парсер `ext_manifest.c`: только сервисы `app_api_t` (никаких прямых адресов), поэтому один и
+Парсер [`ext_manifest.c`](ext_manifest.c): только сервисы `app_api_t` (никаких прямых адресов), поэтому один и
 тот же C собирается и для ARM (внутри образа загрузчика, символы отдаёт `EXT_EXPORTS`), и
-родным gcc на ПК. Хост-тест `test_ext_manifest_host.c` — mock `app_api_t` (куча = malloc,
+родным gcc на ПК. Хост-тест [`test_ext_manifest_host.c`](test_ext_manifest_host.c) — mock `app_api_t` (куча = malloc,
 файлы = таблица в памяти), 30 проверок: разбор образца (3 верных + 7 отброшенных строк:
 плохой режим, действие, имя с `#`, метка >23, аргумент >31, лишний разделитель, строка без `|`),
 строка-монстр 200+ символов с продолжением разбора, переполнение буфера, нулевые аргументы,
@@ -118,7 +118,7 @@
   как vdlab/lutlab сейчас [S]). После выхода: результат в [2], ящик освобождён, флаги очищены,
   `tk_exd_tsk`. Резидентное живёт, пока само не выйдет; память — тоже [Г по контракту].
 - Ящик приложение находит без захардкоженных адресов: `api->stop_request - 1` = начало блока,
-  см. `ext_mail.h`; заглушка `app_b` это демонстрирует [U].
+  см. [`ext_mail.h`](ext_mail.h); заглушка `app_b` это демонстрирует [U].
 
 Каждый указатель прошивки — тот же набор адресов, что в `loader.c` [S/U/К по его комментариям].
 Образ только для чтения: сборка отвергает .data/.bss (правило loader.c) — проверено сборкой [U].
@@ -126,7 +126,7 @@ ldrex/strex нет — тест `test_no_ldrex_strex` дизассемблиру
 
 ## 4. Сборка и приложения
 
-`build_ext.py` — read-only импорт `build_nka.py` (паттерн `build_btscan.py`): переиспользуются
+[`build_ext.py`](build_ext.py) — read-only импорт `build_nka.py` (паттерн `build_btscan.py`): переиспользуются
 `link`, `Elf`, `APP_LD`/`LOADER_LD`, `CFLAGS` (добавлен -I на папку M4), свой двухпроходный
 `build_app_ext` с 128-байтным заголовком и `build_loader_ext` (вход `ext_menu` — якорь для
 --gc-sections через таблицу `EXT_EXPORTS`; .data/.bss запрещены). Приложения:
@@ -138,10 +138,10 @@ ldrex/strex нет — тест `test_no_ldrex_strex` дизассемблиру
 | BB.NKA | EXTAPPB | B lut engine | TWO | RESIDENT\|VIDEO |
 | VDLAB.NKA | VDLAB | VDLAB video lab | — | RESIDENT\|VIDEO |
 
-VDLAB.NKA собрана из НЕтронутого `Z:\proshivka\mv10\apps\vdlab\vdlab.c` (только пути и
+VDLAB.NKA собрана из НЕтронутого [`Z:\proshivka\mv10\apps\vdlab\vdlab.c`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/vdlab/vdlab.c) (только пути и
 метаданные снаружи), 327 релоков; запуск её под стендом не делался (нужен OSD-железный
-контур) — «собралась», не «работает». Заглушки: `app_a.c` пишет журнал A:\AA_LOG.TXT
-(«A argc=N arg=…»; аргумент с '!' = режим !loop до stop_request), `app_b.c` — резидентный
+контур) — «собралась», не «работает». Заглушки: [`app_a.c`](app_a.c) пишет журнал A:\AA_LOG.TXT
+(«A argc=N arg=…»; аргумент с '!' = режим !loop до stop_request), [`app_b.c`](app_b.c) — резидентный
 движок: журнал B:\BB_LOG.TXT с полученными аргументами/письмами ящика, выход по «!quit»
 или stop_request.
 
@@ -230,8 +230,8 @@ VDLAB.NKA собрана из НЕтронутого `Z:\proshivka\mv10\apps\vdl
 
 ## 8. Файлы
 
-Все в `Z:\proshivka\isledovania\2026-12-04-menu-ext\m4-ext-loader\` (копия рабочей папки
-`C:\tmp\z50-r3\work\m4-ext-loader\`): `ext_mail.h`, `ext_loader.c`, `ext_manifest.c`,
-`app_a.c`, `app_b.c`, `build_ext.py`, `test_ext_loader.py`, `test_ext_manifest_host.c`,
-`MENU.TXT` (образец A:\EXT\MENU.TXT), `REPORT-RU.md`, `out\` (HELLO/AA/BB/VDLAB.NKA).
+Все в [`Z:\proshivka\isledovania\2026-12-04-menu-ext\m4-ext-loader\`](./) (копия рабочей папки
+`C:\tmp\z50-r3\work\m4-ext-loader\`): [`ext_mail.h`](ext_mail.h), [`ext_loader.c`](ext_loader.c), [`ext_manifest.c`](ext_manifest.c),
+[`app_a.c`](app_a.c), [`app_b.c`](app_b.c), [`build_ext.py`](build_ext.py), [`test_ext_loader.py`](test_ext_loader.py), [`test_ext_manifest_host.c`](test_ext_manifest_host.c),
+[`MENU.TXT`](MENU.TXT) (образец A:\EXT\MENU.TXT), `REPORT-RU.md`, `out\` (HELLO/AA/BB/VDLAB.NKA).
 Ничего в `Z:\proshivka\{emulator,mv10,firewere}` не менялось (только чтение).

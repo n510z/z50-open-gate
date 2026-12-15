@@ -2,7 +2,7 @@
 
 [Русская версия](b1-sony-deep-report.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b1-sony-deep\REPORT-RU.md, 2026-12-03.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b1-sony-deep\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b1-sony-deep/REPORT-RU.md), 2026-12-03.
 
 Tags (the tags of the original are given in Latin form): Tags: [STATIC] statics in the repo files; [CALC] my calculation (in compound forms: [CALC+HYP] calculation plus hypothesis, [HYP+CALC] hypothesis plus calculation, [CALC check] arithmetic check by calculation, [CALC-hypothesis] a calculation-based assumption); [EXT] statement of the authors of a third-party project (not verified by me); [OUR-CAM] a fact of our own project verified by us on our hardware (camera/image); [OUR-BRIEF] a fact taken from our brief; [HYP] hypothesis.
 Assistant B1, research series 2026-12-03 “LUT + open gate”. Clones: `<tmp>/z50-r2/dl/` (16 repos, shallow; no executable code from them was run; python only `python -I -B` over JSON). File paths below are given as `<repo>/<path>` inside `<tmp>/z50-r2/dl/`. Tags: [STATIC] statics in the repo files, [CALC] my calculation, [EXT] statement of the authors (not verified by me), [HYP] hypothesis.
@@ -242,4 +242,4 @@ Our crash (>3840 within the first 0.5 s) — by their classification it resemble
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](../../../collection/README.md) (not included in the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.

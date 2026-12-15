@@ -1,0 +1,24 @@
+L (reach helpers via callees): 17169 functions; modules: services/ptp=1936, services/capture=1158, services/display=770, services/storage=756, modules/gen/0x1044=693, services/playback=677, modules/gen/0x1054=570, None=569, modules/gen/0x103d=562, modules/gen/0x1042=539, services/ui=515, modules/gen/0x1047=504, modules/gen/0x1043=487, services/lifeshare=401, drivers/lens=394, services/movie=352, modules/gen/0x104a=315, lib/efiutils=311, modules/gen/0x1049=300, services/state=300, modules/gen/0x1031=291, modules/gen/0x103f=283, modules/gen/0x103a=270, services/settings=251, services/videopipe=248, modules/gen/0x104e=236, services/hdmi=224, modules/gen/0x104c=220, services/network=216, services/audio=210, modules/gen/0x1040=183, modules/gen/0x1048=179, modules/gen/0x104f=166, services/system=130, modules/gen/0x103b=122, kernel/syscalls=122, modules/gen/0x1009=113, services/clock=108, modules/gen/0x1050=107, boot=106, services/capture-info=101, modules/gen/0x1033=96, drivers/shutter=96, modules/gen/0x1051=94, lib/fileapi=87, modules/gen/0x1019=87, drivers/sensor=77, drivers/videopipe=69, services/muxer=69, modules/gen/0x1052=63, drivers/gpio=62, lib=60, modules/gen/0x103c=58, modules/gen/0x1023=53, drivers/tg=50, core/runtime=37, modules/gen/0x1022=33, services/wdc=23, boot/registrar=19, modules/gen/0x1012=16, services/kept-data=12, core/dispatch=4, drivers/rawblk=4, kernel/core=2, core/buffers=1, kernel/tk-glue=1, ?=1
+above the server task (not library API): 0
+LAPI (library API, bucket 0x1052 only): 60  range 0x10524660..0x1052faf8
+L members outside the bucket: 17106: 0x0[?], 0x100200ac[kernel/core], 0x100201ec[kernel/core], 0x1002888a[None], 0x1002d780[None], 0x10034ee4[kernel/syscalls], 0x1003556c[kernel/syscalls], 0x10036550[kernel/syscalls], 0x10037ed8[None], 0x10039234[None], 0x1003ab58[kernel/syscalls], 0x1003ae10[None], 0x1003faf4[None], 0x10040e40[None], 0x10041bc2[None], 0x100422a8[None], 0x1004797c[None], 0x1004e9ca[None], 0x1005201c[kernel/syscalls], 0x10052afc[kernel/syscalls], 0x10053068[kernel/syscalls], 0x10053074[kernel/syscalls], 0x10053336[kernel/syscalls], 0x10053b34[None], 0x10053d1a[kernel/syscalls], 0x10053d2c[kernel/syscalls], 0x10053ea4[kernel/syscalls], 0x10053ea8[kernel/syscalls], 0x1005401c[kernel/syscalls], 0x10054048[kernel/syscalls], 0x10054074[kernel/syscalls], 0x100540ac[kernel/syscalls], 0x100540e2[kernel/syscalls], 0x10054118[kernel/syscalls], 0x100542a8[kernel/syscalls], 0x1005434a[kernel/syscalls], 0x10054398[kernel/syscalls], 0x100543cc[kernel/syscalls], 0x100543e0[kernel/syscalls], 0x10054404[kernel/syscalls]
+
+E: external callers of the GEVG library API: 0; by module: 
+
+most used API entry points:
+
+level +1 above E: 0 functions; named modules: 
+
+level +2 above E: 0 functions; named modules: 
+
+level +3 above E: 0 functions; named modules: 
+
+level +4 above E: 0 functions; named modules: 
+
+level +5 above E: 0 functions; named modules: 
+
+named-module direct users in E:
+
+IRQ registrations inside L:
+    {"intid": 230, "registrar": "0x1026adfe", "registrar_name": "FUN_1026adfe", "dispatcher": "0x1026acca", "site_line": 22, "dispatcher_name": "FUN_1026acca"} -> SPI 198 dispatcher module services/hdmi
+    {"intid": 233, "registrar": "0x1026adfe", "registrar_name": "FUN_1026adfe", "dispatcher": "0x1026ab82", "site_line": 36, "dispatcher_name": "FUN_1026ab82"} -> SPI 201 dispatcher module services/hdmi

@@ -346,4 +346,4 @@ The file is composed only of what was read and marked above. Everything that is 
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](../../../../README.md) (not included in the repository); `<tmp>` — the temporary directory of the workstation `C:\tmp`.

@@ -69,5 +69,5 @@ a new module from the owner's decoded stock module; flashing that module is a se
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator` (the emulator tools folder), files dated 2026-11-05…2026-11-18
+- workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) (the emulator tools folder), files dated 2026-11-05…2026-11-18
   per [FILES.tsv](FILES.tsv).

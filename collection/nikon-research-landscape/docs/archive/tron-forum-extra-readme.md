@@ -22,7 +22,7 @@ GET https://www.tron.org/ja/wp-json/wp/v2/media?per_page=100&page=N
 
 - In total **1648 media items** (the `X-WP-Total` header), among them **373 PDFs** — an inventory with direct links
   in `socionext-docs/downloads/tron_org_media_inventory.json` (fields: id, date, title, mime, url).
-- Script: `mv10/tools/tron_media_inventory.py`. The Windows console prints UTF-8 with garbage (cp1251) —
+- Script: [`mv10/tools/tron_media_inventory.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/tron_media_inventory.py). The Windows console prints UTF-8 with garbage (cp1251) —
   look at the dumps in files, not in stdout.
 - The existing crawl (`links.tsv`, 300 links) caught most of the technical specs, but **251 PDFs
   are found via this endpoint and are absent from the crawl**: the meeting protocols, the introductory booklets,

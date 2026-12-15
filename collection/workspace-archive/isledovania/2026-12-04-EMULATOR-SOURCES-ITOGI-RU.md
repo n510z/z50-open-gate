@@ -1,8 +1,8 @@
 # Источники для полного тракта эмулятора Z50 «сенсор → ISP → кодер → MOV»
 
-Дата: 2026-12-04. Вопрос владельца: в 247 скачанных папках (`Z:\proshivka\mv10\sources\`) неужели нет
+Дата: 2026-12-04. Вопрос владельца: в 247 скачанных папках ([`Z:\proshivka\mv10\sources\`](../../nikon-research-landscape/docs/sources-mirror-index.ru.md)) неужели нет
 данных, чтобы эмулятор заработал полностью; если нет — посмотреть, как эмулируют Sony с похожим
-процессором. Отчёты агентов раунда: `Z:\proshivka\isledovania\2026-12-04-emu-sources\`
+процессором. Отчёты агентов раунда: [`Z:\proshivka\isledovania\2026-12-04-emu-sources\`](2026-12-04-emu-sources/README.ru.md)
 (`e1-inventory`, `e2a-expeed6`, `e2b-nikon-qemu`, `e3-sony-milbeaut`, `e4-web`).
 
 Классы: **[Код]** — файл прочитан (файл:строки), **[Док]** — только README или веб-страница,
@@ -238,7 +238,7 @@ QEMU, результат эмулятора — не доказательств�
 
 **Решения за владельцем:**
 
-1. Разрешить правки в `Z:\proshivka\emulator\emulator\qemu\` (новый файл модели, hook, номер IRQ) и
+1. Разрешить правки в [`Z:\proshivka\emulator\emulator\qemu\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/emulator/qemu) (новый файл модели, hook, номер IRQ) и
    пересборку QEMU.
 2. Скачать OpenIPC/qemu-bench в отдельную папку `sources\` — нужен только для шага 3 (GPL-2.0+,
    совместимо с лицензией QEMU; модель abaeyens — GPL-2.0+). Остальное из списка E4 (ma1co/qemu

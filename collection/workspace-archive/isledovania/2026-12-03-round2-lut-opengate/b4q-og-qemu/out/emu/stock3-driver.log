@@ -1,0 +1,16 @@
+00:19:00 og_run tag=stock3 firmware=C:\tmp\z50-r2\fw\z50-eg-stock.bin
+00:19:08 SESSION_DIR C:\tmp\z50-r2\qemu\stock3\session\stock3
+00:19:08 CHECKPOINT after 5.9 s
+00:19:44 OSD configured=True after 42.1 s
+00:19:56 RECORDER_PID 15372 -> C:\tmp\z50-r2\qemu\stock3\rec\stock3.mp4
+00:19:56 CMD snap boot
+00:19:56 PLAN 5 commands
+00:19:56 CMD state
+00:19:56   -> {"power": 4, "battery_result": 1, "settings_restored": 1, "pending_mask": 0, "initialization_ready": 1, "calibration": {"raw": "0239", "version": 35, "predicted_native_error": 0, "version_accepted": true, "full_calibration_verified": false, "buffer_address": "0xcaf7ed80"}, "setup_state": 2, "display
+00:19:56 CMD mask
+00:19:56   -> {"value": "0x4000", "bits": ["not in application mode (PTP)"]}
+00:19:56 CMD mem 10645BFC 70 vtable-stock3
+00:19:56 CMD snap boot
+00:19:56 CMD quit
+00:19:56   -> "quit"
+00:20:17 DONE outcome=completed error= wall=74.9 s

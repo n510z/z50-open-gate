@@ -2,7 +2,7 @@
 
 [Русская версия](arcanelantern-sony-2026-12-03.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-03-github-round (the A1/A2 reports), 2026-12-03.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-03-github-round`](../../../workspace-archive/isledovania/2026-12-03-github-round/README.md) (the A1/A2 reports), 2026-12-03.
 
 Date: 2026-12-03. Compiled by the coordinator from the final reports of agents A1 and A2
 ([`isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md) — 43 KB, a dissection of all 18 repos of the

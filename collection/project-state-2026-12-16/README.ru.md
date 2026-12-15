@@ -15,6 +15,6 @@
 
 Ссылки внутри этих документов ведут на пути рабочей папки (`Z:/proshivka/...`, `../emulator/...`). Соответствия в github2:
 `open+lut/sd-menu-*` → [z50-sd-mods/builds](https://github.com/n510z/z50-sd-mods/tree/main/builds); `open+lut/NN-*.md` → [z50-open-gate/docs/dec2026](../../docs/dec2026)
-или [z50-sd-mods/docs](https://github.com/n510z/z50-sd-mods/tree/main/docs); `emulator/` → [z50-qemu-emulator/workspace-2026-12-16](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16);
-`linux3/` → [z50-linux/research-2026-12/linux3](https://github.com/n510z/z50-linux/tree/main/research-2026-12/linux3); `linux4/` → [z50-linux/src-linux4-v32](https://github.com/n510z/z50-linux/tree/main/src-linux4-v32);
-`mv10/` → [z50-firmware-re/mv10-workspace](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace).
+или [z50-sd-mods/docs](https://github.com/n510z/z50-sd-mods/tree/main/docs); [`emulator/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) → [z50-qemu-emulator/workspace-2026-12-16](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16);
+[`linux3/`](https://github.com/n510z/z50-linux/tree/main/research-2026-12/linux3) → [z50-linux/research-2026-12/linux3](https://github.com/n510z/z50-linux/tree/main/research-2026-12/linux3); `linux4/` → [z50-linux/src-linux4-v32](https://github.com/n510z/z50-linux/tree/main/src-linux4-v32);
+[`mv10/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) → [z50-firmware-re/mv10-workspace](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace).

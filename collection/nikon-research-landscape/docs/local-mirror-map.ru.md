@@ -2,7 +2,7 @@
 
 [English version](local-mirror-map.md)
 
-`Z:\proshivka\mv10` — рабочая папка «чип/внешний мир» проекта. Здесь — что где лежит, что скопировано в этот репозиторий, а что только индексируется. Источник истины — [`mv10/DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (копия: [guides/dev-guide.ru.md](guides/dev-guide.ru.md)).
+[`Z:\proshivka\mv10`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) — рабочая папка «чип/внешний мир» проекта. Здесь — что где лежит, что скопировано в этот репозиторий, а что только индексируется. Источник истины — [`mv10/DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (копия: [guides/dev-guide.ru.md](guides/dev-guide.ru.md)).
 
 ## Верхний уровень: наши гайды (скопированы verbatim → [guides/](guides))
 

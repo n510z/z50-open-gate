@@ -1,0 +1,49 @@
+boot_id da4965f6-50f8-4db4-853e-abf3384efbed
+
+z50> cat /run/z50-log/Z50LINUX/boot-da4965f6-50f8-4db4-853e-abf3384efbed.log
+1970/01/01 00:00:07 stage=init.enter
+1970/01/01 00:00:07 stage=filesystems.ready
+z50-init: stage=lcd.scanout-ready format=YYUV size=720x480
+z50-init: stage=init.led-done
+z50-init: stage=modules.begin
+z50-init: open /modules/order: no such file or directory
+z50-init: stage=modules.done
+z50-init: journal: waiting for /dev/mmcblk0p1: no such file or directory
+z50-init: stage=bluetooth.core socket=ready controllers=0
+z50-init: Z50 Linux GUI started. Online CPUs 0-1. Linux RAM: 81 / 1998 MiB used
+z50-init: stage=display.open width=720 height=480
+z50-init: stage=selftest.worker cpu=1 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.worker cpu=0 exchanges=128 bytes=8388608 high_pages=0
+z50-init: stage=selftest.pass cpus=2 high_pages=0
+z50-init: stage=display.first-frame desktop-splash
+z50-init: stage=sd.journal-attached
+z50-init: stage=sd.kernel-log-synced
+z50-init: stage=usb.console /dev/ttyGS0
+stage=usb.state state="not attached"
+z50-init: stage=desktop.image-verified elapsed=57.719883987s
+z50-init: stage=desktop.media-ready elapsed=1m25.898067439s
+z50-init: stage=desktop.mount-ready elapsed=1m30.108747977s
+z50-init: stage=desktop.x11-ready elapsed=1m59.437533803s
+z50-init: stage=display.first-frame
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+stage=usb.state state="not attached"
+z50-init: stage=usb.console /dev/ttyGS0
+stage=usb.state state="addressed"
+stage=usb.state state="configured"
+z50-init: stage=input.discovered device=/dev/input/event0
+
+z50> peek 0x04281038 1
+04281038: 00860b00
+z50> peek 0x04281040 1
+04281040: dd900900
+z50> ls /sys/class/video4linux
+open /sys/class/video4linux: no such file or directory
+z50> ls /sys/devices/system/cpu/cpufreq
+open /sys/devices/system/cpu/cpufreq: no such file or directory
+z50> cat /proc/pressure/cpu
+open /proc/pressure/cpu: no such file or directory
+z50> cat /proc/pressure/io
+open /proc/pressure/io: no such file or directory
+z50> cat /proc/net/route
+Iface	Destination	Gateway 	Flags	RefCnt	Use	Metric	Mask		MTU	Window	IRTT                                                       

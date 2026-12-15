@@ -142,9 +142,9 @@ and other documents; the sub-investigation map is [round2/README.md](round2/READ
 
 Workspace (not part of the repository):
 
-- `Z:\proshivka\emulator` — the emulator tools folder of the S-series experiments
+- [`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) — the emulator tools folder of the S-series experiments
   (sessions: 2026-11-05…11-18; z50_usb: 2026-11-05…11-14; live: 2026-11-15…12-06): the USB
   transport modules, the `build_z50` / `build_s149` / `build_nka` builders and the extracted
   firmware images the scripts were developed against;
-- `Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\` — the working folders of the series of
+- [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\`](../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.md) — the working folders of the series of
   2026-12-03/04 (round2: 2026-12-03…12-04).

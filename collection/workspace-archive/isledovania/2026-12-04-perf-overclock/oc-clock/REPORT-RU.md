@@ -28,7 +28,7 @@
 - §4 План экспериментов для владельца (peek-этап и poke-этапы с откатом)
 - §5 Ядро/лоадер: как пережить загрузку и приделать cpufreq
 - §6 Сводная таблица и «что решать»
-- Файлы: `pll-rate-table.csv`, `movt_scan.txt`, скрипты `C:\tmp\z50-perf\oc\`
+- Файлы: [`pll-rate-table.csv`](pll-rate-table.csv), [`movt_scan.txt`](movt_scan.txt), скрипты `C:\tmp\z50-perf\oc\`
 
 ---
 
@@ -138,8 +138,8 @@ spread spectrum». Поэтому `PLLCNT6=0x10A410A4` у SC2000 может бы
 
 Проверено отрицание: в EG mainline-констант CGU (0x1D02xxxx, 0x10A410A4) — 0 попаданий [S: док G §3.1,
 подтверждено]. movw/movt-пар, строящих адреса 0x0426xxxx/0x0427xxxx/0x0428xxxx, в EG (main,
-ARM926-прошивка, append) — **0**; все обращения через литеральные пулы (скрипт `scan_movt.py`,
-лог `movt_scan.txt`) [S].
+ARM926-прошивка, append) — **0**; все обращения через литеральные пулы (скрипт [`scan_movt.py`](scan_movt.py),
+лог [`movt_scan.txt`](movt_scan.txt)) [S].
 
 ---
 
@@ -246,7 +246,7 @@ EX MCU и есть частотные полномочия, они реализ�
 
 Числа — **для того дня, когда регистр частоты CPU будет найден** (§4). Кодировка подтверждена
 только для SC2000 (PLLCNT6=0x10A410A4, RATE=164); на EXPEED 6 не проверена [Г]. Полный CSV:
-`pll-rate-table.csv`.
+[`pll-rate-table.csv`](pll-rate-table.csv).
 
 | Цель | RATE dec | RATE hex | 32-бит слово пары (FREQ=01, MODE=0/1, как у SC2000) |
 |---|---|---|---|
@@ -343,7 +343,7 @@ poke <W> (<OLD> & ~0x7) | 0x4   ; write-en + val 0 = код /1 — если hard
 4) soak 15 мин под Linux (видео/сеть/SD)  ; наблюдать: висы, ошибки данных, перегрев
 5) откат: poke <P> <OLD>                  ; либо выключение
 ```
-Дальше по лестнице 532 → 600 → 656 (значения в `pll-rate-table.csv`), каждый шаг — отдельная
+Дальше по лестнице 532 → 600 → 656 (значения в [`pll-rate-table.csv`](pll-rate-table.csv)), каждый шаг — отдельная
 сессия с откатом. **Признаки нехватки напряжения** (ручка #7 недоступна): зависы под нагрузкой,
 ошибки memcpy/SD, спонтанный ресет — на первом же признаке остановиться на предыдущей ступени.
 656 МГц без вндорского подтверждения напряжения — на грани; SC2000 штатно живёт на нём, но у
@@ -411,11 +411,11 @@ cpufreq на будущее: своего драйвера у школы нет 
 
 ## Файлы и источники
 
-Эта папка (`Z:\proshivka\isledovania\2026-12-04-perf-overclock\oc-clock\`):
+Эта папка ([`Z:\proshivka\isledovania\2026-12-04-perf-overclock\oc-clock\`](./)):
 - `REPORT-RU.md` — этот отчёт;
-- `pll-rate-table.csv` — кодировки RATE для 400..800 МГц (школа SC2000, не проверена на EXPEED6);
-- `movt_scan.txt` — лог скана movw/movt (0 попаданий в EG/ARM926);
-- скрипты (копии в `C:\tmp\z50-perf\oc\`): `disasm_pll.py`, `disasm_sites.py`, `deep_sites.py`, `scan_movt.py`.
+- [`pll-rate-table.csv`](pll-rate-table.csv) — кодировки RATE для 400..800 МГц (школа SC2000, не проверена на EXPEED6);
+- [`movt_scan.txt`](movt_scan.txt) — лог скана movw/movt (0 попаданий в EG/ARM926);
+- скрипты (копии в `C:\tmp\z50-perf\oc\`): [`disasm_pll.py`](disasm_pll.py), [`disasm_sites.py`](disasm_sites.py), [`deep_sites.py`](deep_sites.py), [`scan_movt.py`](scan_movt.py).
 
 Первые источники, прочитанные в этом раунде:
 - [SDK] `Z:\proshivka\mv10\sources\m10v_mono\ca7_rtos\target\cpu_tkernel\basefw\MILB_API\MILB_Header\include\Top\_chiptop.h` (PLLCNT1..9, PLLFREQ1: строки 241-401, 1937-1945);
@@ -429,10 +429,10 @@ cpufreq на будущее: своего драйвера у школы нет 
 - [SDK] `Z:\proshivka\mv10\socionext-docs\extracts\AD04-00113-3E_Milbeaut_SC2000.txt:60` («CortexA7-Quad 650MHz»);
 - [S] `Z:\proshivka\emulator\firmware\extracted\z50-eg-stock.bin` (0x1002bd9c, 0x1002d700, 0x11e0f390-0x11e0f5c0, 0x100208b4, 0x1062b070, литеральные пулы);
 - [S] `Z:\proshivka\mv10\evidence\camera\HWBOOT-4-2026-11-14.BIN` (0x1001276c, 0x10012ac0);
-- [S] `Z:\proshivka\линукс\sapp\build_sapp_linux.py` (36-46, 214-260 шаги 0xA1-0xA5);
-- [S] `Z:\proshivka\линукс\out\linux-r98-responsive\release\kernel.config` (436 CPU_FREQ off, 442 CPU_IDLE off), `...\release\board.dts` (29-31, 53);
-- [К] `Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt` (115 слотов, группы 1/7/10/13/15/25/28 — только Bluetooth);
-- [К] `Z:\proshivka\mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT` (400 МГц, ACTLR, замеры);
+- [S] [`Z:\proshivka\линукс\sapp\build_sapp_linux.py`](../../../linux-r1-r102/sapp/build_sapp_linux.py) (36-46, 214-260 шаги 0xA1-0xA5);
+- [S] [`Z:\proshivka\линукс\out\linux-r98-responsive\release\kernel.config`](../../../linux-r1-r102/out/linux-r98-responsive/release/kernel.config) (436 CPU_FREQ off, 442 CPU_IDLE off), `...\release\board.dts` (29-31, 53);
+- [К] [`Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-command-map.txt), `arm926-ipcu-handlers.txt` (115 слотов, группы 1/7/10/13/15/25/28 — только Bluetooth);
+- [К] [`Z:\proshivka\mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/camera/HWPROBE-4-2026-11-14.TXT) (400 МГц, ACTLR, замеры);
 - Контекст предыдущих раундов: [`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\REPORT-RU.md`](../../2026-12-04-cpu-fpu-clock/g-clock-overclock/REPORT-RU.md), [`Z:\proshivka\isledovania\2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md`](../../2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md), [`Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md), [`Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) §8.
 - [В] GP1/SC2000a: https://gethypoxic.com/blogs/technical/socionext-gp1-sc2000a-study ; пресс-релиз M10V: https://www.eu.socionext.com/assets/files/pr2017055-socionext-m10v.pdf
 

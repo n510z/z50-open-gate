@@ -1,0 +1,140 @@
+
+== UP from 0x10530790 FUN_10530790 [services/ui] callers=['0x1023082e']
+   L1: 1 callers; modules/gen/0x1023=1
+        0x1023082e FUN_1023082e               [modules/gen/0x1023]
+   L2: 2 callers; modules/gen/0x1023=2
+        0x10232f74 FUN_10232f74               [modules/gen/0x1023]
+        0x1023305e FUN_1023305e               [modules/gen/0x1023]
+   L3: 0 callers; 
+
+== UP from 0x1053bfec FUN_1053bfec [services/ui] callers=['0x1053c0dc']
+   L1: 1 callers; services/ui=1
+        0x1053c0dc FUN_1053c0dc               [services/ui]
+   L2: 4 callers; services/ui=3, None=1
+        0x1053c1fc FUN_1053c1fc               [services/ui]
+        0x1053c2aa FUN_1053c2aa               [None]
+        0x1053c320 FUN_1053c320               [services/ui]
+        0x1053c80a FUN_1053c80a               [services/ui]
+   L3: 3 callers; services/ui=2, modules/gen/0x1054=1
+        0x1053c648 FUN_1053c648               [services/ui]
+        0x1053c706 FUN_1053c706               [services/ui]
+        0x1054a708 FUN_1054a708               [modules/gen/0x1054]
+   L4: 4 callers; modules/gen/0x1054=4
+        0x1054aad6 FUN_1054aad6               [modules/gen/0x1054]
+        0x1054abf8 FUN_1054abf8               [modules/gen/0x1054]
+        0x1054ad0c FUN_1054ad0c               [modules/gen/0x1054]
+        0x1054ad18 FUN_1054ad18               [modules/gen/0x1054]
+   L5: 29 callers; modules/gen/0x1054=29
+        0x1054a744 FUN_1054a744               [modules/gen/0x1054]
+        0x1054a750 FUN_1054a750               [modules/gen/0x1054]
+        0x1054a75c FUN_1054a75c               [modules/gen/0x1054]
+        0x1054a768 FUN_1054a768               [modules/gen/0x1054]
+        0x1054a774 FUN_1054a774               [modules/gen/0x1054]
+        0x1054a780 FUN_1054a780               [modules/gen/0x1054]
+        0x1054a78c FUN_1054a78c               [modules/gen/0x1054]
+        0x1054a798 FUN_1054a798               [modules/gen/0x1054]
+        0x1054a8ec FUN_1054a8ec               [modules/gen/0x1054]
+        0x1054a8f4 FUN_1054a8f4               [modules/gen/0x1054]
+        0x1054a8fc FUN_1054a8fc               [modules/gen/0x1054]
+        0x1054a904 FUN_1054a904               [modules/gen/0x1054]
+        0x1054a90c FUN_1054a90c               [modules/gen/0x1054]
+        0x1054a914 FUN_1054a914               [modules/gen/0x1054]
+        0x1054a920 FUN_1054a920               [modules/gen/0x1054]
+        0x1054a92c FUN_1054a92c               [modules/gen/0x1054]
+        0x1054a938 FUN_1054a938               [modules/gen/0x1054]
+        0x1054a944 FUN_1054a944               [modules/gen/0x1054]
+        ... +11
+
+== UP from 0x1053c0dc FUN_1053c0dc [services/ui] callers=['0x1053c1fc', '0x1053c2aa', '0x1053c320', '0x1053c80a']
+   L1: 4 callers; services/ui=3, None=1
+        0x1053c1fc FUN_1053c1fc               [services/ui]
+        0x1053c2aa FUN_1053c2aa               [None]
+        0x1053c320 FUN_1053c320               [services/ui]
+        0x1053c80a FUN_1053c80a               [services/ui]
+   L2: 3 callers; services/ui=2, modules/gen/0x1054=1
+        0x1053c648 FUN_1053c648               [services/ui]
+        0x1053c706 FUN_1053c706               [services/ui]
+        0x1054a708 FUN_1054a708               [modules/gen/0x1054]
+   L3: 4 callers; modules/gen/0x1054=4
+        0x1054aad6 FUN_1054aad6               [modules/gen/0x1054]
+        0x1054abf8 FUN_1054abf8               [modules/gen/0x1054]
+        0x1054ad0c FUN_1054ad0c               [modules/gen/0x1054]
+        0x1054ad18 FUN_1054ad18               [modules/gen/0x1054]
+   L4: 29 callers; modules/gen/0x1054=29
+        0x1054a744 FUN_1054a744               [modules/gen/0x1054]
+        0x1054a750 FUN_1054a750               [modules/gen/0x1054]
+        0x1054a75c FUN_1054a75c               [modules/gen/0x1054]
+        0x1054a768 FUN_1054a768               [modules/gen/0x1054]
+        0x1054a774 FUN_1054a774               [modules/gen/0x1054]
+        0x1054a780 FUN_1054a780               [modules/gen/0x1054]
+        0x1054a78c FUN_1054a78c               [modules/gen/0x1054]
+        0x1054a798 FUN_1054a798               [modules/gen/0x1054]
+        0x1054a8ec FUN_1054a8ec               [modules/gen/0x1054]
+        0x1054a8f4 FUN_1054a8f4               [modules/gen/0x1054]
+        0x1054a8fc FUN_1054a8fc               [modules/gen/0x1054]
+        0x1054a904 FUN_1054a904               [modules/gen/0x1054]
+        0x1054a90c FUN_1054a90c               [modules/gen/0x1054]
+        0x1054a914 FUN_1054a914               [modules/gen/0x1054]
+        0x1054a920 FUN_1054a920               [modules/gen/0x1054]
+        0x1054a92c FUN_1054a92c               [modules/gen/0x1054]
+        0x1054a938 FUN_1054a938               [modules/gen/0x1054]
+        0x1054a944 FUN_1054a944               [modules/gen/0x1054]
+        ... +11
+   L5: 8 callers; modules/gen/0x1054=8
+        0x1054a7a0 FUN_1054a7a0               [modules/gen/0x1054]
+        0x1054a7b2 FUN_1054a7b2               [modules/gen/0x1054]
+        0x1054a80a FUN_1054a80a               [modules/gen/0x1054]
+        0x1054a868 FUN_1054a868               [modules/gen/0x1054]
+        0x1054a970 FUN_1054a970               [modules/gen/0x1054]
+        0x1054a980 FUN_1054a980               [modules/gen/0x1054]
+        0x1054a9d6 FUN_1054a9d6               [modules/gen/0x1054]
+        0x1054aa22 FUN_1054aa22               [modules/gen/0x1054]
+
+== UP from 0x1053cdc8 FUN_1053cdc8 [services/ui] callers=['0x1034c768']
+   L1: 1 callers; services/ptp=1
+        0x1034c768 FUN_1034c768               [services/ptp]
+   L2: 3 callers; services/ptp=3
+        0x1034c85e FUN_1034c85e               [services/ptp]
+        0x1034ca78 FUN_1034ca78               [services/ptp]
+        0x1034ca84 FUN_1034ca84               [services/ptp]
+   L3: 2 callers; services/ptp=2
+        0x1034c94a FUN_1034c94a               [services/ptp]
+        0x1034c972 FUN_1034c972               [services/ptp]
+   L4: 0 callers; 
+
+== UP from 0x1053d518 FUN_1053d518 [services/ui] callers=[]
+   L1: 0 callers; 
+
+== UP from 0x1053fac6 FUN_1053fac6 [services/ui] callers=['0x1053fac6', '0x1053fc2c', '0x1053fc84', '0x1053fcda', '0x1053fdae', '0x1053fd4c', '0x1053fe14', '0x1053fe82', '0x1053fee8', '0x1053ff3a', '0x1053ffa8', '0x10540002', '0x10540064', '0x105400d0', '0x105401a0', '0x10540138', '0x10540208', '0x10540286', '0x105402ee', '0x10540360', '0x10540436', '0x105403ca', '0x10540508', '0x1054049c', '0x105405c6', '0x10540578', '0x1054062c', '0x10540696']
+   L1: 27 callers; modules/gen/0x1054=17, services/ui=10
+        0x1053fc2c FUN_1053fc2c               [services/ui]
+        0x1053fc84 FUN_1053fc84               [services/ui]
+        0x1053fcda FUN_1053fcda               [services/ui]
+        0x1053fd4c FUN_1053fd4c               [services/ui]
+        0x1053fdae FUN_1053fdae               [services/ui]
+        0x1053fe14 FUN_1053fe14               [services/ui]
+        0x1053fe82 FUN_1053fe82               [services/ui]
+        0x1053fee8 FUN_1053fee8               [services/ui]
+        0x1053ff3a FUN_1053ff3a               [services/ui]
+        0x1053ffa8 FUN_1053ffa8               [services/ui]
+        0x10540002 FUN_10540002               [modules/gen/0x1054]
+        0x10540064 FUN_10540064               [modules/gen/0x1054]
+        0x105400d0 FUN_105400d0               [modules/gen/0x1054]
+        0x10540138 FUN_10540138               [modules/gen/0x1054]
+        0x105401a0 FUN_105401a0               [modules/gen/0x1054]
+        0x10540208 FUN_10540208               [modules/gen/0x1054]
+        0x10540286 FUN_10540286               [modules/gen/0x1054]
+        0x105402ee FUN_105402ee               [modules/gen/0x1054]
+        ... +9
+   L2: 0 callers; 
+
+== irq section type: list len 76
+   {"intid": 123, "registrar": "0x10110226", "registrar_name": "FUN_10110226", "dispatcher": "0x101101d8", "site_line": 21, "dispatcher_name": "FUN_101101d8"}
+   {"intid": 167, "registrar": "0x100d7a3a", "registrar_name": "FUN_100d7a3a", "dispatcher": "0x100d7a16", "site_line": 24, "dispatcher_name": "FUN_100d7a16"}
+   {"intid": 168, "registrar": "0x100d7a3a", "registrar_name": "FUN_100d7a3a", "dispatcher": "0x100d79f6", "site_line": 25, "dispatcher_name": "FUN_100d79f6"}
+  GEVG-ish: {"intid": 114, "registrar": "0x105285e6", "registrar_name": "FUN_105285e6", "dispatcher": "0x105285d4", "site_line": 21, "dispatcher_name": "FUN_105285d4"}
+
+== tasks section type: list
+   {"op": "cre", "caller": "0x1011005e", "caller_name": "FUN_1011005e", "task_entry": "0x1011003c", "task_name": "FUN_1011003c", "site_line": 18}
+   {"op": "cre", "caller": "0x10172e32", "caller_name": "FUN_10172e32", "task_entry": "0x10172e14", "task_name": "FUN_10172e14", "site_line": 19}
+   {"op": "cre", "caller": "0x10208cda", "caller_name": "FUN_10208cda", "task_entry": "0x10208c8a", "task_name": "FUN_10208c8a", "site_line": 17}

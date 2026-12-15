@@ -1,0 +1,38 @@
+IDENT        3D 17  dE00 med   0.00  p95   0.00  max    0.00   (skin 0.0 sky 0.0 green 0.0 sat 0.0 neutral 0.0)
+identity: dE00 max < 1e-7 (нулевая с точностью float) OK max=1.7375e-10
+identity: matrix = I                       OK 
+identity: colour flag off                  OK 
+SAT          3D 17  dE00 med   0.00  p95   0.00  max    0.00   (skin 0.0 sky 0.0 green 0.0 sat 0.0 neutral 0.0)
+saturation: dE00 max < 0.05                OK max=0.000245938 med=1.93757e-05
+saturation: matrix recovered, |dM| < 1e-6  OK dM=2.77556e-17
+GREY         3D 17  dE00 med   0.00  p95   0.00  max    0.00   (skin 0.0 sky 0.0 green 0.0 sat 0.0 neutral 0.0)
+grey-only: dE00 max < 0.02                 OK max=1.06403e-07
+grey-only: matrix = I                      OK 
+grey-only: colour flag off                 OK 
+MONO         3D 17  dE00 med   0.47  p95   2.68  max    5.29   (skin 0.4 sky 0.3 green 0.5 sat 0.6 neutral 0.4)
+mono: dE00 max < 6 (тон до матрицы: T(luma) != luma(T), остаток ожидаем) OK max=5.2886 med=0.474605
+mono: все строки M одинаковы (выход зависит только от люмы) OK d=0
+mono: флаг цвета включён                   OK 
+nkc: размер 1272                           OK 1272
+nkc: магия NKC2                            OK 
+nkc: парсер узнал файл                     OK 
+nkc: таблицы совпали                       OK 
+nkc: матрица совпала                       OK 
+nkc: флаг цвета совпал                     OK 
+nkc: усечённый файл отвергнут              OK 
+nkc: NKC1-режим флага = кривые без цвета   OK 
+camera tables: совпадают с f(stock(x))*top OK 
+camera tables: диапазон 0..TOP, длина 205  OK max=29271 top=29271
+parser: порядок r-быстрее, значения на местах OK 
+parser: 1D читается, 4 точки               OK 
+colour_yc: K@BACK ~ I (целые коэффициенты, < 1e-4) OK err=3.23877e-05
+colour_yc: первый столбец = (1,0,0)        OK 
+colour_yc: применение C в YCbCr = матрица в RGB (точность BACK) OK err=1.27175e-05
+colour_yc: c[6] = 6 коэффициентов правой части OK 
+ciede2000: 34 опорные пары Sharma 2005 (Rochester) OK max err=4.9499e-05
+lab: L(0)=0                                OK 
+lab: L(белый)=100 (коэффициенты матрицы округлены, < 1e-4) OK L=100
+lab: a=b=0 для серого                      OK 
+lab: монотонность L по серой шкале         OK 
+
+ВСЕ ТЕСТЫ ПРОЙДЕНЫ

@@ -2,7 +2,7 @@
 
 [English version](nikon-search-2026-12-03.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-github-round (отчёт A3), 2026-12-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-github-round`](../../../workspace-archive/isledovania/2026-12-03-github-round/README.ru.md) (отчёт A3), 2026-12-03.
 
 Дата: 2026-12-03. Составил координатор по финальному отчёту агента A3
 ([`isledovania\2026-12-03-github-round\a3-nikon-search\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md); артефакты: `data-top200-ru.md`

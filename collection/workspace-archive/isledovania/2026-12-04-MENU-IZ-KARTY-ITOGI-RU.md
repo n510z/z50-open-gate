@@ -2,7 +2,7 @@
 
 Дата: 2026-12-04. Камера Nikon Z50, прошивка C 2.60 + наша цепочка до WO. Классы: **[К]** — камера (в том
 числа кадры настоящей камеры от 16.11), **[S]** — статика образа/декомпиляция, **[U]** — исполнено в Unicorn,
-**[Q]** — исполнено в QEMU, **[Г]** — гипотеза. Отчёты агентов раунда: `Z:\proshivka\isledovania\2026-12-04-menu-ext\`
+**[Q]** — исполнено в QEMU, **[Г]** — гипотеза. Отчёты агентов раунда: [`Z:\proshivka\isledovania\2026-12-04-menu-ext\`](2026-12-04-menu-ext/README.ru.md)
 (`m1-menu-static`, `m2-apps-row-glitch`, `m3-qemu-menus`, `m4-ext-loader`, `w1-apps-early-label`).
 
 ---
@@ -27,7 +27,7 @@
 
 ## 1. Что есть сейчас
 
-1. Строка `Apps: SNAKE.NKA` добавлена в сборке S138 (`emulator\tools\build_open_gate_s138.py`). Это 16-я,
+1. Строка `Apps: SNAKE.NKA` добавлена в сборке S138 ([`emulator\tools\build_open_gate_s138.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/build_open_gate_s138.py)). Это 16-я,
    последняя строка страницы «Разм. кадра/част. кадров» (страница id `0xd5`). Строка: слот текста `0x3f`,
    id `0x2352`, флаги `0x1200`, значка нет; OK/◀/▶ ведут в `nka_menu` [S].
 2. Подпись кладётся в слот `0x3f` один раз — при открытии страницы (заглушка в слоте инициализации
@@ -35,11 +35,11 @@
    включении остановило загрузку в QEMU [S, комментарий сборщика]. Поэтому через 40 с после старта
    слоты `0x3a…0x3e` заполнены, а `0x3f` пуст [Q]. Отсюда дефект «белого поля» (§4); исправление-кандидат
    WO-A1 прошло стенд и QEMU, на камере не проверялось (§4).
-3. Загрузчик (`emulator\tools\nka\loader.c`): одно фиксированное имя `A:\SNAKE.NKA`; задача `NKAAPP`
+3. Загрузчик ([`emulator\tools\nka\loader.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/loader.c)): одно фиксированное имя `A:\SNAKE.NKA`; задача `NKAAPP`
    (приоритет `0x26`, стек 16 КБ); работает только при настройке `0x158e == 1` (видеорежим) [К].
    Повторный выбор строки работающего приложения = запрос на выход.
 4. Как это выглядит на настоящей камере — кадры 16.11 (через USB, прошивка WL, русский интерфейс):
-   `Z:\proshivka\mv10\apps\out\remote-camera\`. Видеоменю: «МЕНЮ РЕЖ. ВИДЕОСЪЕМКИ», слева столбик
+   [`Z:\proshivka\mv10\apps\out\remote-camera\`](https://github.com/n510z/z50-apps-menu/tree/main/images/remote-camera). Видеоменю: «МЕНЮ РЕЖ. ВИДЕОСЪЕМКИ», слева столбик
    вкладок, у каждой строки значок, название и текущее значение справа («DSC», «HIGH», «AUTO1»).
    Страница размера кадра: полный экран с заголовком и кнопкой «назад», 7 строк на экран, прокрутка.
    Курсор — жёлтая полоса, действующее значение — оранжевая заливка в клетке значка [К].
@@ -204,7 +204,7 @@
 ### 4.1. Причина
 
 Такой же дефект уже был и уже лечился — это записано в истории сборок
-(`Z:\proshivka\emulator\tools\build_safe.py`, строки 58–66 и 202–206):
+([`Z:\proshivka\emulator\tools\build_safe.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/build_safe.py), строки 58–66 и 202–206):
 
 | Факт | Класс |
 |---|---|
@@ -479,4 +479,4 @@ A:\EXT\MENU.TXT    необязательный описатель: «метка
   (корни меню), `openers.py`, `ram_probe.py` (чтение структур меню в QEMU; результат `ram-probe.json`),
   `build_apps_early_label.py`, `find_files.py`/`find_fn.py` (адрес → файл декомпиляции), `blscan.py`,
   `findlit.py`, `movwt.py`, `dis2.py`.
-- Кадры камеры: `Z:\proshivka\mv10\apps\out\remote-camera\` (контактные листы `coord\sheetA.png`, `sheetB.png`).
+- Кадры камеры: [`Z:\proshivka\mv10\apps\out\remote-camera\`](https://github.com/n510z/z50-apps-menu/tree/main/images/remote-camera) (контактные листы `coord\sheetA.png`, `sheetB.png`).

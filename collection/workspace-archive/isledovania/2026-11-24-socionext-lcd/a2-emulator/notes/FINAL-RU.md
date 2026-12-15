@@ -26,8 +26,8 @@
 | B.6 (z7 / z7ii / z62 — есть ли модель кодека) | ДА (точечный поиск) | ни в одном нет: 0 из 5, 0 из 79, 0 из 30 файлов. См. B.6 |
 
 Все пути `emulator\…` ниже = `Z:\proshivka\emulator\emulator\…`, `docs\…` = `Z:\proshivka\emulator\docs\…`,
-если не сказано иначе. Сокращение `v6-models.h` = `emulator\qemu\nikon-z50-v6-models.h`,
-`frame-device.h` = `emulator\qemu\nikon-z50-frame-device.h`, `display.c` = `emulator\qemu\nikon-z50-display.c`.
+если не сказано иначе. Сокращение `v6-models.h` = [`emulator\qemu\nikon-z50-v6-models.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-v6-models.h),
+`frame-device.h` = [`emulator\qemu\nikon-z50-frame-device.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-frame-device.h), `display.c` = [`emulator\qemu\nikon-z50-display.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-display.c).
 
 Метки доказательности, которые я использую:
 - **[Исполнено]** — я запускал код и видел результат (числа приведены).
@@ -297,7 +297,7 @@ Unicorn/эмулятора в документах этого репозитор
 
 Поиск по словам `h264|hevc|wave5|x264|x265` (по границе слова) по файлам моделей:
 
-| Репозиторий (`Z:\proshivka\mv10\sources\`) | Файлов моделей | Файлов с кодеком | Что сказано о записи |
+| Репозиторий ([`Z:\proshivka\mv10\sources\`](../../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md)) | Файлов моделей | Файлов с кодеком | Что сказано о записи |
 |---|---|---|---|
 | `WonderLantern_z7-qemu` (`qemu\nikon-z7-lab.c` 168 КБ; `n3therlands_z7-qemu` — те же файлы) | 5 | **0** | `README.md:41`: «Outside the verified scope: … photo/movie recording» |
 | `nightglasses_z7ii-qemu` (`hw\nikon\devices\*.c`) | 79 | **0** по `h264/hevc/x264/x265` (1 файл содержит слово encoder/bitstream — не кодек видео) | `README.md:3`: «diagnostic QEMU machine for unchanged Nikon Z7II C1.70 firmware components»; `:174-177`: «movie-input profile … distinct photo/movie startup boundaries» |
@@ -313,7 +313,7 @@ Unicorn/эмулятора в документах этого репозитор
 
 ## C. Сделанное координатором (не мной; привожу как есть)
 
-`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\main\emu-video\emurec.py` — хост-рекордер (PyAV 19.0.2 /
+[`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\main\emu-video\emurec.py`](../../main/emu-video/emurec.py) — хост-рекордер (PyAV 19.0.2 /
 libx264): режимы `--selftest`, `--watch <gui-latest.ppm>`, `--seq`, `--pipe`. Версия v3 (16:19): кадром считается
 **содержимое** файла (не mtime+размер), `--idle S` (закончить самому после паузы), `--segment S` (закрывать файл
 каждые S секунд), `--frag`, ничего не перезаписывает. Его журналы (читал, сам отдельно не запускал):
@@ -374,7 +374,7 @@ integrity, not capture or codec correctness», результат `capture_verif
 | Шаг | Что делать | Где (файл:строка) | Критерий готовности | Статус |
 |---|---|---|---|---|
 | 1. Протокол драйвера | дизассемблировать 8 мест чтения через обёртку `0x102BF616` и 19 мест read-modify-write через `0x102BF62C` (адреса даёт [`src\find_calls.py`](../src/find_calls.py)): выписать смещения и маски статуса; найти номер прерывания задачи `H264DINT` (имя около `0x11E0C44C`, README-RU.md:934-935); снять трассу блока за запись | `README-RU.md:349-352, 403` (`record_probe.py --timer-hz … --h264-trace`); клей IRQ — `display.c:395` (там стоит 106, не подтверждено; у abaeyens 110 — `expeed6_h264.c:18`) | таблица «регистр → роль» с классом [S]/[QEMU-трасса]; каждое неразобранное — явно unknown | не сделано |
-| 2. Модель регистра | подключить [`src\encmodel.h`](../src/encmodel.h) к `z50_v6_h264_access`: чтение → `z50e_read`, запись → `z50e_write` (сохранив строку `Z50_H264_UNMODELED … encoded=0` для неразобранных); IRQ по `z50e_irq_level()` | `v6-models.h:1384-1410`; `display.c:387-398`. Канонический источник — `emulator\models\nikon-z50-v6-models.h` (генератор [`prepare_z50.py`](../../../../from-c-desktop/emulator/emulator/prepare_z50.py) копирует его в `qemu\`), поэтому правка — только КОПИЯ в `a2-emulator\src\patched\` + diff | хост-тест (есть: `encmodel_test`, 45/45) + прошивка проходит точку `Z50_LAB_UNMODELED read 0x240704f0` (README-RU.md:372) | ядро и тест есть; в модель не встроено, diff не сделан |
+| 2. Модель регистра | подключить [`src\encmodel.h`](../src/encmodel.h) к `z50_v6_h264_access`: чтение → `z50e_read`, запись → `z50e_write` (сохранив строку `Z50_H264_UNMODELED … encoded=0` для неразобранных); IRQ по `z50e_irq_level()` | `v6-models.h:1384-1410`; `display.c:387-398`. Канонический источник — [`emulator\models\nikon-z50-v6-models.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/models/nikon-z50-v6-models.h) (генератор [`prepare_z50.py`](../../../../from-c-desktop/emulator/emulator/prepare_z50.py) копирует его в `qemu\`), поэтому правка — только КОПИЯ в `a2-emulator\src\patched\` + diff | хост-тест (есть: `encmodel_test`, 45/45) + прошивка проходит точку `Z50_LAB_UNMODELED read 0x240704f0` (README-RU.md:372) | ядро и тест есть; в модель не встроено, diff не сделан |
 | 3. Кадр из гостевой RAM | `pick_frame` в клее: таблица пулов `0xC1F1DBE4` (запись 0x68: [1] base, [2] размер пула, [3] слот, [9]/[10] дескрипторы в работе, [11] счётчик), пул `0x2e` (4K слот `0xFD2000`); чтение `cpu_physical_memory_read` так же, как читает scanout | `Z:\proshivka\emulator\AGENTS.md:151-152, 158-162`; `docs\AGENTS.md:1676-1679`; образец чтения — `display.c:3320-3324`; формат плоскостей сверить с дескрипторами `0x101271C4` и `0x10127B68` (`AGENTS.md:719-720, 774-776`) | кадр из слота совпадает с поданной сценой по контрольной метке. **Сегодня пул никто не заполняет** (Б5) — нужен мост «ресайзер → YUV» с пометкой «заглушка» | не сделано |
 | 4. Кодирование на хосте | рабочий поток libx264 (по образцу `wave5_encode_worker`, `nikon-z8-wave5.h:206-217`); битстрим в банки гостя, дескрипторы NAL, статус и IRQ через `z50e_tick`; параметры из регистров: W/H `+0xE00/+0xE04`, GOP `+0xE10`, профиль/уровень `+0xE30/+0xE34`, частота `+0xE0C` (G.2); High-профиль — только с CABAC/8x8 (G.7) | банки и кольцо у Z6II: `+0x470/+0x474/+0x490`, `+0x494/+0x49C`, `+0x4B0…` (`expeed6_h264.c:249-252`); **для Z50 неизвестны — шаг 1** | нет остановок на необработанных регистрах; «закодировано» = «получено кадров»; каждая гипотеза в журнале | не сделано |
 | 5. Файл на карте | прошивка сама пишет MOV (MOVFS → FAT → SDHCI); хост после остановки снимает копию карты, извлекает файл и подаёт в `src\mp4build.py verify --plan` | `README-RU.md:205-256` (путь записи), `:519-541` (карта); мультиплексор прошивки — AGENTS.md:640-656 | файл закрыт (есть `moov`), декодируется, поля = плану a2b §7 (измеритель готов — G.7) | не сделано |
@@ -432,7 +432,7 @@ ISP Nikon». Это даёт видео-прогон геометрии open gat
     записей; новейшее в `.local` — 06:21 (до начала моей работы). `main\emu-video` не трогал.
     В моей папке остался `src\__pycache__\mkscene.cpython-312.pyc` (один раз импортировал свой модуль без `-B`);
     не удалял.
-12. **Клон RdWing** лежит в `a2-emulator\ext\RdWing_z8-qemu` (не в `mv10\sources`, как предлагало задание, —
+12. **Клон RdWing** лежит в `a2-emulator\ext\RdWing_z8-qemu` (не в [`mv10\sources`](../../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md), как предлагало задание, —
     из-за запрета менять `sources`). Перенести несложно.
 
 ---
@@ -443,7 +443,7 @@ ISP Nikon». Это даёт видео-прогон геометрии open gat
 
 | Параметр | Где в эмуляторе | Чем снять | Статус |
 |---|---|---|---|
-| Размер кодера, макроблоки, GOP, профиль, уровень | `0x24070E00/E04`, `0x24070C80`, `+0xE10`, `+0xE30/E34` | Unicorn: `emulator\encoder_geometry_lab.py` на любом EG — сток или патч (G.2); в QEMU: `Z50_H264_TRACE=1` | **работает** (исполнено на стоке) |
+| Размер кодера, макроблоки, GOP, профиль, уровень | `0x24070E00/E04`, `0x24070C80`, `+0xE10`, `+0xE30/E34` | Unicorn: [`emulator\encoder_geometry_lab.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/encoder_geometry_lab.py) на любом EG — сток или патч (G.2); в QEMU: `Z50_H264_TRACE=1` | **работает** (исполнено на стоке) |
 | Код частоты | `+0xE0C` | там же | исполнено на двух синтетических кодах (23, 29) |
 | Таблица видеорежимов (`0x106459CC`), селектор `0x103542DC` / `0x103543C4` | Unicorn: [`recording_lab.py`](../../../../from-c-desktop/emulator/emulator/recording_lab.py) (README-RU.md:83-109) | — | есть у проекта |
 | Окно сенсора (ch8, рег. `0x0000`: старт и число строк), TG `0x2006123C`, RAW `0x2006850C` | модель сенсора печатает `Z50_SENSOR_CH8_PACKET … win_y0= win_rows=` (`v6-models.h:490-494`) | `native_pipeline_probe.py`, `frame_dma_probe.py` | работает с явными фикстурами |
@@ -541,7 +541,7 @@ set Z50_FRAME_SCENE=%USERPROFILE%\AppData\Local\Temp\a2emu\scene\scene-marked.le
 
 ### G.2 У3 — регистры кодера Z50 по исполнению (Unicorn, стоковый EG C2.60) [Исполнено]
 
-Запускал стенд самого проекта `emulator\encoder_geometry_lab.py` (конструктор `0x102aa8b2` → сериализатор
+Запускал стенд самого проекта [`emulator\encoder_geometry_lab.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/encoder_geometry_lab.py) (конструктор `0x102aa8b2` → сериализатор
 `0x102aac10` → писатель регистра `0x102bed04`, база `0x24070000` из литерала `0x102bee28`), не свою копию:
 
 ```
@@ -640,7 +640,7 @@ REC, «[--m--s]» (время не посчитано), «0.0», значки б
   показывает диалог **«Error. Turn camera off and then on again.»** (не-чёрных пикселей ≈17 500 вместо 4800).
   По исходнику `display.c:3364-3365` и `:3494-3495` эта модель ставит бит 16 статуса и подаёт прерывание экрана
   на каждом кадре — она **не пассивный отвод**, а активная модель, меняющая поведение прошивки.
-- Попутно: исходник оверлея `emulator\qemu\nikon-z50-display.c` (22.11) и бинарник (20.11) не соответствуют друг
+- Попутно: исходник оверлея [`emulator\qemu\nikon-z50-display.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-display.c) (22.11) и бинарник (20.11) не соответствуют друг
   другу — в исходнике без флага `z50_lcd_present` выходит сразу (`display.c:3382`), а бинарник PPM пишет.
   Все мои ссылки `display.c:…` относятся к исходнику, не к исполнявшемуся бинарнику.
 

@@ -3,7 +3,7 @@
 Статус: **в работе**. Обновлено: 2026-11-24 (после первого пакета клонов). Этот файл — страховочная копия;
 финальный отчёт будет выдан сообщением и перезапишет этот файл.
 
-Правила соблюдены: ничего не удалялось; вне `a1-github\`, `a6-docs\` и `mv10\sources\` только чтение;
+Правила соблюдены: ничего не удалялось; вне `a1-github\`, `a6-docs\` и [`mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md) только чтение;
 `RdWing/z8-qemu` не клонировался (зарезервирован агенту-эмуляторщику; API показывает, что репо теперь
 называется `WonderLantern/z8-qemu` и уже есть у нас как `sources\WonderLantern_z8-qemu`); железо не трогалось.
 USB-находки помечены «справочно» (USB решён, docs/45).
@@ -306,7 +306,7 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 
 ### Шаг B (13:56). Незавершённые клоны доведены (через локальный Temp + robocopy, лог `notes\sparse-log.txt`)
 
-| Папка в `mv10\sources\` | Состояние |
+| Папка в [`mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md) | Состояние |
 |---|---|
 | `RdWing_Fenestra` | **новая**; ветки `z63-c201-port` (активна), `wip/z63-video-modules-fork-20261110`, `codex/zf-c301-link81` |
 | `ahonn_GRKit` | sparse-чекаут исходников (521 файл; без [`web/`](web/) 257 и `effects/` 41 — ассеты) |
@@ -386,7 +386,7 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 **ВОЗОБНОВЛЁН 2-й раз** (после лимита) — 2026-11-24 15:0x.
 
 **Статус на этот момент**
-* Клоны: всё доведено (см. «Шаг B» выше): в `mv10\sources` 187 папок; `RdWing_Fenestra` (3 ветки) создан; `Fly-beep-256_z62_qemu` и `He0xD4C0_Nikon_Z5_2-firmware-research` доведены через Temp+robocopy (`notes\sparse-log.txt`, все rc=0). Пункт «незавершённые клоны» закрыт.
+* Клоны: всё доведено (см. «Шаг B» выше): в [`mv10\sources`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md) 187 папок; `RdWing_Fenestra` (3 ветки) создан; `Fly-beep-256_z62_qemu` и `He0xD4C0_Nikon_Z5_2-firmware-research` доведены через Temp+robocopy (`notes\sparse-log.txt`, все rc=0). Пункт «незавершённые клоны» закрыт.
 * Разбор содержимого (готово): дисплеевая карта регистров [`LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md); `Nielk74_ricoh-gr3-doom` (шаг A2); `radium-wang_ricoh-gr4-…` (A3); `yunhyok_pentax-k3iii-…` (A4); `ADCDS_gopro-root` (A6); `tylermcm_WonderLanternZ7` (A7); `youyli03_z5mod` (A8); `ahonn_GRKit` — наполовину (архитектура; ниже A9).
 * Осталось: даташиты (не начаты) → медиа (GR4-XPanUnlock, hlg-mod, nevtoraw, fp-codec-lab, z9-0532) → эмуляторы (z7-qemu, z7ii-qemu, z62-qemu, om-emu) → ветки RdWing_Fenestra → добить поиск (milbeaut in:readme, Ricoh GPL, SC2006A, FCC Leica, выжимка hypoxic) → [`FINAL-RU.md`](FINAL-RU.md).
 

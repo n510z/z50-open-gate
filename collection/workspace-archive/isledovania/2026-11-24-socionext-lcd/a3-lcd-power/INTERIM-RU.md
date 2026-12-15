@@ -7,15 +7,15 @@
 прежних сеансов; [К] — логи камеры (чужие, прочитаны мной); [SDK] — вендорские исходники того же IP (не железо Z50);
 [Г] — гипотеза.
 
-Скрипты и выгрузки (только в этой папке): `relib.py`, `bref.py` (все ветвления на адрес), `mmioscan.py` (ссылки на диапазон
-MMIO), `extool.py` (EX MCU), `pintable.py` → `pintable-eg.txt` (полная таблица выводов EG, база 0xC180230C, 0x38 байт/id,
-проверено id == индексу), `pintab.py`/`pintab-emu.txt`, `dumpd.py`, `summ_logs.py`, `lits_*.txt`.
+Скрипты и выгрузки (только в этой папке): [`relib.py`](relib.py), [`bref.py`](bref.py) (все ветвления на адрес), [`mmioscan.py`](mmioscan.py) (ссылки на диапазон
+MMIO), [`extool.py`](extool.py) (EX MCU), [`pintable.py`](pintable.py) → `pintable-eg.txt` (полная таблица выводов EG, база 0xC180230C, 0x38 байт/id,
+проверено id == индексу), [`pintab.py`](pintab.py)/`pintab-emu.txt`, [`dumpd.py`](dumpd.py), [`summ_logs.py`](summ_logs.py), `lits_*.txt`.
 
 ---
 
 ## 0. Главное (10 пунктов)
 
-1. **[К+S] «Группа 3 выключена» в Linux — наша собственная запись.** SAPP-загрузчик (`линукс\sapp\build_sapp_linux.py`,
+1. **[К+S] «Группа 3 выключена» в Linux — наша собственная запись.** SAPP-загрузчик ([`линукс\sapp\build_sapp_linux.py`](../../../linux-r1-r102/sapp/build_sapp_linux.py),
    `MBOX_ASM`, linux-r34) шлёт блоку 0x04287000 boot-команды **0, 1, 3**; на камере «status 0x3F → 0x34». Стоковый boot
    (`FUN_10053884`) шлёт только 0 и 1. r48 собран в режиме **stocknopd** (манифест `out\release-sapp2-r48`: «r40 loader (stocknopd)»).
 2. **[S] Группа 3 = силовой остров блока захвата сенсора** (0x20060000), не дисплей. Но в стоке полный старт ЖК

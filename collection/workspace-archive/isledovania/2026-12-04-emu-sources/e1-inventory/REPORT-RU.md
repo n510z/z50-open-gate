@@ -1,8 +1,8 @@
 # REPORT-RU — агент E1 «инвентаризация» (2026-12-04)
 
-Задание: сплошной учёт 247 папок `Z:\proshivka\mv10\sources\` по признаку «есть ли эмулятор или данные для
+Задание: сплошной учёт 247 папок [`Z:\proshivka\mv10\sources\`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md) по признаку «есть ли эмулятор или данные для
 тракта сенсор → ISP → кодер → MOV эмулятора Z50». Метод и результаты — в [`INVENTORY-RU.md`](INVENTORY-RU.md), построчные данные —
-`inventory.csv`, сырьё — `lists\` (git ls-files / ls каждой папки).
+[`inventory.csv`](inventory.csv), сырьё — `lists\` (git ls-files / ls каждой папки).
 
 Ключевое (кратко):
 1. Эмуляторов с QEMU-машинами камер — 30+ (36 с гибридами). Полный функциональный тракт «Bayer → ISP-функционал
@@ -20,6 +20,6 @@
    `PacoZhou1_--_Open-Hasselblad`, `gopro_OpenGoPro`, `i-am-shodan_PHDK`, `scanfsec_--_cim-diffs-public`),
    пустой git 1 (`Thresher1861_NikonAIControl`), не-git 11, файлы .md 4.
 
-Файлы: `inventory.csv` (247×10), [`INVENTORY-RU.md`](INVENTORY-RU.md), `lists\` (249 списков), `table.tsv`, `analysis.json`,
+Файлы: [`inventory.csv`](inventory.csv) (247×10), [`INVENTORY-RU.md`](INVENTORY-RU.md), `lists\` (249 списков), `table.tsv`, `analysis.json`,
 `readmes.txt`, `model-dirs.txt`, `checkout-state.txt` (локально в `C:\tmp\z50-r3\work\e1-inventory\`,
 копия результатов — в этой папке).

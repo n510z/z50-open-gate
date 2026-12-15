@@ -4,7 +4,7 @@
 
 > **[Support the project](https://donatr.ee/zondst/)** · Development took nearly two months. Your support helps me continue researching the Nikon Z50, test new features on the camera and release updates.
 
-Snapshot date: **2026-12-03** (GitHub scans); the local mirror `mv10/sources` holds **247 entries** (~240 git clones).
+Snapshot date: **2026-12-03** (GitHub scans); the local mirror [`mv10/sources`](docs/sources-mirror-index.md) holds **247 entries** (~240 git clones).
 
 This repository is **not code — it is a map**: it indexes the world-wide camera firmware hacking scene around Nikon (and the neighboring silicon: Sony, Sigma, Fujifilm, Pentax, GoPro), explains who proved what, which folders of our local sources mirror correspond to which topic, how to re-download everything, and which external findings fed our own result repositories.
 
@@ -55,7 +55,7 @@ conclusion; `[HYP]` is a hypothesis, never verified on a camera; `[DOC]` is docu
 | Path | Contents |
 |---|---|
 | [docs/landscape-map.md](docs/landscape-map.md) | **The main map**: scene topics (open gate, container/XOR, QEMU emulators, SAPP rescue, RAW video, PTP/diagnostics, Sony/Sigma analogues) → mirror folders → our repos |
-| [docs/sources-mirror-index.md](docs/sources-mirror-index.md) | **Mirror index**: all 247 entries of `mv10/sources` — topic tag, why it is interesting |
+| [docs/sources-mirror-index.md](docs/sources-mirror-index.md) | **Mirror index**: all 247 entries of [`mv10/sources`](docs/sources-mirror-index.md) — topic tag, why it is interesting |
 | [docs/local-mirror-map.md](docs/local-mirror-map.md) | What lives in `mv10` around `sources/`: our guides, evidence, notes on other people's projects, Socionext/Milbeaut documents, T-Kernel |
 | [docs/methodology.md](docs/methodology.md) | GitHub scan methodology (API limits, no gh CLI), how to grow the mirror, the SEO-fake filter, discipline |
 | [docs/itogi/](docs/itogi) | Final documents of the 2026-11-25 and 2026-12-03 research series (RU — verbatim source copies, EN — translations) |
@@ -69,7 +69,7 @@ conclusion; `[HYP]` is a hypothesis, never verified on a camera; `[DOC]` is docu
 | [docs/archive/](docs/archive/README.md) | archive of the original research reports: verbatim Russian originals and full English translations (addresses, experiment logs, probes) |
 | [tools/](tools/README.md) | Working scripts of the mirror downloads (the GitHub scan series of 2026-12-03), the A3 search table builders and the host stand of the expeed6 sub-investigation (2026-12-04) |
 
-Indexed but **not copied**: the ~240 clones themselves (a read-only sources mirror), the application code in `mv10/apps` (goes to [z50-apps-menu](https://github.com/n510z/z50-apps-menu) and [z50-linux](https://github.com/n510z/z50-linux)), raw scan JSON.
+Indexed but **not copied**: the ~240 clones themselves (a read-only sources mirror), the application code in [`mv10/apps`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps) (goes to [z50-apps-menu](https://github.com/n510z/z50-apps-menu) and [z50-linux](https://github.com/n510z/z50-linux)), raw scan JSON.
 
 ## How to read it "by task"
 
@@ -120,5 +120,5 @@ repositories and projects listed in the Credits section.
 
 ## Provenance
 
-workspace: Z:\proshivka (sources mirror: Z:\proshivka\mv10\sources,
+workspace: Z:\proshivka (sources mirror: [Source index (`sources`)](docs/sources-mirror-index.md),
 247 entries, snapshot 2026-12-03).

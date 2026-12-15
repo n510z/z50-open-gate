@@ -35,5 +35,5 @@ the [`evidence-scripts/`](../evidence-scripts/) folder; the discussion of "what 
 
 ## Provenance
 
-- workspace: `Z:\proshivka\mv10\evidence\` — the originals of the tables (November 2026);
+- workspace: [`mv10/evidence`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/evidence) — the originals of the tables (November 2026);
   the canonical copies live in the z50-firmware-re repository.

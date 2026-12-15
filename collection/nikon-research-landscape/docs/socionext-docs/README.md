@@ -6,7 +6,7 @@ This folder collects what the project knows about the Socionext/Milbeaut platfor
 relative of the Nikon EXPEED 6 custom chip (Nikon Z50): text extracts from official PDFs and three
 analyses (the EXPEED 6 core count, the datasheet web research, the summary of the source document folder).
 Full PDFs are not part of the git tree (the binary policy): below are their titles, sources and SHA-256;
-copies live in the local mirror `mv10/socionext-docs/` (pdf/ and downloads/).
+copies live in the local mirror [`mv10/socionext-docs/`](./) (pdf/ and downloads/).
 
 ## Folder contents
 

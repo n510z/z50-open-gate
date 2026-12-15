@@ -140,9 +140,9 @@ b5 — подгонка `.cube` → NKC2; b6 — отладка LUTLAB v28 на 
 
 Рабочее окружение (в репозиторий не входит):
 
-- `Z:\proshivka\emulator` — папка инструментов эмулятора серии экспериментов S
+- [`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) — папка инструментов эмулятора серии экспериментов S
   (sessions: 2026-11-05…11-18; z50_usb: 2026-11-05…11-14; live: 2026-11-15…12-06): транспортные
   модули USB, сборщики `build_z50` / `build_s149` / `build_nka` и извлечённые образы прошивки,
   против которых разрабатывались скрипты;
-- `Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\` — рабочие папки серии 2026-12-03/04
+- [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\`](../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.ru.md) — рабочие папки серии 2026-12-03/04
   (round2: 2026-12-03…12-04).

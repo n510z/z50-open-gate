@@ -2,7 +2,7 @@
 
 [English version](pdaf-row-limit-dossier.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md, 2026-11-20.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/29-PDAF-ROW-LIMIT-DOSSIER-RU.md), 2026-11-20.
 
 Дата: 2026-11-20 (раннее утро). Отвечает на вопрос №1 из дока 28 «[28-ITOG-20-11-I-VOPROSY-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/28-ITOG-20-11-I-VOPROSY-RU.md)»
 (документ не входит в репозиторий).
@@ -387,9 +387,9 @@ https://www.fastcinemadng.com/info/mlv/mlv-focus-pixels.html ; RawTherapee PDAF 
 
 ### 10.4 QEMU: при загрузке генератор не исполняется [QEMU]
 
-`emulator/emulator/pdaf_gen_probe.py` (новый): Z1 с reset на 0x1025BEC0, 0x101487D8, 0x10148618, 0x1020474C, 0x101469CA,
+[`emulator/emulator/pdaf_gen_probe.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/pdaf_gen_probe.py) (новый): Z1 с reset на 0x1025BEC0, 0x101487D8, 0x10148618, 0x1020474C, 0x101469CA,
 0x101DB4E4, 0x10348F5C, 0x1025B6FC, 0x101DB166 + Z2 на 0x2006B3E0; штатный EG, 900 с хоста (отчёт
-`emulator/reports/s166-pdaf-gen-probe.json`). Сработало только чтение элементов `0x101DB166` (id 2, 0x16, 0x19, 0x17, 0x14,
+[`emulator/reports/s166-pdaf-gen-probe.json`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/reports/s166-pdaf-gen-probe.json)). Сработало только чтение элементов `0x101DB166` (id 2, 0x16, 0x19, 0x17, 0x14,
 0x2E — не наши; лимит 6 срабатываний). **Генератор, оба init, перестройка, сохранение элемента — ни разу.** Описатель элемента
 0x0C в QEMU уже на месте: {ptr 0x80660000, 0xDFFF8}, банк 0x0C {0x12CE0000, 0x130C0000} — элемент загружается из NOR общим
 загрузчиком NVRAM. Вывод: при загрузке карта не генерируется, а читается готовой; правка `.data` таблицы в сборке без
@@ -414,7 +414,7 @@ B384 = 0xAF0 (2800); B3A8..B3B8 — лесенка 0,3,6,…,0x1E,0x3F (шабл
 ## Первоисточники
 
 Архивный документ: `workspace: Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md`, 2026-11-20.
-Нумерация «док NN» в тексте — нумерация исходного дерева документов `Z:\proshivka\mv10\docs\`;
+Нумерация «док NN» в тексте — нумерация исходного дерева документов [`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs);
 в коллекцию они не входят:
 
 | Номер в тексте | Файл исходника |

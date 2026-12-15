@@ -1,0 +1,194 @@
+{
+ "label": "k5",
+ "firmware": "img\\k5\\k5-4800x3200-21p.bi",
+ "tall_edits": [
+  {
+   "address": "0x113690ea",
+   "old": 567,
+   "new": 660,
+   "what": "пирамида 1/4: 1000x567 -> 1000x660"
+  },
+  {
+   "address": "0x11369162",
+   "old": 284,
+   "new": 330,
+   "what": "пирамида 1/8: 500x284 -> 500x330"
+  },
+  {
+   "address": "0x113690ee",
+   "old": 567,
+   "new": 660,
+   "what": "пирамида 1/4: 1000x567 -> 1000x660"
+  },
+  {
+   "address": "0x11369166",
+   "old": 284,
+   "new": 330,
+   "what": "пирамида 1/8: 500x284 -> 500x330"
+  },
+  {
+   "address": "0x113690f2",
+   "old": 567,
+   "new": 660,
+   "what": "пирамида 1/4: 1000x567 -> 1000x660"
+  },
+  {
+   "address": "0x1136916a",
+   "old": 284,
+   "new": 330,
+   "what": "пирамида 1/8: 500x284 -> 500x330"
+  },
+  {
+   "address": "0x113690f6",
+   "old": 567,
+   "new": 660,
+   "what": "пирамида 1/4: 1000x567 -> 1000x660"
+  },
+  {
+   "address": "0x1136916e",
+   "old": 284,
+   "new": 330,
+   "what": "пирамида 1/8: 500x284 -> 500x330"
+  },
+  {
+   "address": "0x113690fa",
+   "old": 567,
+   "new": 660,
+   "what": "пирамида 1/4: 1000x567 -> 1000x660"
+  },
+  {
+   "address": "0x11369172",
+   "old": 284,
+   "new": 330,
+   "what": "пирамида 1/8: 500x284 -> 500x330"
+  },
+  {
+   "address": "0x11369496",
+   "old": 2240,
+   "new": 2655,
+   "what": "прямоугольник IMP, высота -> 2655"
+  },
+  {
+   "address": "0x1136e134",
+   "old": 2268,
+   "new": 2688,
+   "what": "дескриптор T2: высота -> 2688"
+  },
+  {
+   "address": "0x101245e2",
+   "old": "40f6dc00",
+   "new": "40f68020",
+   "what": "код 0x101244AA: высота буфера ресайзера -> 2688"
+  }
+ ],
+ "stock": {
+  "sha256": "a87fc300b632df9e4a33d48c959f020f8aabf10cf24ddfcd45a09f35ab8f8f7a",
+  "selected_t2": "0x1136e0c8",
+  "t2_width": 4000,
+  "t2_height": 2268,
+  "buffer": {
+   "width": 4000,
+   "height": 2268,
+   "stride": 6000
+  },
+  "imp_rect": {
+   "x": 10,
+   "y": 14,
+   "w": 3980,
+   "h": 2240
+  },
+  "imp_registers": {
+   "y_h": "0x000e08c0",
+   "x_w": "0x0f8c000a"
+  },
+  "unit2020_width": 4000,
+  "quarter": {
+   "w": 1000,
+   "h": 567,
+   "stride": 4512
+  },
+  "eighth": {
+   "w": 500,
+   "h": 284,
+   "stride": 1504
+  },
+  "pyramid": {
+   "produced": {
+    "quarter": [
+     1000,
+     4512
+    ],
+    "eighth": [
+     500,
+     1504
+    ]
+   },
+   "hazards": [],
+   "beat_rows": {}
+  },
+  "hazards": [],
+  "prediction": "no_conflict_in_executed_stages",
+  "recording_verified": false,
+  "not_executed": [
+   "IMP pixels and IRQ",
+   "final scaler",
+   "encoder",
+   "mux/SD finalization"
+  ]
+ },
+ "tall": {
+  "sha256": "8f3c3ad2c427867ac61654d17c989c99fa0604b1258580f2639a7b99881a2c91",
+  "selected_t2": "0x1136e0c8",
+  "t2_width": 4000,
+  "t2_height": 2688,
+  "buffer": {
+   "width": 4000,
+   "height": 2688,
+   "stride": 6000
+  },
+  "imp_rect": {
+   "x": 10,
+   "y": 14,
+   "w": 3980,
+   "h": 2655
+  },
+  "imp_registers": {
+   "y_h": "0x000e0a5f",
+   "x_w": "0x0f8c000a"
+  },
+  "unit2020_width": 4000,
+  "quarter": {
+   "w": 1000,
+   "h": 660,
+   "stride": 4512
+  },
+  "eighth": {
+   "w": 500,
+   "h": 330,
+   "stride": 1504
+  },
+  "pyramid": {
+   "produced": {
+    "quarter": [
+     1000,
+     4512
+    ],
+    "eighth": [
+     500,
+     1504
+    ]
+   },
+   "hazards": [],
+   "beat_rows": {}
+  },
+  "hazards": [],
+  "prediction": "no_conflict_in_executed_stages",
+  "recording_verified": false,
+  "not_executed": [
+   "IMP pixels and IRQ",
+   "final scaler",
+   "encoder",
+   "mux/SD finalization"
+  ]
+ }
+}

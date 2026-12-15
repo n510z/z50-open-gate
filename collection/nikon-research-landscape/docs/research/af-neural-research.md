@@ -2,7 +2,7 @@
 
 [Русская версия](af-neural-research.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md, 2026-11-20.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md), 2026-11-20.
 
 Date: 2026-11-20. A study prompted by a user's question: "how does the autofocus neural network of the
 Z30/Z50/Z6 work, who on GitHub has extracted the NN, and can the Z30 neural network be carried over to the
@@ -178,15 +178,15 @@ is flashed with a mod through the stock menu (ha1vk).
 
 ## 6. Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository).
-- workspace: <workspace>\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md (this document), 2026-11-20.
-- workspace: <workspace>\mv10\sources\WonderLantern_wonder-lantern-z30\docs\af-tracking-research.md and `3d-tracking.md`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](../../../README.md) (not included in the repository).
+- workspace: [`<workspace>\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md) (this document), 2026-11-20.
+- workspace: <workspace>\mv10\sources\WonderLantern_wonder-lantern-z30\docs\af-tracking-research.md (local only) and `3d-tracking.md`.
 - workspace: <workspace>\mv10\sources\xtd1145_z6ii-fw-lab\AF_FINDINGS.md.
-- workspace: <workspace>\mv10\sources\cqkking_ricoh-gr4-ai-af-mod\{[README.md](README.md),docs/FEAT_K3_AF_PORT.md}.
+- workspace: [Source index (`cqkking_ricoh-gr4-ai-af-mod`)](../sources-mirror-index.md){[README.md](README.md),docs/FEAT_K3_AF_PORT.md}.
 - workspace: <workspace>\mv10\sources\A2Sumie_NijiN.converters\docs\ez-reference\Z8_SONY_AF_ARCHITECTURE_STUDY.md.
 - workspace: <workspace>\mv10\sources\JKWTCN_z7ii-extensions.
-- workspace: <workspace>\emulator\reports\eg-atlas\57e834fac8f9.sqlite (the Z50 C2.60 atlas).
-- workspace: <workspace>\emulator\firmware\extracted\{z30,z50}-eg-stock.bin (the Z30/Z50 images).
+- workspace: <workspace>\emulator\reports\eg-atlas\57e834fac8f9.sqlite (local only) (the Z50 C2.60 atlas).
+- workspace: <workspace>\emulator\firmware\extracted\ (local only){z30,z50}-eg-stock.bin (the Z30/Z50 images).
 
 Document numbers of the source tree in the text: "doc 29" — <workspace>\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md
 (PDAF; document not included in this repository).

@@ -1,0 +1,16 @@
+00:20:18 og_run tag=k1 firmware=C:\tmp\z50-r2\fw\k1-3840x2560-2997.bi
+00:20:20 trust-patch: resolve_image заменён на lenient (только размер+CRC; дифф со стоком сверен офлайн)
+00:20:23 SESSION_DIR C:\tmp\z50-r2\qemu\k1\session\k1
+00:20:23 CHECKPOINT after 3.3 s
+00:21:01 OSD configured=True after 41.5 s
+00:21:11 CMD snap boot
+00:21:11 PLAN 5 commands
+00:21:11 CMD state
+00:21:11   -> {"power": 4, "battery_result": 1, "settings_restored": 1, "pending_mask": 0, "initialization_ready": 1, "calibration": {"raw": "0239", "version": 35, "predicted_native_error": 0, "version_accepted": true, "full_calibration_verified": false, "buffer_address": "0xcaf7ed80"}, "setup_state": 2, "display
+00:21:11 CMD mask
+00:21:11   -> {"value": "0x4000", "bits": ["not in application mode (PTP)"]}
+00:21:11 CMD mem 10645BFC 70 vtable-k1
+00:21:11 CMD snap boot
+00:21:11 CMD quit
+00:21:11   -> "quit"
+00:21:11 DONE outcome=completed error= wall=51.8 s

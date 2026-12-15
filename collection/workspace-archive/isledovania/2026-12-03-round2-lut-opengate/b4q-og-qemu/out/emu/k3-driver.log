@@ -1,0 +1,16 @@
+00:22:04 og_run tag=k3 firmware=C:\tmp\z50-r2\fw\k3-4096x2736-25.bi
+00:22:05 trust-patch: resolve_image заменён на lenient (только размер+CRC; дифф со стоком сверен офлайн)
+00:22:08 SESSION_DIR C:\tmp\z50-r2\qemu\k3\session\k3
+00:22:08 CHECKPOINT after 2.8 s
+00:22:50 OSD configured=True after 45.1 s
+00:23:00 CMD snap boot
+00:23:00 PLAN 5 commands
+00:23:00 CMD state
+00:23:00   -> {"power": 4, "battery_result": 1, "settings_restored": 1, "pending_mask": 0, "initialization_ready": 1, "calibration": {"raw": "0239", "version": 35, "predicted_native_error": 0, "version_accepted": true, "full_calibration_verified": false, "buffer_address": "0xcaf7ed80"}, "setup_state": 2, "display
+00:23:00 CMD mask
+00:23:00   -> {"value": "0x4000", "bits": ["not in application mode (PTP)"]}
+00:23:00 CMD mem 10645BFC 70 vtable-k3
+00:23:00 CMD snap boot
+00:23:00 CMD quit
+00:23:00   -> "quit"
+00:23:00 DONE outcome=completed error= wall=55.2 s

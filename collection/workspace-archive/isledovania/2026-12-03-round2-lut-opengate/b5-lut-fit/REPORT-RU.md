@@ -59,7 +59,7 @@ numpy и сверен с 34 опорными парами Sharma 2005 (Rochester
 ## 3. Реальные LUT (13 штук)
 
 Источники: `Z:\proshivka\mv10\sources\haotiandi1011-lgtm_1dlut-z30-filters\samples\` (4 3D 17³ + 2 1D 65)
-и `Z:\proshivka\mv10\apps\lutlab\LUT\` (6 3D 33³ + 1 1D 256, наши образцы). Для Itinerary200_a7m4-lut
+и [`Z:\proshivka\mv10\apps\lutlab\LUT\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/lutlab/LUT) (6 3D 33³ + 1 1D 256, наши образцы). Для Itinerary200_a7m4-lut
 .cube не нашлось (там профили фото-гаммы Sony в JSON, `profiles/formal.json`, `vendor/m4/`).
 
 Ошибки приближения «кривые + матрица» (dE00 по решётке LUT):
@@ -185,7 +185,7 @@ max 0.40 (LOG10) / 0.64 (LOG12) — оператор видит ровно шт�
 
 ## 7. Пути
 
-Всё в `Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b5-lut-fit\`:
+Всё в [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b5-lut-fit\`](./):
 - [`INTERIM-RU.md`](INTERIM-RU.md) — журнал по шагам; `REPORT-RU.md` — этот отчёт;
 - `src\` — `cube_fit.py`, `test_cube_fit.py`, `grey_baseline.py`, `hasselblad.py`, `curves_14to8.py`, `screen_log_lut.py`;
 - `out\` — `test-log.txt`, `grey-baseline-table.txt`, `cameras.xml`, `LUTLAB.BIN`,

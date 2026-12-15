@@ -1,0 +1,27 @@
+00:24:24 og_run tag=k1b-menu firmware=C:\tmp\z50-r2\fw\k1b-3840x2560-23976-N15.bi
+00:24:25 trust-patch: resolve_image заменён на lenient (только размер+CRC; дифф со стоком сверен офлайн)
+00:24:27 SESSION_DIR C:\tmp\z50-r2\qemu\k1b-menu\session\k1b-menu
+00:24:27 CHECKPOINT after 2.7 s
+00:25:10 OSD configured=True after 45.0 s
+00:25:20 RECORDER_PID 4940 -> C:\tmp\z50-r2\qemu\k1b-menu\rec\k1b.mp4
+00:25:20 CMD snap boot
+00:25:20 PLAN 12 commands
+00:25:20 CMD key menu
+00:25:20   -> {"key": "menu", "edge": true, "press_copied": true, "release_copied": true}
+00:25:20 CMD run 3
+00:25:23 CMD snap menu1
+00:25:23 CMD call 10208d02 c1833138 1
+00:25:23   -> {"r0": "0x0"}
+00:25:23 CMD run 3
+00:25:26 CMD snap menucall
+00:25:26 CMD key down
+00:25:26   -> {"key": "down", "edge": true, "press_copied": true, "release_copied": true}
+00:25:26 CMD run 2
+00:25:29 CMD snap down1
+00:25:29 CMD key ok
+00:25:29   -> {"key": "ok", "edge": true, "press_copied": true, "release_copied": true}
+00:25:29 CMD run 2
+00:25:31 CMD snap ok1
+00:26:04 CMD quit
+00:26:04   -> "quit"
+00:26:04 DONE outcome=completed error= wall=99.3 s

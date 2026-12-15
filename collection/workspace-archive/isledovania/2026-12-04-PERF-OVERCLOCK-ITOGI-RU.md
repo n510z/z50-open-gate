@@ -4,7 +4,7 @@
 
 **Как читать этот файл.** Части 0-4 — сводка координатора: короткие ответы, поправки к отчётам агентов после сверки, план по шагам, рекомендации по решениям. Ниже дословно приложены четыре отчёта агентов (Части I-IV) с деталями, адресами и таблицами.
 
-**Что делалось и чего не делалось.** Ничего не прошивалось; на камере ничего не запускалось; ничего не скачивалось; под камеру ничего не собиралось. Дерево `Z:\proshivka\линукс\`, карта и эмулятор не тронуты (последние правки в дереве — 19:16, до начала раунда; исходники в нём совпадают по размерам с замороженным снимком r98, по которому работали агенты). Все правки существуют только как отдельные файлы-кандидаты.
+**Что делалось и чего не делалось.** Ничего не прошивалось; на камере ничего не запускалось; ничего не скачивалось; под камеру ничего не собиралось. Дерево [`Z:\proshivka\линукс\`](../linux-r1-r102/), карта и эмулятор не тронуты (последние правки в дереве — 19:16, до начала раунда; исходники в нём совпадают по размерам с замороженным снимком r98, по которому работали агенты). Все правки существуют только как отдельные файлы-кандидаты.
 
 **Пометки доказательств:** [К] — журналы и замеры камеры; [S] — наш код, конфиги, дизасемблирование; [SDK] — вендорские исходники (путь и строка); [Q] — прогон в эмуляторе, не железо; [Г] — оценка или гипотеза (показана арифметика).
 
@@ -224,7 +224,7 @@
 
 ## Часть 4. Файлы раунда
 
-Папка: `Z:\proshivka\isledovania\2026-12-04-perf-overclock\`
+Папка: [`Z:\proshivka\isledovania\2026-12-04-perf-overclock\`](2026-12-04-perf-overclock/README.ru.md)
 
 | Файл | Что внутри |
 |---|---|
@@ -661,7 +661,7 @@ cpufreq на будущее: своего драйвера у школы нет 
 
 ## Файлы и источники
 
-Эта папка (`Z:\proshivka\isledovania\2026-12-04-perf-overclock\oc-clock\`):
+Эта папка ([`Z:\proshivka\isledovania\2026-12-04-perf-overclock\oc-clock\`](2026-12-04-perf-overclock/oc-clock/)):
 - `REPORT-RU.md` — этот отчёт;
 - `pll-rate-table.csv` — кодировки RATE для 400..800 МГц (школа SC2000, не проверена на EXPEED6);
 - `movt_scan.txt` — лог скана movw/movt (0 попаданий в EG/ARM926);
@@ -679,10 +679,10 @@ cpufreq на будущее: своего драйвера у школы нет 
 - [SDK] `Z:\proshivka\mv10\socionext-docs\extracts\AD04-00113-3E_Milbeaut_SC2000.txt:60` («CortexA7-Quad 650MHz»);
 - [S] `Z:\proshivka\emulator\firmware\extracted\z50-eg-stock.bin` (0x1002bd9c, 0x1002d700, 0x11e0f390-0x11e0f5c0, 0x100208b4, 0x1062b070, литеральные пулы);
 - [S] `Z:\proshivka\mv10\evidence\camera\HWBOOT-4-2026-11-14.BIN` (0x1001276c, 0x10012ac0);
-- [S] `Z:\proshivka\линукс\sapp\build_sapp_linux.py` (36-46, 214-260 шаги 0xA1-0xA5);
-- [S] `Z:\proshivka\линукс\out\linux-r98-responsive\release\kernel.config` (436 CPU_FREQ off, 442 CPU_IDLE off), `...\release\board.dts` (29-31, 53);
-- [К] `Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt` (115 слотов, группы 1/7/10/13/15/25/28 — только Bluetooth);
-- [К] `Z:\proshivka\mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT` (400 МГц, ACTLR, замеры);
+- [S] [`Z:\proshivka\линукс\sapp\build_sapp_linux.py`](../linux-r1-r102/sapp/build_sapp_linux.py) (36-46, 214-260 шаги 0xA1-0xA5);
+- [S] [`Z:\proshivka\линукс\out\linux-r98-responsive\release\kernel.config`](../linux-r1-r102/out/linux-r98-responsive/release/kernel.config) (436 CPU_FREQ off, 442 CPU_IDLE off), `...\release\board.dts` (29-31, 53);
+- [К] [`Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-command-map.txt), `arm926-ipcu-handlers.txt` (115 слотов, группы 1/7/10/13/15/25/28 — только Bluetooth);
+- [К] [`Z:\proshivka\mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/camera/HWPROBE-4-2026-11-14.TXT) (400 МГц, ACTLR, замеры);
 - Контекст предыдущих раундов: [`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\REPORT-RU.md`](2026-12-04-cpu-fpu-clock/g-clock-overclock/REPORT-RU.md), [`Z:\proshivka\isledovania\2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md`](2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md), [`Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md), [`Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) §8.
 - [В] GP1/SC2000a: https://gethypoxic.com/blogs/technical/socionext-gp1-sc2000a-study ; пресс-релиз M10V: https://www.eu.socionext.com/assets/files/pr2017055-socionext-m10v.pdf
 
@@ -775,14 +775,14 @@ cpufreq на будущее: своего драйвера у школы нет 
 
 ### 2.1. Что это за блок
 
-- Это **2D-векторный GPU класса OpenVG**, ядро **SMAPH-F** (префикс DMP у расширений). Полный API стоковой прошивки Z50 C2.60: **111 функций vg\* (OpenVG 1.1) + 9 vgu\* + DMP-расширения (vgDrawPathDataDMP, vgImageSubDataYUVsemiplanarDMP, vgCreateImageMultiBufferPointerDMPX и др.) + 49 egl\* (EGL 1.4/1.5, eglGetPlatformDisplayEXT)** [S] `Z:\proshivka\mv10\evidence\z50-openvg-egl-entry-table.txt`, `z50-egl-entry-table.txt`. Таблицы в образе 0x11d0e300..ea98, функции в Thumb (0x104e1d71..).
+- Это **2D-векторный GPU класса OpenVG**, ядро **SMAPH-F** (префикс DMP у расширений). Полный API стоковой прошивки Z50 C2.60: **111 функций vg\* (OpenVG 1.1) + 9 vgu\* + DMP-расширения (vgDrawPathDataDMP, vgImageSubDataYUVsemiplanarDMP, vgCreateImageMultiBufferPointerDMPX и др.) + 49 egl\* (EGL 1.4/1.5, eglGetPlatformDisplayEXT)** [S] [`Z:\proshivka\mv10\evidence\z50-openvg-egl-entry-table.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/z50-openvg-egl-entry-table.txt), `z50-egl-entry-table.txt`. Таблицы в образе 0x11d0e300..ea98, функции в Thumb (0x104e1d71..).
 - Прерывания блока: **GEVG_GP (97), GEVG_PPF (98), GEVG_PSC (99)** [S] `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt:276-278`. GP = готовность/завершение, PPF/PSC = фазы конвейера (по названиям; точная семантика неизвестна) [Г].
 - **В RTOS-SDK (`m10v_ca7_rtos`) GPU НЕТ ВООБЩЕ**: grep "GEVG|OpenVG|SMAPH|vg_lite" по всем заголовкам `MILB_API\include\*.h` и `MILB_Header\include\*.h` — 0 файлов; в `fj/` тоже нет; в списке клоков `fj/system/src/top.c` IPU есть (50–400 МГц + TME 62.5–500 МГц, топ.с:362-394), GEVG-клока нет [SDK]. Драйвер GPU — это проприетарный мидл-варь выше SDK (в EG он свой: GpuDriver с командными каналами). То есть **из SDK взять готовый драйвер нельзя — только наши наработки из EG**.
 - В `m10v_mono` (Linux BSP 4.4.15) каталога `drivers/gpu` нет вовсе (полный список drivers: block clk clocksource dma i2c input mailbox mmc net pci pinctrl reset sniipcu spi tty uio usb video) [SDK]. Вендорский Linux вообще не использовал GPU (см. §6 — Qt/QWS поверх fbdev).
 
 ### 2.2. Формат команд и регистров (наш собственный РЕ-модель)
 
-Источник: `Z:\proshivka\emulator\emulator\qemu\nikon-z50-gpu.h` [S, read-only] — программная модель, снятая с билдеров команд EG (адреса 0x10486xxx — Z7 C3.80/порт Z50) и сверенная с replay_gpu.py.
+Источник: [`Z:\proshivka\emulator\emulator\qemu\nikon-z50-gpu.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-gpu.h) [S, read-only] — программная модель, снятая с билдеров команд EG (адреса 0x10486xxx — Z7 C3.80/порт Z50) и сверенная с replay_gpu.py.
 
 **Каналы:** 2 канала (ch0 = управление путями, ch1 = отрисовка). Команда = слово заголовка: `op = hdr&7` (op 2 — загрузка данных пути, бит 0x10000 = координаты; op 4 — запись регистра с байтовой маской, маска в битах 12..15; op 6 — запись подряд n регистров от `hdr>>16`), `n = ((hdr>>3)&255)+1` [S].
 
@@ -898,7 +898,7 @@ RTOS SDK: `MILB_API\include\im_xch.h` (драйвер "XH2D", заголовок
 
 Сравнение (все значения из файлов, пути указаны):
 
-| Опция | Наш r98 (`линукс\out\linux-r98-responsive\release\kernel.config`) | Socionext `milbeaut_defconfig` 4.4.15 | GoPro GP2 `milbeaut_m10v_defconfig` 4.19 | Ricoh GR III `milbeaut_ricoh_defconfig` 1.21.2 | Рекомендация |
+| Опция | Наш r98 ([`линукс\out\linux-r98-responsive\release\kernel.config`](../linux-r1-r102/out/linux-r98-responsive/release/kernel.config)) | Socionext `milbeaut_defconfig` 4.4.15 | GoPro GP2 `milbeaut_m10v_defconfig` 4.19 | Ricoh GR III `milbeaut_ricoh_defconfig` 1.21.2 | Рекомендация |
 |---|---|---|---|---|---|
 | PREEMPT | **PREEMPT_NONE** | PREEMPT=y | PREEMPT=y | PREEMPT=y | **ВКЛЮЧИТЬ CONFIG_PREEMPT** — все три вендора используют вытесняющее ядро; при NONE планировщик пробуждает UI с задержкой до кванта |
 | HZ | **100** | 100 (дефолт 4.4) | (NO_HZ_FULL) | (NO_HZ_FULL) | **250** (или NO_HZ_IDLE + 250); у GoPro/Ricoh NO_HZ_FULL — толстая настройка, нам достаточно 250 |
@@ -972,7 +972,7 @@ RTOS SDK: `MILB_API\include\im_xch.h` (драйвер "XH2D", заголовок
 - **Драйверы MPO/PSPR/SFLT/LLI/TM в SDK** — не найдены; идентификация в §4.4 частично по IRQ-именам и общим соображениям [Г].
 - **Декодер H.264 в SDK** — только enc-часть API в наших деревьях подтверждена; декодер, вероятно, в закрытых медиа-библиотеках EG [Г].
 
-*Конец отчёта HW. Папка с материалами: `Z:\proshivka\isledovania\2026-12-04-perf-overclock\hw-accel\`.*
+*Конец отчёта HW. Папка с материалами: [`Z:\proshivka\isledovania\2026-12-04-perf-overclock\hw-accel\`](2026-12-04-perf-overclock/hw-accel/).*
 
 
 ---
@@ -990,7 +990,7 @@ HW — аппаратные ускорители SDK, PB — методики о
 браузерные альтернативы — [`Z:\proshivka\isledovania\2026-12-04-linux-plan\L2-research-RU.md`](2026-12-04-linux-plan/L2-research-RU.md) (§2-§3).
 
 Классы доказательств: **[К]** — журналы камеры (список ниже), **[S]** — наш код/конфиги r98
-(`Z:\proshivka\линукс\out\linux-r98-responsive\`), **[SDK]** — вендорские исходники, **[W]** — веб (URL), **[Г]** —
+([`Z:\proshivka\линукс\out\linux-r98-responsive\`](../linux-r1-r102/out/linux-r98-responsive/)), **[SDK]** — вендорские исходники, **[W]** — веб (URL), **[Г]** —
 оценка/гипотеза (показана арифметика). Важная поправка к вводным: файлы
 `r96-*.log` и `r97-embed-click.log` — это прогоны **QEMU (virt)**, а не камеры: в них
 `Machine model: linux,dummy-virt`, `virtio_blk vda`, консоль `ttyAMA0` [К: заголовки файлов]. Камерные —
@@ -1269,9 +1269,9 @@ exmcu_linux.go:701, panel_touch_linux.go:145, lcd_linux.go:50], получают
 
 ## §5. Реализованные кандидаты (готовы к применению)
 
-Папка: `Z:\proshivka\isledovania\2026-12-04-perf-overclock\ui-perf\candidates\` — новые версии шести изменённых
+Папка: [`Z:\proshivka\isledovania\2026-12-04-perf-overclock\ui-perf\candidates\`](2026-12-04-perf-overclock/ui-perf/candidates/) — новые версии шести изменённых
 файлов + два новых тестовых файла + единый диф `r98-ui-candidates.diff` (метки `a/src/... b/src/...`) + `APPLY.txt`.
-Дерево `Z:\proshivka\линукс\` не трогалось; всё делалось в копии `C:\tmp\z50-perf\ui\`.
+Дерево [`Z:\proshivka\линукс\`](../linux-r1-r102/) не трогалось; всё делалось в копии `C:\tmp\z50-perf\ui\`.
 
 ### C2 — парный целочисленный энкодер YYUV (`lcd_pixels.go`, `menu_render_linux.go`)
 
@@ -1304,7 +1304,7 @@ exmcu_linux.go:701, panel_touch_linux.go:145, lcd_linux.go:50], получают
 
 ### Проверки
 
-- Хост-тесты (`C:\tmp\z50-perf\ui\app`, Go SDK проекта 1.24.4): **10/10 PASS** — старые `TestLCDColors`,
+- Хост-тесты ([`C:\tmp\z50-perf\ui\app`](2026-12-04-perf-overclock/ui-perf/app/), Go SDK проекта 1.24.4): **10/10 PASS** — старые `TestLCDColors`,
   `TestLCDPackingAndStride`, `TestNativeCursorMatchesFullFrame`, `TestPointerSpeedAcrossIntervals`,
   `TestCursorRenderCost` + новые `TestLCDYCbCrPairMatchesStdlib` (все (r,g)×4 blue×7 шагов второго пикселя
   + 200 000 случайных пар), `TestEncodeXRowsMatchesMenuEncoder` (64 сценария: случайные, плоские прогоны,
@@ -1381,7 +1381,7 @@ boot (boot_id в журнале различает).
 Дата: 2026-12-04. Составил агент PB по заданию координатора (проект «perf-overclock»).
 Ничего на камере не запускалось и не собиралось: исполнение — только за владельцем.
 Смежные агенты: OC (клоки/разгон), HW (ускорители в SDK), UI (медлительность UI). Дерево
-`Z:\proshivka\линукс\` правит другая сессия — этот отчёт его не изменяет.
+[`Z:\proshivka\линукс\`](../linux-r1-r102/) правит другая сессия — этот отчёт его не изменяет.
 
 Классы доказательств: **[К]** — камера (реальные журналы прочитаны и сверены), **[S]** — наш код /
 статика прошивки EG C2.60 / документация проекта, **[SDK]** — вендорские исходники того же IP,
@@ -1631,7 +1631,7 @@ REGGROUP 04280080
 ### Предпосылки
 
 - Комплект r98 уже на карте (если нет — `prepare-card.ps1` или `bt_console.py install`).
-- ПК: Python + pyserial, `Z:\proshivka\линукс\bt_console.py`; камера видна как COM-порт VID 0525 / PID a4a7.
+- ПК: Python + pyserial, [`Z:\proshivka\линукс\bt_console.py`](../linux-r1-r102/bt_console.py); камера видна как COM-порт VID 0525 / PID a4a7.
 - Порядок файлов в `/run/z50-log/Z50LINUX/`: по файлу на загрузку, имя `boot-<boot_id>.log`
   [S: `journal_linux.go:50`; К: r98-live-baseline].
 
@@ -2259,6 +2259,6 @@ CLOCK-ITOGI-RU.md` §2/3/7; `mv10\docs\08-…-RU.md`; `mv10\docs\48-…-RU.md` �
 (часть I §3, §6, §7); `firewere\firmware\include\hw\hw_map.h:72-92`;
 `линукс\{debugshell_linux.go, lcd_linux.go, lcd_sequence.txt, journal_linux.go, bt_console.py,
 verify_kit.py, README.md, build_lcd_release.py, kernel/z50-stage-led.patch,
-out\linux-r98-responsive\release\board.dts}`; `линукс\out\camera-runs\r98-live-baseline.txt`;
+out\linux-r98-responsive\release\board.dts}`; [`линукс\out\camera-runs\r98-live-baseline.txt`](../linux-r1-r102/out/camera-runs/r98-live-baseline.txt);
 `линукс\usbtrace\runs\lcd-probe-20261123\{emu-lcd-sequence.txt, 57-2016-peek.log}`;
 `mv10\apps\lcdsnap\{lcdsnap.c, README-RU.txt}`; `mv10\apps\` и `main\lcd\` (командные файлы u0/t1).

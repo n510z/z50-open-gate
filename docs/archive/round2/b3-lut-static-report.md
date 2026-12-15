@@ -2,7 +2,7 @@
 
 [Русская версия](b3-lut-static-report.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b3-lut-static\REPORT-RU.md, 2026-12-04.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b3-lut-static\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b3-lut-static/REPORT-RU.md), 2026-12-04.
 
 Date: 2026-12-04. Image: `eg1630_026000.bi` C2.60, base 0x10020000 (a local copy
 `<tmp>\z50-r2\work\b3\`). Methods: [STATIC] statics (decompiled code `<workspace>\firewere\firmware\auto\`,
@@ -238,4 +238,4 @@ task (instant application) works on camera [CAM doc 14], the other writes — no
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](../../../collection/README.md) (not included in the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.

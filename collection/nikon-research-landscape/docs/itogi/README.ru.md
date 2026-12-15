@@ -19,5 +19,5 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\isledovania (2026-11-24-socionext-lcd, 2026-12-03-github-round),
+workspace: [`isledovania`](../../../workspace-archive/isledovania/README.ru.md) (2026-11-24-socionext-lcd, 2026-12-03-github-round),
 2026-11-25…12-03.

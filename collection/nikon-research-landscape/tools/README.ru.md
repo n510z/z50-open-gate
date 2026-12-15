@@ -37,5 +37,5 @@
 
 ## Первоисточники
 
-workspace: `Z:\proshivka` (зеркало исходников `Z:\proshivka\mv10\sources` — см. раздел «Первоисточники» в README репозитория; точные рабочие папки скриптов в [`FILES.tsv`](FILES.tsv) не записаны).
+workspace: [`collection`](../../README.ru.md) (зеркало исходников [Указатель исходников (`sources`)](../docs/sources-mirror-index.ru.md) — см. раздел «Первоисточники» в README репозитория; точные рабочие папки скриптов в [`FILES.tsv`](FILES.tsv) не записаны).
 Даты файлов по [`FILES.tsv`](FILES.tsv): 2026-12-03 — 2026-12-04.

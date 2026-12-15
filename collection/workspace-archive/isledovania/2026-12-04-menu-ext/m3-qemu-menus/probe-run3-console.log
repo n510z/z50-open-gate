@@ -1,0 +1,12 @@
+{"step": "start", "session": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-095732\\a2emu-menu3", "t": 7909.9}
+{"step": "w00-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu3-095732\\a2emu-menu3\\frames\\w00-wait.png", "nonblack": 6180, "sha256": "0c94874746ae93bf", "t": 7924.5}
+{"step": "screen", "up": true, "t": 7929.5}
+{"step": "mgr-global", "lit": "0x1009127c", "g": "0xc18172d4", "g_words": ["0x10058fa5", "0x0", "0x0", "0x0", "0xc0200", "0x0", "0x20000", "0x0", "0xc181b090", "0x2000009"], "t": 7929.5}
+{"step": "app-object", "obj": "0xc1824ef8", "words": ["0x10000d4", "0x10208c8b", "0x1c", "0x2000", "0x1", "0x0", "0x4c505041", "0x56", "0x1000186", "0x4c697547", "0x31764576", "0x10058d9f", "0x0", "0x3", "0x102f12ed", "0x102f12fd", "0x102f15ed", "0x102f1627", "0x102f1637", "0x102f17d1", "0x102f18f7", "0x102f1911", "0x102f1913", "0x102f1923", "0x102f19d3", "0x102f19d7", "0x102f19db", "0x102f19df", "0x102f19e3", "0x1", "0x102f43fd", "0x102f5659", "0x102f5729", "0x102f5729", "0x102f5759", "0x0"], "
+{"step": "appctl", "state": [4, 2, 3246504300], "t": 7929.5}
+{"step": "input-handler", "slot_4c": "0x102f17d1", "index": "boot FUN_102f17d0", "t": 7929.5}
+{"step": "slot30-before", "value": "0x0", "t": 7929.5}
+{"step": "press-observed", "watch": ["0x10208d02", "0x1038449a", "0x102f17d0"], "t": 7929.5}
+{"step": "press-r0", "r0": "0x0", "t": 7929.6}
+{"step": "error", "error": "error: TypeError: int() can't convert non-string with explicit base", "t": 7935.6}
+{"step": "done", "outcome": "error: TypeError: int() can't convert non-string with explicit base", "wall": 28.9, "t": 7935.6}

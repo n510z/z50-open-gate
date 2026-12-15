@@ -94,6 +94,6 @@ SHA-256 `1511f3d6dde7d8f82865bba8cd3918abc1b915602a1aea11dfd6a5f26f5a53db`.
 ## Первоисточники
 
 Рабочее окружение: `b5-lut-fit` серии исследований 2026-12-03/04
-(`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b5-lut-fit\`) — там лежат скрипты
+([`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b5-lut-fit\`](../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b5-lut-fit/REPORT-RU.md)) — там лежат скрипты
 экспериментов, результаты подгонки NKC и камерные захваты. Готовые копии `.NKC` — в
 [lut/](../lut/README.ru.md).

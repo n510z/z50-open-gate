@@ -1,0 +1,141 @@
+{
+  "kit": "linux-r95-touch-desktop",
+  "eg_powerup": "stocknopd",
+  "hardware_validation": "pending",
+  "release_manifest": {
+    "target": "nikon-z50",
+    "hardware_validation": "pending",
+    "profile": "sapp2",
+    "kernel_revision": "linux-6.1.176.tar.xz sha256 aa19772dba40e9737356c00d0671cdedbe26cc895eff062868f0a1f688ae44f6",
+    "smp_patch_sha256": "d7af1da27a8e63244575dbd241027306e198d1fb5885f3e0313d289bf00aa987",
+    "kernel_stages_patch_sha256": "8eb63e01967c2662d606e48eb892486e9a6b0f8f1e3bc26bdc13d6b9c207f5ff",
+    "regions_end_exclusive": [
+      [
+        "reserved-0",
+        3753902080,
+        3758096384
+      ],
+      [
+        "zImage",
+        2181038080,
+        2184313976
+      ],
+      [
+        "kernel",
+        2147516416,
+        2154907872
+      ],
+      [
+        "initramfs",
+        2819620864,
+        2833258205
+      ],
+      [
+        "dtb",
+        2818572288,
+        2818575401
+      ],
+      [
+        "boot-service",
+        2684354560,
+        2684370944
+      ],
+      [
+        "bt-config",
+        3305754624,
+        3305758720
+      ],
+      [
+        "radio",
+        3238002688,
+        3244335104
+      ]
+    ],
+    "files": {
+      "board.dtb": {
+        "bytes": 3113,
+        "sha256": "39fa9e06210fd938c1f350740fd9682e3c98c6d0ea551bebefeb27c3fc90ee1a"
+      },
+      "board.dts": {
+        "bytes": 3388,
+        "sha256": "0a431fa796787ecf7086fb65cd049a128310a471ea506baec3657857086d2cd1"
+      },
+      "initramfs.cpio.gz": {
+        "bytes": 13637341,
+        "sha256": "3b042c0cebee1230a7ec9c5c32c2e0e6f38a2506d243d624b10cc298d1624401"
+      },
+      "kernel.config": {
+        "bytes": 59332,
+        "sha256": "fd41a242b750513b0a6630e3a26777a3135404fa8ac2b977a53d1d6ddcd3a481"
+      },
+      "measurements.json": {
+        "bytes": 770,
+        "sha256": "efa4bfc3a6d40e1841bb4c8a1bdf60ee5b4acaf3c0979a6733fd7ca852a0c544"
+      },
+      "zImage": {
+        "bytes": 3275896,
+        "sha256": "240be50eb2b96093e8e44ed3a2d7d773a651e69b29e3fa65f3c5590dee7642e3"
+      },
+      "System.map": {
+        "bytes": 1093927,
+        "sha256": "5fc56dad21083eaaa438a3366e8f249740e00a13308bcc1cf5be1060a2fff455"
+      }
+    },
+    "r48": "r47 + synthesized End Transfer completion (the Z50 DWC3 never raises EPCMDCMPLT; CLEAR_FEATURE(HALT) delayed status hung COM open); r46 + f_acm SEND_BREAK answered with ACK (upstream STALLs it; on the camera ep0 never recovers from that STALL: COM open timed out 68 s in r46) + ep0 SETUP/STALL card log; r40 loader/DTB (stocknopd); kernel = r45 (0x2b000004 bit 3 clear: USB enumerates on camera 2026-11-23) + dwc3 gadget data path trace (events, queue, giveback) and a 600 s monitor; r45 note: after the power-up writes (0x2b100004 = 0, +8 = 1, +c = 0) clear bit 3 of 0x2b000004 (0x3c -> 0x34) as stock USB start 0x10332850(0) -> 0x10330444(h, 2, 0); then GEVNTADR and SRAM 0x2aa10040 write tests (\"r45 result\"). USB hardware validation pending.",
+    "kernel_stages_source_sha256": "67cfc030c6ce123817f0166613eea0a1d9fa28ee2860d25d908eb232165607bd",
+    "direct_kernel": {
+      "zImage_sha256": "240be50eb2b96093e8e44ed3a2d7d773a651e69b29e3fa65f3c5590dee7642e3",
+      "Image_sha256": "30534efe756ee9b3d0c83e56f5241e059da27312116bd80e9c519218c0c8326a"
+    },
+    "ddr": "Load files in the original window, switch DDR from boot SRAM with IRQs masked, verify 32 sample addresses, locate and CRC-check staged regions before kernel entry.",
+    "card_kernel_format": "Image",
+    "upper_bank_boot": "On verified Image at 0xc0008000, enter it in place with DTB at 0xc8000000, initrd at 0xc8100000, and RAM limited to the upper 1 GiB.",
+    "r84": "R48 camera patches; Linux Bluetooth core with the H4 line discipline and the Milbeaut USIO driver; userspace drives the BCM43455 over UART_2 from the A7 with ARM926 held: MCU power, Broadcom patchram from the stock image, hci0. R79: the stock handshake with the power controller (listener request before prepare, replies to its status frames), prepare-off after power-off, GPIO data writes carry the pin mask, TCFLSH ioctl value, P8.13 released while on, bt pins / bt mcu / mcu console reports. R80: bt open works (TCFLSH result), bt frame FAMILY ROUTE HEX sends any transport frame, console frames of any family are logged for a moment. R81: console baud rates in bits per second, configured as raw 8N1 on the radio UART. R82: confirmed 115200 baud with RTS/CTS for all patch records and post-launch requests; corrected Linux H4 attach and handling of interrupted reads. R83: select a discovered Classic gamepad, pair through Linux management and route HID input to the cursor. R84: cached native YYUV menu, partial cursor updates and elapsed-time pointer movement.",
+    "r85": "BCM43455 SDIO bring-up. Probe explicitly from USB after the R84 radio power sequence.",
+    "r86": "Enable the SDIO1 CMD/DAT delay measured in stock WT03. Wi-Fi enumeration pending hardware test.",
+    "r87": "Fixed 1.8 V SDIO1 signaling from initial power-up. CMD5 returned three functions on hardware; kernel enumeration pending.",
+    "armel_wifi_tools_sha256": "6dd1a6d0f0552b92f69c3f206b576e9769c1e1525b5913e96b0c85389fb3e692",
+    "r90": "Enable ARM kuser helpers for the soft-float Wi-Fi clients.",
+    "r91": "Use the private runtime directory for wpa_cli sockets and add wifi test for DNS and HTTP.",
+    "r92": "Use the Go HTTP client for the connectivity check on Cortex-A7."
+  },
+  "addresses": {
+    "zImage": "0x80008000",
+    "dtb": "0xa8000000",
+    "initramfs": "0xa8100000"
+  },
+  "card_root": {
+    "SAPP.BIN": {
+      "bytes": 448,
+      "sha256": "0b6858fc44bec9df45b31927fa790f47e29859ddb4b0ca85151fd746852b87f3"
+    },
+    "LNXSTG.BIN": {
+      "bytes": 8408,
+      "sha256": "8203a497fae5bc8562a0002d69b10b7ef1d9cabe3f3070d846ee4a5c4f7ef03d"
+    },
+    "BOOTLOG.BIN": {
+      "bytes": 512,
+      "sha256": "56b576ac31e6192738e52ebc8fbfffae2e1deff438325646df58bc73fc4369ee"
+    },
+    "KERNLOG.BIN": {
+      "bytes": 262144,
+      "sha256": "a6628301217c636fd5e8eca4cf5fc7f97626bc4c73a6de3423423ee3c160f2a0"
+    },
+    "ZIMAGE": {
+      "bytes": 6618036,
+      "sha256": "30534efe756ee9b3d0c83e56f5241e059da27312116bd80e9c519218c0c8326a"
+    },
+    "Z50.DTB": {
+      "bytes": 3113,
+      "sha256": "39fa9e06210fd938c1f350740fd9682e3c98c6d0ea551bebefeb27c3fc90ee1a"
+    },
+    "INITRD.GZ": {
+      "bytes": 13637341,
+      "sha256": "3b042c0cebee1230a7ec9c5c32c2e0e6f38a2506d243d624b10cc298d1624401"
+    },
+    "DESK93.SFS": {
+      "bytes": 215404544,
+      "sha256": "84b57676d3575027e2ba3a18fcbf232053308df5596a7e60c765ef37fa486a50"
+    }
+  }
+}

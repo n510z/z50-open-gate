@@ -60,7 +60,7 @@ GEVNTADR не принял ни один адрес, включая стоков
 ## Откат
 
 - Вернуть `rollback-WI\EG1630WI.BIN` в корень (а `EG1630XV.BIN` убрать) и обновить из меню.
-- Если камера после обновления не стартует: снять аккумулятор, вставить снова. Если не помогает — путь SAPP (Playback + Menu + OK) работает независимо от прошивки. По образцу WN (resume-r12, `mv10/apps/fwpatch/build_sapp_recovery.py`, патч-лист WM←WN) собирается копия в ОЗУ с восстановленными байтами WI. Нужные 74 байта — `changed_offsets` и `edits[].expected_hex` в `out/EG1630XV.json`. Заранее этот комплект **не собран**.
+- Если камера после обновления не стартует: снять аккумулятор, вставить снова. Если не помогает — путь SAPP (Playback + Menu + OK) работает независимо от прошивки. По образцу WN (resume-r12, [`mv10/apps/fwpatch/build_sapp_recovery.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_recovery.py), патч-лист WM←WN) собирается копия в ОЗУ с восстановленными байтами WI. Нужные 74 байта — `changed_offsets` и `edits[].expected_hex` в `out/EG1630XV.json`. Заранее этот комплект **не собран**.
 
 ## Что делать с результатом
 

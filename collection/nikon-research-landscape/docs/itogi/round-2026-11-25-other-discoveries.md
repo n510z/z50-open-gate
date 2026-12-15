@@ -2,10 +2,10 @@
 
 [Русская версия](round-2026-11-25-other-discoveries.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-11-24-socionext-lcd (the research results of 2026-11-24/25), 2026-11-25.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-11-24-socionext-lcd`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/README.md) (the research results of 2026-11-24/25), 2026-11-25.
 
 Date: 2026-11-25 (early morning). Compiled by the coordinator from the round agents' reports
-(the workspace folder `isledovania/2026-11-24-socionext-lcd`). Linux-LCD is split out separately:
+(the workspace folder [`isledovania/2026-11-24-socionext-lcd`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/README.md)). Linux-LCD is split out separately:
 [`2026-11-25-LINUX-Z50-ITOGI-RU.md`](../../../workspace-archive/isledovania/2026-11-25-LINUX-Z50-ITOGI-RU.md). Full primary sources: `mv10/docs/47` (ecosystem/open
 gate/emulator), `docs\49` (similar processors), the agent reports in their folders.
 

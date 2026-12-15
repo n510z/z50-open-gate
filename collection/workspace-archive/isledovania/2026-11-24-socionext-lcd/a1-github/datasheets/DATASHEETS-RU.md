@@ -1,6 +1,6 @@
 # Даташиты и пресс-релизы Socionext — что скачано 2026-11-24 (A1)
 
-Папка: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a1-github\datasheets\` (PDF) и `datasheets\txt\` (текст через pdftotext).
+Папка: [`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a1-github\datasheets\`](./) (PDF) и `datasheets\txt\` (текст через pdftotext).
 Источники: Wayback Machine по `socionextus.com` (снимки без панели, `id_`) и живые пресс-релизы `socionext.com`.
 Сырые логи: [`LIST.md`](LIST.md) (1-й проход), [`LIST-2.md`](LIST-2.md) (2-й проход, curl). Сравнение с имеющимся — по SHA-256 с
 `mv10\socionext-docs\{pdf,downloads}`. Скрипты: `scripts\datasheets_fetch.py`, `scripts\datasheets_fetch2b.sh`.

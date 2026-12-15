@@ -2,7 +2,7 @@
 
 [Русская версия](pdaf-row-limit-dossier.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md, 2026-11-20.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/29-PDAF-ROW-LIMIT-DOSSIER-RU.md), 2026-11-20.
 
 Date: 2026-11-20 (early morning). Answers question No. 1 of doc 28 «[28-ITOG-20-11-I-VOPROSY-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/28-ITOG-20-11-I-VOPROSY-RU.md)»
 (document not included in the repository).
@@ -387,9 +387,9 @@ The correction paths (by ascending risk):
 
 ### 10.4 QEMU: the generator does not run at load [QEMU]
 
-`emulator/emulator/pdaf_gen_probe.py` (new): Z1 with reset at 0x1025BEC0, 0x101487D8, 0x10148618, 0x1020474C, 0x101469CA,
+[`emulator/emulator/pdaf_gen_probe.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/pdaf_gen_probe.py) (new): Z1 with reset at 0x1025BEC0, 0x101487D8, 0x10148618, 0x1020474C, 0x101469CA,
 0x101DB4E4, 0x10348F5C, 0x1025B6FC, 0x101DB166 + Z2 at 0x2006B3E0; stock EG, 900 s of host time (the report
-`emulator/reports/s166-pdaf-gen-probe.json`). Only the reads of items `0x101DB166` fired (ids 2, 0x16, 0x19, 0x17, 0x14,
+[`emulator/reports/s166-pdaf-gen-probe.json`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/reports/s166-pdaf-gen-probe.json)). Only the reads of items `0x101DB166` fired (ids 2, 0x16, 0x19, 0x17, 0x14,
 0x2E — not ours; the limit of 6 hits). **The generator, both inits, the rebuild, the item save — not once.** The item descriptor
 0x0C in QEMU is already in place: {ptr 0x80660000, 0xDFFF8}, bank 0x0C {0x12CE0000, 0x130C0000} — the item is loaded from NOR by the common
 NVRAM loader. Conclusion: at load the map is not generated but read ready-made; editing the `.data` table in a build without
@@ -413,7 +413,7 @@ The working workaround is unchanged — window start 26 (doc 25 §6).
 ## Provenance
 
 Archival document: `workspace: Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md`, 2026-11-20.
-The "doc NN" numbering in the text is the numbering of the source document tree `Z:\proshivka\mv10\docs\`;
+The "doc NN" numbering in the text is the numbering of the source document tree [`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs);
 they are not part of the collection:
 
 | Number in the text | Source file |

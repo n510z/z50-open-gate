@@ -237,7 +237,7 @@ went the wrong way and stopped on the JPEG core.
 
 **USB (not complete).** `usbip=./usb.sock` plugs a cable into the
 camera's USB-C port and serves it over USB/IP. A socket path must start
-with `/` or `.`; otherwise the option reads it as `host:port`.
+with `/` or [`.`](./); otherwise the option reads it as `host:port`.
 `z63-tools/ptp.py` is a USB/IP + PTP client for poking at it. See "What
 does not work yet" for where it stops.
 

@@ -1,7 +1,7 @@
 # ИТОГИ ПО LINUX НА NIKON Z50 — все открытия агентов раунда 24–25.11.2026
 
 Дата: 2026-11-25 (раннее утро). Составил координатор по отчётам всех агентов раунда
-(`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\`) и собственным проверкам.
+([`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\`](2026-11-24-socionext-lcd/README.ru.md)) и собственным проверкам.
 Подробные первоисточники: [`Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md) (ЖК),
 `docs\47` (экосистема/эмулятор), `docs\49` (похожие процессоры), `docs\45` (USB, решён ранее).
 
@@ -34,7 +34,7 @@
   проблема РАНЬШЕ панели. **Числовой критерий успеха любого опыта: `peek 0x20145214` ≠ 0.**
 - **[S+К] Ключевая находка раунда (агент A3, проверена координатором по исходнику загрузчика):**
   наш **SAPP-загрузчик сам при загрузке** выполняет перенастройку клок-домена дисплея
-  (`DOM8_ASM` в `линукс\sapp\build_sapp_linux.py` — та же последовательность, что стоковая `FUN_1024d00c`:
+  (`DOM8_ASM` в [`линукс\sapp\build_sapp_linux.py`](../linux-r1-r102/sapp/build_sapp_linux.py) — та же последовательность, что стоковая `FUN_1024d00c`:
   домен 8 вкл → конфиг 0x2C/3 → выкл → селектор 9) и шлёт блоку `0x04287000` boot-команды 0, 1, 3
   (`MBOX_ASM`; на камере зафиксировано «answered 0/1/3, status 0x3F → 0x34»).
   Команда 3 **выключает остров «группа 3» = захват сенсора** — в стоке с живой картинкой он включён
@@ -97,7 +97,7 @@
 
 ## 5. Готовые команды для камеры (версия 3, разделяющая схема)
 
-Папка `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\main\lcd\`, генератор `make_replay14.py`
+Папка [`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\main\lcd\`](2026-11-24-socionext-lcd/main/lcd/), генератор `make_replay14.py`
 (каждая строка проверена синтаксисом; прежние версии в `_v1-superseded-24-11\`, `_v2-superseded-24-11\`).
 Подавать после `replay-10-noise-start.txt` (лучший статический прогон) через USB-консоль.
 
@@ -163,7 +163,7 @@ GRALP не трогать (см. §4).
   комплект `out\kit-r1\{SNAKE.NKA, Z50.DTB, linuxapp.dts, manifest.json, LNXCRC.TXT}` (манифест с SHA-256
   всех образов; при сборке агент доводил CRC NKA отладочными скриптами `out\_crc_debug*.py`).
   **Исполнением не проверен; на камере не запускался.** Следующий шаг — `test_linuxapp.py` на Unicorn
-  (стенд `emulator\emulator\test_apps_s140.py`) и `notes\HANDOFF-STEPS-RU.md`.
+  (стенд [`emulator\emulator\test_apps_s140.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/test_apps_s140.py)) и `notes\HANDOFF-STEPS-RU.md`.
 - Условия входа и состояние стока (MMU вкл, TTBR0 0x10030000, SCTLR M/C/I, VBAR 0x10034140, GICD 0x04301000,
   GICC 0x04302000, MPIDR 0x80000F00/01, ACTLR 0x6040) — [`a4-linuxapp\INTERIM-RU.md`](2026-11-24-socionext-lcd/a4-linuxapp/INTERIM-RU.md) §1.
 - **ACTLR расшифрован по TRM Cortex-A7** (docs/49): 0x6040 = L1PCTL 11b (сброс) + SMP=1; бита включения L2

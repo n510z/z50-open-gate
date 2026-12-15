@@ -2,7 +2,7 @@
 
 [Русская версия](49-similar-soc-open-docs-analogs.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md, 2026-11-24.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md), 2026-11-24.
 
 
 The user's idea: even if the processor is not the same one, similar processors (the same ARM cores, the same class of blocks) have public manuals and drivers — with them our blocks, for which there is no datasheet, can be read.

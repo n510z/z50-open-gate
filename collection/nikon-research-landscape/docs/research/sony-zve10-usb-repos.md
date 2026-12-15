@@ -2,7 +2,7 @@
 
 [Русская версия](sony-zve10-usb-repos.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\40-SONY-ZVE10-USB-REPOS-RU.md, 2026-11-22.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\40-SONY-ZVE10-USB-REPOS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/40-SONY-ZVE10-USB-REPOS-RU.md), 2026-11-22.
 
 > Update 2026-11-22: r39 booted; USB still does not work. The results, the corrections of earlier
 > conclusions and r40 are in document 42 of the source tree (document not included in this repository;
@@ -88,12 +88,12 @@ creators-app-patcher, tether-studio.
 
 ## Provenance
 
-- workspace: Z:\proshivka\mv10\docs\40-SONY-ZVE10-USB-REPOS-RU.md (this document), 2026-11-22.
-- workspace: Z:\proshivka\mv10\sources\zve10-2026-11-22\ — the 12 downloaded ZV-E10 repositories.
-- workspace: Z:\proshivka\mv10\sources\sony-zve10-gpl-2.02\ — the GPL kernel of the Sony ZV-E10 2.02
+- workspace: [`mv10/docs/40-SONY-ZVE10-USB-REPOS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/40-SONY-ZVE10-USB-REPOS-RU.md) (this document), 2026-11-22.
+- workspace: [Source index (`zve10-2026-11-22`)](../sources-mirror-index.md) — the 12 downloaded ZV-E10 repositories.
+- workspace: [Source index (`sony-zve10-gpl-2.02`)](../sources-mirror-index.md) — the GPL kernel of the Sony ZV-E10 2.02
   (linux-kernel.tar.gz from the Sony server; only the USB parts were unpacked).
 - Document numbers of the source tree in the text: "document 42" —
-  Z:\proshivka\mv10\docs\42-USB-R39-RESULT-R40-RU.md (the r39/r40 results; document not included in
+  [`Z:\proshivka\mv10\docs\42-USB-R39-RESULT-R40-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/42-USB-R39-RESULT-R40-RU.md) (the r39/r40 results; document not included in
   this repository). The artifacts named in the text — the loader `out/linux-r32`, the test
   `sapp/test_r32_clkrst.py`, the call map `scratchpad scan_clkrst.py` — are files of the source working
   tree and are not part of the collection.

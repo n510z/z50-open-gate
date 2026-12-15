@@ -1,0 +1,40 @@
+missing settings
+773.38 web request id=10485774
+774.79 web focus polls=0
+missing settings
+775.65 web request id=10485774
+777.00 web focus polls=0
+DONE
+
+Name: JWM
+Class: N/A
+PID: 226
+Window manager's "showing the desktop" mode: N/A
+window 0x00a0000e browser.py.Browser.py
+887.80 settings request
+905.91 settings launcher returned
+905.91 Browser request
+906.81 Browser request sent
+10485774
+907.89 Browser sampled
+907.89 Settings request
+908.85 Settings request sent
+14680071
+909.86 Settings sampled
+909.86 Browser request
+910.49 Browser request sent
+10485774
+911.70 Browser sampled
+911.70 Settings request
+912.70 Settings request sent
+14680071
+913.81 Settings sampled
+DONE
+
+settings 552.5 ms confirmed
+web 572.7 ms confirmed
+settings 609.1 ms confirmed
+web 1057.8 ms confirmed
+settings 575.4 ms confirmed
+web 546.3 ms confirmed
+DONE

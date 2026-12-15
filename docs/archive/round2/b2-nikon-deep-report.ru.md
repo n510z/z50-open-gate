@@ -2,7 +2,7 @@
 
 [English version](b2-nikon-deep-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b2-nikon-deep\REPORT-RU.md, 2026-12-04.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b2-nikon-deep\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b2-nikon-deep/REPORT-RU.md), 2026-12-04.
 
 
 Агент B2, 2026-12-04. Образ для проверки: `<tmp>\z50-r2\img\EG1630WO.BIN` — отладочная
@@ -437,4 +437,4 @@
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](../../../collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

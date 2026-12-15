@@ -102,7 +102,7 @@ cp10/cp11 с отсутствием FPU и SIMD; (б) все три аппара
 
 ## 2. Щуп HWPROBE5 — необязательное подтверждение одним прогоном
 
-Папка `Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\f-fpu-neon\`. Один запуск записывает в `A:\HWPROBE5.TXT`
+Папка [`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\f-fpu-neon\`](2026-12-04-cpu-fpu-clock/f-fpu-neon/). Один запуск записывает в `A:\HWPROBE5.TXT`
 всё сразу: ID-регистры (включая никогда не читавшиеся ID_ISAR5, ID_MMFR4 и слоты c0,c3), затем на каждом ядре —
 SCR, запись NSACR, три записи CPACR, выполнение VFP- и NEON-команды при стоковом CPACR, и (только если бы доступ
 удержался) чтение FPSID/MVFR, включение FPEXC.EN и вычислительные доказательства. Итог — строка `FPU_PRESENT=`:
@@ -207,13 +207,13 @@ SCR, запись NSACR, три записи CPACR, выполнение VFP- и
 
 ## 6. Файлы
 
-- `Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\f-fpu-neon\` — щуп, стенд, журналы трёх сценариев (`out\`),
+- [`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\f-fpu-neon\`](2026-12-04-cpu-fpu-clock/f-fpu-neon/) — щуп, стенд, журналы трёх сценариев (`out\`),
   сканы (`out\cp15-raw-scan.txt`, `out\vfp-scan-own-mode.txt`, скрипты `scan_*.py`), черновик агента F
   (`agent-f-draft\`, файлы с суффиксом `-draft`).
-- `Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\` — отчёт агента G и `CLKPROBE.NKA`
+- [`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\`](2026-12-04-cpu-fpu-clock/g-clock-overclock/) — отчёт агента G и `CLKPROBE.NKA`
   (пункты «загрузчик не пишет клоки» и «movw/movt нет» читать с поправками §3.2).
 - Камера: `Z:\proshivka\mv10\evidence\camera\HWPROBE-{3,4}-2026-11-14.TXT`,
-  `Z:\proshivka\линукс\out\camera-runs\run28-20261122-150326\KERNLOG.TXT`, `run43-20261123-003209\KERNLOG.TXT`.
+  [`Z:\proshivka\линукс\out\camera-runs\run28-20261122-150326\KERNLOG.TXT`](../linux-r1-r102/out/camera-runs/run28-20261122-150326/KERNLOG.TXT), `run43-20261123-003209\KERNLOG.TXT`.
 - TRM: `C:\tmp\z50-r3\work\coord\trm-a7\cortex-a7-r0p3_djvu.txt` (строки 10096–10255 — ACTLR и CPACR);
   QEMU v9.2.0: `C:\tmp\z50-r3\work\coord\qemu-src\{vfp.decode,translate-vfp.c,cpu.h}`.
 

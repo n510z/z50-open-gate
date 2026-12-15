@@ -2,7 +2,7 @@
 
 [Русская версия](PUBLISHING.ru.md)
 
-Step-by-step guide: turning the folders under `Z:\proshivka\github2\` into separate GitHub repositories, what goes into a Release and in which order. Run every command on a local disk (not on the network drive `Z:`).
+Step-by-step guide: turning the folders under [`Z:\proshivka\github2\`](./) into separate GitHub repositories, what goes into a Release and in which order. Run every command on a local disk (not on the network drive `Z:`).
 
 **[Current Linux 33B.2 + RETRO3 release](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2)**. The original publishing plan follows. r102 and r103 are historical. Keep dumps, Nikon images and private data out of Git.
 
@@ -42,7 +42,7 @@ Every repository has a `.gitignore` that hides these classes of files. Check the
 1. **Owner name** — the GitHub user or organisation. It is substituted into the links between repositories.
   2. **License.** A free license is chosen (the decision of the project maintainers of 2026-12-06): every repository except `z50-qemu-emulator` is published under GNU GPL v3.0 or later (the text is the `LICENSE` file in the root of each repository); `z50-qemu-emulator` under GNU GPL v2.0 or later (`COPYING`; `NOTICE.md` names the origin: the port derives from WonderLantern/z30-qemu). Files under another license keep it and are listed in the "License and rights" section of every README: the third-party code of WonderLantern/nikon-fw-key-tool (GPL-3.0) and abaeyens/qemu-expeed (GPL-2.0-or-later), kernel fragments (GPL-2.0) in `z50-linux`, T-Kernel 2.0 derivatives in `z50-ghidra` (T-Kernel headers: T-License 2.x) and `z50-firmware-reconstruction` (T-License 2.0). Whoever reuses the materials must name this repository and the original projects of the Credits sections. Read the license sections once more before uploading.
 3. **Firmware derivatives and research images in Releases.** K1/K1b were verified by booting in QEMU only and were never flashed; the same applies to WO-A1. The EG-RECON images are our own builds from sources (v2 with the official T-Kernel 2.0 kernel under the T-License), executed in QEMU and Unicorn only; **they must never be flashed onto a camera**: the file is padded to the size of the whole EG flash partition, and flashing it would overwrite the entire module. Publishing derivatives of Nikon code is your decision and your risk.
-4. **Private data.** Before publishing, search the copy of the collection for `C:\Users`, `Z:\proshivka` outside the "Provenance" blocks, IP addresses, names and logins, memory-card listings inside camera run logs.
+4. **Private data.** Before publishing, search the copy of the collection for `C:\Users`, [`Z:\proshivka`](README.md) outside the "Provenance" blocks, IP addresses, names and logins, memory-card listings inside camera run logs.
 
 ## 4. Procedure
 
@@ -108,7 +108,7 @@ The exact arguments, file names and SHA-256 values are in the [`release/README.m
 
 ## Provenance
 
-workspace: `Z:\proshivka\github\` (repository collection, 2026-12-06 — 2026-12-07); auxiliary check scripts — `C:\tmp\z50-audit-tools\` (`audit.py`, `normalize_tags.py`, `normalize_pairs.py`, `rewrite_cross_links.py`).
+workspace: [`github`](./) (repository collection, 2026-12-06 — 2026-12-07); auxiliary check scripts — `C:\tmp\z50-audit-tools\` (`audit.py`, `normalize_tags.py`, `normalize_pairs.py`, `rewrite_cross_links.py`).
 
 ## YA · publishing z50-sd-mods alone
 

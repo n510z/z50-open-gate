@@ -1,6 +1,6 @@
 # L1: локальный аудит Linux-части проекта Z50 (2026-12-04)
 
-Аудит выполнен только по локальным материалам: исходники Z:\proshivka\линукс\, декомпиляция прошивки Z:\proshivka\firewere\ (INDEX.csv и firmware\auto\), документация Z:\proshivka\mv10\docs\, журналы камер линукс\out\camera-runs\, предыдущие сводки isledovania\, входы сборки ядра. Внешние данные (браузеры, чужие камеры) - задача L2, здесь не рассматриваются.
+Аудит выполнен только по локальным материалам: исходники [`Z:\proshivka\линукс\`](../../linux-r1-r102/), декомпиляция прошивки [`Z:\proshivka\firewere\`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) (INDEX.csv и firmware\auto\), документация [`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs), журналы камер линукс\out\camera-runs\, предыдущие сводки isledovania\, входы сборки ядра. Внешние данные (браузеры, чужие камеры) - задача L2, здесь не рассматриваются.
 
 Классы доказательств: [К] - камера (реальные логи), [S] - статический анализ штатной прошивки/декомпиляция, [SDK] - вендорские исходники того же IP, [Q] - модель QEMU, [U] - Unicorn, [Г] - гипотеза/оценка.
 
@@ -21,7 +21,7 @@
 
 | Что | Значение | Источник |
 |---|---|---|
-| Новейший комплект | **linux-r95-touch-desktop** (рабочий стол + bluetoothd + HID + сенсорная панель), из него r94-desktop-hid и r93-desktop-webkit | `линукс\out\linux-r95-touch-desktop\manifest.json`, `build_lcd_release.py:314-318` [S] |
+| Новейший комплект | **linux-r95-touch-desktop** (рабочий стол + bluetoothd + HID + сенсорная панель), из него r94-desktop-hid и r93-desktop-webkit | [`линукс\out\linux-r95-touch-desktop\manifest.json`](../../linux-r1-r102/out/linux-r95-touch-desktop/manifest.json), `build_lcd_release.py:314-318` [S] |
 | Последний **камера-проверенный** | **linux-r92-wifi-http** (2026-12-04 10:05: DNS+HTTP через wlan0 подтверждены на камере) | `линукс\out\camera-runs\r92-internet-20261204-100529.txt` [К] |
 | Ядро | Linux 6.1.176 (fdb6fcb41cc7), патчи [`milbeaut-smp-bounds.patch`](../../linux-r1-r102/milbeaut-smp-bounds.patch), [`kernel-stages.patch`](../../linux-r1-r102/kernel-stages.patch), `z50-stage-led.patch`, [`z50-wifi-sdhci.patch`](../../linux-r1-r102/kernel/z50-wifi-sdhci.patch) | `build-kernel.sh:9-19`, `manifest.json` [S] |
 | Профиль | sapp2 + 2 ГиБ DDR ( Regions: kernel 0x80080000, DTB/initramfs 0xA8xxxxxx, radio 0xC1000000, boot-service 0xA0000000, bt-config 0xC509D000) | `build_lcd_release.py:218-279`, `manifest.json` [S] |
@@ -198,7 +198,7 @@
 
 ## §4. Аппаратные медиаблоки SoC
 
-Источники: `firewere\firmware\include\hw\hw_map.h` + `hw_map_ext.h` [S/К/М], таблица IRQ SoC из трёх образов (`mv10\evidence\irq-name-table-z50-z6-z30.txt`) [S], стенд кодера `isledovania\2026-11-24-socionext-lcd\a2-emulator\out\enc\encoder-lab.json` [U], docs/47 §6-7 [К/S/U], вендорский SDK `mv10\sources\m10v_ca7_rtos\target\cpu_tkernel\basefw\{MILB_API,fj}` [SDK].
+Источники: `firewere\firmware\include\hw\hw_map.h` + `hw_map_ext.h` [S/К/М], таблица IRQ SoC из трёх образов ([`mv10\evidence\irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt)) [S], стенд кодера [`isledovania\2026-11-24-socionext-lcd\a2-emulator\out\enc\encoder-lab.json`](../2026-11-24-socionext-lcd/a2-emulator/out/enc/encoder-lab.json) [U], docs/47 §6-7 [К/S/U], вендорский SDK `mv10\sources\m10v_ca7_rtos\target\cpu_tkernel\basefw\{MILB_API,fj}` [SDK].
 
 | Блок | База | IRQ (SPI) | Класс | Известный интерфейс / состояние | SDK-исходники для Linux-драйвера |
 |---|---|---|---|---|---|
@@ -252,7 +252,7 @@
 
 Гипотезы [Г - все требуют read-only пробы]:
 - В школе M10V частота CPU = собственная PLL (PL01/PL02), кодировка `PLLCNT6.P01RATE ≈ МГц x 10 / 40`; SC2000 в SDK пишет 0x10A410A4 → 656 МГц при 4 x A7 (docs/13 §1.2). CGU школы - 0x1D021000-семейство; на Z50 база может быть другой (25-я страница passes не подтверждена).
-- У MB86S7x частоту PLL1 запрашивают через IPCU-mailbox у вспомогательного ядра (команда 0x0B2); у Z50 карта команд IPCU/ARM926 (`mv10\evidence\arm926-ipcu-command-map.txt`) содержит только Bluetooth CAM_* - группа clock/PM не размечена [Г: там и может сидеть API частоты].
+- У MB86S7x частоту PLL1 запрашивают через IPCU-mailbox у вспомогательного ядра (команда 0x0B2); у Z50 карта команд IPCU/ARM926 ([`mv10\evidence\arm926-ipcu-command-map.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-command-map.txt)) содержит только Bluetooth CAM_* - группа clock/PM не размечена [Г: там и может сидеть API частоты].
 - Порядок безопасных проб (docs/13 §1.5): (1) чтение кандидатов CGU по пропускам page table; (2) разметка IPCU-команд по обработчикам ARM926 (`arm926-ipcu-handlers.txt`); (3) тест протокола записи на делителе 400→200 (ACLK400 - только 400/200 по mainline clk-mlb01.c); (4) корреляция PLLCNT с бенчмарком; (5) только затем retune. Риски: напряжение ведёт ARM926 (таблиц у Z50 в EG не найдено), DRAM-домен сидит рядом (CLKSEL10).
 - Честная оценка: путь «прочитать - найти - аккуратно поднять» - недели работы с риском батарейки; выгоднее всего на текущий момент C6 (+3x память, уже включено под Linux) и C1.
 

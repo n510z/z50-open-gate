@@ -2,10 +2,10 @@
 
 [English version](round-2026-11-25-other-discoveries.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-11-24-socionext-lcd (итоги исследований 24–25.11.2026), 2026-11-25.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-11-24-socionext-lcd`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/README.ru.md) (итоги исследований 24–25.11.2026), 2026-11-25.
 
 Дата: 2026-11-25 (раннее утро). Составил координатор по отчётам агентов раунда
-(рабочая папка `isledovania/2026-11-24-socionext-lcd`). Linux-ЖК вынесен отдельно:
+(рабочая папка [`isledovania/2026-11-24-socionext-lcd`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/README.ru.md)). Linux-ЖК вынесен отдельно:
 [`2026-11-25-LINUX-Z50-ITOGI-RU.md`](../../../workspace-archive/isledovania/2026-11-25-LINUX-Z50-ITOGI-RU.md). Полные первоисточники: `mv10/docs/47` (экосистема/open
 gate/эмулятор), `docs\49` (похожие процессоры), отчёты агентов в их папках.
 

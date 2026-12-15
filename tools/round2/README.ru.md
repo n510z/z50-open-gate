@@ -57,5 +57,5 @@
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\` (рабочие папки серии),
+- workspace: [`isledovania/2026-12-03-round2-lut-opengate`](../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.ru.md) (рабочие папки серии),
   файлы датированы 2026-12-03…2026-12-04 по [FILES.tsv](FILES.tsv).

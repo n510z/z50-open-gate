@@ -17,8 +17,8 @@
 
 ## 1. Сводка состояния на 16.12.2026
 
-**Что это.** `Z:\proshivka\github2` — коллекция репозиториев исследований Nikon Z50 (EXPEED 6 / Milbeaut M10V, прошивка
-C2.60). Её собрали из `Z:\proshivka\github` (состояние 07.12) и рабочей папки `Z:\proshivka` (результаты по 16.12).
+**Что это.** [`Z:\proshivka\github2`](./) — коллекция репозиториев исследований Nikon Z50 (EXPEED 6 / Milbeaut M10V, прошивка
+C2.60). Её собрали из [`Z:\proshivka\github`](./) (состояние 07.12) и рабочей папки [`Z:\proshivka`](README.ru.md) (результаты по 16.12).
 Каждая папка `z50-*` — будущий отдельный репозиторий GitHub. `releases/` — вложения GitHub Release, а не дерево git.
 
 **Метки достоверности** (обязательны в каждом новом документе и таблице):
@@ -71,12 +71,12 @@ C2.60). Её собрали из `Z:\proshivka\github` (состояние 07.12
 | [`z50-sd-mods/docs/`](https://github.com/n510z/z50-sd-mods/tree/main/docs) | передачи и результаты на камере по SD/LUT (`NN-Z50-…-RU.md`) | новые передачи по SD-меню, LUT, цвету |
 | [`z50-open-gate/docs/dec2026/`](../docs/dec2026/) | Open Gate: камера, пределы, OG30, передачи | новые отчёты Open Gate |
 | `z50-open-gate/tools/s<NNN>-tools/` | скрипты серий S172…S174 (`s228_wide.py` и др.) | новая серия = новая папка `s<NNN>-tools` с [`README.ru.md`](README.ru.md) |
-| [`z50-qemu-emulator/workspace-2026-12-16/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) | снимок рабочей папки эмулятора: отчёты `S###-*.md`, [`docs/`](../docs/), [`tools/`](tools/), `emulator/` | новые этапы: `S<номер>-<тема>-RU.md`; при большом обновлении — новый снимок `workspace-<дата>` |
+| [`z50-qemu-emulator/workspace-2026-12-16/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) | снимок рабочей папки эмулятора: отчёты `S###-*.md`, [`docs/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/docs), [`tools/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/tools), [`emulator/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/emulator) | новые этапы: `S<номер>-<тема>-RU.md`; при большом обновлении — новый снимок `workspace-<дата>` |
 | [`z50-qemu-emulator/patches/`](https://github.com/n510z/z50-qemu-emulator/tree/main/patches) | оверлеи QEMU и модели устройств | изменения моделей: новая папка `models-<дата>` |
-| [`z50-linux/`](https://github.com/n510z/z50-linux) | `src-linux4-stageB2` (актуальные исходники), `src-linux4-v32`, [`docs/`](../docs/) + [`docs/dec2026/`](../docs/dec2026/), `research-2026-12/` | исходники — в соответствующую `src-*`; передачи — [`docs/dec2026/`](../docs/dec2026/); журналы и прогоны — `research-2026-12/` |
-| [`z50-firmware-re/mv10-workspace/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) | USB-пульт, live-инструменты, fwpatch, документы mv10 ([`docs/`](../docs/)) | реверс железа, USB/PTP, память, кодер |
-| [`z50-firmware-reconstruction/`](https://github.com/n510z/z50-firmware-reconstruction) | читаемая реконструкция EG на C, `include/`, `src/` (их использует `build_nka.py`) | новые восстановленные функции и заголовки |
-| `z50-ghidra/` | конвейер декомпиляции, индекс функций | новые карты символов |
+| [`z50-linux/`](https://github.com/n510z/z50-linux) | [`src-linux4-stageB2`](https://github.com/n510z/z50-linux/tree/main/src-linux4-stageB2) (актуальные исходники), [`src-linux4-v32`](https://github.com/n510z/z50-linux/tree/main/src-linux4-v32), [`docs/`](https://github.com/n510z/z50-linux/tree/main/docs) + [`docs/dec2026/`](https://github.com/n510z/z50-linux/tree/main/docs/dec2026), [`research-2026-12/`](https://github.com/n510z/z50-linux/tree/main/research-2026-12) | исходники — в соответствующую `src-*`; передачи — [`docs/dec2026/`](https://github.com/n510z/z50-linux/tree/main/docs/dec2026); журналы и прогоны — [`research-2026-12/`](https://github.com/n510z/z50-linux/tree/main/research-2026-12) |
+| [`z50-firmware-re/mv10-workspace/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) | USB-пульт, live-инструменты, fwpatch, документы mv10 ([`docs/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs)) | реверс железа, USB/PTP, память, кодер |
+| [`z50-firmware-reconstruction/`](https://github.com/n510z/z50-firmware-reconstruction) | читаемая реконструкция EG на C, [`include/`](https://github.com/n510z/z50-firmware-reconstruction/tree/main/include), [`src/`](https://github.com/n510z/z50-firmware-reconstruction/tree/main/src) (их использует `build_nka.py`) | новые восстановленные функции и заголовки |
+| [`z50-ghidra/`](https://github.com/n510z/z50-firmware-re/tree/main/z50-ghidra) | конвейер декомпиляции, индекс функций | новые карты символов |
 | [`z50-sapp/docs/`](https://github.com/n510z/z50-sapp/tree/main/docs) | SAPP, спасение, запретные операции | всё про восстановление и опасные операции |
 | [`z50-apps-menu/`](https://github.com/n510z/z50-apps-menu), [`z50-h264-codec/`](https://github.com/n510z/z50-h264-codec), [`z50-cpu-perf/`](https://github.com/n510z/z50-cpu-perf) | приложения NKA, кодек H.264, CPU | по теме |
 | [`nikon-research-landscape/`](nikon-research-landscape/) | обзор внешних проектов | новые внешние источники |
@@ -88,16 +88,16 @@ C2.60). Её собрали из `Z:\proshivka\github` (состояние 07.12
 | [`tools/`](tools/) | сборка коллекции и проверки (`6) | — |
 
 **Нумерация документов** `NN-Z50-<ТЕМА>-RU.md` общая для `z50-open-gate/docs/dec2026`, `z50-sd-mods/docs` и
-`z50-linux/docs/dec2026` (источник — `Z:\proshivka\open+lut`). Последний номер на 16.12 — **35**, следующий — **36**.
+`z50-linux/docs/dec2026` (источник — [`Z:\proshivka\open+lut`](https://github.com/n510z/z50-sd-mods/tree/main/docs)). Последний номер на 16.12 — **35**, следующий — **36**.
 
 ---
 
 ## 4. Новая сборка прошивки (например, XN): пошагово
 
-Ниже `G = Z:\proshivka\github2`, рабочая папка автора сборки — `Z:\proshivka\open+lut\sd-menu-xn\`.
+Ниже `G = Z:\proshivka\github2`, рабочая папка автора сборки — [`Z:\proshivka\open+lut\sd-menu-xn\`](https://github.com/n510z/z50-sd-mods/tree/main/builds/sd-menu-xn).
 
 ### 4.1 Исходники
-Скопируйте `open+lut\sd-menu-xn\` → `G\z50-sd-mods\builds\sd-menu-xn\` без `out\*.BIN`, `*.zip` и `card-backup\`.
+Скопируйте [`open+lut\sd-menu-xn\`](https://github.com/n510z/z50-sd-mods/tree/main/builds/sd-menu-xn) → `G\z50-sd-mods\builds\sd-menu-xn\` без `out\*.BIN`, `*.zip` и `card-backup\`.
 Отчёты (`report\*.json`) и `README-RU.md` сборки копируйте. Повторный запуск `tools\assemble-github2.ps1` делает это сам:
 он перебирает все `open+lut\sd-menu*`.
 
@@ -161,7 +161,7 @@ py z50fw.py verify --ws C:\z50ws --only XN       # только новая
 ### Эмулятор (QEMU)
 | Шаг | Как |
 |---|---|
-| исходники моделей | `Z:\proshivka\emulator\emulator\qemu` и `models` → `z50-qemu-emulator/patches/qemu-overlay-<дата>` и `models-<дата>` (новая дата, старые папки не трогать) |
+| исходники моделей | [`Z:\proshivka\emulator\emulator\qemu`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/emulator/qemu) и `models` → `z50-qemu-emulator/patches/qemu-overlay-<дата>` и `models-<дата>` (новая дата, старые папки не трогать) |
 | Python-код, инструменты, журналы | новый снимок `z50-qemu-emulator/workspace-<дата>` при крупном обновлении (в [`tools/assemble-github2.ps1`](tools/assemble-github2.ps1) поменять дату в `$em`), мелкое — в текущий снимок |
 | сборка | [`prepare_z50.py`](workspace-archive/from-c-desktop/emulator/emulator/prepare_z50.py) → `rebuild_fast.py` (MSYS2 в `C:\msys64`), подробно — [`z50-qemu-emulator/docs/build.ru.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/docs/build.ru.md) |
 | отчёт этапа | `py tools/new_doc.py stage "<тема>"` → `S240-…-RU.md`, `S241-…` |
@@ -172,7 +172,7 @@ py z50fw.py verify --ws C:\z50ws --only XN       # только новая
 ### Linux
 | Шаг | Как |
 |---|---|
-| исходники | `Z:\proshivka\linux4-stageB2` → [`z50-linux/src-linux4-stageB2`](https://github.com/n510z/z50-linux/tree/main/src-linux4-stageB2) (без `kit`, `py`, `runs`, `output`, `updates`); новая крупная линия — `z50-linux/src-<имя>` |
+| исходники | [`Z:\proshivka\linux4-stageB2`](https://github.com/n510z/z50-linux/tree/main/src-linux4-stageB2) → [`z50-linux/src-linux4-stageB2`](https://github.com/n510z/z50-linux/tree/main/src-linux4-stageB2) (без `kit`, `py`, `runs`, `output`, `updates`); новая крупная линия — `z50-linux/src-<имя>` |
 | набор сборки (`kit`, `py`) | `releases/linux/build-kit-<имя>/` |
 | пакет обновления | `py tools/new_release.py linux-update <ИМЯ> --base <БАЗА> --zip <пакет.zip> --sources <исходники.zip> --log QEMU-*.log` → `releases/linux/updates/07-<ИМЯ>-from-<БАЗА>/` (`SHA256.txt`, `archives.sha256`, `Verify.ps1`, README); заполнить «Что нового» |
 | полная карта | новая папка `releases/linux/Z50-Linux-<ВЕРСИЯ>-FULL/` по образцу `Z50-Linux-33B2-RETRO3-FULL` (card ZIP, `SHA256.txt`, `ZIP-SHA256.txt`, README-RU, notes); обновить список файлов и команду проверки в `z50-linux/GUIDE` `1–2 |
@@ -254,7 +254,7 @@ py tools\check_links.py         # 0 битых ссылок
 | [`tools/gen_docs_index.py`](tools/gen_docs_index.py) | каталоги [`DOCS-INDEX.ru.md`](../DOCS-INDEX.ru.md) · [EN](../DOCS-INDEX.md) |
 | `tools/check_links.py [файлы]` | проверка относительных ссылок |
 | `tools/release_sha.py [папка] [--check]` | `SHA256.txt` папки релизов |
-| [`tools/assemble-github2.ps1`](tools/assemble-github2.ps1) | повторная сборка коллекции из `Z:\proshivka` (только добавляет и обновляет); список документов Open Gate в ней фиксированный (`$ogDocs`) — новые номера допишите туда |
+| [`tools/assemble-github2.ps1`](tools/assemble-github2.ps1) | повторная сборка коллекции из [`Z:\proshivka`](README.ru.md) (только добавляет и обновляет); список документов Open Gate в ней фиксированный (`$ogDocs`) — новые номера допишите туда |
 | [`tools/assemble-releases.ps1`](tools/assemble-releases.ps1) | раскладка релизов |
 
 Окружение: Windows, `py -3.12`; нужны `keystone-engine`, `capstone`, `unicorn`, `pyelftools`, `numpy`, `pillow`

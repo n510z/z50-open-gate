@@ -7,8 +7,8 @@
 Дата: 13.11.2026. Дополняет [`mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (разделы 1–3).
 Метод: только статический анализ расшифрованного образа Z50
 (`emulator/firmware/extracted/z50-eg-stock.bin`, база 0x10020000) и официальная документация Socionext
-из `mv10/socionext-docs/`. Камера не трогалась.
-Скрипты: `mv10/tools/find_secondary_core_start.py`, `mv10/tools/find_bl_xrefs.py`, `mv10/tools/dump_ranges.py`.
+из [`mv10/socionext-docs/`](../). Камера не трогалась.
+Скрипты: [`mv10/tools/find_secondary_core_start.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/find_secondary_core_start.py), [`mv10/tools/find_bl_xrefs.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/find_bl_xrefs.py), [`mv10/tools/dump_ranges.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/dump_ranges.py).
 
 Метки: **[STATIC]** — доказано байтами образа (воспроизводится скриптом), **[CALC]** — вывод, **[HYP]** — гипотеза.
 

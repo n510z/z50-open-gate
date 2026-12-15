@@ -1,0 +1,24 @@
+{
+  "card_root": {
+    "LNXSTG.BIN": {
+      "sha256": "a7feb9c7ec157d1037a9895f5d83aeb77f7435825bcd29a08e1bd941f7196cbe",
+      "bytes": 8412
+    },
+    "SAPP.BIN": {
+      "sha256": "3ba4856582dceddb9dacc518faff8a3e834fb6f3a4e2e3c15da0c029ae3138b9",
+      "bytes": 448
+    },
+    "Z50.DTB": {
+      "sha256": "e8905fa0475d7e83aa6616b4895d1d791a163d830eb1decdd4ff9287eed5f433",
+      "bytes": 3517
+    },
+    "ZIMAGE": {
+      "sha256": "3d4a51a32fdadc28a167ce1554f549f8304945f817c22aa400799906a8d82b42",
+      "bytes": 6634676
+    },
+    "INITRD.GZ": {
+      "sha256": "bbc0b8add7725fa2fcbd21a7521ab2db3d62f2d4e908328effabfea76ef59d04",
+      "bytes": 11089460
+    }
+  }
+}

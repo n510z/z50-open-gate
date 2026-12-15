@@ -19,4 +19,4 @@ or environment variables — no hard-coded paths.
 
 ## Provenance
 
-workspace: Z:\proshivka\mv10\tools (copies), 2026-11.
+workspace: [`mv10/tools`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/tools) (copies), 2026-11.

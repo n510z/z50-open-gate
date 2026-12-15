@@ -31,7 +31,7 @@
   карту DCORE; `FUN_102672d2`: IFS пишется только в сбросе и снимает power-бит интерфейса (IFS=1 → 0x04281040.b9).
 
 Статус: **черновик, работа продолжается**. Дата 2026-11-24. Папка агента A5:
-`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a5-lcd-controller\` (notes/, src/, out/).
+[`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a5-lcd-controller\`](./) (notes/, src/, out/).
 Метки: [SDK] — вендорский SDK M10V (не железо Z50, но тот же IP), [S] — статика/декомпиляция EG,
 [К] — логи камеры (чужие, прочитаны мной), [Q] — QEMU-модель, [Г] — гипотеза, [КООРД] — утверждение
 координатора, мной пока не проверено.
@@ -225,7 +225,7 @@ Linux (43-timer.log): `2C011000: 1, 0, 0, FFF; 2C011108 = 0x712; 2C01112C = 0x37
 
 ## 7. QEMU-модель (статически) [Q]
 
-`Z:\proshivka\emulator\emulator\qemu\nikon-z50-display.c`: `z50_lcd_present` (стр. 3378), `z50_lcd_present_camera`
+[`Z:\proshivka\emulator\emulator\qemu\nikon-z50-display.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-display.c): `z50_lcd_present` (стр. 3378), `z50_lcd_present_camera`
 (3398), `z5x_display_access` (3508). Кадр формируется раз в 100 мс вирт. времени, если:
 LTRG(LCH)=bit0=1, GRRPGCTL(OSD0)=1, GRIDT = 0x30006 (или 0x30016 при 720×480), размеры 720×480 или 1024×682,
 GRHGA = w*2, GRAHGA = w, адреса в RAM модели. Модель **не** моделирует: такты, тайминги DCORE, POLSEL, DOMD, TOCTL,

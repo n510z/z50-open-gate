@@ -2,7 +2,7 @@
 
 [Русская версия](b7-bitdepth-report.ru.md)
 
-> Archival document. Original: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b7-bitdepth\REPORT-RU.md, 2026-12-04.
+> Archival document. Original: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b7-bitdepth\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b7-bitdepth/REPORT-RU.md), 2026-12-04.
 
 Tags (the tags of the original are given in Latin form): Document methods: [STATIC] — statics (the decompiled code); [UNI] — Unicorn execution of native code; [HYP] — hypothesis; [EXT] — a third-party statement (by the Z6ModKit authors); [CAM] — proven on the camera; [STATIC]+[UNI] — confirmed both by statics and by execution.
 Date: 2026-12-04. The image `eg1630_026000.bi` C2.60, base 0x10020000,
@@ -141,4 +141,4 @@ All edits — in RAM only, the rollback by powering the camera off; the working 
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.
+- `<workspace>` — the research workspace [`Z:\proshivka`](../../../collection/README.md) (not included in the repository); `<tmp>` — the workstation temporary directory `C:\tmp`.

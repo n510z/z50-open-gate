@@ -2,7 +2,7 @@
 
 [English version](sony-zve10-usb-repos.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\40-SONY-ZVE10-USB-REPOS-RU.md, 2026-11-22.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\40-SONY-ZVE10-USB-REPOS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/40-SONY-ZVE10-USB-REPOS-RU.md), 2026-11-22.
 
 > Обновление 2026-11-22: r39 загрузился; USB всё ещё не работает. Результаты, исправления прежних выводов и r40 — в документе 42 исходного дерева (документ не входит в репозиторий; путь и расшифровка — в «Первоисточниках»).
 
@@ -83,11 +83,11 @@ creators-app-patcher, tether-studio.
 
 ## Первоисточники
 
-- workspace: Z:\proshivka\mv10\docs\40-SONY-ZVE10-USB-REPOS-RU.md (этот документ), 2026-11-22.
-- workspace: Z:\proshivka\mv10\sources\zve10-2026-11-22\ — 12 скачанных репозиториев ZV-E10.
-- workspace: Z:\proshivka\mv10\sources\sony-zve10-gpl-2.02\ — GPL-ядро Sony ZV-E10 2.02
+- workspace: [`mv10/docs/40-SONY-ZVE10-USB-REPOS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/40-SONY-ZVE10-USB-REPOS-RU.md) (этот документ), 2026-11-22.
+- workspace: [Указатель исходников (`zve10-2026-11-22`)](../sources-mirror-index.ru.md) — 12 скачанных репозиториев ZV-E10.
+- workspace: [Указатель исходников (`sony-zve10-gpl-2.02`)](../sources-mirror-index.ru.md) — GPL-ядро Sony ZV-E10 2.02
   (linux-kernel.tar.gz с сервера Sony; распакованы только USB-части).
 - Номера документов исходного дерева в тексте: «документ 42» —
-  Z:\proshivka\mv10\docs\42-USB-R39-RESULT-R40-RU.md (результаты r39/r40; документ не входит
+  [`Z:\proshivka\mv10\docs\42-USB-R39-RESULT-R40-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/42-USB-R39-RESULT-R40-RU.md) (результаты r39/r40; документ не входит
   в репозиторий). Артефакты текста — загрузчик `out/linux-r32`, тест `sapp/test_r32_clkrst.py`,
   карта вызовов `scratchpad scan_clkrst.py` — файлы исходного рабочего дерева, в коллекцию не входят.

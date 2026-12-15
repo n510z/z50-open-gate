@@ -21,4 +21,4 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\mv10\evidence, Z:\proshivka\mv10\notes, 2026-11.
+workspace: [`mv10/evidence`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/evidence), [`mv10/notes`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/notes), 2026-11.

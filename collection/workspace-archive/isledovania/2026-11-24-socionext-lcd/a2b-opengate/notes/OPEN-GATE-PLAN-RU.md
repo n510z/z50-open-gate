@@ -4,7 +4,7 @@
 использования модели и возобновлялась; сделанное после первого перерыва вынесено в §10, а §0, §1,
 §6–§9 поправлены по его итогам. Пометка «промежуточная версия» снята. Камера не подключалась,
 прошивка не менялась, чужие папки не трогались. Свои файлы лежат только в
-`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a2b-opengate\`.
+[`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a2b-opengate\`](../).
 
 **Возобновлён 2-й раз** (после лимита использования модели). Статус артефактов на момент возобновления,
 по файлам на диске:
@@ -378,7 +378,7 @@ WAVE520, RTOS на `0x53000000` (`docs/FEAT_4K_VIDEO.md:114-118, 150-156`). EXPE
 - [x] контракты тракта на высоту 2640: `src\contract_tall.py` (§10.3);
 - [ ] **поверка по следу камеры**: снять по USB последовательность записей в `0x2006xxxx` и
   `0x24070xxx` для рецепта и сравнить с эмулятором (снимки уже есть в
-  `emulator\reports\usb-captures\`);
+  [`emulator\reports\usb-captures\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/usb-captures));
 - [ ] повторить входы селектора на живой камере: какие пары «размер, частота» приходят в каждом
   штатном режиме и встречается ли код 3.
 
@@ -414,7 +414,7 @@ WAVE520, RTOS на `0x53000000` (`docs/FEAT_4K_VIDEO.md:114-118, 150-156`). EXPE
 
 ## 9. Файлы
 
-Все пути — от `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a2b-opengate\`.
+Все пути — от [`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a2b-opengate\`](../).
 
 `notes\`
 
@@ -549,8 +549,8 @@ u32 ноль, u32 (N << 16 | M), u32 максимум бит/с, u32 средн�
 
 ### 10.3 Геометрия и контракты на высоту 2640 (после возобновления)
 
-Оба файла существуют: `Z:\proshivka\mv10\apps\live\og_geometry.py` и
-`Z:\proshivka\emulator\emulator\downstream_contract_lab.py`. Запускал я первый целиком и свою
+Оба файла существуют: [`Z:\proshivka\mv10\apps\live\og_geometry.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/live/og_geometry.py) и
+[`Z:\proshivka\emulator\emulator\downstream_contract_lab.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/downstream_contract_lab.py). Запускал я первый целиком и свою
 адаптацию второго, `src\contract_tall.py`: сам стенд при запуске компилирует C-модель в
 `emulator\.local`, а эта ветка в чужие папки не пишет.
 

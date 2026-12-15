@@ -1,6 +1,6 @@
 # B4q «LUT + open gate» — QEMU-прогоны патчей open gate. Промежуточный журнал
 
-Агент B4q, старт 2026-12-03. Папка: `Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b4q-og-qemu\`.
+Агент B4q, старт 2026-12-03. Папка: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b4q-og-qemu\`](./).
 Все выходы сеансов QEMU — на локальный диск `C:\tmp\z50-r2\qemu\`; на Z: копируются только готовые
 артефакты. QEMU запускает только этот агент, один экземпляр за раз (guard `qemu_running()` в драйвере).
 

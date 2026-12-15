@@ -9,7 +9,7 @@
 
 ## 0. Резюме (главные выводы)
 
-1. **Doorbell GEVG больше не неизвестен.** По состоянию на отчёт 2026-12-04 «дверной звонок и базовые MMIO-адреса GPU — НЕИЗВЕСТНЫ» (`isledovania/2026-12-04-perf-overclock/hw-accel/REPORT-RU.md:118`). Сейчас: база **0x20180000**, окно ≤ 0x1600; doorbell — запись значения **1** в **0x201810D0** (канал 0) / **0x201810E0** (канал 1), адрес списка в +4, длина в 8-байтовых словах в +12; статус занятости — бит 26 регистра 0x20180058 [проверено] (реплей штатного кода C2.60: `линукс/kernel/test_z50_h264_regs.py:16-17,441-444`; модель в эмуляторе: `emulator/emulator/qemu/nikon-z50-display.c:3757-3795`).
+1. **Doorbell GEVG больше не неизвестен.** По состоянию на отчёт 2026-12-04 «дверной звонок и базовые MMIO-адреса GPU — НЕИЗВЕСТНЫ» ([hw-accel/REPORT-RU.md](../../2026-12-04-perf-overclock/hw-accel/REPORT-RU.md)). Сейчас: база **0x20180000**, окно ≤ 0x1600; doorbell — запись значения **1** в **0x201810D0** (канал 0) / **0x201810E0** (канал 1), адрес списка в +4, длина в 8-байтовых словах в +12; статус занятости — бит 26 регистра 0x20180058 [проверено] (реплей штатного кода C2.60: `линукс/kernel/test_z50_h264_regs.py:16-17,441-444`; модель в эмуляторе: `emulator/emulator/qemu/nikon-z50-display.c:3757-3795`).
 2. **Наш `z50_gevg_submit.c` уже сверен с C2.60**: 6 сабмитов (оба канала × 2 режима) дают побайтово ту же последовательность MMIO-записей, что штатная функция **0x10526c76** из расшифрованного EG; 4 невалидных списка отклоняются до записи [проверено] (`линукс/kernel/test_z50_h264_regs.py:438-450`).
 3. **Готового драйвера GEVG нигде нет**: RTOS-SDK (m10v_ca7_rtos) GPU не содержит вовсе [SDK, отчёт 04.12:85; проверено: `mv10/sources/m10v_ca7_rtos/include` — только mptk-заголовки]; vendor Linux 4.4.15 (m10v_mono) — нет `drivers/gpu` [проверено, ls]; GoPro GP2 4.19.124 — только Samsung Exynos/S5P G2D (чужое железо) [проверено, git ls-files]; Sony ZVE-10 GPL — drivers урезан до udif+usb [проверено, ls]; Ricoh GR IV 5.15.182 — нет каталога `drivers/gpu` [проверено, ls]. Драйвер пишем сами; переносить нечего.
 4. **В сборку ядра `z50_gevg_submit.c` не входит и на камере не запускался**: `линукс/kernel/buildvm/h264-probe.sh:20-23` копирует в `drivers/soc` только `z50_h264_regs.c/h` и `z50_h264_platform.c`; упоминаний gevg в Go-коде, `kernel/src`, `out/h264-linux-core` (board.dts/manifest.json) нет [проверено, grep/ls].
@@ -25,8 +25,8 @@
 
 - В SDK Socionext (m10v_ca7_rtos, m10v_mono) GPU-заголовков и драйвера **нет**: grep «GEVG|OpenVG|SMAPH|vg_lite» по `MILB_API/include/*.h`, `MILB_Header/include/*.h`, `fj/` — 0 файлов; GEVG-клока нет в `fj/system/src/top.c` [SDK; отчёт 04.12:85]. Повторно проверено 06.12: `mv10/sources/m10v_ca7_rtos/include` содержит только mptk-*.h [проверено, ls].
 - Вся карта регистров и формат команд — результат нашей реверс-инженерии EG C2.60 и живут в двух местах:
-  - программная модель в эмуляторе: `Z:/proshivka/emulator/emulator/qemu/nikon-z50-gpu.h` (578 строк) и `nikon-z50-display.c` (MMIO-обработчик GPU);
-  - Unicorn-реплей штатных функций из EG C2.60 в `Z:/proshivka/линукс/kernel/test_z50_h264_regs.py`.
+  - программная модель в эмуляторе: [`Z:/proshivka/emulator/emulator/qemu/nikon-z50-gpu.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-gpu.h) (578 строк) и `nikon-z50-display.c` (MMIO-обработчик GPU);
+  - Unicorn-реплей штатных функций из EG C2.60 в [`Z:/proshivka/линукс/kernel/test_z50_h264_regs.py`](../../../linux-r1-r102/kernel/test_z50_h264_regs.py).
 - Слово «GEVG» в моделях эмулятора не встречается (grep -i gevg по `*.h/*.c` папки qemu — пусто) — там блок называется «graphics»/«GPU»; имя GEVG известно из таблицы прерываний EG [проверено; grep].
 
 ### 1.2 База и MMIO-карта
@@ -153,7 +153,7 @@ GUI-оверлей дисплея в модели — формат **0x107** (YU
 
 ## 3. Что уже сделано у нас (вопрос C)
 
-### 3.1 `линукс/kernel/z50_gevg_submit.c` / `.h` — что делает
+### 3.1 [`линукс/kernel/z50_gevg_submit.c`](../../../linux-r1-r102/kernel/z50_gevg_submit.c) / `.h` — что делает
 
 - Один файл, двойная сборка: userspace (`volatile u32*`) и kernel (`writel`) через один `WRITE` [из исходников, `z50_gevg_submit.h:4-11`, `z50_gevg_submit.c:2-9`].
 - API: `z50_gevg_submit(regs, lists[2], mode)`; пустые списки пропускаются; списки принадлежат вызывающему и маппены до IRQ завершения; вызывающий сериализует задачи, включает питание, синхронизирует маппинги [из исходников, `z50_gevg_submit.h:12-19`].
@@ -193,7 +193,7 @@ GUI-оверлей дисплея в модели — формат **0x107** (YU
 | `mv10/sources/ricoh-imaging_oss` (GR IV 5.15.182) | ls drivers: block clk dma i2c mmc net pinctrl reset snihotplug spi tty usb — нет gpu; GR III 4.4.15 — drivers без gpu (04.12:231) | нет [проверено] |
 | `mv10/sources/zhaoo_m10v` | find по именам — только ложные совпадения «micrographic» в film-LUT | нет [проверено] |
 
-Лицензионных GPL-исходников GEVG не существует в принципе (драйвер был проприетарным мидлваром над SDK в EG; в GPL-выкладках камер его нет) [вывод по проверенным деревьям; 04.12:85-86,231]. Дополнительно: рекурсивный find по hypoxic/sony/ricoh деревьям и широкий grep по `firewere` шли фоном на медленном диске и на момент записи не завершились; по `firewere/docs` единственный файл с упоминанием GPU — [`EMU-EXPERIMENTS-RU.md`](../../../firewere-docs/EMU-EXPERIMENTS-RU.md) (grep по 27 md-файлам) [проверено]; в `firewere/symbols` (Ghidra-экспорты: *.json/*.txt) строка «gevg» не встречается [проверено, grep -il].
+Лицензионных GPL-исходников GEVG не существует в принципе (драйвер был проприетарным мидлваром над SDK в EG; в GPL-выкладках камер его нет) [вывод по проверенным деревьям; 04.12:85-86,231]. Дополнительно: рекурсивный find по hypoxic/sony/ricoh деревьям и широкий grep по [`firewere`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) шли фоном на медленном диске и на момент записи не завершились; по [`firewere/docs`](../../../firewere-docs/) единственный файл с упоминанием GPU — [`EMU-EXPERIMENTS-RU.md`](../../../firewere-docs/EMU-EXPERIMENTS-RU.md) (grep по 27 md-файлам) [проверено]; в `firewere/symbols` (Ghidra-экспорты: *.json/*.txt) строка «gevg» не встречается [проверено, grep -il].
 
 ---
 
@@ -316,19 +316,19 @@ op6 от 0x1A6: [1]                  ; DRAW
 ## 7. Что именно проверено (перечень поисков) и что нет
 
 **Проверено (команда → результат):**
-- `grep -n -i gevg kernel/*.py kernel/*.c kernel/*.h` и `*.go` верхнего уровня `линукс` — только `z50_gevg_submit.*` и `test_z50_h264_regs.py:317,443-449`.
+- `grep -n -i gevg kernel/*.py kernel/*.c kernel/*.h` и `*.go` верхнего уровня [`линукс`](../../../linux-r1-r102/) — только `z50_gevg_submit.*` и `test_z50_h264_regs.py:317,443-449`.
 - `grep -n -i gevg kernel/buildvm kernel/build_*.py kernel/Makefile ...` — пусто; `buildvm/h264-probe.sh:20-23` — только z50_h264.
 - `grep -rn -i gevg kernel/src` — пусто; `out/h264-linux-core` (board.dts, manifest.json, md/txt) — пусто; `out/h264-*.md|json|txt|py` верхнего уровня — пусто.
-- `mv10/sources`: git ls-files/find по m10v_ca7_rtos (только mptk в include), m10v_mono (drivers без gpu; `src/linux-kernel/drivers` у sony = udif,usb), zhaoo_m10v (ложные совпадения), linux-mainline-milbeaut (0 файлов), hypoxic_GP2 (только Samsung g2d), ricoh GRIV_121 (drivers без gpu).
-- `grep -ril gevg` по `mv10/evidence` (плоско) — только irq-name-table; `firewere/docs` (27 md) — только [EMU-EXPERIMENTS-RU.md](../../../firewere-docs/EMU-EXPERIMENTS-RU.md); `firewere/symbols` — пусто.
+- [`mv10/sources`](../../../../nikon-research-landscape/docs/sources-mirror-index.ru.md): git ls-files/find по m10v_ca7_rtos (только mptk в include), m10v_mono (drivers без gpu; `src/linux-kernel/drivers` у sony = udif,usb), zhaoo_m10v (ложные совпадения), linux-mainline-milbeaut (0 файлов), hypoxic_GP2 (только Samsung g2d), ricoh GRIV_121 (drivers без gpu).
+- `grep -ril gevg` по [`mv10/evidence`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/evidence) (плоско) — только irq-name-table; [`firewere/docs`](../../../firewere-docs/) (27 md) — только [EMU-EXPERIMENTS-RU.md](../../../firewere-docs/EMU-EXPERIMENTS-RU.md); `firewere/symbols` — пусто.
 - `grep -n -i gevg emulator/emulator/qemu/*.h *.c` — пусто (блок называется graphics/GPU); модель изучена файлами `nikon-z50-display.c:3245-3278,3757-3795,3950-3958` и `nikon-z50-gpu.h`.
 - `test_z50_h264_regs.py` — прочитан целиком (460 строк); реплей стока против `z50_gevg_submit` подтверждён (строки 438-450).
 - Отчёты: [`mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (grep -i -C3 gevg), [`isledovania/2026-12-04-perf-overclock/hw-accel/REPORT-RU.md`](../../2026-12-04-perf-overclock/hw-accel/REPORT-RU.md) (§1-§2 прочитаны; COORD-SUMMARY-RU.md в папке отсутствует — ls показывает только REPORT-RU.md).
 
 **Не завершено на момент записи (медленный сетевой диск, запущено фоном):**
 - рекурсивный find по именам gevg/g2d/graphic в hypoxic_GP2, sony-zve10, ricoh (компенсировано точечными ls/git ls-files — раздел D закрыт);
-- рекурсивный grep по всему `firewere` (компенсировано точечно: docs, symbols);
-- широкий find дампов каналов (*/ch0*.bin) по `emulator` — найденных дампов нет в пределах просмотренного.
+- рекурсивный grep по всему [`firewere`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) (компенсировано точечно: docs, symbols);
+- широкий find дампов каналов (*/ch0*.bin) по [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) — найденных дампов нет в пределах просмотренного.
 
 **Не делалось (вне бюджета G1):** покадровая трассировка «что EG рисует GEVG в меню/воспроизведении»; поиск врата тактирования GEVG в 0x0428xxxx; замер производительности GEVG (нужна камера).
 
@@ -337,19 +337,19 @@ op6 от 0x1A6: [1]                  ; DRAW
 ## 8. Источники (все пути)
 
 **Наш код/дерево Linux:**
-- `Z:/proshivka/линукс/kernel/z50_gevg_submit.c`, `z50_gevg_submit.h`
-- `Z:/proshivka/линукс/kernel/test_z50_h264_regs.py` (строки 16-33, 101-136, 139-170, 192-219, 314-320, 438-453)
-- `Z:/proshivka/линукс/kernel/buildvm/h264-probe.sh` (строки 20-23)
-- `Z:/proshivka/линукс/xdesktop_linux.go` (118-217), `lcd_pixels.go` (16-105), `lcd_linux.go` (18,60,134,220,232), `lcd_diagnostic_linux.go` (99-110), `menu_render_linux.go` (73), `video_plane_linux.go` (18-27), `video_plane_pixels.go` (4), `debugshell_linux.go` (1-90,122-124)
+- [`Z:/proshivka/линукс/kernel/z50_gevg_submit.c`](../../../linux-r1-r102/kernel/z50_gevg_submit.c), `z50_gevg_submit.h`
+- [`Z:/proshivka/линукс/kernel/test_z50_h264_regs.py`](../../../linux-r1-r102/kernel/test_z50_h264_regs.py) (строки 16-33, 101-136, 139-170, 192-219, 314-320, 438-453)
+- [`Z:/proshivka/линукс/kernel/buildvm/h264-probe.sh`](../../../linux-r1-r102/kernel/buildvm/h264-probe.sh) (строки 20-23)
+- [`Z:/proshivka/линукс/xdesktop_linux.go`](../../../linux-r1-r102/xdesktop_linux.go) (118-217), `lcd_pixels.go` (16-105), `lcd_linux.go` (18,60,134,220,232), `lcd_diagnostic_linux.go` (99-110), `menu_render_linux.go` (73), `video_plane_linux.go` (18-27), `video_plane_pixels.go` (4), `debugshell_linux.go` (1-90,122-124)
 
 **Эмулятор:**
-- `Z:/proshivka/emulator/emulator/qemu/nikon-z50-display.c` (3245-3278, 3757-3800, 3935-3960)
-- `Z:/proshivka/emulator/emulator/qemu/nikon-z50-gpu.h` (13-571, особенно 256-302, 482+)
+- [`Z:/proshivka/emulator/emulator/qemu/nikon-z50-display.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-display.c) (3245-3278, 3757-3800, 3935-3960)
+- [`Z:/proshivka/emulator/emulator/qemu/nikon-z50-gpu.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-gpu.h) (13-571, особенно 256-302, 482+)
 - [`Z:/proshivka/firewere/docs/EMU-EXPERIMENTS-RU.md`](../../../firewere-docs/EMU-EXPERIMENTS-RU.md) (54-66)
 
 **Evidence/документы mv10:**
-- `Z:/proshivka/mv10/evidence/irq-name-table-z50-z6-z30.txt` (276-278)
-- `Z:/proshivka/mv10/evidence/z50-openvg-egl-entry-table.txt`, `z50-egl-entry-table.txt`
+- [`Z:/proshivka/mv10/evidence/irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt) (276-278)
+- [`Z:/proshivka/mv10/evidence/z50-openvg-egl-entry-table.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/z50-openvg-egl-entry-table.txt), `z50-egl-entry-table.txt`
 - [`Z:/proshivka/mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (27-32, 54-58, 119-124)
 
 **Прежние отчёты:**

@@ -147,6 +147,6 @@ WonderLantern_z30-qemu (тот же класс EXPEED 6).**
 - `gh-search-2026-11-20`, `GITHUB-*.md` — прежние поиски [Док]
 
 ## 6. Итоговые файлы
-- `inventory.csv` — 247 строк × 10 колонок (тип, камера/SoC, технология, модели, звенья, состояние, оценка, полезно/не полезно).
+- [`inventory.csv`](inventory.csv) — 247 строк × 10 колонок (тип, камера/SoC, технология, модели, звенья, состояние, оценка, полезно/не полезно).
 - `INVENTORY-RU.md` — этот файл.
 - Сырьё: `lists/*.txt` (249 списков), `table.tsv`, `analysis.json`, `readmes.txt`, `model-dirs.txt`, `checkout-state.txt`.

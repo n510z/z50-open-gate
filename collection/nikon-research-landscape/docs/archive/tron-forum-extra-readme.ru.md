@@ -22,7 +22,7 @@ GET https://www.tron.org/ja/wp-json/wp/v2/media?per_page=100&page=N
 
 - Всего **1648 медиа** (заголовок `X-WP-Total`), из них **373 PDF** — инвентарь с прямыми ссылками
   в `socionext-docs/downloads/tron_org_media_inventory.json` (поля: id, date, title, mime, url).
-- Скрипт: `mv10/tools/tron_media_inventory.py`. Консоль Windows печатает UTF-8 с мусором (cp1251) —
+- Скрипт: [`mv10/tools/tron_media_inventory.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/tron_media_inventory.py). Консоль Windows печатает UTF-8 с мусором (cp1251) —
   смотреть выгрузки в файлы, не в stdout.
 - Существующий обход (`links.tsv`, 300 ссылок) попал в большинство технических спек, но **251 PDF
   через этот эндпоинт находится, а в обходе отсутствует**: протоколы заседаний, вступительные буклеты,

@@ -2,7 +2,7 @@
 
 [Русская версия](11-lut-log-plugins.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\11-LUT-LOG-PLUGINS-RU.md, 2026-11-15.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\11-LUT-LOG-PLUGINS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/11-LUT-LOG-PLUGINS-RU.md), 2026-11-15.
 
 Tags (the tags of the original are given in Latin form): Evidence classes — as in [../DEV-GUIDE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (the document itself carries no legend): [CAM] — verified on the camera; [STATIC] — static analysis of the stock image and the atlas; [CODE] — findings from the disassembled firmware code; [UNI] — executed in Unicorn on the stock image code; [HYP] — hypothesis; [EMU] — executed in an emulator (Unicorn with stubs); [CALC] — calculation; [CAM, per operator] — verified on the camera, as reported by the operator.
 Date: 2026-11-15. Evidence classes — as in [`../DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md). Everything new here is a static analysis of the stock C2.60 image (`emulator/firmware/extracted/z50-eg-stock.bin`) and of the atlas; **nothing was executed on the camera or in the emulator**.
@@ -200,7 +200,7 @@ Not verified: what happens at an output above 29271 (headroom or clipping); whic
 - The replacement lands in the recorded file: `DSC_0242.MOV`, shot with TEST: REVERSE, was recorded as a negative [CAM, per operator].
 - For the curve loader the `handle` is a permanent object; one byte is taken from it, `[handle+4]` = the processor number: 0 → tables `0x20383900…`, 1 → `0x203c3900…` (shift `<< 18`). The two objects are held in `[G+4]` and `[G+8]` (`0x100e25ee`, `0x100e2602`) [STATIC]. The order of tables in `0x10112a10`: channel 0 — `0x20383900` / `0x20383aa0`, channel 1 — `0x20383c40` / `0x20383de0`, channel 2 — `0x20383f80` / `0x20384120` (set 0 / set 1).
 - [HYP] If one processor feeds the screen and the other the encoder, then "a normal picture on the screen, Log in the file" is done by replacing the curves of only one of them. Not verified: which processor feeds what and whether both work in video. The check — a replacement with a condition on `[handle+4]`.
-- Applications have file reading and folder listing available (`z50_open_read`, `z50_read`, `z50_list` in `emulator/tools/nka/z50.h`; the NES emulator uses them) — listing `A:\LUT\` and parsing `.cube` in the camera are possible.
+- Applications have file reading and folder listing available (`z50_open_read`, `z50_read`, `z50_list` in [`emulator/tools/nka/z50.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/z50.h); the NES emulator uses them) — listing `A:\LUT\` and parsing `.cube` in the camera are possible.
 
 ### Curve files
 

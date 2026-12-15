@@ -2,7 +2,7 @@
 
 Рабочий файл: факты, проверенные координатором лично (не агентами), чтобы сверять с отчётами агентов.
 
-## 1. GEVG: что уже есть в дереве `Z:\proshivka\линукс\kernel` (проверено чтением)
+## 1. GEVG: что уже есть в дереве [`Z:\proshivka\линукс\kernel`](../../../linux-r1-r102/kernel/) (проверено чтением)
 
 - `z50_gevg_submit.c` (40 строк) + `z50_gevg_submit.h` (20 строк), дата 2026-12-05 21:08.
   - Заголовок h:1 — «Internal submission interface for the Z50's two GEVG command channels».
@@ -84,10 +84,10 @@
 
 ## 8. Поздняя финализация X1 (вечер 2026-12-06) — проверено координатором (`coord\x1_spotcheck.py`, `coord\part_diff.py`)
 
-- Агент X1 после своей фоновой задачи (`git grep`) дописал отчёт — 5 правок — уже после первой сборки итогового файла; в собранном отчёте лежала ранняя версия (`verify.py` → `MISSING X1`). Отчёт пересобран: `ALL PARTS VERBATIM: True`, 2367 строк.
+- Агент X1 после своей фоновой задачи (`git grep`) дописал отчёт — 5 правок — уже после первой сборки итогового файла; в собранном отчёте лежала ранняя версия ([`verify.py`](verify.py) → `MISSING X1`). Отчёт пересобран: `ALL PARTS VERBATIM: True`, 2367 строк.
 - Правки X1 (уточняющие, выводы не меняют): (1) `git grep gevg` по `drivers/include/arch` дерева 4.19.124 — 0; (2) найден `drivers/snidsp/sni_dsp_drv_karine.c` — «SNI XM6/CNN device driver» (обвязка DSP, не кодек); (3) файлы reset/pinctrl karine; (4) fbdev/media socionext пусто, staging/gpu — только exynos g2d; (5) масштаб поиска ограничен честно (fs/net/sound/tools по содержимому не проверены).
 - Моя проверка без запуска git внутри чужого дерева: файлы существуют (`sni_dsp_drv_karine.c` 15 982 Б, `sni_dsp_reg_karine.h`, `sni_dsp_drv_karine.h`, `reset-milbeaut-karine.c`, `pinctrl-milbeaut-karine.c`, `milbeaut,karine-clock.h`, `milbeaut,karine-reset.h`, `milbeaut-xdmac.c`, `milbeaut_hdmac.c`, `block/ipcu.c`); `Makefile`: VERSION 4 / PATCHLEVEL 19 / SUBLEVEL 124; строка `gevg` — 0 совпадений в 8 178 файлах восьми каталогов (`drivers/gpu` 3967, `video` 556, `media` 2336, `snidsp` 13, `clk` 740, `reset` 40, `pinctrl` 361, `dma` 165). В `drivers/snidsp` 13 файлов — кроме karine, варианты `m20v` и обмен по IPCU (`sni_dsp_ipcu_comm.c`, `sni_dsp_ipcu_drv.c`, `sni_dsp_ipcu_parts.c`).
 - Три факта, которые W1 пометил «не найдено в сети», проверены чтением файлов: `hypoxic_gopro-HERO7\cmdline` = `consoleblank=0 loglevel=8 init=/sbin/finit root=/dev/nandblk rootwait ro console=ttyUSI0,115200n8 console=/dev/tty1`; `23202_goprofw\data\partitions.csv` — раздел 4 «squashfs rootfs (LZ4, 128K)», раздел 5 — DTB `milbeaut-tpk-evb`, раздел 2 — RTOS/ISP (AES).
 - Имя RTOS «T-Kernel» для GoPro взято из статьи gethypoxic (W1 §1.1 — строки 17, 20, 27, 60 отчёта W1); в локальных логах X1 имени не нашёл. В сводке — [S].
 - Зацепка для §0.7: в таблице прерываний Z50 есть строки `195:DSP_0`, `196:DSP_1`, `197:DSP_2` (`Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt:165-167`, прочитано); часть III §2.12: «в EG Z50 кода на них не видно». Что это за ядра, где их память и есть ли компилятор — не известно.
-- Пять срабатываний маски `_core` в `verify.py` — ложные: `test_core`, `h264-linux-core`, `__jdsrdma_core_reg.h` (проверено чтением строк итогового отчёта).
+- Пять срабатываний маски `_core` в [`verify.py`](verify.py) — ложные: `test_core`, `h264-linux-core`, `__jdsrdma_core_reg.h` (проверено чтением строк итогового отчёта).

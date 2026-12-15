@@ -1,0 +1,60 @@
+{
+ "firmware": "img\\eg1630_026000.bi",
+ "stock": {
+  "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+  "selected_t1": "0x1136d14c",
+  "selected_t2": "0x1136e0c8",
+  "t1_width": 4000,
+  "t2_width": 4000,
+  "t2_height": 2268,
+  "buffer": {
+   "width": 4000,
+   "height": 2268,
+   "stride": 6000
+  },
+  "imp_rect": {
+   "x": 10,
+   "y": 14,
+   "w": 3980,
+   "h": 2240
+  },
+  "imp_registers": {
+   "y_h": "0x000e08c0",
+   "x_w": "0x0f8c000a"
+  },
+  "unit2020_width": 4000,
+  "quarter": {
+   "w": 1000,
+   "h": 567,
+   "stride": 4512
+  },
+  "eighth": {
+   "w": 500,
+   "h": 284,
+   "stride": 1504
+  },
+  "pyramid": {
+   "produced": {
+    "quarter": [
+     1000,
+     4512
+    ],
+    "eighth": [
+     500,
+     1504
+    ]
+   },
+   "hazards": [],
+   "beat_rows": {}
+  },
+  "hazards": [],
+  "prediction": "no_conflict_in_executed_stages",
+  "recording_verified": false,
+  "not_executed": [
+   "IMP pixels and IRQ",
+   "final scaler",
+   "encoder",
+   "mux/SD finalization"
+  ]
+ }
+}

@@ -51,7 +51,7 @@
 * 4K 25p;
 * других USB-программ нет.
 
-Перед дублями камеру включить и подключить по USB, проверить `which_build.py` и `pre_take.py`. Команды запускаются из `Z:\proshivka\open+lut\s174-tools`.
+Перед дублями камеру включить и подключить по USB, проверить `which_build.py` и `pre_take.py`. Команды запускаются из [`Z:\proshivka\open+lut\s174-tools`](../../tools/s174-tools/).
 
 1. **E1 — Guard 10 с с телеметрией S230:**
    ```

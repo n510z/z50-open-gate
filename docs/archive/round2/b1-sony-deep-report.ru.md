@@ -2,7 +2,7 @@
 
 [English version](b1-sony-deep-report.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b1-sony-deep\REPORT-RU.md, 2026-12-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b1-sony-deep\REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b1-sony-deep/REPORT-RU.md), 2026-12-03.
 
 Обозначения (теги оригинала приведены к латинским): Метки: [STATIC] статика в файлах репо; [CALC] мой расчёт (в составных формах: [CALC+HYP] расчёт плюс гипотеза, [HYP+CALC] гипотеза плюс расчёт, [CALC check] проверка арифметики расчётом, [CALC-hypothesis] расчётное предположение); [EXT] заявление авторов стороннего проекта (не проверено мной); [OUR-CAM] факт нашего проекта, проверенный нами на нашем железе (камера/образ); [OUR-BRIEF] факт из нашего брифа; [HYP] гипотеза.
 
@@ -239,4 +239,4 @@ payload_sha256: sha256(b"CAMLOOK2\0" + canonical JSON(...))
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](../../../collection/README.ru.md) (в репозиторий не входит); `<tmp>` — временный каталог рабочей станции `C:\tmp`.

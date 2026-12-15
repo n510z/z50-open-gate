@@ -1,8 +1,8 @@
 # EMU-EXPERIMENTS — опыты в эмуляторе и адреса для улучшения реконструкции
 
 Дата: 2026-11-09. Цель: собрать в одном месте те прогоны эмулятора
-(`Z:\proshivka\emulator`) и адреса, которые напрямую улучшают дерево
-`firewere/` — чтобы следующая сессия (или ИИ) не искала их заново по 190-КБ
+([`Z:\proshivka\emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16)) и адреса, которые напрямую улучшают дерево
+[`firewere/`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) — чтобы следующая сессия (или ИИ) не искала их заново по 190-КБ
 `AGENTS.md`. Классы: [К] камера, [Q] QEMU-нативно, [U] Unicorn, [S] статика, [М] модель.
 
 Запуск Python (из памяти проекта):

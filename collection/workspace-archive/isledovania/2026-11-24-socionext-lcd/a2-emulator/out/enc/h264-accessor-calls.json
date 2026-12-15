@@ -1,0 +1,1612 @@
+{
+ "image": "Z:\\proshivka\\emulator\\firmware\\extracted\\z50-eg-stock.bin",
+ "base": "0x10020000",
+ "targets": [
+  "0x102bed04",
+  "0x102bed0a",
+  "0x102bf612"
+ ],
+ "calls": 123,
+ "sites": [
+  {
+   "call": "0x102aac28",
+   "target": "0x102bf612",
+   "context": [
+    "102aac14  mov r4, r0",
+    "102aac16  ldrb r0, [r0]",
+    "102aac18  cmp r0, #1",
+    "102aac1a  ldrh r1, [r4, #2]",
+    "102aac1c  beq #0x102aac20",
+    "102aac1e  movs r0, #0",
+    "102aac20  orr.w r1, r1, r0, lsl #15",
+    "102aac24  movw r0, #0xe00",
+    "102aac28  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aac4c",
+   "target": "0x102bf612",
+   "context": [
+    "102aac38  orr.w r1, r0, r1, lsl #13",
+    "102aac3c  b #0x102aac48",
+    "102aac3e  movs r0, r0",
+    "102aac40  ldrb r0, [r7, #0x19]",
+    "102aac42  stm r1!, {r7}",
+    "102aac44  add r1, sp, #0x200",
+    "102aac46  movs r3, r0",
+    "102aac48  movw r0, #0xe04",
+    "102aac4c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aac56",
+   "target": "0x102bf612",
+   "context": [
+    "102aac42  stm r1!, {r7}",
+    "102aac44  add r1, sp, #0x200",
+    "102aac46  movs r3, r0",
+    "102aac48  movw r0, #0xe04",
+    "102aac4c  bl #0x102bf612",
+    "102aac50  ldrh r1, [r4, #6]",
+    "102aac52  movw r0, #0xe0c",
+    "102aac56  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aac66",
+   "target": "0x102bf612",
+   "context": [
+    "102aac52  movw r0, #0xe0c",
+    "102aac56  bl #0x102bf612",
+    "102aac5a  ldrb r0, [r4, #8]",
+    "102aac5c  ldrh r1, [r4, #0xa]",
+    "102aac5e  orr.w r1, r1, r0, lsl #12",
+    "102aac62  movw r0, #0xe10",
+    "102aac66  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aac70",
+   "target": "0x102bf612",
+   "context": [
+    "102aac5c  ldrh r1, [r4, #0xa]",
+    "102aac5e  orr.w r1, r1, r0, lsl #12",
+    "102aac62  movw r0, #0xe10",
+    "102aac66  bl #0x102bf612",
+    "102aac6a  ldrh r1, [r4, #0x28]",
+    "102aac6c  movw r0, #0xe14",
+    "102aac70  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aacb2",
+   "target": "0x102bf612",
+   "context": [
+    "102aac9e  adds r1, #2",
+    "102aaca0  beq #0x102aad86",
+    "102aaca2  movs r2, #0",
+    "102aaca4  ldrh r0, [r4, #0x38]",
+    "102aaca6  adds r4, #0x60",
+    "102aaca8  orr.w r1, r1, r2, lsl #11",
+    "102aacac  orrs r1, r0",
+    "102aacae  movw r0, #0xe18",
+    "102aacb2  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aacc6",
+   "target": "0x102bf612",
+   "context": [
+    "102aacb2  bl #0x102bf612",
+    "102aacb6  ldr r0, [r4, #-0x24]",
+    "102aacba  ldrh r1, [r4, #-0x20]",
+    "102aacbe  orr.w r1, r1, r0, lsl #10",
+    "102aacc2  movw r0, #0xe1c",
+    "102aacc6  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aacd2",
+   "target": "0x102bf612",
+   "context": [
+    "102aacbe  orr.w r1, r1, r0, lsl #10",
+    "102aacc2  movw r0, #0xe1c",
+    "102aacc6  bl #0x102bf612",
+    "102aacca  ldrh r1, [r4, #-0x1e]",
+    "102aacce  movw r0, #0xe20",
+    "102aacd2  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aad08",
+   "target": "0x102bf612",
+   "context": [
+    "102aacf4  movs r1, #0xcc",
+    "102aacf6  orr.w r1, r1, r7, lsl #10",
+    "102aacfa  orr.w r1, r1, r6, lsl #9",
+    "102aacfe  orr.w r1, r1, r5, lsl #8",
+    "102aad02  orrs r1, r0",
+    "102aad04  movw r0, #0xe30",
+    "102aad08  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aad12",
+   "target": "0x102bf612",
+   "context": [
+    "102aacfe  orr.w r1, r1, r5, lsl #8",
+    "102aad02  orrs r1, r0",
+    "102aad04  movw r0, #0xe30",
+    "102aad08  bl #0x102bf612",
+    "102aad0c  ldrb r1, [r4, #1]",
+    "102aad0e  movw r0, #0xe34",
+    "102aad12  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aad22",
+   "target": "0x102bf612",
+   "context": [
+    "102aad0e  movw r0, #0xe34",
+    "102aad12  bl #0x102bf612",
+    "102aad16  ldr r0, [r4, #4]",
+    "102aad18  ldrh r1, [r4, #8]",
+    "102aad1a  orr.w r1, r1, r0, lsl #15",
+    "102aad1e  movw r0, #0xe38",
+    "102aad22  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aad2c",
+   "target": "0x102bf612",
+   "context": [
+    "102aad18  ldrh r1, [r4, #8]",
+    "102aad1a  orr.w r1, r1, r0, lsl #15",
+    "102aad1e  movw r0, #0xe38",
+    "102aad22  bl #0x102bf612",
+    "102aad26  ldrh r1, [r4, #0xa]",
+    "102aad28  movw r0, #0xe3c",
+    "102aad2c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aad36",
+   "target": "0x102bf612",
+   "context": [
+    "102aad22  bl #0x102bf612",
+    "102aad26  ldrh r1, [r4, #0xa]",
+    "102aad28  movw r0, #0xe3c",
+    "102aad2c  bl #0x102bf612",
+    "102aad30  ldrh r1, [r4, #0xc]",
+    "102aad32  movw r0, #0xe40",
+    "102aad36  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aad40",
+   "target": "0x102bf612",
+   "context": [
+    "102aad2c  bl #0x102bf612",
+    "102aad30  ldrh r1, [r4, #0xc]",
+    "102aad32  movw r0, #0xe40",
+    "102aad36  bl #0x102bf612",
+    "102aad3a  ldrh r1, [r4, #0xe]",
+    "102aad3c  movw r0, #0xe44",
+    "102aad40  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aad64",
+   "target": "0x102bf612",
+   "context": [
+    "102aad50  lsls r7, r3, #8",
+    "102aad52  orr.w r1, r1, r3, lsl #10",
+    "102aad56  orr.w r1, r1, r2, lsl #5",
+    "102aad5a  and r0, r0, #0x1f",
+    "102aad5e  orrs r1, r0",
+    "102aad60  movw r0, #0xe48",
+    "102aad64  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aad8c",
+   "target": "0x102bf612",
+   "context": [
+    "102aad78  movs r7, r1",
+    "102aad7a  orr.w r1, r1, r2, lsl #4",
+    "102aad7e  orrs r1, r0",
+    "102aad80  b #0x102aad88",
+    "102aad82  b #0x102ab2ea",
+    "102aad84  b #0x102ab2ee",
+    "102aad86  b #0x102ab2f2",
+    "102aad88  movw r0, #0xe4c",
+    "102aad8c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aadac",
+   "target": "0x102bf612",
+   "context": [
+    "102aad98  lsls r0, r1, #8",
+    "102aad9a  and r1, r2, #0xf",
+    "102aad9e  and r2, r3, #0xf",
+    "102aada2  orr.w r1, r0, r1, lsl #4",
+    "102aada6  movw r0, #0xe50",
+    "102aadaa  orrs r1, r2",
+    "102aadac  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aadcc",
+   "target": "0x102bf612",
+   "context": [
+    "102aadb8  lsls r0, r1, #8",
+    "102aadba  and r1, r2, #0xf",
+    "102aadbe  and r2, r3, #0xf",
+    "102aadc2  orr.w r1, r0, r1, lsl #4",
+    "102aadc6  movw r0, #0xe54",
+    "102aadca  orrs r1, r2",
+    "102aadcc  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aadd6",
+   "target": "0x102bf612",
+   "context": [
+    "102aadc2  orr.w r1, r0, r1, lsl #4",
+    "102aadc6  movw r0, #0xe54",
+    "102aadca  orrs r1, r2",
+    "102aadcc  bl #0x102bf612",
+    "102aadd0  ldr r1, [r4, #0x20]",
+    "102aadd2  movw r0, #0xe58",
+    "102aadd6  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aade8",
+   "target": "0x102bf612",
+   "context": [
+    "102aadd4  str r0, [r3, #4]",
+    "102aadd6  bl #0x102bf612",
+    "102aadda  ldr r0, [r4, #0x24]",
+    "102aaddc  ldrb.w r1, [r4, #0x28]",
+    "102aade0  orr.w r1, r1, r0, lsl #8",
+    "102aade4  movw r0, #0xe5c",
+    "102aade8  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aadf2",
+   "target": "0x102bf612",
+   "context": [
+    "102aadde  asrs r0, r5, #0x20",
+    "102aade0  orr.w r1, r1, r0, lsl #8",
+    "102aade4  movw r0, #0xe5c",
+    "102aade8  bl #0x102bf612",
+    "102aadec  ldrh r1, [r4, #0x2a]",
+    "102aadee  movw r0, #0xe60",
+    "102aadf2  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aadfc",
+   "target": "0x102bf612",
+   "context": [
+    "102aade8  bl #0x102bf612",
+    "102aadec  ldrh r1, [r4, #0x2a]",
+    "102aadee  movw r0, #0xe60",
+    "102aadf2  bl #0x102bf612",
+    "102aadf6  ldrh r1, [r4, #0x2c]",
+    "102aadf8  movw r0, #0xe64",
+    "102aadfc  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aae32",
+   "target": "0x102bf612",
+   "context": [
+    "102aae1e  orr.w r1, r1, r5, lsl #10",
+    "102aae22  orr.w r1, r1, r6, lsl #9",
+    "102aae26  orr.w r1, r1, r7, lsl #8",
+    "102aae2a  orrs r1, r0",
+    "102aae2c  movw r0, #0xe68",
+    "102aae30  subs r4, #0x60",
+    "102aae32  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aae46",
+   "target": "0x102bf612",
+   "context": [
+    "102aae32  bl #0x102bf612",
+    "102aae36  ldrb r1, [r4, #0x16]",
+    "102aae38  ldrb r2, [r4, #0x15]",
+    "102aae3a  adds r4, #0x88",
+    "102aae3c  orr.w r0, r2, r1, lsl #8",
+    "102aae40  rev16 r1, r0",
+    "102aae42  movw r0, #0xe6c",
+    "102aae46  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aae5c",
+   "target": "0x102bf612",
+   "context": []
+  },
+  {
+   "call": "0x102aae7a",
+   "target": "0x102bf612",
+   "context": [
+    "102aae66  beq #0x102aaf64",
+    "102aae68  movs r2, #0",
+    "102aae6a  ldrd r1, r0, [r4, #0xa8]!",
+    "102aae6e  lsls r2, r2, #2",
+    "102aae70  orr.w r1, r2, r1, lsl #1",
+    "102aae74  orrs r1, r0",
+    "102aae76  movw r0, #0xe74",
+    "102aae7a  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aae86",
+   "target": "0x102bf612",
+   "context": [
+    "102aae72  lsls r1, r0, #5",
+    "102aae74  orrs r1, r0",
+    "102aae76  movw r0, #0xe74",
+    "102aae7a  bl #0x102bf612",
+    "102aae7e  ldrh r0, [r4, #8]",
+    "102aae80  uxth r1, r0",
+    "102aae82  movw r0, #0xe78",
+    "102aae86  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aae92",
+   "target": "0x102bf612",
+   "context": [
+    "102aae7e  ldrh r0, [r4, #8]",
+    "102aae80  uxth r1, r0",
+    "102aae82  movw r0, #0xe78",
+    "102aae86  bl #0x102bf612",
+    "102aae8a  ldr r0, [r4, #8]",
+    "102aae8c  lsrs r1, r0, #0x10",
+    "102aae8e  movw r0, #0xe7c",
+    "102aae92  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aae9e",
+   "target": "0x102bf612",
+   "context": [
+    "102aae8a  ldr r0, [r4, #8]",
+    "102aae8c  lsrs r1, r0, #0x10",
+    "102aae8e  movw r0, #0xe7c",
+    "102aae92  bl #0x102bf612",
+    "102aae96  ldrh r0, [r4, #0xc]",
+    "102aae98  uxth r1, r0",
+    "102aae9a  movw r0, #0xe80",
+    "102aae9e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaeaa",
+   "target": "0x102bf612",
+   "context": [
+    "102aae96  ldrh r0, [r4, #0xc]",
+    "102aae98  uxth r1, r0",
+    "102aae9a  movw r0, #0xe80",
+    "102aae9e  bl #0x102bf612",
+    "102aaea2  ldr r0, [r4, #0xc]",
+    "102aaea4  lsrs r1, r0, #0x10",
+    "102aaea6  movw r0, #0xe84",
+    "102aaeaa  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaee0",
+   "target": "0x102bf612",
+   "context": [
+    "102aaecc  adds r1, #3",
+    "102aaece  orr.w r1, r1, r5, lsl #11",
+    "102aaed2  orr.w r1, r1, r7, lsl #10",
+    "102aaed6  orr.w r1, r1, r6, lsl #5",
+    "102aaeda  orrs r1, r0",
+    "102aaedc  movw r0, #0xe88",
+    "102aaee0  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaefc",
+   "target": "0x102bf612",
+   "context": [
+    "102aaee8  ldrb.w r2, [r4, #0x2b]",
+    "102aaeec  ldrb r0, [r4, #0x2c]!",
+    "102aaef0  lsls r1, r1, #0xa",
+    "102aaef2  orr.w r1, r1, r2, lsl #5",
+    "102aaef6  orrs r1, r0",
+    "102aaef8  movw r0, #0xe8c",
+    "102aaefc  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaf06",
+   "target": "0x102bf612",
+   "context": [
+    "102aaef2  orr.w r1, r1, r2, lsl #5",
+    "102aaef6  orrs r1, r0",
+    "102aaef8  movw r0, #0xe8c",
+    "102aaefc  bl #0x102bf612",
+    "102aaf00  ldrb r1, [r4, #1]",
+    "102aaf02  movw r0, #0xe90",
+    "102aaf06  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaf10",
+   "target": "0x102bf612",
+   "context": [
+    "102aaefc  bl #0x102bf612",
+    "102aaf00  ldrb r1, [r4, #1]",
+    "102aaf02  movw r0, #0xe90",
+    "102aaf06  bl #0x102bf612",
+    "102aaf0a  ldrb r1, [r4, #0xc]",
+    "102aaf0c  movw r0, #0xe98",
+    "102aaf10  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaf4e",
+   "target": "0x102bf612",
+   "context": [
+    "102aaf3a  asrs r3, r0, #8",
+    "102aaf3c  orr.w r2, r2, r7, lsl #3",
+    "102aaf40  orr.w r2, r2, ip, lsl #2",
+    "102aaf44  orr.w r2, r2, r6, lsl #1",
+    "102aaf48  orrs r2, r1",
+    "102aaf4a  orr r1, r2, #0x100",
+    "102aaf4e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaf5a",
+   "target": "0x102bf612",
+   "context": [
+    "102aaf46  lsls r6, r0, #9",
+    "102aaf48  orrs r2, r1",
+    "102aaf4a  orr r1, r2, #0x100",
+    "102aaf4e  bl #0x102bf612",
+    "102aaf52  ldr r1, [r4, #0x20]",
+    "102aaf54  subs r4, #0xe8",
+    "102aaf56  movw r0, #0x4a0",
+    "102aaf5a  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaf86",
+   "target": "0x102bf612",
+   "context": [
+    "102aaf72  movs r1, #0x6e",
+    "102aaf74  add.w r4, r4, #0x16c",
+    "102aaf78  orr.w r0, r5, r0, lsl #4",
+    "102aaf7c  orr.w r1, r2, r3, lsl #13",
+    "102aaf80  orrs r1, r0",
+    "102aaf82  movw r0, #0xd4c",
+    "102aaf86  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaf92",
+   "target": "0x102bf612",
+   "context": [
+    "102aaf7e  adds r1, #0x43",
+    "102aaf80  orrs r1, r0",
+    "102aaf82  movw r0, #0xd4c",
+    "102aaf86  bl #0x102bf612",
+    "102aaf8a  ldrh r0, [r4, #4]",
+    "102aaf8c  uxth r1, r0",
+    "102aaf8e  movw r0, #0xd50",
+    "102aaf92  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaf9e",
+   "target": "0x102bf612",
+   "context": [
+    "102aaf8a  ldrh r0, [r4, #4]",
+    "102aaf8c  uxth r1, r0",
+    "102aaf8e  movw r0, #0xd50",
+    "102aaf92  bl #0x102bf612",
+    "102aaf96  ldr r0, [r4, #4]",
+    "102aaf98  lsrs r1, r0, #0x10",
+    "102aaf9a  movw r0, #0xd54",
+    "102aaf9e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aafaa",
+   "target": "0x102bf612",
+   "context": [
+    "102aaf96  ldr r0, [r4, #4]",
+    "102aaf98  lsrs r1, r0, #0x10",
+    "102aaf9a  movw r0, #0xd54",
+    "102aaf9e  bl #0x102bf612",
+    "102aafa2  ldrh r0, [r4, #8]",
+    "102aafa4  uxth r1, r0",
+    "102aafa6  movw r0, #0xd58",
+    "102aafaa  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aafb6",
+   "target": "0x102bf612",
+   "context": [
+    "102aafa2  ldrh r0, [r4, #8]",
+    "102aafa4  uxth r1, r0",
+    "102aafa6  movw r0, #0xd58",
+    "102aafaa  bl #0x102bf612",
+    "102aafae  ldr r0, [r4, #8]",
+    "102aafb0  lsrs r1, r0, #0x10",
+    "102aafb2  movw r0, #0xd5c",
+    "102aafb6  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aafd2",
+   "target": "0x102bf612",
+   "context": [
+    "102aafbe  ldr r3, [r4, #0xc]",
+    "102aafc0  ldrb r1, [r4, #0x12]",
+    "102aafc2  lsls r2, r2, #8",
+    "102aafc4  orr.w r0, r2, r0, lsl #4",
+    "102aafc8  orr.w r1, r1, r3, lsl #13",
+    "102aafcc  orrs r1, r0",
+    "102aafce  movw r0, #0xd60",
+    "102aafd2  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aafde",
+   "target": "0x102bf612",
+   "context": [
+    "102aafca  adds r1, #0x43",
+    "102aafcc  orrs r1, r0",
+    "102aafce  movw r0, #0xd60",
+    "102aafd2  bl #0x102bf612",
+    "102aafd6  ldrh r0, [r4, #0x14]",
+    "102aafd8  uxth r1, r0",
+    "102aafda  movw r0, #0xd64",
+    "102aafde  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aafea",
+   "target": "0x102bf612",
+   "context": [
+    "102aafd6  ldrh r0, [r4, #0x14]",
+    "102aafd8  uxth r1, r0",
+    "102aafda  movw r0, #0xd64",
+    "102aafde  bl #0x102bf612",
+    "102aafe2  ldr r0, [r4, #0x14]",
+    "102aafe4  lsrs r1, r0, #0x10",
+    "102aafe6  movw r0, #0xd68",
+    "102aafea  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102aaff4",
+   "target": "0x102bf612",
+   "context": []
+  },
+  {
+   "call": "0x102ab000",
+   "target": "0x102bf612",
+   "context": []
+  },
+  {
+   "call": "0x102ab012",
+   "target": "0x102bf612",
+   "context": [
+    "102aaffe  str r0, [r6, r1]",
+    "102ab000  bl #0x102bf612",
+    "102ab004  ldrb r0, [r4, #0x1c]",
+    "102ab006  ldr r1, [r4, #-0x4c]",
+    "102ab00a  orr.w r1, r1, r0, lsl #5",
+    "102ab00e  movw r0, #0xd74",
+    "102ab012  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab022",
+   "target": "0x102bf612",
+   "context": [
+    "102ab00e  movw r0, #0xd74",
+    "102ab012  bl #0x102bf612",
+    "102ab016  ldrb r0, [r4, #0x1e]",
+    "102ab018  ldrb r1, [r4, #0x1f]",
+    "102ab01a  orr.w r1, r1, r0, lsl #5",
+    "102ab01e  movw r0, #0xd78",
+    "102ab022  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab02c",
+   "target": "0x102bf612",
+   "context": [
+    "102ab018  ldrb r1, [r4, #0x1f]",
+    "102ab01a  orr.w r1, r1, r0, lsl #5",
+    "102ab01e  movw r0, #0xd78",
+    "102ab022  bl #0x102bf612",
+    "102ab026  ldrh r1, [r4, #0x20]",
+    "102ab028  movw r0, #0xd7c",
+    "102ab02c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab036",
+   "target": "0x102bf612",
+   "context": [
+    "102ab022  bl #0x102bf612",
+    "102ab026  ldrh r1, [r4, #0x20]",
+    "102ab028  movw r0, #0xd7c",
+    "102ab02c  bl #0x102bf612",
+    "102ab030  ldrh r1, [r4, #0x22]",
+    "102ab032  movw r0, #0xd80",
+    "102ab036  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab040",
+   "target": "0x102bf612",
+   "context": [
+    "102ab02c  bl #0x102bf612",
+    "102ab030  ldrh r1, [r4, #0x22]",
+    "102ab032  movw r0, #0xd80",
+    "102ab036  bl #0x102bf612",
+    "102ab03a  ldrh r1, [r4, #0x24]",
+    "102ab03c  movw r0, #0xd84",
+    "102ab040  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab07e",
+   "target": "0x102bf612",
+   "context": [
+    "102ab06a  lsls r0, r0, #8",
+    "102ab06c  orr.w r0, r2, r0, lsl #9",
+    "102ab070  orr.w r1, r3, r1, lsl #15",
+    "102ab074  orrs r1, r0",
+    "102ab076  movw r0, #0xe94",
+    "102ab07a  add.w r4, r4, #0x10c",
+    "102ab07e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab08a",
+   "target": "0x102bf612",
+   "context": [
+    "102ab076  movw r0, #0xe94",
+    "102ab07a  add.w r4, r4, #0x10c",
+    "102ab07e  bl #0x102bf612",
+    "102ab082  ldrh r0, [r4, #4]",
+    "102ab084  uxth r1, r0",
+    "102ab086  movw r0, #0xea8",
+    "102ab08a  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab096",
+   "target": "0x102bf612",
+   "context": [
+    "102ab082  ldrh r0, [r4, #4]",
+    "102ab084  uxth r1, r0",
+    "102ab086  movw r0, #0xea8",
+    "102ab08a  bl #0x102bf612",
+    "102ab08e  ldr r0, [r4, #4]",
+    "102ab090  lsrs r1, r0, #0x10",
+    "102ab092  movw r0, #0xeac",
+    "102ab096  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab0a2",
+   "target": "0x102bf612",
+   "context": [
+    "102ab08e  ldr r0, [r4, #4]",
+    "102ab090  lsrs r1, r0, #0x10",
+    "102ab092  movw r0, #0xeac",
+    "102ab096  bl #0x102bf612",
+    "102ab09a  ldrh r0, [r4, #8]",
+    "102ab09c  uxth r1, r0",
+    "102ab09e  movw r0, #0xeb0",
+    "102ab0a2  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab0ae",
+   "target": "0x102bf612",
+   "context": [
+    "102ab09a  ldrh r0, [r4, #8]",
+    "102ab09c  uxth r1, r0",
+    "102ab09e  movw r0, #0xeb0",
+    "102ab0a2  bl #0x102bf612",
+    "102ab0a6  ldr r0, [r4, #8]",
+    "102ab0a8  lsrs r1, r0, #0x10",
+    "102ab0aa  movw r0, #0xeb4",
+    "102ab0ae  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab0b8",
+   "target": "0x102bf612",
+   "context": []
+  },
+  {
+   "call": "0x102ab0c4",
+   "target": "0x102bf612",
+   "context": []
+  },
+  {
+   "call": "0x102ab0d0",
+   "target": "0x102bf612",
+   "context": [
+    "102ab0bc  ldr r0, [r4, #0xc]",
+    "102ab0be  lsrs r1, r0, #0x10",
+    "102ab0c0  movw r0, #0xebc",
+    "102ab0c4  bl #0x102bf612",
+    "102ab0c8  ldrh r0, [r4, #0x10]",
+    "102ab0ca  uxth r1, r0",
+    "102ab0cc  movw r0, #0xec0",
+    "102ab0d0  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab0dc",
+   "target": "0x102bf612",
+   "context": [
+    "102ab0c8  ldrh r0, [r4, #0x10]",
+    "102ab0ca  uxth r1, r0",
+    "102ab0cc  movw r0, #0xec0",
+    "102ab0d0  bl #0x102bf612",
+    "102ab0d4  ldr r0, [r4, #0x10]",
+    "102ab0d6  lsrs r1, r0, #0x10",
+    "102ab0d8  movw r0, #0xec4",
+    "102ab0dc  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab0e8",
+   "target": "0x102bf612",
+   "context": [
+    "102ab0d4  ldr r0, [r4, #0x10]",
+    "102ab0d6  lsrs r1, r0, #0x10",
+    "102ab0d8  movw r0, #0xec4",
+    "102ab0dc  bl #0x102bf612",
+    "102ab0e0  ldrh r0, [r4, #0x14]",
+    "102ab0e2  uxth r1, r0",
+    "102ab0e4  movw r0, #0xec8",
+    "102ab0e8  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab0f4",
+   "target": "0x102bf612",
+   "context": [
+    "102ab0e0  ldrh r0, [r4, #0x14]",
+    "102ab0e2  uxth r1, r0",
+    "102ab0e4  movw r0, #0xec8",
+    "102ab0e8  bl #0x102bf612",
+    "102ab0ec  ldr r0, [r4, #0x14]",
+    "102ab0ee  lsrs r1, r0, #0x10",
+    "102ab0f0  movw r0, #0xecc",
+    "102ab0f4  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab100",
+   "target": "0x102bf612",
+   "context": [
+    "102ab0ec  ldr r0, [r4, #0x14]",
+    "102ab0ee  lsrs r1, r0, #0x10",
+    "102ab0f0  movw r0, #0xecc",
+    "102ab0f4  bl #0x102bf612",
+    "102ab0f8  ldrh r0, [r4, #0x18]",
+    "102ab0fa  uxth r1, r0",
+    "102ab0fc  movw r0, #0xed0",
+    "102ab100  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab10c",
+   "target": "0x102bf612",
+   "context": [
+    "102ab0f8  ldrh r0, [r4, #0x18]",
+    "102ab0fa  uxth r1, r0",
+    "102ab0fc  movw r0, #0xed0",
+    "102ab100  bl #0x102bf612",
+    "102ab104  ldr r0, [r4, #0x18]",
+    "102ab106  lsrs r1, r0, #0x10",
+    "102ab108  movw r0, #0xed4",
+    "102ab10c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab136",
+   "target": "0x102bf612",
+   "context": [
+    "102ab122  orr.w r1, r1, r2, lsl #7",
+    "102ab126  ldr r0, [r4, #0x28]",
+    "102ab128  orr.w r1, r1, r3, lsl #6",
+    "102ab12c  orr.w r1, r1, r6, lsl #1",
+    "102ab130  orrs r1, r0",
+    "102ab132  movw r0, #0xed8",
+    "102ab136  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab14e",
+   "target": "0x102bf612",
+   "context": [
+    "102ab13a  ldrd r1, r2, [r4, #0x2c]",
+    "102ab13e  ldrb.w r0, [r4, #0x34]",
+    "102ab142  lsls r1, r1, #9",
+    "102ab144  orr.w r1, r1, r2, lsl #8",
+    "102ab148  orrs r1, r0",
+    "102ab14a  movw r0, #0xedc",
+    "102ab14e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab162",
+   "target": "0x102bf612",
+   "context": [
+    "102ab14e  bl #0x102bf612",
+    "102ab152  ldrb.w r0, [r4, #0x35]",
+    "102ab156  ldrb.w r1, [r4, #0x36]",
+    "102ab15a  orr.w r1, r1, r0, lsl #6",
+    "102ab15e  movw r0, #0xee0",
+    "102ab162  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab180",
+   "target": "0x102bf612",
+   "context": [
+    "102ab16c  adds r0, #0x37",
+    "102ab16e  ldr r2, [r4, #0x40]",
+    "102ab170  lsls r5, r1, #2",
+    "102ab172  orr.w r1, r2, r3, lsl #3",
+    "102ab176  orr.w r0, r5, r0, lsl #1",
+    "102ab17a  orrs r1, r0",
+    "102ab17c  movw r0, #0xee4",
+    "102ab180  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab18e",
+   "target": "0x102bf612",
+   "context": [
+    "102ab17a  orrs r1, r0",
+    "102ab17c  movw r0, #0xee4",
+    "102ab180  bl #0x102bf612",
+    "102ab184  ldrh.w r0, [r4, #0x44]",
+    "102ab188  uxth r1, r0",
+    "102ab18a  movw r0, #0xee8",
+    "102ab18e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab19a",
+   "target": "0x102bf612",
+   "context": [
+    "102ab186  lsls r4, r0, #1",
+    "102ab188  uxth r1, r0",
+    "102ab18a  movw r0, #0xee8",
+    "102ab18e  bl #0x102bf612",
+    "102ab192  ldr r0, [r4, #0x44]",
+    "102ab194  lsrs r1, r0, #0x10",
+    "102ab196  movw r0, #0xeec",
+    "102ab19a  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab1a4",
+   "target": "0x102bf612",
+   "context": []
+  },
+  {
+   "call": "0x102ab1ae",
+   "target": "0x102bf612",
+   "context": [
+    "102ab19a  bl #0x102bf612",
+    "102ab19e  movs r1, #0",
+    "102ab1a0  movw r0, #0xef0",
+    "102ab1a4  bl #0x102bf612",
+    "102ab1a8  movs r1, #0",
+    "102ab1aa  movw r0, #0xef4",
+    "102ab1ae  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab1b8",
+   "target": "0x102bf612",
+   "context": [
+    "102ab1a4  bl #0x102bf612",
+    "102ab1a8  movs r1, #0",
+    "102ab1aa  movw r0, #0xef4",
+    "102ab1ae  bl #0x102bf612",
+    "102ab1b2  movs r1, #5",
+    "102ab1b4  movw r0, #0xef8",
+    "102ab1b8  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab1c2",
+   "target": "0x102bf612",
+   "context": [
+    "102ab1ae  bl #0x102bf612",
+    "102ab1b2  movs r1, #5",
+    "102ab1b4  movw r0, #0xef8",
+    "102ab1b8  bl #0x102bf612",
+    "102ab1bc  movs r1, #0xc8",
+    "102ab1be  movw r0, #0xefc",
+    "102ab1c2  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab1cc",
+   "target": "0x102bf612",
+   "context": [
+    "102ab1b8  bl #0x102bf612",
+    "102ab1bc  movs r1, #0xc8",
+    "102ab1be  movw r0, #0xefc",
+    "102ab1c2  bl #0x102bf612",
+    "102ab1c6  movs r1, #0",
+    "102ab1c8  movw r0, #0xd40",
+    "102ab1cc  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab1f6",
+   "target": "0x102bf612",
+   "context": [
+    "102ab1e2  orr.w r0, r0, r1, lsl #3",
+    "102ab1e6  orr.w r0, r0, r5, lsl #2",
+    "102ab1ea  orrs r0, r6",
+    "102ab1ec  orr r1, r0, #0x2000",
+    "102ab1f0  movw r0, #0xd44",
+    "102ab1f4  subs r4, #0xf4",
+    "102ab1f6  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab202",
+   "target": "0x102bf612",
+   "context": [
+    "102ab1ee  str r0, [r0, r4]",
+    "102ab1f0  movw r0, #0xd44",
+    "102ab1f4  subs r4, #0xf4",
+    "102ab1f6  bl #0x102bf612",
+    "102ab1fa  ldrh.w r1, [r4, #0x14e]",
+    "102ab1fe  movw r0, #0xd48",
+    "102ab202  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab20c",
+   "target": "0x102bf612",
+   "context": [
+    "102ab1f8  sxtah r8, ip, r4, ror #24",
+    "102ab1fc  asrs r6, r1, #5",
+    "102ab1fe  movw r0, #0xd48",
+    "102ab202  bl #0x102bf612",
+    "102ab206  movs r1, #0",
+    "102ab208  movw r0, #0xb78",
+    "102ab20c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab218",
+   "target": "0x102bf612",
+   "context": []
+  },
+  {
+   "call": "0x102ab226",
+   "target": "0x102bf612",
+   "context": [
+    "102ab212  uxth r1, r0",
+    "102ab214  movw r0, #0xa80",
+    "102ab218  bl #0x102bf612",
+    "102ab21c  ldr r0, [r4]",
+    "102ab21e  ubfx r1, r0, #0x10, #4",
+    "102ab222  movw r0, #0xa84",
+    "102ab226  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab232",
+   "target": "0x102bf612",
+   "context": [
+    "102ab21e  ubfx r1, r0, #0x10, #4",
+    "102ab222  movw r0, #0xa84",
+    "102ab226  bl #0x102bf612",
+    "102ab22a  ldrh r0, [r4, #4]",
+    "102ab22c  uxth r1, r0",
+    "102ab22e  movw r0, #0xa88",
+    "102ab232  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab240",
+   "target": "0x102bf612",
+   "context": [
+    "102ab22c  uxth r1, r0",
+    "102ab22e  movw r0, #0xa88",
+    "102ab232  bl #0x102bf612",
+    "102ab236  ldr r0, [r4, #4]",
+    "102ab238  ubfx r1, r0, #0x10, #4",
+    "102ab23c  movw r0, #0xa8c",
+    "102ab240  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab252",
+   "target": "0x102bf612",
+   "context": [
+    "102ab23e  movs r0, #0x8c",
+    "102ab240  bl #0x102bf612",
+    "102ab244  ldr r0, [r4, #8]",
+    "102ab246  ldrb r1, [r4, #0xc]",
+    "102ab248  adds r4, #0xd0",
+    "102ab24a  orr.w r1, r1, r0, lsl #6",
+    "102ab24e  movw r0, #0xdc8",
+    "102ab252  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab25e",
+   "target": "0x102bf612",
+   "context": [
+    "102ab24a  orr.w r1, r1, r0, lsl #6",
+    "102ab24e  movw r0, #0xdc8",
+    "102ab252  bl #0x102bf612",
+    "102ab256  ldrb.w r1, [r4, #0xaa]",
+    "102ab25a  movw r0, #0xdcc",
+    "102ab25e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab26c",
+   "target": "0x102bf612",
+   "context": [
+    "102ab258  asrs r2, r5, #2",
+    "102ab25a  movw r0, #0xdcc",
+    "102ab25e  bl #0x102bf612",
+    "102ab262  ldrh.w r0, [r4, #0xac]",
+    "102ab266  uxth r1, r0",
+    "102ab268  movw r0, #0xdec",
+    "102ab26c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab27a",
+   "target": "0x102bf612",
+   "context": [
+    "102ab266  uxth r1, r0",
+    "102ab268  movw r0, #0xdec",
+    "102ab26c  bl #0x102bf612",
+    "102ab270  ldr.w r0, [r4, #0xac]",
+    "102ab274  lsrs r1, r0, #0x10",
+    "102ab276  movw r0, #0xdf0",
+    "102ab27a  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab2ba",
+   "target": "0x102bf612",
+   "context": [
+    "102ab2a6  udiv r0, r7, r1",
+    "102ab2aa  cmp r0, r5",
+    "102ab2ac  bhs #0x102ab2b0",
+    "102ab2ae  mov r0, r5",
+    "102ab2b0  udiv r0, r0, r6",
+    "102ab2b4  lsls r1, r0, #1",
+    "102ab2b6  movw r0, #0xc80",
+    "102ab2ba  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab2d6",
+   "target": "0x102bf612",
+   "context": []
+  },
+  {
+   "call": "0x102ab340",
+   "target": "0x102bf612",
+   "context": [
+    "102ab32c  lsls r1, r0, #2",
+    "102ab32e  add.w r1, sb, r5, lsl #2",
+    "102ab332  add.w r4, r1, sl",
+    "102ab336  ldrd r6, r8, [r0, #8]",
+    "102ab33a  orr.w r1, r4, r7",
+    "102ab33e  mov r0, fp",
+    "102ab340  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab34c",
+   "target": "0x102bf612",
+   "context": [
+    "102ab338  ldr r2, [r0]",
+    "102ab33a  orr.w r1, r4, r7",
+    "102ab33e  mov r0, fp",
+    "102ab340  bl #0x102bf612",
+    "102ab344  mov r1, r6",
+    "102ab346  movw r6, #0x43c",
+    "102ab34a  mov r0, r6",
+    "102ab34c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab358",
+   "target": "0x102bf612",
+   "context": [
+    "102ab344  mov r1, r6",
+    "102ab346  movw r6, #0x43c",
+    "102ab34a  mov r0, r6",
+    "102ab34c  bl #0x102bf612",
+    "102ab350  adds r4, r4, #1",
+    "102ab352  mov r0, fp",
+    "102ab354  orr.w r1, r4, r7",
+    "102ab358  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab360",
+   "target": "0x102bf612",
+   "context": [
+    "102ab34c  bl #0x102bf612",
+    "102ab350  adds r4, r4, #1",
+    "102ab352  mov r0, fp",
+    "102ab354  orr.w r1, r4, r7",
+    "102ab358  bl #0x102bf612",
+    "102ab35c  mov r1, r8",
+    "102ab35e  mov r0, r6",
+    "102ab360  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab38e",
+   "target": "0x102bf612",
+   "context": [
+    "102ab37a  movw r5, #0x49c",
+    "102ab37e  cbz r0, #0x102ab3b4",
+    "102ab380  cmp r3, #1",
+    "102ab382  beq #0x102ab3c2",
+    "102ab384  cbz r1, #0x102ab3d0",
+    "102ab386  movw r4, #0x47c",
+    "102ab38a  ldr r1, [r6, #4]",
+    "102ab38c  mov r0, r4",
+    "102ab38e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab3ee",
+   "target": "0x102bf612",
+   "context": [
+    "102ab3da  mov r5, r2",
+    "102ab3dc  mov r7, r1",
+    "102ab3de  mov r4, r0",
+    "102ab3e0  ldr r0, [r0]",
+    "102ab3e2  bl #0x102aac10",
+    "102ab3e6  ldr r0, [r4, #8]",
+    "102ab3e8  ldr r1, [r0]",
+    "102ab3ea  movw r0, #0x404",
+    "102ab3ee  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab3fa",
+   "target": "0x102bf612",
+   "context": [
+    "102ab3e6  ldr r0, [r4, #8]",
+    "102ab3e8  ldr r1, [r0]",
+    "102ab3ea  movw r0, #0x404",
+    "102ab3ee  bl #0x102bf612",
+    "102ab3f2  ldr r0, [r4, #8]",
+    "102ab3f4  ldr r1, [r0, #4]",
+    "102ab3f6  movw r0, #0x408",
+    "102ab3fa  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab434",
+   "target": "0x102bf612",
+   "context": [
+    "102ab420  adds r0, #0x80",
+    "102ab422  b #0x102ab428",
+    "102ab424  mov.w r0, #0",
+    "102ab428  orr r0, r0, #0x40000000",
+    "102ab42c  orr.w r1, r1, r0",
+    "102ab430  movw r0, #0x480",
+    "102ab434  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab45a",
+   "target": "0x102bf612",
+   "context": [
+    "102ab446  movs r1, #1",
+    "102ab448  mov r3, r7",
+    "102ab44a  add.w r2, r4, #0x24",
+    "102ab44e  mov r0, r5",
+    "102ab450  bl #0x102ab374",
+    "102ab454  movs r1, #0",
+    "102ab456  movw r0, #0x4a4",
+    "102ab45a  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab464",
+   "target": "0x102bf612",
+   "context": [
+    "102ab450  bl #0x102ab374",
+    "102ab454  movs r1, #0",
+    "102ab456  movw r0, #0x4a4",
+    "102ab45a  bl #0x102bf612",
+    "102ab45e  ldr r1, [r4, #0x34]",
+    "102ab460  movw r0, #0x4b0",
+    "102ab464  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab46e",
+   "target": "0x102bf612",
+   "context": [
+    "102ab45a  bl #0x102bf612",
+    "102ab45e  ldr r1, [r4, #0x34]",
+    "102ab460  movw r0, #0x4b0",
+    "102ab464  bl #0x102bf612",
+    "102ab468  ldr r1, [r4, #0x2c]",
+    "102ab46a  movw r0, #0x4c4",
+    "102ab46e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab478",
+   "target": "0x102bf612",
+   "context": [
+    "102ab464  bl #0x102bf612",
+    "102ab468  ldr r1, [r4, #0x2c]",
+    "102ab46a  movw r0, #0x4c4",
+    "102ab46e  bl #0x102bf612",
+    "102ab472  ldr r1, [r4, #0x40]",
+    "102ab474  movw r0, #0x4b4",
+    "102ab478  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102ab482",
+   "target": "0x102bf612",
+   "context": [
+    "102ab46e  bl #0x102bf612",
+    "102ab472  ldr r1, [r4, #0x40]",
+    "102ab474  movw r0, #0x4b4",
+    "102ab478  bl #0x102bf612",
+    "102ab47c  ldr r1, [r4, #0x38]",
+    "102ab47e  movw r0, #0x4c8",
+    "102ab482  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf42e",
+   "target": "0x102bf612",
+   "context": [
+    "102bf41a  mov r1, sp",
+    "102bf41c  str r0, [sp]",
+    "102bf41e  mov r0, r5",
+    "102bf420  bl #0x102bf616",
+    "102bf424  ldr r0, [sp]",
+    "102bf426  cbz r4, #0x102bf434",
+    "102bf428  and r1, r0, #7",
+    "102bf42c  mov r0, r5",
+    "102bf42e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf458",
+   "target": "0x102bf612",
+   "context": [
+    "102bf444  mov r1, sp",
+    "102bf446  str r0, [sp]",
+    "102bf448  mov r0, r5",
+    "102bf44a  bl #0x102bf616",
+    "102bf44e  ldr r0, [sp]",
+    "102bf450  cbz r4, #0x102bf45e",
+    "102bf452  and r1, r0, #0xd",
+    "102bf456  mov r0, r5",
+    "102bf458  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf482",
+   "target": "0x102bf612",
+   "context": [
+    "102bf46e  mov r1, sp",
+    "102bf470  str r0, [sp]",
+    "102bf472  mov r0, r5",
+    "102bf474  bl #0x102bf616",
+    "102bf478  ldr r0, [sp]",
+    "102bf47a  cbz r4, #0x102bf488",
+    "102bf47c  and r1, r0, #0xe",
+    "102bf480  mov r0, r5",
+    "102bf482  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf4ac",
+   "target": "0x102bf612",
+   "context": [
+    "102bf498  mov r1, sp",
+    "102bf49a  str r0, [sp]",
+    "102bf49c  mov r0, r5",
+    "102bf49e  bl #0x102bf616",
+    "102bf4a2  ldr r0, [sp]",
+    "102bf4a4  cbz r4, #0x102bf4b2",
+    "102bf4a6  and r1, r0, #0xb",
+    "102bf4aa  mov r0, r5",
+    "102bf4ac  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf540",
+   "target": "0x102bf612",
+   "context": [
+    "102bf52c  b.w #0x102bf612",
+    "102bf530  push {r3, r4, r5, lr}",
+    "102bf532  mov r0, sp",
+    "102bf534  bl #0x102bf4b8",
+    "102bf538  movw r1, #0x800",
+    "102bf53c  movw r0, #0xc00",
+    "102bf540  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf5ca",
+   "target": "0x102bf612",
+   "context": [
+    "102bf5b6  movw r4, #0x4fc",
+    "102bf5ba  mov r1, sp",
+    "102bf5bc  mov r0, r4",
+    "102bf5be  bl #0x102bf616",
+    "102bf5c2  ldr r0, [sp]",
+    "102bf5c4  orr r1, r0, #0x1000",
+    "102bf5c8  mov r0, r4",
+    "102bf5ca  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf7de",
+   "target": "0x102bf612",
+   "context": [
+    "102bf7ca  movs r3, r0",
+    "102bf7cc  adr r4, #0",
+    "102bf7ce  movs r7, r3",
+    "102bf7d0  push {r3, r4, r5, r6, r7, lr}",
+    "102bf7d2  ldr r5, [pc, #0x140]",
+    "102bf7d4  mov r4, r0",
+    "102bf7d6  ldr r6, [pc, #0x140]",
+    "102bf7d8  ldr r1, [r0, #0x44]",
+    "102bf7da  movw r0, #0x4b8",
+    "102bf7de  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf7ea",
+   "target": "0x102bf612",
+   "context": [
+    "102bf7d6  ldr r6, [pc, #0x140]",
+    "102bf7d8  ldr r1, [r0, #0x44]",
+    "102bf7da  movw r0, #0x4b8",
+    "102bf7de  bl #0x102bf612",
+    "102bf7e2  movw r1, #0x400",
+    "102bf7e6  movw r0, #0xc00",
+    "102bf7ea  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf924",
+   "target": "0x102bf612",
+   "context": [
+    "102bf910  blx r5",
+    "102bf912  pop {r3, r4, r5, r6, r7, pc}"
+   ]
+  },
+  {
+   "call": "0x102bf92e",
+   "target": "0x102bf612",
+   "context": [
+    "102bf91a  asrs r3, r5, #0x20",
+    "102bf91c  movs r1, #0x46",
+    "102bf91e  movw r0, #0xbd0",
+    "102bf922  push {r4, lr}",
+    "102bf924  bl #0x102bf612",
+    "102bf928  movs r1, #0x45",
+    "102bf92a  movw r0, #0xbd4",
+    "102bf92e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf938",
+   "target": "0x102bf612",
+   "context": [
+    "102bf924  bl #0x102bf612",
+    "102bf928  movs r1, #0x45",
+    "102bf92a  movw r0, #0xbd4",
+    "102bf92e  bl #0x102bf612",
+    "102bf932  movs r1, #0x4c",
+    "102bf934  movw r0, #0xbd8",
+    "102bf938  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x102bf942",
+   "target": "0x102bf612",
+   "context": [
+    "102bf92e  bl #0x102bf612",
+    "102bf932  movs r1, #0x4c",
+    "102bf934  movw r0, #0xbd8",
+    "102bf938  bl #0x102bf612",
+    "102bf93c  movs r1, #0x53",
+    "102bf93e  movw r0, #0xbdc",
+    "102bf942  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104d5c18",
+   "target": "0x102bf612",
+   "context": [
+    "104d5c04  cmp r2, #3",
+    "104d5c06  beq #0x104d5cba",
+    "104d5c08  movs r2, #1",
+    "104d5c0a  add.w r0, r4, r1, lsl #3",
+    "104d5c0e  b #0x104d5c34",
+    "104d5c10  lsls r0, r5, #0x18",
+    "104d5c12  bpl #0x104d5c92",
+    "104d5c14  mov r1, r5",
+    "104d5c16  mov r0, r3",
+    "104d5c18  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104d5c5c",
+   "target": "0x102bf612",
+   "context": [
+    "104d5c48  b #0x104d5c54",
+    "104d5c4a  movs r0, r0",
+    "104d5c4c  sxth r4, r6",
+    "104d5c4e  asrs r2, r4, #1",
+    "104d5c50  ldrb r4, [r5, #0x19]",
+    "104d5c52  stm r1!, {r7}",
+    "104d5c54  bl #0x104d636e",
+    "104d5c58  movs r1, #0x80",
+    "104d5c5a  mov r0, r7",
+    "104d5c5c  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104d5c76",
+   "target": "0x102bf612",
+   "context": [
+    "104d5c62  cmp r0, #3",
+    "104d5c64  beq #0x104d5c96",
+    "104d5c66  movs r2, #1",
+    "104d5c68  mov r1, r5",
+    "104d5c6a  add.w r0, r4, #0x10",
+    "104d5c6e  bl #0x104d636e",
+    "104d5c72  movs r1, #0x80",
+    "104d5c74  mov r0, r7",
+    "104d5c76  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104d601e",
+   "target": "0x102bf612",
+   "context": [
+    "104d600a  smlabb r1, sb, r8, fp",
+    "104d600e  mov r0, r4",
+    "104d6010  pop {r3, r4, r5, pc}",
+    "104d6012  bl #0x102bf62c",
+    "104d6016  mov.w r1, #0x7f000000",
+    "104d601a  movw r0, #0x440",
+    "104d601e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104d6036",
+   "target": "0x102bf612",
+   "context": [
+    "104d6022  ldr r4, [pc, #0xd0]",
+    "104d6024  movw r1, #0x1000",
+    "104d6028  movw r0, #0xc00",
+    "104d602c  ldr r2, [r4]",
+    "104d602e  blx r2",
+    "104d6030  ldr r1, [pc, #0xc4]",
+    "104d6032  movw r0, #0xc24",
+    "104d6036  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104ed5bc",
+   "target": "0x102bf612",
+   "context": [
+    "104ed5a8  movw r5, #0x49c",
+    "104ed5ac  cbz r0, #0x104ed5e2",
+    "104ed5ae  cmp r3, #1",
+    "104ed5b0  beq #0x104ed5f0",
+    "104ed5b2  cbz r1, #0x104ed5fe",
+    "104ed5b4  movw r4, #0x47c",
+    "104ed5b8  ldr r1, [r6, #4]",
+    "104ed5ba  mov r0, r4",
+    "104ed5bc  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104ed618",
+   "target": "0x102bf612",
+   "context": [
+    "104ed604  push.w {r4, r5, r6, r7, r8, lr}",
+    "104ed608  mov r4, r0",
+    "104ed60a  ldr r0, [r0]",
+    "104ed60c  mov r7, r1",
+    "104ed60e  ldr r5, [pc, #0x110]",
+    "104ed610  mov r8, r2",
+    "104ed612  ldr r1, [r0]",
+    "104ed614  movw r0, #0x4d4",
+    "104ed618  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104ed624",
+   "target": "0x102bf612",
+   "context": [
+    "104ed610  mov r8, r2",
+    "104ed612  ldr r1, [r0]",
+    "104ed614  movw r0, #0x4d4",
+    "104ed618  bl #0x102bf612",
+    "104ed61c  ldr r6, [r4, #8]",
+    "104ed61e  movw r0, #0x400",
+    "104ed622  ldr r1, [r6]",
+    "104ed624  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104ed62e",
+   "target": "0x102bf612",
+   "context": [
+    "104ed61a  vtbl.8 d22, {d27}, d22",
+    "104ed61e  movw r0, #0x400",
+    "104ed622  ldr r1, [r6]",
+    "104ed624  bl #0x102bf612",
+    "104ed628  ldr r1, [r6, #4]",
+    "104ed62a  movw r0, #0x404",
+    "104ed62e  bl #0x102bf612"
+   ]
+  },
+  {
+   "call": "0x104ed654",
+   "target": "0x102bf612",
+   "context": [
+    "104ed640  movs r1, #1",
+    "104ed642  mov r3, r7",
+    "104ed644  add.w r2, r4, #0x94",
+    "104ed648  mov r0, r8",
+    "104ed64a  bl #0x104ed5a2",
+    "104ed64e  movs r1, #0",
+    "104ed650  movw r0, #0x4a4",
+    "104ed654  bl #0x102bf612"
+   ]
+  }
+ ],
+ "truncated": false
+}

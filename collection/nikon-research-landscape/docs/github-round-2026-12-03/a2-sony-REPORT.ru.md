@@ -2,7 +2,7 @@
 
 [English version](a2-sony-REPORT.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony, 2026-12-03.
+> Архивный документ. Первоисточник: [`Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/REPORT-RU.md), 2026-12-03.
 
 Дата: 2026-12-03. Под-исследование A2 серии сканов GitHub от 2026-12-03. Промежуточные заметки: INTERIM-RU.md.
 Охват: GitHub-экосистема взломов/модов Sony (кроме org ArcaneLantern — её разбирает под-исследование A1), Sigma, Fujifilm; проверка тезиса о родстве SoC; переносимость на Z50 (EXPEED 6 = Socionext Milbeaut M-10V).
@@ -214,5 +214,5 @@ Fujifilm новых open-gate/битрейт-репо не обнаружено 
 
 ## Первоисточники
 
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony\INTERIM-RU.md (промежуточные заметки)
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\a2-sony\REPORT-RU.md (этот документ), 2026-12-03
+- workspace: [`isledovania/2026-12-03-github-round/a2-sony/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/INTERIM-RU.md) (промежуточные заметки)
+- workspace: [`isledovania/2026-12-03-github-round/a2-sony/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/REPORT-RU.md) (этот документ), 2026-12-03

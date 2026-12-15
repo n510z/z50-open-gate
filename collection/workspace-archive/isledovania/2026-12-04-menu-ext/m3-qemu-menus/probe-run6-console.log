@@ -1,0 +1,23 @@
+{"step": "start", "session": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu5-100826\\a2emu-menu5", "t": 8565.9}
+{"step": "w00-wait", "error": "gui-latest.ppm missing", "t": 8580.4}
+{"step": "w01-wait", "error": "gui-latest.ppm missing", "t": 8585.4}
+{"step": "w02-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu5-100826\\a2emu-menu5\\frames\\w02-wait.png", "nonblack": 0, "sha256": "66013e80092da4bc", "t": 8591.8}
+C:\tmp\z50-r3\work\m3-qemu-menus\menu_probe5.py:98: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  item['changed_vs_prev'] = sum(1 for v in diff.getdata() if v > 12)
+{"step": "w03-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu5-100826\\a2emu-menu5\\frames\\w03-wait.png", "nonblack": 682, "sha256": "241d03d8f4484587", "changed_vs_prev": 682, "t": 8596.9}
+{"step": "w04-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu5-100826\\a2emu-menu5\\frames\\w04-wait.png", "nonblack": 0, "sha256": "66013e80092da4bc", "changed_vs_prev": 682, "t": 8602.0}
+{"step": "w05-wait", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu5-100826\\a2emu-menu5\\frames\\w05-wait.png", "nonblack": 17440, "sha256": "7347b0481713bae8", "changed_vs_prev": 17484, "t": 8607.1}
+{"step": "screen", "up": true, "t": 8615.2}
+{"step": "ui-struct", "state_0xc1817270": "0x1", "mode": 3, "t": 8615.2}
+{"step": "app-table", "mode": 3, "apps": {"0": {"app": "0xc1824df8", "tag": "APPIDLE", "handler": "0x10279ad5", "module": "services/storage:FUN_10279ad4"}, "1": {"app": "0xc1833138", "tag": "APPMENU", "handler": "0x10384299", "module": "services/playback:FUN_10384298"}, "2": {"app": "0xc1841fd8", "tag": "APPPLAY", "handler": "0x104db7c7", "module": "services/network:FUN_104db7c6"}, "3": {"app": "0xc1824ef8", "tag": "APPLV", "handler": "0x102f17d1", "module": "boot:FUN_102f17d0"}, "4": {"app": "0xc1841b6c", "tag": "APPMSG", "handler": "0x1027af05", "module": "services/storage:FUN_1027af04"}}, "
+{"step": "c00-before-mode-switch", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu5-100826\\a2emu-menu5\\frames\\c00-before-mode-switch.png", "nonblack": 17440, "sha256": "7347b0481713bae8", "changed_vs_prev": 0, "t": 8615.2}
+{"step": "after-mode-switch", "mode": 1, "current_app": "0xc1833138", "handler": "0x10384299", "module": "services/playback:FUN_10384298", "t": 8617.3}
+{"step": "c01-after-mode-switch", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu5-100826\\a2emu-menu5\\frames\\c01-after-mode-switch.png", "nonblack": 17922, "sha256": "e6d69245d3c08364", "changed_vs_prev": 482, "t": 8617.3}
+{"step": "menu-press-r0", "r0": "0x0", "t": 8617.3}
+{"step": "observe-after-press", "total": 1, "hits": [{"stage": "app input handler", "lr": "0x10090f0f", "r0": "0xc1f94a34", "r1": "0xc1f94a34", "r2": "0x10384299"}], "t": 8623.3}
+{"step": "c02-after-menu-key", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu5-100826\\a2emu-menu5\\frames\\c02-after-menu-key.png", "nonblack": 17440, "sha256": "7347b0481713bae8", "changed_vs_prev": 482, "t": 8626.4}
+{"step": "menu-decision", "opened": false, "t": 8626.4}
+{"step": "current-page", "r0": "0x00000000", "t": 8627.9}
+{"step": "menu-object", "words": ["0x10000d2", "0x10208c8b", "0x1c", "0x2200", "0x1", "0x0", "0x4d505041", "0x554e45", "0x1000184", "0x4d697547", "0x31764565", "0x10058d9f", "0x0", "0x1", "0x10384063", "0x103840ab", "0x1038424d", "0x10384287", "0x10384297", "0x10384299"], "t": 8627.9}
+{"step": "mode-recheck", "mode": 1, "note": "\u0434\u0435\u0440\u0436\u0438\u0442\u0441\u044f \u043b\u0438 \u0432\u044b\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u043d\u044b\u0439 \u0440\u0435\u0436\u0438\u043c", "t": 8627.9}
+{"step": "done", "outcome": "done", "wall": 67.6, "t": 8628.0}

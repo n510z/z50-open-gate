@@ -1,6 +1,6 @@
 # Охотник за документами — ФИНАЛЬНЫЙ ОТЧЁТ (Nikon Z50 / Socionext Milbeaut M10V)
 
-Дата: 2026-11-24 … 2026-11-25. Папка: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a6-docs\web-hunt\`.
+Дата: 2026-11-24 … 2026-11-25. Папка: [`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a6-docs\web-hunt\`](./).
 Журнал выполнения (3 срыва по лимиту модели, пометки «возобновлён») сохранён: [`notes\DOC-HUNT-REPORT-journal-appendix.md`](notes/DOC-HUNT-REPORT-journal-appendix.md).
 Сводка координатора по ранним результатам: [`DOC-HUNT-FINAL-RU.md`](DOC-HUNT-FINAL-RU.md) (не менялся) и [`Z:\proshivka\mv10\docs\47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md) §4 / §Г от 25.11.
 
@@ -39,7 +39,7 @@ Milbeaut M-6**); (2) учебный стек Xilinx/AMD по ISP (Gamma LUT, Dem
 | 20 | `edn.com/author/socionext/` | **[П] с этой сети timeout**; получено удалёнными читалками | выжимка: [`pages\edn-milbeaut-articles-notes.md`](pages/edn-milbeaut-articles-notes.md) | **F 1** | Обе «статьи» о Milbeaut (23.12 и 15.12.2016) — пресс-релизы: MB86S27 + алгоритмы FotoNation, EIS 60 к/с. Автор — WP user 7522; REST сайта жив, но наша сеть режет (следы `pages\edn_wp_*.HTTP0.bin`) |
 | 21 | `web.archive.org` (как инструмент) | **[П]** — центральный метод | `api\cdx_*.json` (21 запрос), `api\_cdx_batch_status.tsv` | — | См. §2 |
 
-Дубль-контроль: перед копированием проверялось наличие в `mv10\socionext-docs\downloads\`, `…\pdf\` и в своей папке; статья FIND 24-1 про MB91680 из Wayback оказалась **текстуально идентична** имеющейся (21 709 симв., совпадение 1.0) и не копировалась.
+Дубль-контроль: перед копированием проверялось наличие в [`mv10\socionext-docs\downloads\`](../../../../../nikon-research-landscape/docs/socionext-docs/), `…\pdf\` и в своей папке; статья FIND 24-1 про MB91680 из Wayback оказалась **текстуально идентична** имеющейся (21 709 симв., совпадение 1.0) и не копировалась.
 
 ## 2. Методы вытягивания: что сработало / что нет
 

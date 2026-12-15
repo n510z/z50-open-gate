@@ -21,6 +21,6 @@ The summary texts are our own; the mentioned third-party repositories belong to 
 
 ## Provenance
 
-workspace: Z:\proshivka\mv10\sources (the GITHUB-*-RU.md scan documents,
+workspace: [Source index (`sources`)](../sources-mirror-index.md) (the GITHUB-*-RU.md scan documents,
 gh-search-2026-11-20), Z:\proshivka\mv10\tmp\github-scan
 (the raw JSON), 2026-11-15…22.

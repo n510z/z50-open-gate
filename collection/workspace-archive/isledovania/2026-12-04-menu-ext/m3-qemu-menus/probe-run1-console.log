@@ -1,0 +1,17 @@
+{"step": "start", "session": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu-094813\\a2emu-menu", "firmware": "Z:\\proshivka\\mv10\\apps\\out\\usbw\\EG1630WO.BIN", "sd": "C:\\tmp\\z50-r3\\work\\m3-qemu-menus\\sd-lab-copy.img", "nor": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\hardware-inputs\\nor-s159\\nor-partitions.json", "t": 7349.8}
+{"step": "checkpoint", "seconds": 2.6, "t": 7349.9}
+{"step": "s00-video-screen", "error": "gui-latest.ppm missing", "t": 7364.0}
+{"step": "s01-baseline-blink", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu-094813\\a2emu-menu\\frames\\s01-baseline-blink.png", "nonblack": 0, "bbox": null, "sha256": "66013e80092da4bc", "t": 7368.4}
+{"step": "baseline", "blink_changed": 0, "nonblack": 0, "t": 7368.4}
+{"power": 4, "battery_result": 1, "settings_restored": 1, "pending_mask": 0, "initialization_ready": 1, "calibration": {"raw": "0239", "version": 35, "predicted_native_error": 0, "version_accepted": true, "full_calibration_verified": false, "buffer_address": "0xcaf7ed80"}, "setup_state": 2, "display_state_raw": "000000000000000080821dcb808c1dcb00000000", "lcd": {"live_on": "0x0", "live_format": "0
+{"step": "fl-baseline", "mgr": "0xc1817134", "subscriber": "0xc181b090", "pending": "0x0", "inhibit": 0, "t": 7368.4}
+{"step": "key-menu", "result": {"key": "menu", "edge": true, "press_copied": true, "release_copied": true}, "t": 7368.7}
+C:\tmp\z50-r3\work\m3-qemu-menus\menu_probe.py:98: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  changed = sum(1 for v in diff.getdata() if v > 12)
+{"step": "s02-after-menu-key", "png": "C:\\Users\\admin\\AppData\\Local\\Temp\\a2emu\\menu-094813\\a2emu-menu\\frames\\s02-after-menu-key.png", "nonblack": 0, "bbox": null, "sha256": "66013e80092da4bc", "changed_vs_prev": 0, "t": 7373.1}
+{"step": "menu-decision", "opened": false, "changed": 0, "t": 7373.1}
+{"power": 4, "battery_result": 1, "settings_restored": 1, "pending_mask": 0, "initialization_ready": 1, "calibration": {"raw": "0239", "version": 35, "predicted_native_error": 0, "version_accepted": true, "full_calibration_verified": false, "buffer_address": "0xcaf7ed80"}, "setup_state": 2, "display_state_raw": "000000000000000080821dcb808c1dcb00000000", "lcd": {"live_on": "0x0", "live_format": "0
+{"step": "fl-before-diag", "mgr": "0xc1817134", "subscriber": "0xc181b090", "pending": "0x0", "inhibit": 0, "t": 7373.1}
+{"step": "diag-press-observed", "words": ["0x200", "0x8000", "0x0", "0x0", "0x0", "0x0", "0x0", "0x0", "0x3", "0x10000", "0x0", "0x0"], "t": 7373.1}
+{"step": "error", "error": "error: TypeError: record_probe.call_on() got multiple values for keyword argument 'seconds'", "t": 7373.1}
+{"step": "done", "outcome": "error: TypeError: record_probe.call_on() got multiple values for keyword argument 'seconds'", "wall": 26.5, "t": 7373.8}

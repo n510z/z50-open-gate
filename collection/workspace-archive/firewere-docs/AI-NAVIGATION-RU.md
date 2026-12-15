@@ -49,7 +49,7 @@
    (static bl/blx, fp-кандидаты, irq, runtime).
 6. **`docs/` карты по темам** (см. §4) — если ищете не функцию, а механизм.
 
-Инструмент-ускоритель на стороне эмулятора: `emulator/tools/eg_query.py`
+Инструмент-ускоритель на стороне эмулятора: [`emulator/tools/eg_query.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/eg_query.py)
 (`func|callers|callees|xref|const|str|dis`) по SQLite-атласу `reports/eg-atlas/` —
 быстрее ручных grep по 47k файлам.
 

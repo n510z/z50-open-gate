@@ -9,7 +9,7 @@ C2.60 firmware (stock or our modified images), shows the live LCD, takes key pre
 virtual SD card.
 
 - `emulator\.build\build\qemu-system-arm.exe` + 8 DLLs (checked against the import table); SHA-256 in `QEMU-SHA256.txt`.
-- `emulator\*.py` — all Python code (`live_camera.py`, `boot_z50.py`, `create_sd.py`, labs and tests); `emulator\qemu\`, `emulator\models\` — Z50 device sources and the overlay generator `prepare_z50.py`.
+- `emulator\*.py` — all Python code (`live_camera.py`, `boot_z50.py`, `create_sd.py`, labs and tests); [`emulator\qemu\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/emulator/qemu), [`emulator\models\`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/emulator/models) — Z50 device sources and the overlay generator `prepare_z50.py`.
 - Needs Python 3.12 x64 with `numpy`, `Pillow` (and `av` or `ffmpeg` to feed real video).
 - Firmware: any `EG1630*.BIN` from [../firmware/](../firmware) or a stock EG extracted from the official `Z_50_0260.bin` (not included).
 
@@ -19,4 +19,4 @@ virtual SD card.
 ```
 
 An emulator result is not a camera result: sensor, ISP pixels, audio and timing are models. License of the
-emulator code: GNU GPL v2.0 or later (`emulator\COPYING`).
+emulator code: GNU GPL v2.0 or later ([`emulator\COPYING`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/COPYING)).

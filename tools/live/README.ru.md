@@ -97,5 +97,5 @@
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator` (транспорт, сборщик S149, образы), файлы датированы
+- workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) (транспорт, сборщик S149, образы), файлы датированы
   2026-11-15…2026-12-06 по [FILES.tsv](FILES.tsv).

@@ -1,0 +1,8 @@
+poke 0x04281240 0x00002000
+peek 0x04281040 1
+peek 0x2017f80c 1
+peek 0x2017f810 4
+peek 0x2017f8c0 2
+peek 0x20160420 8
+peek 0x201607fc 1
+cat /proc/uptime

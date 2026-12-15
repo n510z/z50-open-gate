@@ -183,7 +183,7 @@ the physical alias `0xCC4AE42C`, the line is evicted from the data cache, and af
 
 `analyze_movie_frames.py` on both files returns "not_live_video" — the scene is static, the tool is not applicable here;
 the comparison was done by the full-resolution noise. Not checked: a long take, motion, a slow card, recording at
-the encoder limit. Files: `emulator/reports/ring40-camera/`.
+the encoder limit. Files: [`emulator/reports/ring40-camera/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/ring40-camera).
 
 ## 10. S149-MEM: a new memory layout (2026-11-15)
 
@@ -211,12 +211,12 @@ The pools are recreated when the video size changes (`D0A0` 1 → 7 → 1):
 | recording | area `0x011B0000` at the new base, 2 slots | area 40 × `0xC6CC00` |
 
 Start/stop `0x2001`, `DSC_0240.MOV` 3216×2160 25p, 150 frames, 0 decoding errors, no repeats
-(`emulator/reports/s149-live/`). Conclusion: the IMP buffer can be moved and enlarged, and the `0x8…0xB…` memory is suitable for
+([`emulator/reports/s149-live/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/s149-live)). Conclusion: the IMP buffer can be moved and enlarged, and the `0x8…0xB…` memory is suitable for
 the IMP output. Reflashing to raise the height is not needed yet — the next step is done live on top of this layout.
 
 ## 11. Cascade C2: a frame height above 2240 rows (2026-11-15)
 
-The script `mv10/apps/live/c2.py`, runs on top of the live layout of §10 (`live_layout.py`), Open Gate mode.
+The script [`mv10/apps/live/c2.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/live/c2.py), runs on top of the live layout of §10 (`live_layout.py`), Open Gate mode.
 
 ### Step a — the IMP outputs 2656 rows [CAM]
 
@@ -465,7 +465,7 @@ compare them and find the registers with the vertical range. Currently there is 
 
 Two ordinary clips were captured without live edits (`scout_sro_rec.py`): Open Gate (`DSC_0265.MOV`, 3216×2160, 3780 sensor rows)
 and stock 4K (`DSC_0266.MOV`, 3840×2160, 3174 rows). During recording the block `0x20068000..0x2006A000` was read.
-Reports `reports/scout-sro-rec-og-231059.json`, `…-stock4k-231153.json`; the clips are in `emulator/reports/sro-pdaf`.
+Reports `reports/scout-sro-rec-og-231059.json`, `…-stock4k-231153.json`; the clips are in [`emulator/reports/sro-pdaf`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/sro-pdaf).
 
 Registers. Only the following differ: the RAW window (`0x20068508/0C`), the start row `0x20068814` (186 / 190), the resizers
 `0x20069D00..0x20069EEC`, the counters and pointers (`0x20068900`, `0x20069548`, `0x20069374..7C`, `0x20069A74..7C`), the status

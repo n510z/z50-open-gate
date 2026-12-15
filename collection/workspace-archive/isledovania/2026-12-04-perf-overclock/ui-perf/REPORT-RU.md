@@ -7,7 +7,7 @@ HW — аппаратные ускорители SDK, PB — методики о
 браузерные альтернативы — [`Z:\proshivka\isledovania\2026-12-04-linux-plan\L2-research-RU.md`](../../2026-12-04-linux-plan/L2-research-RU.md) (§2-§3).
 
 Классы доказательств: **[К]** — журналы камеры (список ниже), **[S]** — наш код/конфиги r98
-(`Z:\proshivka\линукс\out\linux-r98-responsive\`), **[SDK]** — вендорские исходники, **[W]** — веб (URL), **[Г]** —
+([`Z:\proshivka\линукс\out\linux-r98-responsive\`](../../../linux-r1-r102/out/linux-r98-responsive/)), **[SDK]** — вендорские исходники, **[W]** — веб (URL), **[Г]** —
 оценка/гипотеза (показана арифметика). Важная поправка к вводным: файлы
 `r96-*.log` и `r97-embed-click.log` — это прогоны **QEMU (virt)**, а не камеры: в них
 `Machine model: linux,dummy-virt`, `virtio_blk vda`, консоль `ttyAMA0` [К: заголовки файлов]. Камерные —
@@ -286,9 +286,9 @@ exmcu_linux.go:701, panel_touch_linux.go:145, lcd_linux.go:50], получают
 
 ## §5. Реализованные кандидаты (готовы к применению)
 
-Папка: `Z:\proshivka\isledovania\2026-12-04-perf-overclock\ui-perf\candidates\` — новые версии шести изменённых
+Папка: [`Z:\proshivka\isledovania\2026-12-04-perf-overclock\ui-perf\candidates\`](candidates/) — новые версии шести изменённых
 файлов + два новых тестовых файла + единый диф `r98-ui-candidates.diff` (метки `a/src/... b/src/...`) + `APPLY.txt`.
-Дерево `Z:\proshivka\линукс\` не трогалось; всё делалось в копии `C:\tmp\z50-perf\ui\`.
+Дерево [`Z:\proshivka\линукс\`](../../../linux-r1-r102/) не трогалось; всё делалось в копии `C:\tmp\z50-perf\ui\`.
 
 ### C2 — парный целочисленный энкодер YYUV (`lcd_pixels.go`, `menu_render_linux.go`)
 
@@ -321,7 +321,7 @@ exmcu_linux.go:701, panel_touch_linux.go:145, lcd_linux.go:50], получают
 
 ### Проверки
 
-- Хост-тесты (`C:\tmp\z50-perf\ui\app`, Go SDK проекта 1.24.4): **10/10 PASS** — старые `TestLCDColors`,
+- Хост-тесты ([`C:\tmp\z50-perf\ui\app`](app/), Go SDK проекта 1.24.4): **10/10 PASS** — старые `TestLCDColors`,
   `TestLCDPackingAndStride`, `TestNativeCursorMatchesFullFrame`, `TestPointerSpeedAcrossIntervals`,
   `TestCursorRenderCost` + новые `TestLCDYCbCrPairMatchesStdlib` (все (r,g)×4 blue×7 шагов второго пикселя
   + 200 000 случайных пар), `TestEncodeXRowsMatchesMenuEncoder` (64 сценария: случайные, плоские прогоны,

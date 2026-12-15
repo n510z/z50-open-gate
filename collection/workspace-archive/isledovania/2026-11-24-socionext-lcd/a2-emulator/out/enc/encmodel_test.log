@@ -1,0 +1,2 @@
+info T2: mask 0x1ffeb0 written by Z50 firmware enables hypothesis bits: SYNC(bit7)=1 FRAME(bit12)=1 END(bit15)=1 BANK0(bit16)=1 BANK1(bit17)=1
+PASS: 45 checks, 0 failed

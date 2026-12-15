@@ -1,0 +1,371 @@
+{
+ "ev_table": [
+  {
+   "ev": -6,
+   "x15": 96,
+   "x14": 48,
+   "STOCK": 22,
+   "LOG10": 51,
+   "LOG12": 79,
+   "HASSEY": 8
+  },
+  {
+   "ev": -5,
+   "x15": 192,
+   "x14": 96,
+   "STOCK": 30,
+   "LOG10": 72,
+   "LOG12": 99,
+   "HASSEY": 8
+  },
+  {
+   "ev": -4,
+   "x15": 384,
+   "x14": 192,
+   "STOCK": 41,
+   "LOG10": 94,
+   "LOG12": 119,
+   "HASSEY": 8
+  },
+  {
+   "ev": -3,
+   "x15": 768,
+   "x14": 384,
+   "STOCK": 56,
+   "LOG10": 118,
+   "LOG12": 140,
+   "HASSEY": 8
+  },
+  {
+   "ev": -2,
+   "x15": 1536,
+   "x14": 768,
+   "STOCK": 76,
+   "LOG10": 143,
+   "LOG12": 161,
+   "HASSEY": 11
+  },
+  {
+   "ev": -1,
+   "x15": 3072,
+   "x14": 1536,
+   "STOCK": 104,
+   "LOG10": 168,
+   "LOG12": 183,
+   "HASSEY": 32
+  },
+  {
+   "ev": 0,
+   "x15": 6144,
+   "x14": 3072,
+   "STOCK": 143,
+   "LOG10": 194,
+   "LOG12": 204,
+   "HASSEY": 118
+  },
+  {
+   "ev": 1,
+   "x15": 12288,
+   "x14": 6144,
+   "STOCK": 194,
+   "LOG10": 219,
+   "LOG12": 225,
+   "HASSEY": 221
+  },
+  {
+   "ev": 2,
+   "x15": 24576,
+   "x14": 12288,
+   "STOCK": 239,
+   "LOG10": 244,
+   "LOG12": 246,
+   "HASSEY": 252
+  },
+  {
+   "ev": 3,
+   "x15": 32767,
+   "x14": 16384,
+   "STOCK": 255,
+   "LOG10": 255,
+   "LOG12": 255,
+   "HASSEY": 255
+  }
+ ],
+ "clip_ev": {
+  "STOCK": 2.4,
+  "LOG10": 2.4,
+  "LOG12": 2.39,
+  "HASSEY": 2.32
+ },
+ "banding": {
+  "STOCK": {
+   "ev_range": [
+    -8.0,
+    3.0
+   ],
+   "unique_codes": 244,
+   "max_plateau_stops": 0.598,
+   "max_plateau_at_ev": 2.4,
+   "skipped_codes": 0,
+   "codes_per_ev": [
+    {
+     "ev": -8,
+     "unique_codes": 5
+    },
+    {
+     "ev": -7,
+     "unique_codes": 7
+    },
+    {
+     "ev": -6,
+     "unique_codes": 9
+    },
+    {
+     "ev": -5,
+     "unique_codes": 12
+    },
+    {
+     "ev": -4,
+     "unique_codes": 16
+    },
+    {
+     "ev": -3,
+     "unique_codes": 21
+    },
+    {
+     "ev": -2,
+     "unique_codes": 29
+    },
+    {
+     "ev": -1,
+     "unique_codes": 40
+    },
+    {
+     "ev": 0,
+     "unique_codes": 52
+    },
+    {
+     "ev": 1,
+     "unique_codes": 46
+    },
+    {
+     "ev": 2,
+     "unique_codes": 17
+    }
+   ],
+   "code_at_ev_-6": 22,
+   "code_at_ev_-9_clamped": 12
+  },
+  "LOG10": {
+   "ev_range": [
+    -8.0,
+    3.0
+   ],
+   "unique_codes": 235,
+   "max_plateau_stops": 0.605,
+   "max_plateau_at_ev": 2.4,
+   "skipped_codes": 0,
+   "codes_per_ev": [
+    {
+     "ev": -8,
+     "unique_codes": 14
+    },
+    {
+     "ev": -7,
+     "unique_codes": 18
+    },
+    {
+     "ev": -6,
+     "unique_codes": 22
+    },
+    {
+     "ev": -5,
+     "unique_codes": 23
+    },
+    {
+     "ev": -4,
+     "unique_codes": 25
+    },
+    {
+     "ev": -3,
+     "unique_codes": 26
+    },
+    {
+     "ev": -2,
+     "unique_codes": 26
+    },
+    {
+     "ev": -1,
+     "unique_codes": 27
+    },
+    {
+     "ev": 0,
+     "unique_codes": 26
+    },
+    {
+     "ev": 1,
+     "unique_codes": 26
+    },
+    {
+     "ev": 2,
+     "unique_codes": 12
+    }
+   ],
+   "code_at_ev_-6": 51,
+   "code_at_ev_-9_clamped": 21
+  },
+  "LOG12": {
+   "ev_range": [
+    -8.0,
+    3.0
+   ],
+   "unique_codes": 214,
+   "max_plateau_stops": 0.609,
+   "max_plateau_at_ev": 2.39,
+   "skipped_codes": 0,
+   "codes_per_ev": [
+    {
+     "ev": -8,
+     "unique_codes": 19
+    },
+    {
+     "ev": -7,
+     "unique_codes": 20
+    },
+    {
+     "ev": -6,
+     "unique_codes": 21
+    },
+    {
+     "ev": -5,
+     "unique_codes": 21
+    },
+    {
+     "ev": -4,
+     "unique_codes": 22
+    },
+    {
+     "ev": -3,
+     "unique_codes": 22
+    },
+    {
+     "ev": -2,
+     "unique_codes": 23
+    },
+    {
+     "ev": -1,
+     "unique_codes": 22
+    },
+    {
+     "ev": 0,
+     "unique_codes": 22
+    },
+    {
+     "ev": 1,
+     "unique_codes": 22
+    },
+    {
+     "ev": 2,
+     "unique_codes": 10
+    }
+   ],
+   "code_at_ev_-6": 79,
+   "code_at_ev_-9_clamped": 42
+  },
+  "HASSEY": {
+   "ev_range": [
+    -8.0,
+    3.0
+   ],
+   "unique_codes": 248,
+   "max_plateau_stops": 5.228,
+   "max_plateau_at_ev": -8.0,
+   "skipped_codes": 0,
+   "codes_per_ev": [
+    {
+     "ev": -8,
+     "unique_codes": 1
+    },
+    {
+     "ev": -7,
+     "unique_codes": 1
+    },
+    {
+     "ev": -6,
+     "unique_codes": 1
+    },
+    {
+     "ev": -5,
+     "unique_codes": 1
+    },
+    {
+     "ev": -4,
+     "unique_codes": 1
+    },
+    {
+     "ev": -3,
+     "unique_codes": 4
+    },
+    {
+     "ev": -2,
+     "unique_codes": 22
+    },
+    {
+     "ev": -1,
+     "unique_codes": 87
+    },
+    {
+     "ev": 0,
+     "unique_codes": 104
+    },
+    {
+     "ev": 1,
+     "unique_codes": 32
+    },
+    {
+     "ev": 2,
+     "unique_codes": 4
+    }
+   ],
+   "code_at_ev_-6": 8,
+   "code_at_ev_-9_clamped": 8
+  }
+ },
+ "hassey": {
+  "parameters": "tanh по log2: y = 0.03 + 0.97*(0.5+0.5*tanh((log2(u)-0.114)/1.0)), u в стопах от серого 6144, нормировка к белому у клипа сенсора",
+  "grey_code": 118,
+  "matrix_nikon_to_x2d_int16_1024": [
+   [
+    926,
+    116,
+    -18
+   ],
+   [
+    31,
+    943,
+    50
+   ],
+   [
+    44,
+    3,
+    977
+   ]
+  ],
+  "ycbcr_c_1024": [
+   0.1,
+   0.0,
+   0.9,
+   0.0,
+   -0.1,
+   0.9
+  ],
+  "builtin_header": "C:\\tmp\\z50-r2\\work\\b5\\src\\..\\out\\lut_builtin_hasselblad.h",
+  "make_luts_addon": "C:\\tmp\\z50-r2\\work\\b5\\src\\..\\out\\hasselblad_addon_make_luts.py",
+  "nkc2": "C:\\tmp\\z50-r2\\work\\b5\\src\\..\\out\\HASSEY.NKC",
+  "colorchecker_png": "C:\\tmp\\z50-r2\\work\\b5\\src\\..\\out\\hasselblad-colorchecker.png",
+  "colorchecker_dE00": {
+   "dE00_median": 1.1996563053158762,
+   "dE00_max": 5.431847795136617
+  }
+ }
+}

@@ -13,7 +13,7 @@
 
 1. **Диск `E:\` не трогать никогда.** Это физическая SD-карта камеры пользователя. В WPD она видна как «NIKON Z 50» через Apple SD reader. SD тестировать только на одноразовых копиях `C:\tmp\sd-4gb.img` через `session_z50.sd_copy()`.
 2. **Новые модели QEMU — только opt-in** через переменные окружения `Z50_*`. Без флага поведение должно остаться прежним.
-3. **Устройства правятся только через генератор** `Z:\proshivka\emulator\emulator\prepare_z50.py` или `emulator/models/*.h`. Файл `emulator/qemu/nikon-z50-display.c` генерируется, руками его не править.
+3. **Устройства правятся только через генератор** [`Z:\proshivka\emulator\emulator\prepare_z50.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/prepare_z50.py) или `emulator/models/*.h`. Файл [`emulator/qemu/nikon-z50-display.c`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/qemu/nikon-z50-display.c) генерируется, руками его не править.
 4. **Ничего не выдумывать:**
    - никаких фиктивных успешных ответов для немоделированной периферии;
    - никаких записей в RAM гостя, подделывающих состояние;
@@ -22,8 +22,8 @@
 5. **USB-отладчик на камере** (прошивка S70R, команды FEE0/FEE1/FEE2) работает только на чтение. Действовать он должен только в видео-режиме: настройка `0x158e == 1`, PTP `D1A6 = 1`. В фото-режиме — никогда, есть риск окирпичить камеру.
 6. **Сторонний код** (`Z:\proshivka\mv10\sources\…`, скачанные репозитории) — только для чтения. Не собирать и не запускать. Если Python читает такие файлы, запускать его с `-I`.
 7. **Всё сохранять на Z:.** Инструменты Edit/Write на `Z:` работают ненадёжно, поэтому для записи используйте Python или PowerShell. Документы в `open+lut` имеют окончания строк CRLF.
-8. **Сборка QEMU.** Запускать `emulator/rebuild_fast.py`. Если менялись только заголовки в `emulator/models`, ninja может это не заметить: сделайте touch копий в `.build/qemu-10.2.4/hw/arm`. gcc лежит в `.toolchain\msys64\mingw64\bin`.
-9. **Тесты.** pytest не установлен. Использовать `emulator/run_tests.py` или `python -m unittest`.
+8. **Сборка QEMU.** Запускать [`emulator/rebuild_fast.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/rebuild_fast.py). Если менялись только заголовки в [`emulator/models`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/emulator/models), ninja может это не заметить: сделайте touch копий в `.build/qemu-10.2.4/hw/arm`. gcc лежит в `.toolchain\msys64\mingw64\bin`.
+9. **Тесты.** pytest не установлен. Использовать [`emulator/run_tests.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/run_tests.py) или `python -m unittest`.
 
 ---
 
@@ -267,7 +267,7 @@
 
 ### Замер с камеры по USB (S173, видео-LV, прошивка S70R)
 
-- Отчёт: `Z:\proshivka\emulator\reports\usb-captures\20261211-225535-139367\snapshot.json` (плюс .bin рядом).
+- Отчёт: [`Z:\proshivka\emulator\reports\usb-captures\20261211-225535-139367\snapshot.json`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/reports/usb-captures/20261211-225535-139367/snapshot.json) (плюс .bin рядом).
 - Расшифровка: `s173-tools\show_lv.py <snapshot.json> [имена]`.
 - Что прочитано:
   - `lv_lock` `0xc182c8dc` = **0**;
@@ -280,7 +280,7 @@
 
 ### Инструменты и правки
 
-**`Z:\proshivka\emulator\tools\z50_usb\z50_debug.py`** (резервная копия `.bak-s172j`):
+**[`Z:\proshivka\emulator\tools\z50_usb\z50_debug.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/z50_usb/z50_debug.py)** (резервная копия `.bak-s172j`):
 - в профиль `lv-state` добавлены `sdes_cb_registry`, `sdes_irq89`, `sdes_b0_status/seq`, `sdes_b1_status/seq`;
 - строки `gicd_*` удалены.
 
@@ -294,8 +294,8 @@
 
 | Путь | Что |
 |---|---|
-| `Z:\proshivka\open+lut\s172-tools\` | S172: [`s172_trace49.py`](../../tools/s172-tools/s172_trace49.py) (таблица прерываний и GICD), [`s172_trace50.py`](../../tools/s172-tools/s172_trace50.py) (реестр SDES и счётчики ISR), [`z50_irqreg.py`](../../tools/s172-tools/z50_irqreg.py), [`z50_irqmap.py`](../../tools/s172-tools/z50_irqmap.py), [`z50_irqmap.json`](../../tools/s172-tools/z50_irqmap.json), [`s172j-section.md`](../../tools/s172-tools/s172j-section.md), `traces\` |
-| `Z:\proshivka\open+lut\s173-tools\` | S173: [`s173_trace51.py`](../../tools/s173-tools/s173_trace51.py) (конфигурации base/ppc/sdes/bank7/ppcb7), [`s173_show.py`](../../tools/s173-tools/s173_show.py), [`s173_func.py`](../../tools/s173-tools/s173_func.py), [`s173_splice.py`](../../tools/s173-tools/s173_splice.py), [`display-s173.diff`](../../tools/s173-tools/display-s173.diff), `prepare_z50.py.bak-s173`, `s173-t51-*.json/.out`, JSON тестов до/после, [`s173-section.md`](../../tools/s173-tools/s173-section.md), [`show_lv.py`](../../tools/s173-tools/show_lv.py) (если нет — в scratchpad) |
+| [`Z:\proshivka\open+lut\s172-tools\`](../../tools/s172-tools/) | S172: [`s172_trace49.py`](../../tools/s172-tools/s172_trace49.py) (таблица прерываний и GICD), [`s172_trace50.py`](../../tools/s172-tools/s172_trace50.py) (реестр SDES и счётчики ISR), [`z50_irqreg.py`](../../tools/s172-tools/z50_irqreg.py), [`z50_irqmap.py`](../../tools/s172-tools/z50_irqmap.py), [`z50_irqmap.json`](../../tools/s172-tools/z50_irqmap.json), [`s172j-section.md`](../../tools/s172-tools/s172j-section.md), `traces\` |
+| [`Z:\proshivka\open+lut\s173-tools\`](../../tools/s173-tools/) | S173: [`s173_trace51.py`](../../tools/s173-tools/s173_trace51.py) (конфигурации base/ppc/sdes/bank7/ppcb7), [`s173_show.py`](../../tools/s173-tools/s173_show.py), [`s173_func.py`](../../tools/s173-tools/s173_func.py), [`s173_splice.py`](../../tools/s173-tools/s173_splice.py), [`display-s173.diff`](../../tools/s173-tools/display-s173.diff), `prepare_z50.py.bak-s173`, `s173-t51-*.json/.out`, JSON тестов до/после, [`s173-section.md`](../../tools/s173-tools/s173-section.md), [`show_lv.py`](../../tools/s173-tools/show_lv.py) (если нет — в scratchpad) |
 | `C:\tmp\z50-sessions\s172-t49-irqtable.json`, [`s172-t50-isr.json`](../../tools/s172-tools/traces/s172-t50-isr.json), `s173-t51-{base,ppc,sdes,bank7}.json` | сырые трассы |
 | [`Z:\proshivka\emulator\emulator\prepare_z50.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/prepare_z50.py) | генератор с моделью S173 |
 | `Z:\proshivka\emulator\emulator\.build\build\qemu-system-arm.exe` | текущий QEMU (37f548a4…) |

@@ -1,0 +1,12 @@
+# EXT menu descriptor, path on card: A:\EXT\MENU.TXT
+# ASCII, CRLF or LF; ';' or '#' at line start = comment; empty lines are ignored.
+# Row: label | mode | action | file | argument
+#   label   1..23 printable ASCII characters
+#   mode    ANY | PHOTO | VIDEO | VIEW
+#   action  RUN = ext_spawn, SEND = ext_send to the running one, STOP = ext_stop
+#   file    8.3 name, must end in .NKA (the parser stores it upper case)
+#   arg     0..31 printable ASCII characters, may be empty
+Hello demo | VIDEO | RUN | HELLO.NKA | WORLD
+A demo stub | PHOTO | RUN | AA.NKA | ONE
+B lut engine | VIDEO | SEND | BB.NKA | TWO
+VDLAB video lab | VIDEO | RUN | VDLAB.NKA |

@@ -3,8 +3,8 @@
 **Дата:** 2026-12-06 (вечер).
 **Запрос владельца:** проработать теорию — как сделать V4L2, как перенести всё вызываемое в ОЗУ, чтобы быстрее открывалось, и как максимально ускорить загрузку камеры и открытие окон; сделать md-файл.
 **Состав:** часть 0 — сводка координатора и единая дорожная карта; части I–III — проекты агентов дословно (V1 — V4L2, M1 — ОЗУ, B2 — загрузка и окна).
-**Материалы раунда:** `Z:\proshivka\isledovania\2026-12-06-ui-speed-design\`.
-**Границы:** это проект, а не реализация. Дерево `Z:\proshivka\линукс` не менялось, на камере ничего не запускалось. Все числа о выигрыше — оценки; измерены только отправные точки.
+**Материалы раунда:** [`Z:\proshivka\isledovania\2026-12-06-ui-speed-design\`](2026-12-06-ui-speed-design/README.ru.md).
+**Границы:** это проект, а не реализация. Дерево [`Z:\proshivka\линукс`](../linux-r1-r102/) не менялось, на камере ничего не запускалось. Все числа о выигрыше — оценки; измерены только отправные точки.
 
 **Пометки:** [К] — журнал камеры или файл; [КК] — проверено координатором лично; [S] — из исходников или документации; [О] — оценка; [Г] — гипотеза, требует проверки.
 
@@ -108,7 +108,7 @@ drivers/media/platform/nikon/z50-h264/, GStreamer-элемент v4l2h264dec, з
 
 Дата: 2026-12-06. Автор: агент V1 (дизайн-раунд). Задача: спроектировать стандартный V4L2 stateful-интерфейс
 над драйвером декодера `nikon,z50-h264` (0x24070000). Создан один файл: этот отчёт; ничего вне
-`Z:\proshivka\isledovania\2026-12-06-ui-speed-design\V1-v4l2\`.
+[`Z:\proshivka\isledovania\2026-12-06-ui-speed-design\V1-v4l2\`](2026-12-06-ui-speed-design/V1-v4l2/).
 Пометки: [К] — подтверждено камерным логом/файлом (путь:строка); [S] — из исходников (путь:строка);
 [О] — оценка с арифметикой; [Г] — гипотеза/не проверено.
 
@@ -693,13 +693,13 @@ static const struct v4l2_m2m_ops z50_m2m_ops = {
 
 ## Файлы-доказательства
 
-- Драйвер (read-only): `Z:\proshivka\линукс\kernel\z50_h264_regs.c` (317), `z50_h264_regs.h` (81),
-  `z50_h264_platform.c` (733), `Z:\proshivka\линукс\kernel\buildvm\h264-probe.sh`.
-- DT: `Z:\proshivka\линукс\out\h264-linux-sequence8\board.dts` (узел 63-70, пул 14-21).
+- Драйвер (read-only): [`Z:\proshivka\линукс\kernel\z50_h264_regs.c`](../linux-r1-r102/kernel/z50_h264_regs.c) (317), `z50_h264_regs.h` (81),
+  `z50_h264_platform.c` (733), [`Z:\proshivka\линукс\kernel\buildvm\h264-probe.sh`](../linux-r1-r102/kernel/buildvm/h264-probe.sh).
+- DT: [`Z:\proshivka\линукс\out\h264-linux-sequence8\board.dts`](../linux-r1-r102/out/h264-linux-sequence8/board.dts) (узел 63-70, пул 14-21).
 - Отчёты: [`Z:\proshivka\isledovania\2026-12-06-dsp-status\ST1-h264-state\REPORT-RU.md`](2026-12-06-dsp-status/ST1-h264-state/REPORT-RU.md) (ссылки на все
   камерные логи `линукс\out\camera-runs\*`; успех 19:22 — first-picture-857fbbba.txt:48-77) и
   [`Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (протокол SDK/стока, L-слой, IRQ 78).
-- Userspace: `Z:\proshivka\линукс\out\linux-r102\src-desktop\lcd_video.py`.
+- Userspace: [`Z:\proshivka\линукс\out\linux-r102\src-desktop\lcd_video.py`](../linux-r1-r102/out/linux-r102/src-desktop/lcd_video.py).
 - Референс ядра (только Read): `Z:\proshivka\mv10\sources\hypoxic_GP2-linux-4.19.124\` —
   `drivers\media\Kconfig`, `drivers\media\v4l2-core\Kconfig`, `drivers\media\common\videobuf2\Kconfig`,
   `include\media\v4l2-mem2mem.h`, `drivers\media\platform\coda\coda-common.c`,
@@ -716,7 +716,7 @@ static const struct v4l2_m2m_ops z50_m2m_ops = {
 
 # M1 — «Всё в RAM»: теория быстрого открытия программ на Nikon Z50 (дизайн-раунд)
 
-Дата: 2026-12-06. Только чтение дерева `Z:\proshivka\линукс\` и логов; ничего на камере и в дереве не менялось.
+Дата: 2026-12-06. Только чтение дерева [`Z:\proshivka\линукс\`](../linux-r1-r102/) и логов; ничего на камере и в дереве не менялось.
 Метки: **[К]** — подтверждено камерным логом/файлом (файл:строка); **[S]** — из исходников (файл:строка); **[О]** — оценка с арифметикой от измеренных чисел; **[Г]** — гипотеза, не проверено.
 
 ## Резюме (рекомендация)
@@ -1008,20 +1008,20 @@ DDR 2046 МБ [К r99:42]
 
 ## Файлы-доказательства (все пути от `Z:\proshivka\`)
 
-- `линукс\out\camera-runs\r99-live-timing-73285116-c375-4bad-9115-1c51e9ac2b9a.txt` — хронология загрузки :5-27, loadavg :38-39, meminfo :41-83, perf sd :37.
-- `линукс\out\camera-runs\r100-live-focus.txt` — холодный Settings 18,1 с :14-15; активация открытых окон :34-39; `polls=0` :3.
-- `линукс\out\camera-runs\r98-live-cpu.txt` — фон в простое :2-21.
+- [`линукс\out\camera-runs\r99-live-timing-73285116-c375-4bad-9115-1c51e9ac2b9a.txt`](../linux-r1-r102/out/camera-runs/r99-live-timing-73285116-c375-4bad-9115-1c51e9ac2b9a.txt) — хронология загрузки :5-27, loadavg :38-39, meminfo :41-83, perf sd :37.
+- [`линукс\out\camera-runs\r100-live-focus.txt`](../linux-r1-r102/out/camera-runs/r100-live-focus.txt) — холодный Settings 18,1 с :14-15; активация открытых окон :34-39; `polls=0` :3.
+- [`линукс\out\camera-runs\r98-live-cpu.txt`](../linux-r1-r102/out/camera-runs/r98-live-cpu.txt) — фон в простое :2-21.
 - `линукс\out\camera-runs\r99-live-processes.txt` — RSS/CPU срез после старта X :1.
-- `линукс\out\linux-r102\src-desktop\mount.sh` — tmpfs 192 МБ :8, squashfs-маунты :11-18, overlay :19, YT и карта :73-99.
-- `линукс\out\linux-r102\src-desktop\session.sh` — Xvfb/JWM/риders/xfsettingsd :7-33, маркер готовности :27.
-- `линукс\out\linux-r102\src-desktop\launch.sh` — один инстанс/flock :30-33, `--cold` :4-11,34-38, Settings :23, поиск окна :39-51.
-- `линукс\out\linux-r102\src-desktop\focus.py` — WindowLauncher, WM_CLASS, `_NET_ACTIVE_WINDOW`, cold-Popen :51-73.
-- `линукс\out\linux-r102\src-desktop\input.py` — диспетчер `open`, маркер `input-ready` :53-73, задержки клика :79-80.
+- [`линукс\out\linux-r102\src-desktop\mount.sh`](../linux-r1-r102/out/linux-r102/src-desktop/mount.sh) — tmpfs 192 МБ :8, squashfs-маунты :11-18, overlay :19, YT и карта :73-99.
+- [`линукс\out\linux-r102\src-desktop\session.sh`](../linux-r1-r102/out/linux-r102/src-desktop/session.sh) — Xvfb/JWM/риders/xfsettingsd :7-33, маркер готовности :27.
+- [`линукс\out\linux-r102\src-desktop\launch.sh`](../linux-r1-r102/out/linux-r102/src-desktop/launch.sh) — один инстанс/flock :30-33, `--cold` :4-11,34-38, Settings :23, поиск окна :39-51.
+- [`линукс\out\linux-r102\src-desktop\focus.py`](../linux-r1-r102/out/linux-r102/src-desktop/focus.py) — WindowLauncher, WM_CLASS, `_NET_ACTIVE_WINDOW`, cold-Popen :51-73.
+- [`линукс\out\linux-r102\src-desktop\input.py`](../linux-r1-r102/out/linux-r102/src-desktop/input.py) — диспетчер `open`, маркер `input-ready` :53-73, задержки клика :79-80.
 - `линукс\out\linux-r102\src-desktop\build-rootfs.sh:8` — список пакетов base; `build-app-layer.sh:8-17` — media-слой и mksquashfs.
 - `линукс\out\linux-r102\src-desktop\jwmrc:4-14,21` — ярлыки и их команды.
-- `линукс\xdesktop_linux.go` — верификация :401-428, assembleDesktop :238-302 (tmpfs-файл :242), media :439-456, маунт :457-461, сессия :480-481, фоновые горутины :462-479.
+- [`линукс\xdesktop_linux.go`](../linux-r1-r102/xdesktop_linux.go) — верификация :401-428, assembleDesktop :238-302 (tmpfs-файл :242), media :439-456, маунт :457-461, сессия :480-481, фоновые горутины :462-479.
 - `линукс\build_lcd_release.py:357-371` — DESK93/YT и нарезка media на 16 МиБ.
-- `линукс\out\linux-r102\release\kernel.config` — PREEMPT_NONE :100-101, `-Os` :167, PERF_EVENTS off :203, VMSPLIT_3G :378, HZ_100 :388, HIGHMEM :403, SWAP off :625, COMPACTION off :648, MMC_SDHCI_MILBEAUT :1564, SQUASHFS-блок (FILE_CACHE/DECOMP_SINGLE/zlib+xz).
+- [`линукс\out\linux-r102\release\kernel.config`](../linux-r1-r102/out/linux-r102/release/kernel.config) — PREEMPT_NONE :100-101, `-Os` :167, PERF_EVENTS off :203, VMSPLIT_3G :378, HZ_100 :388, HIGHMEM :403, SWAP off :625, COMPACTION off :648, MMC_SDHCI_MILBEAUT :1564, SQUASHFS-блок (FILE_CACHE/DECOMP_SINGLE/zlib+xz).
 - `линукс\out\linux-r102\release\board.dts:14` — reserved-memory без 320-МБ пула; max-frequency 25 МГц в узле SD.
 - [`isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md`](2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md) — §0.2 (хронология :47-58), §0.3 (статусы :88-104), §0.8 (первоочередные :258-282), часть IV (L1-L8 :1386-1477, U1-U10 :1490-1501, замеры :1529-1538), состав комплекта r102 :34-44, «нет NEON/VFP в кремнии» :368, браузер 46,8 с :1485.
 
@@ -1534,8 +1534,8 @@ case "user": // одна строка внутри desktop-root как uid 1000,
 |---|---|---|
 | [`линукс\linux_stage.py`](../linux-r1-r102/linux_stage.py) | 35-90 | stage читает zImage/dtb/initramfs через read_exact, побитовый crc32, вход `bx r3` |
 | [`линукс\sapp\build_sapp_linux.py`](../linux-r1-r102/sapp/build_sapp_linux.py) | 14, 147, 161-171, 1710-1752, 1803-1862, 1866-1991, 1993-2013, 2104-2111 | 128-Б ROM-чтения, KERNLOG 512 секторов+watch, побитовый CRC, checkpoint 48 МГц, прямой Image |
-| `линукс\out\linux-r102\release\kernel.config` | grep | PREEMPT_NONE, -Os, HZ_100, NEON=y, нет RD_XZ/GPIOLIB/FTRACE/KPROBES/PERF_EVENTS |
-| `линукс\out\linux-r102\release\board.dts` | 9, 14 | bootargs (testcpus, handover 3000, loglevel=3), mmc 25 МГц, fb-region no-map |
+| [`линукс\out\linux-r102\release\kernel.config`](../linux-r1-r102/out/linux-r102/release/kernel.config) | grep | PREEMPT_NONE, -Os, HZ_100, NEON=y, нет RD_XZ/GPIOLIB/FTRACE/KPROBES/PERF_EVENTS |
+| [`линукс\out\linux-r102\release\board.dts`](../linux-r1-r102/out/linux-r102/release/board.dts) | 9, 14 | bootargs (testcpus, handover 3000, loglevel=3), mmc 25 МГц, fb-region no-map |
 | `линукс\out\linux-r102\release\z50-sd-handover-time.patch` | 9-17 | handover kthread, clamp 1000-60000 |
 | [`линукс\out\linux-r102\src\xdesktop_linux.go`](../linux-r1-r102/out/linux-r102/src/xdesktop_linux.go) | 28, 78-102, 104-194, 212-233, 238-299, 303-354, 356-557 | damage-протокол, render, verify-before-mount, assemble, mount, X-ожидание, camera-menu |
 | [`линукс\out\linux-r102\src\main_linux.go`](../linux-r1-r102/out/linux-r102/src/main_linux.go) | 393-409, 546-583 | троттлинг fps, порядок старта PID 1 |
@@ -1553,7 +1553,7 @@ case "user": // одна строка внутри desktop-root как uid 1000,
 | [`линукс\out\linux-r102\src-desktop\mount.sh`](../linux-r1-r102/out/linux-r102/src-desktop/mount.sh) | 8-19, 21-33, 44-71, 72-117 | tmpfs, два squashfs, overlay, jwmrc-ветки, VLC |
 | `линукс\out\linux-r102\src-desktop\jwmrc` | 3-15, 20-33 | RootMenu, Camera controls, tray-кнопки |
 | [`линукс\out\linux-r102\src-desktop\focus.py`](../linux-r1-r102/out/linux-r102/src-desktop/focus.py) | 51-60 | словарь open (web/settings) |
-| `линукс\out\camera-runs\r100-live-focus.txt` | 14-15, 34-39 | cold Settings 18,1 с; тёплый фокус 0,55-1,06 с |
+| [`линукс\out\camera-runs\r100-live-focus.txt`](../linux-r1-r102/out/camera-runs/r100-live-focus.txt) | 14-15, 34-39 | cold Settings 18,1 с; тёплый фокус 0,55-1,06 с |
 | [`isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md`](2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md) | 88-104, 159-222, 254-282, 1280-1506 | что уже сделано/спланировано (L1-L8, U1-U10), GEVG-карта |
 | [`isledovania\2026-12-04-perf-overclock\ui-perf\REPORT-RU.md`](2026-12-04-perf-overclock/ui-perf/REPORT-RU.md) | 45-141, 193-283, 287-345, 348-387 | хронология r98, кто ест CPU, ranked, C1-C4, план измерений |
 

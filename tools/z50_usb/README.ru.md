@@ -54,5 +54,5 @@ LCD для S137 (не проверено). Метки доказательнос
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator` (инструменты эмулятора), файлы датированы 2026-11-05…2026-11-14
+- workspace: [`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) (инструменты эмулятора), файлы датированы 2026-11-05…2026-11-14
   по [FILES.tsv](FILES.tsv).

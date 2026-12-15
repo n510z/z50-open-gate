@@ -117,12 +117,12 @@ EG-RECON никогда не прошивались.
 ## Первоисточники
 
 - workspace: [`Z:\proshivka\emulator\AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) — журнал сессий эмулятора (S-серии, даты).
-- workspace: [`Z:\proshivka\линукс\README.md`](workspace-archive/linux-r1-r102/README.md) и `Z:\proshivka\линукс\out\camera-runs\` — история r1–r102 и журналы декодера 06–07.12.
-- workspace: `Z:\proshivka\linux2\` — исходники и документы комплекта r103-ui, стенд QEMU (06–07.12).
-- workspace: `Z:\proshivka\isledovania\` — итоговые документы серий 24–25.11, 03.12, 04.12.
-- workspace: `Z:\proshivka\firewere\` — проект реконструкции модуля EG (серия 2026-11-06…11-12).
-- workspace: `Z:\proshivka\mv10\docs\` — досье по LCD, USB, ARM926, SAPP, энкодеру.
-- workspace: `Z:\proshivka\zf-research\`, `Z:\proshivka\firewere\docs\`, `Z:\proshivka\z50-work\` — смежные исследования.
+- workspace: [`Z:\proshivka\линукс\README.md`](workspace-archive/linux-r1-r102/README.md) и [`линукс/out/camera-runs`](workspace-archive/linux-r1-r102/out/camera-runs/) — история r1–r102 и журналы декодера 06–07.12.
+- workspace: [`linux2`](https://github.com/n510z/z50-linux/tree/main/research-2026-12/linux2-r103) — исходники и документы комплекта r103-ui, стенд QEMU (06–07.12).
+- workspace: [`isledovania`](workspace-archive/isledovania/README.ru.md) — итоговые документы серий 24–25.11, 03.12, 04.12.
+- workspace: [Реконструкция EG](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) — проект реконструкции модуля EG (серия 2026-11-06…11-12).
+- workspace: [`mv10/docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) — досье по LCD, USB, ARM926, SAPP, энкодеру.
+- workspace: [`zf-research`](workspace-archive/zf-research/), [`firewere/docs`](workspace-archive/firewere-docs/), [`z50-work`](workspace-archive/z50-work/) — смежные исследования.
 
 ## Декабрь 2026, продолжение (07–16.12, добавлено в github2)
 

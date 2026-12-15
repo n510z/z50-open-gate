@@ -96,6 +96,6 @@ one-dimensional).
 
 ## Provenance
 
-Workspace: `b5-lut-fit` of the research series of 2026-12-03/04 (`Z:\proshivka\isledovania\
+Workspace: [`b5-lut-fit`](../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b5-lut-fit/REPORT-RU.md) of the research series of 2026-12-03/04 (`Z:\proshivka\isledovania\
 2026-12-03-round2-lut-opengate\b5-lut-fit\`), which holds the experiment scripts, the fitted NKC
 outputs and the camera captures. The ready `.NKC` copies live in [lut/](../lut/README.md).

@@ -3,8 +3,8 @@
 **Дата:** 2026-12-06, вечер (состояние проверено по файлам на 19:29).
 **Вопросы владельца:** что такое DSP и как его добавить в наш Linux; на каком этапе проект сейчас; готовое дополнение контекста.
 **Состав:** часть 0 — сводка координатора; части I–V — отчёты агентов дословно (ST1 — состояние декодера H.264, ST2 — дерево Linux и комплект, DS1 — прошивка Nikon и наши данные, DS2 — исходники вендоров и SDK, DS3 — веб).
-**Материалы раунда:** `Z:\proshivka\isledovania\2026-12-06-dsp-status\`.
-**Границы:** ничего не запускалось на камере, камера не опрашивалась по USB, дерево `Z:\proshivka\линукс` не менялось, ничего не скачивалось на диск.
+**Материалы раунда:** [`Z:\proshivka\isledovania\2026-12-06-dsp-status\`](2026-12-06-dsp-status/README.ru.md).
+**Границы:** ничего не запускалось на камере, камера не опрашивалась по USB, дерево [`Z:\proshivka\линукс`](../linux-r1-r102/) не менялось, ничего не скачивалось на диск.
 
 **Пометки:** [К] — журнал камеры или файл, прочитанный агентом; [КК] — проверено координатором лично; [S] — из исходников или документов; [О] — оценка; [Г] — гипотеза.
 
@@ -297,11 +297,11 @@ cat /sys/bus/platform/devices/24070000.video-codec/frame_samples        # + sequ
 - Звук, вывод в видеослой дисплея, V4L2-интерфейс — отсутствуют в коде. [К]
 
 ## 9. Файлы-доказательства
-- Камерные логи: Z:\proshivka\линукс\out\camera-runs\first-picture-857fbbba.txt, first-picture-857fbbba-repeat.txt, first-frame-877dae21.txt, h264-core-60908bd3(-confirmed).txt, h264-pd1-820a9536(-confirmed).txt, h264-after-pd1-820a9536.txt, h264-hc06-linux-recheck.txt, h264-hc06-dma-recheck.txt, h264-hc07-linux.txt, h264-pd1-baseline.txt, h264-clock-baseline.txt, h264-v7-staged.txt, h264-domain1-before.txt, h264-v8-linux-before.txt, h264-usb-20261206-101513.txt, gevg-baseline-60908bd3.txt, h264-usb-preinstall.txt
-- Сборки: Z:\proshivka\линукс\out\h264-linux-sequence8\ (manifest.json, qemu-pool-test.log), \h264-linux-first-picture\, \h264-linux-first-frame\, \h264-linux-core\ (usb-install.json), \h264-linux-pd1\ (manifest.json)
-- Сток-трейс: Z:\proshivka\линукс\out\h264-stock-trace\stock-run10\report.json, stock-run10\H09TABLE.BIN, stock-run09\report.json (HC08), stock-run07\HC06TEST.264, stock-run07\HC06TEST.JSON
-- Драйвер: Z:\proshivka\линукс\kernel\z50_h264_platform.c, z50_h264_regs.c, z50_h264_regs.h, test_h264_power_usb.py, test_h264_pool_arm.py, test_z50_h264_regs.py, h264_reference.py
-- Отчёт: Z:\proshivka\isledovania\2026-12-06-dsp-status\ST1-h264-state\REPORT-RU.md
+- Камерные логи: [`Z:\proshivka\линукс\out\camera-runs\first-picture-857fbbba.txt`](https://github.com/n510z/z50-linux/blob/main/out/camera-runs/first-picture-857fbbba.txt), first-picture-857fbbba-repeat.txt, first-frame-877dae21.txt, h264-core-60908bd3(-confirmed).txt, h264-pd1-820a9536(-confirmed).txt, h264-after-pd1-820a9536.txt, h264-hc06-linux-recheck.txt, h264-hc06-dma-recheck.txt, h264-hc07-linux.txt, h264-pd1-baseline.txt, h264-clock-baseline.txt, h264-v7-staged.txt, h264-domain1-before.txt, h264-v8-linux-before.txt, h264-usb-20261206-101513.txt, gevg-baseline-60908bd3.txt, h264-usb-preinstall.txt
+- Сборки: [`Z:\proshivka\линукс\out\h264-linux-sequence8\`](../linux-r1-r102/out/h264-linux-sequence8/) (manifest.json, qemu-pool-test.log), \h264-linux-first-picture\, \h264-linux-first-frame\, \h264-linux-core\ (usb-install.json), \h264-linux-pd1\ (manifest.json)
+- Сток-трейс: [`Z:\proshivka\линукс\out\h264-stock-trace\stock-run10\report.json`](https://github.com/n510z/z50-linux/blob/main/out/h264-stock-trace/stock-run10/report.json), stock-run10\H09TABLE.BIN, stock-run09\report.json (HC08), stock-run07\HC06TEST.264, stock-run07\HC06TEST.JSON
+- Драйвер: [`Z:\proshivka\линукс\kernel\z50_h264_platform.c`](../linux-r1-r102/kernel/z50_h264_platform.c), z50_h264_regs.c, z50_h264_regs.h, test_h264_power_usb.py, test_h264_pool_arm.py, test_z50_h264_regs.py, h264_reference.py
+- Отчёт: [`Z:\proshivka\isledovania\2026-12-06-dsp-status\ST1-h264-state\REPORT-RU.md`](2026-12-06-dsp-status/ST1-h264-state/REPORT-RU.md)
 
 
 
@@ -354,7 +354,7 @@ cat /sys/bus/platform/devices/24070000.video-codec/frame_samples        # + sequ
 ## b. Что изменено недавно (mtime >= 2026-12-05 00:00)
 Скрипт: `list_recent.py` в этой папке, запуск `python -I list_recent.py <depth:path>…` (depth 0 = только папка, 99 = рекурсия). Полные списки им получены; ниже — суть.
 
-- Верх `линукс\` (9 файлов): `main_linux.go`, `lcd_linux.go`, `xdesktop_linux.go` (12-05 05:41), `build_lcd_release.py` (05:42), `video_plane_linux.go`, `video_plane_pixels.go`, `video_plane_pixels_test.go`, `lcd_sequence.txt` (05:43), `bt_console.py` (12-05 23:34) — всё ДО аудита [К].
+- Верх [`линукс\`](../linux-r1-r102/) (9 файлов): `main_linux.go`, `lcd_linux.go`, `xdesktop_linux.go` (12-05 05:41), `build_lcd_release.py` (05:42), `video_plane_linux.go`, `video_plane_pixels.go`, `video_plane_pixels_test.go`, `lcd_sequence.txt` (05:43), `bt_console.py` (12-05 23:34) — всё ДО аудита [К].
 - `out\linux-r102\src\` (9): те же Go-файлы + bt_console.py — копии в кит [К].
 - `out\linux-r102\src-desktop\` (10): `test_browser_arm.py`, `video_timing.py`, `browser.py`, `pack_youtube.py`, `launch.sh`, `smoke.py`, `lcd_video.py`, `youtube.py`, `jwmrc`, `mount.sh` (12-05) — YouTube/LCD-видео/лаунчеры; `input.py`, `session.sh`, `build-rootfs.sh` НЕ менялись [К].
 - `kernel\` (13): `z50_gevg_submit.c/.h`, `h264_reference.py`, `h264_memory_check.py` (12-05 вечер); `buildvm\h264-probe.sh` (12-06 11:45); `build_h264_memory_probe.py` (17:24), `z50_h264_regs.h/.c` (19:05), `test_z50_h264_regs.py` (19:06), `z50_h264_platform.c` (19:25), `test_h264_pool_arm.py` (19:26), `test_h264_power_usb.py` (19:28) [К].
@@ -407,14 +407,14 @@ cat /sys/bus/platform/devices/24070000.video-codec/frame_samples        # + sequ
 - Прямой `.config` ВМ (`/w/r85-wifi-out/.config`) не читался; вывод о конфиге H.264-ядра — из совпадения sha Image и лога сборки [К,О].
 
 ## Файлы-доказательства
-- `Z:\proshivka\линукс\out\linux-r102\release\board.dts` (стр. 9 — bootargs), `kernel.config`, `manifest.json`, `zImage`, `System.map`
-- `Z:\proshivka\линукс\main_linux.go`, `xdesktop_linux.go`, `lcd_linux.go`, `lcd_diagnostic_linux.go`, `video_plane_linux.go`, `video_plane_pixels.go`, `build_lcd_release.py`, `menu_render_linux.go` (стр. 120), `debugshell_linux.go` (стр. 124)
-- `Z:\proshivka\линукс\out\linux-r102\src-desktop\input.py`, `session.sh`, `build-rootfs.sh`, `mount.sh`, `launch.sh`, `jwmrc`, `lcd_video.py`, `youtube.py`
-- `Z:\proshivka\линукс\kernel\z50_gevg_submit.c`, `z50_gevg_submit.h`, `z50_h264_platform.c`, `z50_h264_regs.c/.h`, `test_z50_h264_regs.py`, `build_h264_memory_probe.py`, `buildvm\h264-probe.sh`, `buildvm\build.sh`, `buildvm\rebuild.sh`, `buildvm\post.sh`
-- `Z:\proshivka\линукс\out\h264-linux-sequence8\manifest.json`, `out\h264-linux-sequence8\qemu-pool-test.log`, `out\h264-linux-first-picture\manifest.json`
-- `Z:\proshivka\линукс\out\camera-runs\first-picture-857fbbba.txt`, `h264-core-60908bd3-confirmed.txt`, `gevg-baseline-60908bd3.txt`
-- `Z:\proshivka\линукс\desktop\h264_feed.py`
-- Скрипт листинга: `Z:\proshivka\isledovania\2026-12-06-dsp-status\ST2-linux-tree\list_recent.py`
+- [`Z:\proshivka\линукс\out\linux-r102\release\board.dts`](../linux-r1-r102/out/linux-r102/release/board.dts) (стр. 9 — bootargs), `kernel.config`, `manifest.json`, `zImage`, `System.map`
+- [`Z:\proshivka\линукс\main_linux.go`](../linux-r1-r102/main_linux.go), `xdesktop_linux.go`, `lcd_linux.go`, `lcd_diagnostic_linux.go`, `video_plane_linux.go`, `video_plane_pixels.go`, `build_lcd_release.py`, `menu_render_linux.go` (стр. 120), `debugshell_linux.go` (стр. 124)
+- [`Z:\proshivka\линукс\out\linux-r102\src-desktop\input.py`](../linux-r1-r102/out/linux-r102/src-desktop/input.py), `session.sh`, `build-rootfs.sh`, `mount.sh`, `launch.sh`, `jwmrc`, `lcd_video.py`, `youtube.py`
+- [`Z:\proshivka\линукс\kernel\z50_gevg_submit.c`](../linux-r1-r102/kernel/z50_gevg_submit.c), `z50_gevg_submit.h`, `z50_h264_platform.c`, `z50_h264_regs.c/.h`, `test_z50_h264_regs.py`, `build_h264_memory_probe.py`, `buildvm\h264-probe.sh`, `buildvm\build.sh`, `buildvm\rebuild.sh`, `buildvm\post.sh`
+- [`Z:\proshivka\линукс\out\h264-linux-sequence8\manifest.json`](../linux-r1-r102/out/h264-linux-sequence8/manifest.json), `out\h264-linux-sequence8\qemu-pool-test.log`, `out\h264-linux-first-picture\manifest.json`
+- [`Z:\proshivka\линукс\out\camera-runs\first-picture-857fbbba.txt`](https://github.com/n510z/z50-linux/blob/main/out/camera-runs/first-picture-857fbbba.txt), `h264-core-60908bd3-confirmed.txt`, `gevg-baseline-60908bd3.txt`
+- [`Z:\proshivka\линукс\desktop\h264_feed.py`](../linux-r1-r102/desktop/h264_feed.py)
+- Скрипт листинга: [`Z:\proshivka\isledovania\2026-12-06-dsp-status\ST2-linux-tree\list_recent.py`](2026-12-06-dsp-status/ST2-linux-tree/list_recent.py)
 
 
 
@@ -442,7 +442,7 @@ cat /sys/bus/platform/devices/24070000.video-codec/frame_samples        # + sequ
 
 ## 1. Прерывания: есть ли обработчики DSP_0/1/2, TL4_0/1?
 
-**Источник таблицы имён IRQ** [К]: `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`, строки 1–3: таблица извлечена из **`eg1630_026000.bi.payload`** (Z50 C2.60), смещение 0x532296, записи по 0x20 байт. В файле три таблицы — Z50, Z6, Z30; состав одинаков, у Z6/Z30 добавлены только `TM` и `CD` → один кристалл на три камеры [S: [REPORT-EXPEED6-HARDWARE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md):29].
+**Источник таблицы имён IRQ** [К]: [`Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt), строки 1–3: таблица извлечена из **`eg1630_026000.bi.payload`** (Z50 C2.60), смещение 0x532296, записи по 0x20 байт. В файле три таблицы — Z50, Z6, Z30; состав одинаков, у Z6/Z30 добавлены только `TM` и `CD` → один кристалл на три камеры [S: [REPORT-EXPEED6-HARDWARE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md):29].
 - `195:DSP_0`, `196:DSP_1`, `197:DSP_2` — строки 165–167; те же в Z6 (348–350) и Z30 (531–533). [К]
 - `215:TL4_0`, `216:TL4_1` — строки 181–182; те же в Z6/Z30 (364–365, 547–548). [К]
 
@@ -476,7 +476,7 @@ cat /sys/bus/platform/devices/24070000.video-codec/frame_samples        # + sequ
 - Только IRQ-таблицы: `DSP_0..2`, `TL4_0..1` у Z50/Z6/Z30; и **`XM6_SEN_IPCU_0..3`, `XM6_CV_IPCU_0..3`, `TL4_IPCU_0..3` в таблице Z8/EXPEED 7** (`irq-name-table-z8-expeed7.txt:47–58`). Вывод: Nikon в своих IRQ-таблицах называет CEVA-ядра именами CEVA (XM6), когда они есть; на Z50 вместо XM6 — нейтральные `DSP_0..2` (три линии — как у XM6 SEN/CV групп). [К→Г]
 - Ложные срабатывания, исключённые: PictBridge `DPS.h`/`DPS_DATA.c`/`dpsPrintServiceStatus` (Digital Print Service, USB-печать; `m10v-sdk-vs-z50-common-identifiers.txt:39,228–293`), подстроки display/dispatch (отфильтрованы). [К]
 
-**Документы** (`Z:\proshivka\mv10\docs\`, шаблон + `neural|teak`) [К]:
+**Документы** ([`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs), шаблон + `neural|teak`) [К]:
 - `01-HARDWARE-LIMITS-RU.md:82–83,138`: DSP_0..2, TL4_0..1 — «назначение не разобрано». [S]
 - [`31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md):
   - §1.2:77 — в EG Z50 только «DSP-хвосты»: строка **`M3DSPEV1` @0x100DE648**, capability-строки **`CapIsDsp`/`CapIsTrk` @~0x10170B10**; **DspService/CEVA/CDNN — 0 находок**. [S]
@@ -528,7 +528,7 @@ cat /sys/bus/platform/devices/24070000.video-codec/frame_samples        # + sequ
 
 ## 5. Образ прошивки: DSP-программа или загрузчик?
 
-`Z:\proshivka\firewere\` = реконструкция: `Makefile, README.md, build, docs, firmware, symbols, third_party, tools, verify.cmd`; `firmware\` = `INDEX-arm926.csv, INDEX.csv, auto, auto-arm926, auto.prev…, image, include, platform, protos, protos-arm926, src` [К]. `image\` — пересобираемый EG-RECON из своих исходников, не сток [К: [README.md](../../../README.md):23]. Сток — один декодированный EG-модуль (base 0x10020000), декомпилирован **целиком**: 47 052 функции [К: [README.md](../../../README.md):4–6].
+[`Z:\proshivka\firewere\`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/README.ru.md) = реконструкция: `Makefile, README.md, build, docs, firmware, symbols, third_party, tools, verify.cmd`; `firmware\` = `INDEX-arm926.csv, INDEX.csv, auto, auto-arm926, auto.prev…, image, include, platform, protos, protos-arm926, src` [К]. `image\` — пересобираемый EG-RECON из своих исходников, не сток [К: [README.md](../../../README.md):23]. Сток — один декодированный EG-модуль (base 0x10020000), декомпилирован **целиком**: 47 052 функции [К: [README.md](../../../README.md):4–6].
 
 Проверки:
 1. **Имена всех функций** (INDEX.csv 51 616 строк + INDEX-arm926.csv) — 0 DSP-функций (§2). [К]
@@ -565,8 +565,8 @@ cat /sys/bus/platform/devices/24070000.video-codec/frame_samples        # + sequ
 
 ## Файлы-доказательства
 
-- `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt` (стр. 1–3, 165–167, 181–182, 348–350, 364–365, 531–533, 547–548)
-- `Z:\proshivka\mv10\evidence\irq-name-table-z8-expeed7.txt` (стр. 47–58: XM6_*, TL4_IPCU)
+- [`Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z50-z6-z30.txt) (стр. 1–3, 165–167, 181–182, 348–350, 364–365, 531–533, 547–548)
+- [`Z:\proshivka\mv10\evidence\irq-name-table-z8-expeed7.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/irq-name-table-z8-expeed7.txt) (стр. 47–58: XM6_*, TL4_IPCU)
 - `Z:\proshivka\firewere\firmware\INDEX.csv` (51 616 функций; поиск: 4 dispatcher-ложных + 1 SPP-ложное; ISR-имена)
 - `Z:\proshivka\firewere\firmware\INDEX-arm926.csv` (0 совпадений)
 - `Z:\proshivka\firewere\firmware\auto\kernel\syscalls\10051888_FUN_10051888.c` (tk_def_int 0/2)
@@ -580,8 +580,8 @@ cat /sys/bus/platform/devices/24070000.video-codec/frame_samples        # + sequ
 - [`Z:\proshivka\isledovania\2026-12-06-linux-gevg-accel\H1-hw-blocks\REPORT-RU.md`](2026-12-06-linux-gevg-accel/H1-hw-blocks/REPORT-RU.md) (стр. 170–171, 175, 206)
 - [`Z:\proshivka\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md) (стр. 77, 98–111, 143–145)
 - [`Z:\proshivka\mv10\docs\01-HARDWARE-LIMITS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/01-HARDWARE-LIMITS-RU.md) (стр. 82–83, 138)
-- `Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt` (BT-команды; DSP-грузчика нет)
-- `Z:\proshivka\isledovania\2026-12-06-dsp-status\DS1-stock\tk_def_int_files.txt`, `clk-callers.txt` (сырые результаты моих поисков)
+- [`Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-command-map.txt), `arm926-ipcu-handlers.txt` (BT-команды; DSP-грузчика нет)
+- [`Z:\proshivka\isledovania\2026-12-06-dsp-status\DS1-stock\tk_def_int_files.txt`](2026-12-06-dsp-status/DS1-stock/tk_def_int_files.txt), `clk-callers.txt` (сырые результаты моих поисков)
 - `Z:\proshivka\firewere\README.md` (состав проекта, 47 052 функции)
 
 
@@ -691,7 +691,7 @@ dsp_32bus {
 - `linux-mainline-milbeaut` — не дерево, а набор фрагментов mainline M10V-порта: `milbeaut-m10v.dtsi`, `milbeaut-m10v-evb.dts`, `clk-milbeaut.c`, `milbeaut-xdmac.c`, `platsmp.c` и др. в корне; grep -niE 'xm6|tl4|[^a-z]dsp[^a-z]' по обоим dts — 0 совпадений [S].
 - `ricoh-imaging_oss/GRIII_221/linux-kernel-1.21.2` — ядро Ricoh GR III: из sni-набора есть только `drivers/sniipcu`; `drivers/snidsp` отсутствует; grep 'dsp-peri|dsp-ipcu|xm6' по arch — 0 [S].
 - `zhaoo_m10v` — node.js-проект, не kernel; `m10v_mono/app` — приложения (HDMI UI, multimedia server) [S: ls].
-- Полный ls `Z:\proshivka\mv10\sources` (≈200 репо) сделан; других kernel-деревьев Milbeaut по именам видно не было (кроме перечисленных).
+- Полный ls [`Z:\proshivka\mv10\sources`](../../nikon-research-landscape/docs/sources-mirror-index.ru.md) (≈200 репо) сделан; других kernel-деревьев Milbeaut по именам видно не было (кроме перечисленных).
 
 ## 4. Зачем DSP в GoPro (по коду)
 - Kconfig: "XM6/CNN Peripheral driver"; ядро — Ceva XM6: `cevaxm6_gpout[31:0]`, JTAG/OCEM/MMI (Multicore Messaging Interface) в DSPMON [S: Kconfig:3-4; dsp_userland.h:126-187].
@@ -724,7 +724,7 @@ dsp_32bus {
 - GoPro GP2: `Z:\proshivka\mv10\sources\hypoxic_GP2-linux-4.19.124\drivers\snidsp\` (13 файлов, прочитаны полностью), `include\uapi\linux\dsp_userland.h`, `include\uapi\linux\sni_dsp_ipcu_userland.h`, `include\linux\sni_dsp_ipcu_parts.h`, `include\linux\shared_mem.h`, `include\trace\events\dsp_ipcu.h`, `arch\arm64\boot\dts\socionext\milbeaut-karine.dtsi` (764-797), `milbeaut-m20v.dtsi` (888-975), `milbeaut-karine-vbd.dts` (350-388), `karine-rtos.h`, `arch\arm64\configs\milbeaut_karine_vbd_defconfig:402`, `arch\arm64\Kconfig.platforms:124-129`.
 - RTOS SC2000: `Z:\proshivka\mv10\sources\m10v_ca7_rtos\target\cpu_tkernel\basefw\fj\system\src\top.c` (46-60, 1690-1707, 2055-2077), `...\fj\system\include\top.h` (117, 135-137), `...\basefw\MILB_API\MILB_Header\include\Top\_chiptop.h` (154-172, 403-424, 762-794, 1979-2002), `...\MILB_Header\Project\Dsp\Makefile`, `...\MILB_Header\include\Image\_jdsfpt.h` (86, 182).
 - BSP SC2000: `Z:\proshivka\mv10\sources\m10v_mono\linux-bsp\linux-4.4.15\arch\arm\boot\dts\sc2000.dtsi` (45-47, 716-724), `...\arch\arm\boot\dts\` (полный ls, 27 файлов), `drivers\` (ls), `drivers\sniipcu\*`, `include\uapi\linux\{ipcu_userland.h,sni_ipcu_parts.h}`.
-- Прочее: `Z:\proshivka\mv10\sources\linux-mainline-milbeaut\{milbeaut-m10v.dtsi,milbeaut-m10v-evb.dts}` (negative), `Z:\proshivka\mv10\sources\ricoh-imaging_oss\GRIII_221\linux-kernel-1.21.2\drivers\` (negative), `Z:\proshivka\линукс\kernel\z50_h264_regs.h` (только header, по заданию), ls корня `Z:\proshivka\mv10\sources` (в логе сессии).
+- Прочее: `Z:\proshivka\mv10\sources\linux-mainline-milbeaut\{milbeaut-m10v.dtsi,milbeaut-m10v-evb.dts}` (negative), `Z:\proshivka\mv10\sources\ricoh-imaging_oss\GRIII_221\linux-kernel-1.21.2\drivers\` (negative), [`Z:\proshivka\линукс\kernel\z50_h264_regs.h`](../linux-r1-r102/kernel/z50_h264_regs.h) (только header, по заданию), ls корня [`Z:\proshivka\mv10\sources`](../../nikon-research-landscape/docs/sources-mirror-index.ru.md) (в логе сессии).
 
 
 

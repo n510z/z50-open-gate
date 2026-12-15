@@ -1,0 +1,8 @@
+Z:/proshivka/firewere/firmware/auto\kernel\syscalls\10036000_tk_def_int.c
+Z:/proshivka/firewere/firmware/auto\kernel\syscalls\10051888_FUN_10051888.c
+Z:/proshivka/firewere/firmware/auto\modules\gen\0x1052\10527020_FUN_10527020.c
+Z:/proshivka/firewere/firmware/auto\modules\gen\0x1052\10527110_FUN_10527110.c
+Z:/proshivka/firewere/firmware/auto\modules\gen\0x1052\1052701c_thunk_1052701c_FUN_10527110.c
+Z:/proshivka/firewere/firmware/auto\services\hdmi\102690b8_mod_init_def_int_0x2016.c
+Z:/proshivka/firewere/firmware/auto\services\settings\101aee86_FUN_101aee86.c
+Z:/proshivka/firewere/firmware/auto\services\settings\101aeea6_int_register_helper.c
