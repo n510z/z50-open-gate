@@ -1,0 +1,65 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+b1-sony-deep/src/sum_design.py	1669	2026-12-04	Summarize ArcaneLantern design JSON: counts by kind, sample sites per kind, meta.		
+b2-nikon-deep/src/sig_scan.py	6934	2026-12-04	sig_scan.py — перенос адресов Z fc / Z30 / Z5 / Z7II на наш образ EG1630 (Z50 C2.60).		
+b3-lut-static/src/dis.py	691	2026-12-04	dis.py - B3: дизасемблирование участка EG-образа. Thumb. База 0x10020000.	capstone	
+b3-lut-static/src/emu_g.py	3752	2026-12-04	emu_g.py - B3 [U]: исполнение родной FUN_100e279a (0x100e279a,Thumb) в Unicorn	unicorn	
+b3-lut-static/src/lit_around.py	1426	2026-12-04	lit_around.py - B3: все u32-литералы в диапазоне значений + листинг вокруг каждого сайта.	capstone	
+b3-lut-static/src/lutlab_v28_base.c	8556	2026-12-04	lutlab_v28_base.c — фрагмент для LUTLAB 2.8: перехват imp_config, BASE, нейтрализация PC. Всё основано на статике C2.60 (см. b3-lut-static/REPORT-RU.md). Ключевые адреса:		
+b3-lut-static/src/movw_scan.py	1857	2026-12-04	movw_scan.py - B3: MOVW+MOVT, собирающие заданные 32-бит константы.		
+b3-lut-static/src/trick_scan.py	2744	2026-12-04	trick_scan.py (v2) - B3: найти, где TARGET собирается как literal +- imm	capstone	
+b3-lut-static/src/xref.py	2837	2026-12-04	xref.py - B3: ссылки на адрес/диапазон в EG-образе Z50 C2.60 (литералы u32,	capstone	
+b4a-og-unicorn/src/apply_final_edits6.py	1680	2026-12-03	apply_final_edits6.py - шестая разовая правка notes/OPEN-GATE-PLAN-RU.md: оговорка о том,		
+b4a-og-unicorn/src/contract_tall.py	8942	2026-12-03	contract_tall.py - контракт-проверка потребителей параметров тракта 4K на высоту 2640.	pyramid_contract, z50_native	USERPATH
+b4a-og-unicorn/src/contract_tall_v2.py	7512	2026-12-04	contract_tall_v2.py - копия contract_tall.py раунда B4a с параметрами высоты.	pyramid_contract, z50_native	
+b4a-og-unicorn/src/dump_rows.py	3882	2026-12-04	dump_rows.py - полная распечатка таблицы видеорежимов 0x106459CC (30 строк по 0x1C)		
+b4a-og-unicorn/src/enc_geom_lab_v2.py	4927	2026-12-04	Копия emulator/emulator/encoder_geometry_lab.py для раунда B4a (2026-12-03).	build_z50, unicorn, z50_native	USERPATH
+b4a-og-unicorn/src/find_videotables.py	27584	2026-12-03	find_videotables.py - поиск таблиц видеорежимов и геометрии видеотракта в	capstone	FWREF
+b4a-og-unicorn/src/job_builder_width.py	2225	2026-12-04	job_builder_width.py - настоящий построитель задания финального скейлера 0x1012A2D6	s125_scaler_probe	USERPATH
+b4a-og-unicorn/src/og_calc.py	7706	2026-12-04	og_calc.py - расчёт кандидатов «open gate больше» B4a (без камеры, без QEMU).		
+b4a-og-unicorn/src/og_rows_v2.py	9423	2026-12-04	og_rows_v2.py - параметризованная копия make_og_rows.py (раунд B4a 2026-12-03).	capstone	
+b4a-og-unicorn/src/rec_lab_v2.py	18921	2026-12-04	Копия emulator/emulator/recording_lab.py для раунда B4a (2026-12-03).	build_z50, unicorn, verify_video_v2, z50_native	USERPATH
+b4a-og-unicorn/src/scaler_cases.py	1793	2026-12-03	Native final-scaler coefficients (0x10127c8e, Unicorn) for the live C2 sizes: is the origin still inside the source?	s125_scaler_probe, z50_native	USERPATH
+b4a-og-unicorn/src/scaler_width_lab.py	4644	2026-12-04	scaler_width_lab.py - функция коэффициентов финального скейлера 0x10127C8E на Unicorn	s125_scaler_probe	USERPATH
+b4a-og-unicorn/src/selector_diff.py	1825	2026-12-04	selector_diff.py - сравнение матриц двух прогонов test_selector_unicorn.py.		
+b4a-og-unicorn/src/test_selector_unicorn.py	12570	2026-12-03	test_selector_unicorn.py - проверка исполнением (Unicorn) геттера строки таблицы	unicorn	
+b4q-og-qemu/src/emu_watch.py	11575	2026-12-04	emu_watch.py — запустить эмулятор Z50 (штатные модули проекта, только чтение) и снять кадры ЖК в видео.	boot_health, session_z50, z50_input	USERPATH FWREF
+b4q-og-qemu/src/gen_cards.py	13097	2026-12-04	gen_cards.py — карточки геометрии open gate (B4q). Только расчёт [П], без камеры и QEMU.	PIL, og_geometry	USERPATH
+b4q-og-qemu/src/mkscene.py	24913	2026-12-04	mkscene.py — фото (PPM/PNG/JPEG/BMP/TIFF) -> сцена для Z50_FRAME_SCENE (5600x3728, LE16, мозаика Байера).	PIL, numpy	
+b4q-og-qemu/src/og_run.py	17009	2026-12-04	og_run.py — драйвер прогонов open gate в QEMU Z50 (агент B4q, раунд 2026-12-03).	boot_health, record_probe, session_z50, z50_input	USERPATH
+b5-lut-fit/src/cube_fit.py	29107	2026-12-04	cube_fit.py — 3D/1D .cube -> кривые + матрица NKC2 для LUTLAB (Nikon Z50), раунд 2, агент B5.	PIL, colorsys, numpy	
+b5-lut-fit/src/cube_fit_v2.py	12991	2026-12-04	cube_fit_v2.py — исправленная версия cube_fit.py (раунд 2, координатор, 2026-12-04).	numpy	
+b5-lut-fit/src/curves_14to8.py	17823	2026-12-04	curves_14to8.py — «14 бит внутри, 8 бит снаружи» + встроенные кривые «Hasselblad-подобная».	PIL, hasselblad, numpy	
+b5-lut-fit/src/exp_dense_eval.py	4219	2026-12-04	Оценка подгонки на ПЛОТНОЙ случайной выборке внутри куба (а не только в узлах решётки LUT).	numpy	
+b5-lut-fit/src/exp_points_eval.py	2145	2026-12-04	Сколько узлов кривой (P) нужно под размер LUT. Для 17^3 узлы решётки совпадают с чётными узлами	numpy	
+b5-lut-fit/src/grey_baseline.py	1804	2026-12-04	Сравнение: нынешний способ камеры (только серая ось в кривые, без матрицы) против новой модели	numpy	
+b5-lut-fit/src/screen_log_lut.py	9150	2026-12-04	screen_log_lut.py — режим «экран проявленный, файл в лог» для LOG10/LOG12 (раунд 2, B5).	PIL, numpy	
+b6-lutlab-v28/debug_bind.py	4023	2026-12-04	debug_bind.py: хук записи на bind[]/name[] резидентного блока — кто пишет фантома.	unicorn	USERPATH
+b6-lutlab-v28/debug_cursor.py	1317	2026-12-04	debug_cursor.py v2: полный прогон main() с печатью курсора приложения на границах сессий.	unicorn	USERPATH
+b6-lutlab-v28/debug_s3b.py	3168	2026-12-04	debug_s3b.py v3: ловим PC зависания сессии 3b через watchdog-хук.	unicorn	USERPATH
+b6-lutlab-v28/debug_step116.py	4167	2026-12-04	debug_step116.py v3: точная копия main() до сессии 2, с/без стокового imp_config.	unicorn	USERPATH
+b6-lutlab-v28/patch_dbg.py	881	2026-12-04	patch_dbg.py: временная диагностика — журнал cursor/kind/idx при каждом OK.		USERPATH
+b6-lutlab-v28/patch_test.py	3764	2026-12-04	patch_test.py v9: правки ожиданий после переноса GEN/B5 в конец + ключ KeyError + SyntaxWarning.		USERPATH
+b6-lutlab-v28/patch_trampoline.py	1499	2026-12-04			USERPATH
+b6-lutlab-v28/try_impconfig.py	5533	2026-12-04	try_impconfig.py - B6 [U]: исполнимость родного imp_config 0x100e19f2 в Unicorn	unicorn	
+b6-lutlab-v28/verify_image.py	5225	2026-12-04	verify_image.py - B6: сверка адресов и байтов хуков LUTLAB v28 с образом eg1630_026000.bi.	capstone	
+b6-lutlab-v28/probe/build_probes.py	912	2026-12-04	build_probes.py: собирает probe28.nka и probe_v28.nka (диагностические копии с записью курсора).	build_nka	USERPATH
+b6-lutlab-v28/probe/debug_3b.py	2156	2026-12-04	debug_3b.py: прогон main() каждого стенда до проверки session 3b, затем дамп журнала и карты.		USERPATH
+b6-lutlab-v28/probe/debug_3b2.py	3087	2026-12-04	debug_3b2.py: как debug_3b, плюс хук курсора (0xC7000900) на каждое нажатие и дамп CFG-строк.	unicorn	USERPATH
+b6-lutlab-v28/probe/debug_c1.py	3130	2026-12-04	debug_c1.py: полный прогон v28 с хуком записи на флаг/запись ячейки C-1 (0xc292f238, 0x58 байт):	unicorn	USERPATH
+b6-lutlab-v28/probe/debug_entries.py	2140	2026-12-04	debug_entries.py: полный прогон main() обоих стендов на пробниках с ENT-дампом.		USERPATH
+b6-lutlab-v28/probe/debug_r5.py	2849	2026-12-04	debug_r5.py: полный прогон v28 на пробнике с трассой курсора до/после каждого нажатия.	unicorn	USERPATH
+b6-lutlab-v28/probe/fix_probe.py	503	2026-12-04	fix_probe.py: t28.* -> mod.* в run().		USERPATH
+b6-lutlab-v28/probe/lutlab_probe28.c	83500	2026-12-04	LUTLAB 2.8: tone curves (Log, looks, your own .cube) for the video of the Nikon Z50 C2.60. NKA application (Apps line, movie mode). Nothing is written to flash; switching		
+b6-lutlab-v28/probe/lutlab_probe_v28.c	124780	2026-12-04	LUTLAB 2.8: tone curves (Log, looks, your own .cube) for the video of the Nikon Z50 C2.60. NKA application (Apps line, movie mode). Nothing is written to flash; switching		
+b6-lutlab-v28/probe/patch_entdump.py	1290	2026-12-04	patch_entdump.py: дамп пунктов меню (16..40) после CARD FILES в обоих пробниках.		
+b6-lutlab-v28/probe/patch_r5.py	8310	2026-12-04	patch_r5.py: раунд 5 - модель теста синхронизируется с приложением.		USERPATH
+b6-lutlab-v28/probe/patch_r6diag.py	4056	2026-12-04	patch_r6diag.py: диагностика перед 10 проверками зоны FROM ZERO (значения конъюнктов).		USERPATH
+b6-lutlab-v28/probe/patch_r7.py	9712	2026-12-04	patch_r7.py: раунд 7.		USERPATH
+b6-lutlab-v28/probe/probe_keys.py	6913	2026-12-04	probe_keys.py: трасса клавиш DOWN×N для 2.8 и v28 — press#, key, tick, cursor, moves, raw keys.	unicorn	USERPATH
+b6-lutlab-v28/probe/report_r6.py	8233	2026-12-04	report_r6.py: разделы 7д/7е раунда 6 в REPORT-RU.md + INTERIM.		USERPATH
+b6-lutlab-v28/probe/strip_dbg.py	1938	2026-12-04	strip_dbg.py: убрать отладочные вставки из lutlab2_v28.c для финальной сборки (раунд 5, п.4).		USERPATH
+b7-bitdepth/src/blscan.py	2066	2026-12-04	blscan.py - B7: все BL-вызовы на цель и BL-дерево функции.		
+b7-bitdepth/src/diff_runs.py	3742	2026-12-04	diff_runs.py - B7: полный дифф шаблонного ОЗУ между прогонами флага 0 и 1.	unicorn	
+b7-bitdepth/src/emu_builder.py	7475	2026-12-04	emu_builder.py - B7: Unicorn-прогон построителя задания 0x16 (FUN_10128e40) Z50.	unicorn	
+b7-bitdepth/src/scan_lit.py	4115	2026-12-04	scan_lit.py - B7: поиск ориентиров Z6 II в EG Z50.		
+b7-bitdepth/src/tools.py	2953	2026-12-04	tools.py - B7: утилиты: найти функцию INDEX.csv по адресу, xref-ы литералов, дизасм.	capstone	USERPATH

@@ -1,0 +1,101 @@
+
+===== page 1 =====
+Milbeaut® Image Processor︓MB86S27
+Description
+The MB86S27 is equipped with a powerful codec 
+engine originally developed at Socionext and is 
+designed for delivering high resolution 4K video.  
+I t comes with 360 degree distortion correction 
+and other state-of-the-art image processing  
+functionalities suitable for  high quality video with 
+devices such as surveillance cameras, drones, action
+cameras and drive recorders.
+The  MB86S27  is designed  to  serve the growing  
+need for  high  definition, high  quality video  in a  
+broad range of rapidly expanding  applications. 
+These  include Surveillance Cameras that  are 
+Seeing an increasing demand  worldwide. Drones
+that  record in off –limit or hazardous areas, action  
+cameras in non-sport applications, and drive 
+recorders effective  for traffic accident investigation
+and their potential feasibility as an  integral part of
+new insurance  programs.
+In addition to 4K video  capability, the device
+integrates  hardware macros  specialized for various 
+image  processing reducing  the  CPU load.
+Power consumption 1s as low as 1 3W, when
+operating with 4K at 30 frames per second 
+[fps) With the MB86S27.
+Socionext is developing and providing video-
+optimized Platforms and firmware, as well as
+picture quality consulting services. delivering
+comprehensive solutions to customers.
+Applications
+・Drive recorders
+・Traffic accident investigation
+・Surveillance cameras
+・Action  cameras
+・Drones
+
+===== page 2 =====
+The Products and product specifications described in this document are subject to change
+without notice for modification and/or improvement. At the final stage of your design,
+purchasing, or use of the products, therefore, ask for the most up-to-date Product Standards
+in advance to make sure that the latest specifications satisfy your requirements. All company
+names, brand names and trademarks herein are property of their respective owners.
+Copyright 2016 Socionext Inc.
+AD04-00104-1E  December 2016
+Edited : Milbeaut Business Unit
+Product Specifications
+CPU
+Network
+・ARM Cortex A5 MP 400MHz
+・TCP/IP, RTP/UD P/IP Off-Load Assist
+Socionext RTOS / Linux
+- Protocol stack, off-load engine
+・Instruction Cache 32KB; Data Cache 32KB;
+Image Processing
+L2 Cache 128KB
+・Sensor correction : 594Mp/s
+Sensor
+(Bandwidth dependent)
+・SubLVDS
+12lane+3clk 800Mbps/lane
+・Bayer→YCC generation:400Mp/s
+・Max 8Mpix at 30fps, 5Mpix at 60pfs
+(Bandwidth dependent)
+Interface
+・H.264 Codec
+・USB2.0 Host/Device
+- Encoding FHD at 120fps / 4k at 30fps
+・HDMI up to  FHD at 30fps
+- Multi encoding (max 6 streams)
+・16bit parallel image output
+・High Resolution
+SMPTE274M/296M,  ITU-R.BT656
+- Max 4 fold
+・SDRAM  16bit x 3ch
+・360 degree distortion correction
+DDR3 at 1600Mbps
+・JPEG up to 600Mp/s
+DDR3L at 1333-1066Mbps
+Post YCC Processing
+- Max capacity
+・Face detection
+1 . 512MB  (16bit x 3  1.5GB)
+・Face recognition (negotiable)
+2. ch1 512MB  (8bitx2J + ch2 512MB (16bit)+
+・Image stabilizer for movie (negotiable)
+ch3 512MB (16bit)
+・Movie HDR
+・PCIe Gen2 at 2 Lane x  1ch or
+・Optimized noise reduction
+PCIe Gen1 at  1 Lane x 2ch
+・Backlighting detection
+・RGMII v1.3  1Gbps
+・Motion detection and object tracking
+Socionext America Inc.
+1250 E. Arques Ave., M/S 335
+Sunnyvale, CA 94085 USA
+sna_inquiry@us.socionext.com
++1(408)737-5400

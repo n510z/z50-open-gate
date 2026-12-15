@@ -1,0 +1,140 @@
+﻿   0.2s pinRead r0=0xc1803d14 r1=0xc1901a08 r2=0x00000002 lr=0x101b04fd sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.2s pinRead r0=0xc180364c r1=0x00000000 r2=0x60000013 lr=0x101af255 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.2s pinRead r0=0xc1803684 r1=0x00000000 r2=0x60000013 lr=0x101af255 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.2s pinRead r0=0xc18036bc r1=0x00000000 r2=0x60000013 lr=0x101af255 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.2s pinRead r0=0xc18035dc r1=0x0000007e r2=0x00000081 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.3s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.3s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.3s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.3s pinRead r0=0xc18035dc r1=0x000000b1 r2=0x0000004e lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.4s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.4s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.4s pinRead r0=0xc18035dc r1=0x00000034 r2=0x000000cb lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.4s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.4s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.4s pinRead r0=0xc18035dc r1=0x00000039 r2=0x000000c6 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.5s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0000
+   0.9s pinRead r0=0xc18035dc r1=0x000000fb r2=0x00000004 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   0.9s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   0.9s pinRead r0=0xc18035dc r1=0x000000a0 r2=0x0000005f lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   0.9s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   0.9s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.0s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.0s pinRead r0=0xc18035dc r1=0x00000038 r2=0x000000c7 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.0s pinRead r0=0xc18035dc r1=0x000000f8 r2=0x00000007 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.1s pinRead r0=0xc18035dc r1=0x00000038 r2=0x000000c7 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.1s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.1s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.2s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.2s pinRead r0=0xc18037d4 r1=0x102526b5 r2=0xffffffff lr=0x10252767 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.2s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.2s pinRead r0=0xc18037d4 r1=0x00000000 r2=0xffffffff lr=0x10252767 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.2s pinRead r0=0xc18035dc r1=0x00000037 r2=0x000000c8 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.3s pinRead r0=0xc18035dc r1=0x000000a0 r2=0x0000005f lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0400
+   1.4s pinRead r0=0xc18035dc r1=0x000000a0 r2=0x0000005f lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   1.4s pinRead r0=0xc18035dc r1=0x00000088 r2=0x00000077 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   1.4s pinRead r0=0xc18035dc r1=0x00000019 r2=0x000000e6 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   1.5s pinRead r0=0xc18035dc r1=0x00000019 r2=0x000000e6 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   1.6s pinRead r0=0xc18035dc r1=0x00000019 r2=0x000000e6 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   1.6s pinRead r0=0xc18035dc r1=0x00000019 r2=0x000000e6 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   7.8s pinRead r0=0xc18037d4 r1=0x00000000 r2=0xffffffff lr=0x10252767 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   7.8s pinRead r0=0xc18037d4 r1=0x00000000 r2=0xffffffff lr=0x10252767 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   7.9s pinRead r0=0xc18037d4 r1=0x00000000 r2=0xffffffff lr=0x10252767 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   8.0s pinRead r0=0xc18035dc r1=0x000000b3 r2=0x0000004c lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   8.1s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   8.2s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   8.4s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+   8.6s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  10.2s pinRead r0=0xc180364c r1=0xc1901a08 r2=0xc2388660 lr=0x100636d7 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  10.2s pinRead r0=0xc1803684 r1=0xc1901a08 r2=0x04282014 lr=0x100636d7 sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  10.3s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  10.4s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  10.7s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  10.8s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  11.0s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  11.1s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  11.3s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  11.4s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  15.1s stop@0x103697d4 r0=0x00000000 r1=0x2aa20000 r2=0x00000200 lr=0x1036989b sm=cm=00 lvsub=00000000 s15_25=00 lvsvc=0101
+  17.4s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.4s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.4s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.4s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.4s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.4s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.4s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.5s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.5s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.5s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.5s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.5s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.5s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.6s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.6s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.7s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.7s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.8s pinRead r0=0xc18035dc r1=0x0000002f r2=0x000000d0 lr=0x1005c10f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.8s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.8s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.9s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  17.9s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  18.0s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  18.0s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  18.0s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=00 lvsub=01000000 s15_25=00 lvsvc=0101
+  18.2s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=01 lvsub=01000000 s15_25=00 lvsvc=0101
+  18.3s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=01 lvsub=01000000 s15_25=00 lvsvc=0101
+  18.4s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.4s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.4s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.4s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.4s pinRead r0=0xc1804874 r1=0xc20b0248 r2=0xc50ee8e0 lr=0x100d62e7 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.4s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.4s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.5s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.5s pinRead r0=0xc1803534 r1=0x00000000 r2=0x60000113 lr=0x102f9a97 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.5s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.5s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.6s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.6s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.6s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.6s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.7s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.7s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.7s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.8s pinRead r0=0xc1803614 r1=0x00000000 r2=0xffffffff lr=0x1005bf93 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.8s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.8s pinRead r0=0xc18043dc r1=0x00000000 r2=0x60000113 lr=0x1008fd63 sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.8s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.9s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  18.9s pinRead r0=0xc1803aac r1=0x00000000 r2=0x0000000a lr=0x1005c16f sm=cm=01 lvsub=02000000 s15_25=00 lvsvc=0101
+  19.1s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  19.1s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  19.3s pinRead r0=0xc18035dc r1=0x000000bd r2=0x00000042 lr=0x1005c10f sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  19.4s pinRead r0=0xc18035dc r1=0x0000009d r2=0x00000062 lr=0x1005c10f sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  20.2s pinRead r0=0xc18035dc r1=0x000000d9 r2=0x00000026 lr=0x1005c10f sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  20.4s pinRead r0=0xc18035dc r1=0x000000d9 r2=0x00000026 lr=0x1005c10f sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  20.6s pinRead r0=0xc18035dc r1=0x000000d9 r2=0x00000026 lr=0x1005c10f sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  20.8s pinRead r0=0xc18035dc r1=0x000000d9 r2=0x00000026 lr=0x1005c10f sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  21.2s pinRead r0=0xc18037d4 r1=0x00000000 r2=0xffffffff lr=0x10252767 sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  21.2s pinRead r0=0xc18037d4 r1=0x00000000 r2=0xffffffff lr=0x10252767 sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  21.4s pinRead r0=0xc18037d4 r1=0x00000000 r2=0xffffffff lr=0x10252767 sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+  22.3s pinRead r0=0xc18037d4 r1=0x00000000 r2=0xffffffff lr=0x10252767 sm=cm=02 lvsub=02000000 s15_25=00 lvsvc=0101
+hit counts: {'270201082': 2916, '272013268': 1}
+keys: {('pinRead', '7700 lr=0x101b04fd'): 1, ('pinRead', '5800 lr=0x101af255'): 1, ('pinRead', '5900 lr=0x101af255'): 1, ('pinRead', '5a00 lr=0x101af255'): 1, ('pinRead', '5600 lr=0x1005c10f'): 17, ('pinRead', '5700 lr=0x1005bf93'): 71, ('pinRead', '6c00 lr=0x1005c16f'): 48, ('pinRead', '5300 lr=0x102f9a97'): 228, ('pinRead', 'ab00 lr=0x100d62e7'): 530, ('pinRead', '5f00 lr=0x10252767'): 11, ('pinRead', '9600 lr=0x1008fd63'): 49, ('pinRead', '5800 lr=0x100636d7'): 1, ('pinRead', '5900 lr=0x100636d7'): 1, ('0x103697d4', 'r0=0 lr=0x1036989b'): 1}
+python : Traceback (most recent call last):
+At line:1 char:604
++ ... race38.py"; python "$s\s172_trace38.py" s172-t38 30 *> C:\tmp\z50-ses ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "%USERPROFILE%\AppData\Local\Temp\claude\s\906550633262\scratchpad\s172_trace38.py", line 68, in <module>
+    tbl=struct.unpack('<I', r.memory(0xc1800008,4))[0]; print('EXIU', r.memory(0x0426f000,0x20).hex(), 'GPIO', r.memory
+(0x04282014,4).hex(), r.memory(0x04282018,4).hex()); print('LVPINS', r.memory(0xc18c1484,0x40).hex()); print('PINMAP', 
+[(hex(i), r.memory(tbl+i*2,2).hex()) for i in (0x58,0x59,0x5a)]);  print('LVC', r.memory(0xc2388660,0x60).hex()); print
+('lvsvc a4..b8', tb.hex(), 'cm', r.memory(0xc18db25c,1).hex(), 's15_25', r.memory(0xc18c061d,1).hex())
+                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 64, in memory
+    if raw.startswith('E'): raise ValueError(f'RSP memory {address:#x}: {raw}')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: RSP memory 0x426f000: E14

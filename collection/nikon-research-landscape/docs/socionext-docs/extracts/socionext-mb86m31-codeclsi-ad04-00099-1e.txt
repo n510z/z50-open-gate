@@ -1,0 +1,95 @@
+
+===== page 1 =====
+H.265/HEVC 4K60p Real-time encoder
+MB86M31
+Features
+HW base H.265/HEVC 4K60p real-time video encoder
+Support Main 4:2:2 10 profile necessary for broadcasting applications
+Support multi-channel video encoding: 1080p60 4ch, 720p60 8ch, 480p 16ch
+Low power consumption
+Applications
+Overview
+“MB86M31” provides H.265/HEVC 4K60p real-
+time encoding by single chip. The MB86M31 is 
+slave type device controlled by host CPU via 
+PCIe interface.
+Broadcasting
+Video capture
+Medical
+
+===== page 2 =====
+The Products and product specifications described in this document are subject to change
+without notice for modification and/or improvement. At the final stage of your design,
+purchasing, or use of the products, therefore, ask for the most up-to-date Product Standards
+in advance to make sure that the latest specifications satisfy your requirements. All company
+names, brand names and trademarks herein are property of their respective owners.
+Copyright 2016 Socionext Inc.
+AD04-00099-1E  July 2016
+Edited : Connected Imaging Business Unit
+Socionext Inc.
+Nomura Shin-Yokohama Bldg.,
+2-10-23 Shin-Yokohama,
+Kohoku-ku, Yokohama, Kanagawa, 222-0033, Japan
+Tel. +81-45-568-1015
+http://socionext.com
+Specifications
+Video
+•
+Encoding
+-H.265/HEVC Main, Main 10, Main 4:2:2 10 profile 
+-Multi channel encoding:   4K60p 1ch, 
+1080p60 4ch,
+720p60 8ch, 
+480p 16ch
+Interface
+•
+Control
+•
+Peripheral
+•
+Video
+-PCIe Gen2.0
+-PCIe Gen 2.0 ( 4 lanes x2, 5.0 GT/s, 
+Max payload size 1024 Bytes, Lane reversal supported) 
+-UART(4 channels)
+-I2C(2 channels)
+-SPI(1 channel)
+-GPIO(64 pin)
+-20bit parallel interface(4 channels)
+support YUV4:2:2 10bit up to 4K
+-Support embedded sync(CEA-861) 
+System
+•
+CPU
+•
+Memory I/F
+•
+Boot Device
+-ARM Cortex-A7 400MHz single core
+-DDR3 SDRAM 1333Mbps (16bit x2, 4channels)
+-Serial flash, Nor Flash
+Physical
+•
+Power supply
+•
+Operating 
+temperature
+•
+Package
+-Internal Logic: 1.2V,  Analog: 1.2V / 3.3V,  I/O: 1.5V / 1.8V
+-Ta = 0 to 70degree
+-FCBGA-1764 (35mm x 35mm, 0.8mm pitch )
+Deliverables for system development
+Evaluation board
+•
+PCIe card form
+•
+Support 4ch 3G-SDI input
+Software Development Kit
+•
+Including Host CPU driver, sample application(Source code)
+Documentation
+•
+MB86M31 datasheet, evaluation board schematic, board design database
+•
+Host CPU driver, Sample application software, Control command document

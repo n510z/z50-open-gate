@@ -1,0 +1,7 @@
+﻿   0.8s subscribe(id,h) r0=0x00000009 r1=0x10240c41 r2=0x04100003 lr=0x10203c17 sm=00130000 lvsvc=0000
+     slot= 00000000
+  14.2s LOCK_SET_1 r0=0x00000000 r1=0x00000000 r2=0x00000000 lr=0x102013db sm=00120000 lvsvc=0101
+     flag1= 00000000
+  31.2s stop@0x1033b778 r0=0x00000044 r1=0xc1827b7c r2=0x00000000 lr=0x1033b735 sm=00120000 lvsvc=0101
+hit counts: {'subscribe(id,h)': 10, 'LOCK_SET_1': 1, '0x1033b778': 1}
+final pwr 4 lv_lock 1 lvsvc 0101 sm 0012000007000000

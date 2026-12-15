@@ -1,0 +1,16 @@
+import sys, struct
+from pathlib import Path
+from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB
+src = Path(r'Z:\proshivka\линукс\usbtrace\reference\EG1630WI.BIN').read_bytes()
+BASE = 0x10020000
+cs = Cs(CS_ARCH_ARM, CS_MODE_THUMB)
+for spec in sys.argv[1:]:
+    lo, hi = (int(x, 16) for x in spec.split(':'))
+    print(f'==== {lo:#x}..{hi:#x}')
+    for i in cs.disasm(src[lo - BASE:hi - BASE], lo):
+        extra = ''
+        if i.mnemonic.startswith('ldr') and '[pc, #' in i.op_str:
+            off = int(i.op_str.split('#')[-1].rstrip(']'), 0)
+            a = ((i.address + 4) & ~3) + off
+            extra = f'   ; ={struct.unpack_from("<I", src, a - BASE)[0]:#010x}'
+        print(f'{i.address:#x}: {i.bytes.hex():<10} {i.mnemonic} {i.op_str}{extra}')

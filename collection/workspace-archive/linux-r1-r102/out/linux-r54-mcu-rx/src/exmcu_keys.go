@@ -1,0 +1,64 @@
+package main
+
+import "encoding/binary"
+
+// Offsets from the Z50 family-2 frame in the E-01 camera captures.
+var cameraButtons = [...]struct {
+	offset int
+	code   uint16
+}{{0x2a, 106}, {0x2b, 105}, {0x2c, 103}, {0x2d, 108}, {0x52, 28}, {0x4b, 15}}
+
+func decodeCameraButtons(frame []byte) (byte, bool) {
+	if len(frame) != 256 || frame[0] != 2 || binary.LittleEndian.Uint16(frame[2:4]) != 121 || frame[8] != 1 {
+		return 0, false
+	}
+	var sum, buttons byte
+	for _, v := range frame {
+		sum += v
+	}
+	if sum != 255 {
+		return 0, false
+	}
+	for i, button := range cameraButtons {
+		v := frame[button.offset]
+		if v > 1 {
+			return 0, false
+		}
+		buttons |= v << i
+	}
+	return buttons, true
+}
+
+func cameraVersionRequest() [256]byte {
+	frame := [256]byte{0: 1, 1: 1, 2: 24, 8: 1, 9: 1, 252: 1, 253: 1}
+	copy(frame[12:], "02.60.00")
+	copy(frame[24:], "Z 50")
+	frame[255] = 255
+	for _, b := range frame[:255] {
+		frame[255] -= b
+	}
+	return frame
+}
+
+func cameraVersionReply(frame []byte) (string, bool) {
+	if len(frame) != 256 || frame[0] != 1 || frame[1] != 1 || binary.LittleEndian.Uint16(frame[2:4]) != 24 || frame[8] != 2 {
+		return "", false
+	}
+	var sum byte
+	for _, b := range frame {
+		sum += b
+	}
+	if sum != 255 {
+		return "", false
+	}
+	for i, b := range frame[12:20] {
+		if i == 2 || i == 5 {
+			if b != '.' {
+				return "", false
+			}
+		} else if b < '0' || b > '9' {
+			return "", false
+		}
+	}
+	return string(frame[12:20]), true
+}

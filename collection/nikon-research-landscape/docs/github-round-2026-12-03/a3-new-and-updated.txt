@@ -1,0 +1,201 @@
+== NEW (not in 22.11 top-100) ==
+jeromeboivin/opencoolscan | Rust | star=0 | pushed=2026-12-03 | Open-source Nikon Scan replacement for Linux: Rust driver and app for the Nikon Coolscan IV ED (LS-40) film scanner
+papepopa/d7200fw | Python | star=0 | pushed=2026-12-03 | Firmware patch tools and sources for the Nikon D7200 C 1.04 (HQ 64 Mbps, >4 GiB clips, longer clips, time field). No Nikon firmware included.
+tlambert03/nd2 | Python | star=82 | pushed=2026-12-03 | Full-featured nd2 (Nikon NIS Elements) file reader for python. Outputs to numpy, dask, and xarray. Exhaustive metadata extraction
+llldy1012/NikonPatchBuilder-Windows | C# | star=0 | pushed=2026-12-03 | 
+unclemate/nikon-df-recipe | Python | star=0 | pushed=2026-12-03 | Nikon DF recipe of NikonPC
+mommymommy0818-boop/nikoniko-notify | JavaScript | star=0 | pushed=2026-12-03 | 
+xChipics2/Open-Liveview | Python | star=2 | pushed=2026-12-03 | Free, open-source live view and camera control over USB for Canon, Nikon, Sony, Fujifilm, Panasonic and more. Magic Lantern-style tools with no firmware hacks: …
+amandagibson/35mm | HTML | star=0 | pushed=2026-12-03 | film photography, unedited |  Berlin · Stockholm · Södermalm | Shot on Kodak Portra 400, CineStill 800T & Silbersalz 500T — Olympus OM-1, Olympus Trip 35, Nikon…
+baigeili341-dev/Nikon_filmlike_looks | - | star=1 | pushed=2026-12-03 | 尼康相机专用的胶片模拟自定义优化校准
+iampaulc/open-camera-firmware | JavaScript | star=34 | pushed=2026-12-03 | Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica, Fujifilm, and Nikon camera firmwares (126 verified models).
+iampaulc/nikon-df-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d810a-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d810-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d800e-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+derinruzgar59-maker/nikon-nx-studio | HTML | star=0 | pushed=2026-12-03 | Nikon NX Studio: RAW Edit and Organize Workflow for Windows Photographers
+iampaulc/nikon-d800-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d750-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d7200-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d7000-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d610-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d600-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d5500-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d5300-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d5200-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+iampaulc/nikon-d5100-firmware-tools | - | star=0 | pushed=2026-12-03 | 
+goldkiss2010-ai/nikon-z70-page-analysis | Python | star=0 | pushed=2026-12-03 | 
+tylermcm/nikon-z7-extensions | Python | star=12 | pushed=2026-12-03 | Experimental firmware extensions for the original Nikon Z7 (C 3.80): pixel shift, shutter sound in Silent photography, upside-down photo playback, custom grids,…
+QuentinCrane/Nikonix | - | star=0 | pushed=2026-12-03 | 
+cfelicio/ScanSieve | Python | star=0 | pushed=2026-12-03 | Local-first 16-bit film scan processor for Nikon Coolscan (.NEF), Epson flatbeds, VueScan & SilverFast. Auto-crops borders, splits film strips, fixes orientatio…
+terudoru/z7_presets | Python | star=0 | pushed=2026-12-03 | Nikon Z7 Picture Controls and Lightroom / Camera Raw presets
+JaggedJax/Koni-Connect | Kotlin | star=0 | pushed=2026-12-03 | Access Nikon camera photos from android wirelessly
+andreasmalataras/D700-Manual-focus-Trap | Python | star=1 | pushed=2026-12-02 | Trap focus (manual focus) firmware patch for the Nikon D700, A 1.04 / B 1.03
+daniki1312-alt/NIKON-LIVE-CONTROL | C# | star=0 | pushed=2026-12-02 | 
+daqwankoenig/nikon-coolpix-research | C | star=1 | pushed=2026-12-02 | Open research and preservation project for Nikon COOLPIX firmware and hardware, with one shared set of goals tracked across all models. No Nikon firmware includ…
+l453rp0mm35/AS4RAW | Python | star=1 | pushed=2026-12-02 | Converts raw survey files of total stations and GNSS receivers - Leica GSI/IDX, Sokkia SDR33, Nikon RAW, Carlson RW5, CSV/TXT/ASC - into ArchSurv point lists (p…
+iampaulc/nikon-d5000-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+iampaulc/nikon-d4s-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+iampaulc/nikon-d4-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+iampaulc/nikon-d3s-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+iampaulc/nikon-d3300-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+iampaulc/nikon-d3200-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+iampaulc/nikon-d3100-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+iampaulc/nikon-d300s-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+iampaulc/nikon-a-firmware-tools | - | star=0 | pushed=2026-12-02 | 
+zUrp-Astronomics/Maelstrom | C | star=5 | pushed=2026-12-02 | APS-C cooled astronomical camera, with Nikon D40 CCD sensor
+40gunter-ai/Nikon-Z50II | HTML | star=0 | pushed=2026-12-02 | Nikon Z50 II Fotohulp
+b-z/Nikon-Recipes-to-LR-Profiles | Python | star=22 | pushed=2026-12-02 | NRLR (Nikon Recipes to LR Profiles): Nikon Imaging Cloud recipes as adjustable Lightroom and Camera Raw profiles
+shenjiayi692-maker/shutter-count | JavaScript | star=0 | pushed=2026-12-02 | Read a camera's shutter count from one original photo (Nikon, Sony, Pentax, Fujifilm, Canon EOS R). Pure JavaScript, no dependencies.
+WonderLantern/z30-sapp | - | star=3 | pushed=2026-12-02 | Bare-metal SAPP.BIN for Nikon Z30 (LCD bring-up from NOR BootLoader)
+ciwasaki92-spec/nikoniko-shokutaku-club | CSS | star=0 | pushed=2026-12-02 | 
+WonderLantern/z5-sapp-rescue | - | star=3 | pushed=2026-12-02 | Nikon Z 5: repair a broken MAIN firmware without opening the camera, via the boot loader's card-loaded SAPP path (research, sources, lessons)
+xioi/z6iifw_patch | C | star=6 | pushed=2026-12-02 | An open-source custom firmware extension framework for the Nikon Z6 II, enabling new features through SD card-loaded native modules.
+11ly322/nextz5-fw | Python | star=6 | pushed=2026-12-02 | Nikon Z 5 (EXPEED 6) firmware container research: format, KDF, tooling
+mistychirp/nikon-theme-kit | Python | star=0 | pushed=2026-12-02 | 
+n3therlands/n3therlands.github.io | HTML | star=0 | pushed=2026-12-02 | Emulate an experimental Nikon Z7 research machine in QEMU with browser control and a Bayer→ISP→LCD pipeline—bring your own firmware.
+Iwasaki-Sako/NikonFG20 | TypeScript | star=0 | pushed=2026-12-02 | App for my Nikon
+gr3enk/dusklapse | Rust | star=1 | pushed=2026-12-01 | Holy-grail timelapse control for networked cameras
+davejay95/stretch-response-figures | Python | star=0 | pushed=2026-12-01 | Finds the stretch-activated neuron in Nikon ND2 calcium recordings (baseline, held stretch, post release)
+abaeyens/qemu-expeed | C | star=7 | pushed=2026-12-01 | QEMU emulator of the Nikon Z 6II camera and its double Expeed 6 SoC
+mohameddekzi/nikon-institute | HTML | star=0 | pushed=2026-12-01 | Nikon Institute website
+cagfriend/nikon-z-remote | Java | star=0 | pushed=2026-12-01 | Android USB and Wi-Fi remote for Nikon Z cameras, with PTP/PTP-IP protocol and development notes.
+jgirstmair/Convertodon | Python | star=0 | pushed=2026-12-01 | Convertodon is a Python/Tkinter tool that converts Zeiss CZI, Nikon ND2 and Luxendo microscopy data into OME-Zarr with BigStitcher-compatible XML for Fiji. It c…
+WonderLantern/z5-qemu | C | star=5 | pushed=2026-12-01 | Experimental Nikon Z5 C 1.50 QEMU machine and UI research tools
+lcqqhahaha-gif/nikon-refurb-sniper | Python | star=0 | pushed=2026-12-01 | 
+Narrowcat/FReLIT-CMOS | C# | star=3 | pushed=2026-12-01 | One physical sensor. Multiple logical cameras. Non-destructive RAM firmware for programmable regional native 14-bit exposure on stock Nikon D5100 (Sony IMX071).
+AbroadUmedaShota/A0CameraStitcher | C++ | star=0 | pushed=2026-12-01 | Windows tool for Nikon D750 dual-camera A0 planar capture and stitching
+aiaadikari-glitch/coolpix-p600-re | Python | star=2 | pushed=2026-12-01 | Nikon COOLPIX P600 firmware reverse engineering: decryption, Zoran Inflater decoder, RAW (NRW) unlock, pre-flash checker, and a brick post-mortem. No Nikon data…
+PuzzleFF/zfc-patchkit | Python | star=14 | pushed=2026-12-01 | Nikon Z fc firmware patchkit: camera-verified feature patches, reproducible from the official firmware
+PuzzleFF/zfc-shutter-converter | HTML | star=0 | pushed=2026-12-01 | Offline browser tool to convert audio into Nikon Z fc custom firmware shutter WAVs (8 kHz 16-bit mono PCM)
+969981/Nikon-Recipes | - | star=1 | pushed=2026-12-01 | 
+MarcoMartinezC/EE513Project1 | HTML | star=0 | pushed=2026-11-30 | EE 513 Project 1, Nikon Z50 Camera Characterization
+billy-ngo/phase-fluor-microscopy-tool | Python | star=0 | pushed=2026-11-30 | Desktop app that turns Nikon .nd2 phase and fluorescence timelapses into videos, TIFF frames and figure panels
+Ackermancxy/z8-negative-auto | C | star=1 | pushed=2026-11-30 | In-camera color negative inversion and 3D LUT management for Nikon Z8 Fenestra
+IEHSoftLabs-d-o-o/NikonCamera | C# | star=0 | pushed=2026-11-30 | Program for taking pictures with Nikon cameras for ArianaLab
+h4534470-cell/nikoniko | HTML | star=0 | pushed=2026-11-30 | ニコニコ
+South-Bridge/z8-single-point-subject-detection | Python | star=2 | pushed=2026-11-30 | Unofficial Nikon Z8 C3.11 patch: subject detection in Single-point AF, AF box + detection box coexistence, persistent per-mode menu toggles (GPL-3.0)
+nikonura/about_nikonura | - | star=0 | pushed=2026-11-30 | 
+LuoStickmin/D780-QEMU | C | star=0 | pushed=2026-11-30 | Nikon D780 (EXPEED 6 / E6) firmware research prototype for QEMU 11.1.0: overlay machine, E6 boot-chain status, tools. Firmware not included.
+Nikonus/Nikonus | - | star=4 | pushed=2026-11-30 | 
+Plena258/Plena258-NIKON-Z6-BIN-restore | - | star=1 | pushed=2026-11-30 | 针对网络上尼康Z6破解固件无法使用机内网络连接的问题做了修改
+samumalol/PhotoGENicImport | JavaScript | star=0 | pushed=2026-11-30 | Shot-by-shot camera coach: Nikon + iPhone prototype with a Python backend and React web preview
+n3therlands/z7-qemu | C | star=0 | pushed=2026-11-30 | Emulate a Nikon Z7 research machine with a QEMU overlay and browser controller, running your own firmware through a Bayer to ISP to LCD pipeline.
+nikon1313/nikon1313.github.io | HTML | star=0 | pushed=2026-11-29 | Transform VS Code into floating rounded islands with native macOS and Windows 11 glass blur, Darcula contrast colors, and clangd C/C++ highlighting.
+WonderLantern/wonder-lantern-z7 | Python | star=3 | pushed=2026-11-29 | Nikon ℤ 7 C 3.80 extensions: custom grid styles, virtual horizon type, etc. Bring your own stock firmware; no Nikon firmware included.
+Desktop-Tooling/nikon-camera-bridge | JavaScript | star=0 | pushed=2026-11-29 | Webcam Bridge for Nikon: use your Nikon USB webcam in Zoom, Teams, or OBS as a virtual camera, with HTTP control for focus and exposure. Windows first, open sou…
+sergdruzhynin/nikon-d5200 | HTML | star=0 | pushed=2026-11-29 | 
+sourcekatsudon/Youtube-nikoniko-danmaku | - | star=0 | pushed=2026-11-29 | 
+githintz/Nikon-transfer | Kotlin | star=0 | pushed=2026-11-29 | 
+cskx097986/nikon-d5300-firmware-patch | Python | star=0 | pushed=2026-11-29 | Firmware patch for the Nikon D5300 (C 1.03): NEF compression choice and a switch that bypasses in-camera RAW corrections
+waiw18/video-to-camera-mov | Python | star=1 | pushed=2026-11-29 | 把普通电脑视频转成尼康相机能直接播放的 MOV（验证机型：Nikon Z5II）
+xtd1145/z6ii-fw-lab | C | star=2 | pushed=2026-11-29 | Nikon Z6 II firmware lab: QEMU machine scaffold, web console, analysis scripts (no firmware images)
+WonderLantern/z63-qemu | Go | star=22 | pushed=2026-11-29 | emulator for nikon z6iii
+nozamdavid/nikon-timelapse-system | Python | star=0 | pushed=2026-11-28 | 
+animeemorave/nikonenkoegor-docker-lab10 | Dockerfile | star=0 | pushed=2026-11-28 | 
+AaronyfDesign/see-through-camera | C | star=2 | pushed=2026-11-28 | Composite your photo into a Nikon camera's rear LCD with EXIF info — a client-side watermark-card generator.
+Querybuild/nikon-nx-studio-2026 | Rust | star=326 | pushed=2026-11-28 | Nikon Nx Studio 2026 for Windows 10/11. Edits and organizes RAW photos from Nikon cameras, applying exposure, color and noise adjustments, then exports JPEGs or…
+Anasshlaibi/nikon-zr-opengate-lab | Python | star=4 | pushed=2026-11-28 | 
+vzloy/Intelligent-Microscopy | - | star=0 | pushed=2026-11-28 | Structured microscope reference files for LLM-assisted experiment planning in bioimaging and tissue imaging. Covers Leica STELLARIS (HCF2/HCF3), Nikon AX R MP N…
+VanyaNikonorov/SII_labs_Nikonorov_IVTIIbd-41 | Python | star=0 | pushed=2026-11-28 | Никоноров Иван, ИВТИИбд-41
+nikowong8221-png/niko- | - | star=0 | pushed=2026-11-28 | Nikon
+metril/nikon-camera-control | Python | star=1 | pushed=2026-11-28 | Web controller for the Nikon D500 over USB: live view, capture, time-lapse, bracketing, focus stacking, bulb and video, with a generated /api/v1
+andreasmalataras/D3S-Manual-focus-Trap | Python | star=0 | pushed=2026-11-28 | Nikon D3S custom firmware: trap focus for manual-focus lenses
+mazls/lumio | C# | star=3 | pushed=2026-12-01 | A modern, touch-optimized photobooth software for Windows, Linux & Android. Built for parties, weddings, and events with DSLR/mirrorless cameras (Nikon, Canon, …
+ldx-ckz/nikonikoni_blog | Astro | star=2 | pushed=2026-11-27 | A personal blog
+2kpurple/nikon-cloud-res | JavaScript | star=0 | pushed=2026-11-27 | 
+iAlias/ReflexMaster | Vue | star=0 | pushed=2026-11-27 | Corso di fotografia reflex Canon e Nikon, 19+ lezioni con diagrammi SVG originali
+errchka/os_labs_Nikonova | C | star=0 | pushed=2026-11-27 | Все лабораторные работы по Операционным системам Никоновой Амелии М8О-208БВ-25
+wchyumo2009/nikonmetronome | Java | star=0 | pushed=2026-11-27 | 
+nikonotex/nikonote | TypeScript | star=0 | pushed=2026-11-27 | a markdown notebook
+UtopiaXC/UtopiaNikon | Dart | star=0 | pushed=2026-11-27 | A Cross-Platform Wi-Fi Controller for Nikon D-Series DSLR Cameras.
+brinchj/astrostacker | Rust | star=0 | pushed=2026-11-27 | Custom astro stacker for my Nikon camera and amateur hobby photos
+xibie111/Leica-M9-For-Nikon | C | star=0 | pushed=2026-11-27 | 尼康 NEF 照片的徕卡 M9 风格本地处理工具，支持全尺寸输出、图形界面与批量队列。模型及原有渲染管线来源见 README。
+xDuyHoangg/nikon-d7000-vietnamese | Python | star=1 | pushed=2026-11-27 | Nikon D7000 Firmware v1.05 Vietnamese Localization, 36px Bitmap Font Generator, Anti-Brick Verifier & Safe 3-Stage Rollback Toolkit
+Cooljoes/PixelBridge | Swift | star=11 | pushed=2026-11-26 | A wireless camera transfer prototype for iPhone and iPad. Discover cameras over Bluetooth, browse thumbnails over local Wi-Fi (PTP/IP), and save originals to Fi…
+Nikonikotee/Nikonikotee.github.io | HTML | star=0 | pushed=2026-11-26 | 
+LuoStickmin/nikon-l-data | Python | star=0 | pushed=2026-11-26 | Nikon L firmware (Distortion Control Data) research: container format, CRC16, XOR obfuscation and key recovery
+HugoDijkstra/picture-control-studio | Python | star=0 | pushed=2026-11-25 | Design Nikon Picture Controls (.NP2/.NCP) — film looks, RAW preview, SD-card install. Built for the D810.
+nikon0iT/nikon0iT | - | star=0 | pushed=2026-11-25 | Niko Polis public GitHub profile
+nikon0iT/nikon0it.github.io | HTML | star=0 | pushed=2026-11-25 | Official public profile for Niko Polis
+frenkees/NEF_Galerie | Python | star=0 | pushed=2026-11-25 | Z NEF souborů vytvoří jeden HTML soubor pro výběr fotek klientem (PC i Android). Python + Tkinter.
+tanyaflos76/OS_labs_Nikonova | C | star=0 | pushed=2026-11-25 | 
+foertsch/muscle-section-quant | Python | star=0 | pushed=2026-11-25 | Whole-section quantification of mouse muscle histology in Nikon ND2 scans: dystrophin per fiber and picrosirius red fibrosis
+mouseos/nikon-coolpix-b500-research | Python | star=0 | pushed=2026-11-25 | Nikon COOLPIX B500 ファームウェア (V1.5) の構造とコードの調査記録
+phanxuanquang/Adobe-Camera-Profiles-Unlocker | C# | star=170 | pushed=2026-11-25 | Unlock Fujifilm, Canon, Nikon and other brands' camera profiles for your camera in Adobe Lightroom, Photoshop and Camera Raw.
+Origami-Forever/nikon-z50-3x3-grid | Python | star=1 | pushed=2026-11-25 | Nikon Z50 C 2.60 data-only 3x3 framing-grid patch tooling; no firmware binaries included
+hpfdentalsolutions/hpf-photoflow | - | star=0 | pushed=2026-11-25 | Dental photography workflow. Clinical photography without friction: from the Nikon camera to a classified, annotated protocol.
+Axel051171/dng-channel-tool | Python | star=2 | pushed=2026-11-25 | All-in-one color channel swap, IR photography toolkit, and universal camera preset converter for Nikon/Canon/Sony/Fujifilm and Adobe Lightroom
+warmingsmile/nikon_link | Kotlin | star=0 | pushed=2026-11-24 | 
+pfyhr/ls50-scan | Python | star=0 | pushed=2026-11-24 | Command-line scanning for the Nikon Coolscan LS-50 on macOS: auto-cropped strips, raw 14-bit output
+AWOD-Team/awod-dataset4 | - | star=0 | pushed=2026-11-24 | nikon
+rendeyuwei/easy-ncp-pic | TypeScript | star=0 | pushed=2026-11-24 | EasyPic — browser-based photo filter tool using Nikon Picture Control (.ncp) filters
+jrmckenzie/F5Exiftag | Python | star=1 | pushed=2026-11-23 | Tool for Nikon film camera users to import saved shooting data into the EXIF tags of digitally scanned films. Requires Nikon F5/F90/F90x/F100, connecting cable …
+20Luisma/Nikoncoach | PHP | star=1 | pushed=2026-11-23 | AI-powered photography coach for Nikon cameras in PHP 8.4 with PHPStan, PHPUnit (>83% cov), TypeScript, Playwright E2E, WCAG 2.1 AA & GitHub Actions CI (ITV 7/7…
+icxnc1/nikon-z8-rust-builder | Rust | star=2 | pushed=2026-11-23 | Open-source Nikon Z8 Rust patch builder GUI, Windows/Linux executables, reproducible verification and Night RAW/HDR research
+ChrisZqaq/Z-CON | HTML | star=0 | pushed=2026-11-23 | Nikon Z Connect
+DesignDrawingsDatasets/photolithography-machine-nikon-photolithography-machine-complete-set-of-material | - | star=0 | pushed=2026-11-23 | Dataset / resource listing. Sponsor to obtain the full data files.
+sergeymeng/AstroField | Swift | star=2 | pushed=2026-11-23 | Shoot star fields with a USB-connected Nikon on macOS. Find focus, run timed exposures and inspect incoming NEFs.
+stefferber/Miranda2Nikon-Z-Adapter | Python | star=0 | pushed=2026-11-22 | 
+nikonikolov/nikonikolov.github.io | HTML | star=0 | pushed=2026-11-22 | 
+antoniomc76/Ednoki | Python | star=0 | pushed=2026-11-22 | Batch editor for Nikon Custom Picture Control internal names and comments
+faltawy/viewfinder | Kotlin | star=0 | pushed=2026-11-21 | A Nikon D5600 companion for Android: Wi-Fi photos, a live remote, quick sharing, and a calm learn-photography path.
+
+== UPDATED pushed_at vs 22.11 ==
+ducklove/nikon-value | Python | star=1 (+0) | pushed 2026-11-21->2026-12-03 | 니콘 카메라/렌즈 eBay 중고 시세 트래커
+Findefor/Z6ModKit | Python | star=0 (+0) | pushed 2026-11-20->2026-12-03 | Offline Nikon Z6 II C1.70 firmware research: video pipeline, service protocol, peripheral state and recovery evidence. Not a ready-to-flash patch.
+kinyokun/sift | Rust | star=33 (+9) | pushed 2026-11-21->2026-12-03 | Fast photo culling for JPEG, HEIF, RAW & Apple Photos: instant flipping from embedded previews, eye close-up, camera AF points, filmstrip, Pro EXIF, tags, looks…
+LuoStickmin/D850-QEMU | C | star=0 (+0) | pushed 2026-11-20->2026-12-03 | Nikon D850 (EXPEED 5 / E5) firmware boot-chain validation prototype for QEMU
+JKWTCN/z7ii-extensions | C | star=22 (+13) | pushed 2026-11-21->2026-12-03 | An open-source modular firmware extension framework for the Nikon Z7 II, bringing advanced photography, video, autofocus, and connectivity features through nati…
+WonderLantern/wonder-lantern-z30 | Python | star=342 (+65) | pushed 2026-11-18->2026-12-03 | Source-based Nikon Z30 C 1.20 firmware extensions and patch tools
+huangsam/photohaul | Java | star=84 (+0) | pushed 2026-11-15->2026-12-03 | Effortless photo management 📸
+A2Sumie/NijiN.converters | - | star=4 (+4) | pushed 2026-11-21->2026-12-03 | Firmware releases & Android ConvMan for BORYOZA Sony E-to-Nikon Z converters | QQ群: 161717573 / 1108781835
+JSAmedeo/camera-flight-check | JavaScript | star=0 (+0) | pushed 2026-11-20->2026-12-03 | Camera pre-flight utility - daily station readiness check (Canon/Nikon tethered calibration)
+onkelchentobi/Foto-RAW | HTML | star=0 (+0) | pushed 2026-11-15->2026-12-03 | 📸 Installation-free RAW-to-DNG converter & developer (v0.92 Beta) for your browser (Chrome/Edge). Single HTML file, works on desktop & mobile (e.g. on vacation)…
+fuziki/lens-list | TypeScript | star=0 (+0) | pushed 2026-11-16->2026-12-03 | A web app that visualizes lens lineups (Nikon Z, Sony E, Canon RF mounts) along a focal length axis.
+Fish-yuS/z30nikon-price-monitor | Python | star=0 (+0) | pushed 2026-11-21->2026-12-03 | 
+SomethingObvious/viewfinder | Rust | star=0 (+0) | pushed 2026-11-20->2026-12-03 | Free webcam app that turns a Canon EOS Rebel T3 or another EOS, Nikon or Sony camera into a Windows 11 webcam
+alandolt/faro-aoki | Python | star=0 (+0) | pushed 2026-11-20->2026-12-03 | Aoki lab microscopes (Olympus IX83 CSU + unit 2, Nikon Ti2-E) for faro
+peterdepaola4/PeterPiper | Python | star=0 (+0) | pushed 2026-11-17->2026-12-03 | Single-cell fluorescence time courses from Nikon .nd2 movies: click cells, track every ROI through every timepoint, export Excel / GraphPad Prism / methods text…
+CowBug/nikon-z30-guide | HTML | star=5 (+1) | pushed 2026-11-21->2026-12-02 | 尼康 Nikon Z30 双镜头摄影实战典藏馆（8 卷典藏 · 每日自动更新全集）
+FocusPointsLrC/Focus-Points | Perl | star=582 (+1) | pushed 2026-11-21->2026-12-02 | Plugin for Lightroom to show which focus point was active in the camera when a photo was taken
+pingcheater/nikon_a-gps | Python | star=2 (+2) | pushed 2026-11-21->2026-12-02 | A-GPS File required for quick GPS fix on Nikon D5300 and COOLPIX P900. Unofficial project, no connection to Nikon Corp.
+iant4093/TruongStream | Rust | star=1 (+0) | pushed 2026-11-17->2026-12-02 | Free Universal MacOS/Windows webcam utility for Canon, Sony, Nikon, and Fujifilm cameras.
+darkgrade/darkgrade | TypeScript | star=36 (+1) | pushed 2026-11-21->2026-12-03 | Local-first AI for creative pros
+gphoto/libgphoto2 | C | star=1439 (+8) | pushed 2026-11-21->2026-12-02 | The libgphoto2 camera access and control library.
+kuolas/raw-files | Rust | star=1 (+-1) | pushed 2026-11-21->2026-12-02 | Pure-Rust camera RAW library. Extracts embedded JPEG previews from Nikon NEF and Sony ARW files and reads their metadata, with fuller RAW decoding planned.
+WonderLantern/wonder-lantern-z5 | Python | star=46 (+28) | pushed 2026-11-17->2026-12-02 | Nikon Z 5 C 1.50 extensions: custom shutter sound, histogram with level, grid styles, photo zebra. Bring your own stock firmware; no Nikon firmware included.
+piedecave/nikon-live-meter | HTML | star=0 (+0) | pushed 2026-11-19->2026-12-02 | Web App esposimetro Nikon Z6 III
+MJ-best/np3-lab | TypeScript | star=6 (+1) | pushed 2026-11-21->2026-12-01 | Unofficial Mac app for Nikon Z Flexible Color recipes (.NP3). Insert your SD card to manage up to 99 recipes, preview 260+ community recipes on real photos, imp…
+PIPA12344/Fenestra-Z8-C311-source | C | star=18 (+6) | pushed 2026-11-20->2026-12-03 | Public source for the Fenestra Nikon Z 8 C3.11 port, SDK, modules and build tools.
+erik-sutton95/OpenZCine | Swift | star=75 (+3) | pushed 2026-11-21->2026-11-30 | open source iOS and Android app for controlling and monitoring the Nikon Z cinema line.
+jeiang/overshoot | Zig | star=0 (+0) | pushed 2026-11-16->2026-11-30 | iPhone camera app that emulates a 2012 Canon PowerShot and a 2007 Nikon Coolpix
+LuoStickmin/E4_HQ_VID | Python | star=1 (+0) | pushed 2026-11-16->2026-11-30 | EXPEED 4 DSLR multi-model HQ video bitrate and menu-label patcher
+18818474455/camera-connect-sdk | - | star=11 (+0) | pushed 2026-11-16->2026-11-30 | Pro-grade USB camera connectivity SDK for mobile — Canon, Sony, Nikon, Panasonic. Sub-1.5s transfer, 99.97% uptime, RAW + JPG, broadcast-ready.
+LuoStickmin/Nikon-Expeed-4-and-5-firmware-tool | Python | star=12 (+3) | pushed 2026-11-20->2026-11-30 | Firmware unpacking and analysis for Nikon Expeed 4/5 DSLRs (D750, D810, etc.), building on the WonderLantern project. Active work is focused on the D750
+YCX81/nikon-slot-manager | HTML | star=1 (+0) | pushed 2026-11-21->2026-11-30 | Single-file offline browser manager for Nikon Fenestra memory card Picture Control slots (C-10~C-64) with .cube/.NP3 support
+YCX81/lut-to-np3 | HTML | star=13 (+10) | pushed 2026-11-21->2026-11-30 | Offline .cube LUT to Nikon Flexible Color (.NP3) Picture Control converter | 尼康云创 .NP3 离线 LUT 转换器
+sa1to-asuka/Zync | Dart | star=5 (+1) | pushed 2026-11-15->2026-11-30 | Zync is an open-source Flutter application built around a focused workflow for Nikon Z-series cameras: connect to the camera, browse and transfer photos, then f…
+harrymings/NFView | Python | star=1 (+0) | pushed 2026-11-21->2026-11-29 | A fast Windows preview and photo review app for Nikon RAW (NEF) files.
+sedirk/nikon-z-astro-firmware | Python | star=7 (+4) | pushed 2026-11-21->2026-11-29 | Nikon Z-Series Astro RAW, Star-Eater Bypass & Extended Shutter Firmware Suite (Currently supporting Z6 C3.80 Modified22, GPL-3.0-or-later)
+AchooLuv/NikonLink | Kotlin | star=13 (+5) | pushed 2026-11-21->2026-11-29 | 尼康图传 NikonLink：尼康 Z 系列相机的无线图传，支持实时取景、点屏对焦、遥控快门、间隔拍摄。简单易用 · 稳定连接 · 极速传图 · 全功能遥控，SnapBridge 替代方案。
+acta-lgtm/nikon-z-display5-persistence-case-zf | TeX | star=1 (+0) | pushed 2026-11-20->2026-11-29 | Analysis of Nikon Z f Info-display state transitions and persistence behavior.
+YCX81/z8-qemu | C | star=10 (+1) | pushed 2026-11-19->2026-11-29 | Experimental Nikon Z8 C3.11 QEMU emulator with native menus and simulated RAW live view; source only.
+YCX81/fenestra-z8 | C | star=5 (+2) | pushed 2026-11-19->2026-11-29 | Emulation-only Fenestra port for Nikon Z8 C3.11. CC BY-NC-SA 4.0 with photography permission; not a camera update package.
+xyl-g/Nikon-Pill | Swift | star=2 (+-1) | pushed 2026-11-21->2026-11-28 | 💊 Native desktop firmware patch builder for Nikon Z8 (C 3.11) — SwiftUI (macOS) + WinUI 3 (Windows) + Rust core, supporting NikonFirmwarePatch & Fenestra. 尼康 Z8…
+Pinksert/D300-emulator-analysis | Python | star=2 (+0) | pushed 2026-11-16->2026-11-28 | Function-level emulation of the Nikon D300 main CPU firmware (Fujitsu FR, B-section): display pipeline, uITRON event flags, and the bit-serial bus to EXPEED. In…
+XinmiaoZhao/NikonFirmwarePatch | Python | star=637 (+134) | pushed 2026-11-21->2026-11-27 | Experimental Nikon Z8 C 3.11 firmware patch builder: 3:2 open-gate N-RAW, desqueeze, ProRes/H.265 quality controls, N-Log/S-Log3/Log3G10, RAW pre-capture, and i…
+teoteo/focus-stack | Python | star=1 (+0) | pushed 2026-11-21->2026-11-27 | Focus stacking on the microscope from macOS: myFocuserPro2 or Ardufocus focuser + Nikon/Canon/Sony camera (IT/EN/FR/DE/ES)
+Nikon59/Nikon59 | - | star=0 (+0) | pushed 2026-11-21->2026-11-27 | 
+missingno7/nevtoraw | C++ | star=0 (+0) | pushed 2026-11-19->2026-11-26 | Raw photos extractor from Nikon NEV raw video
+activexray/nkscan | Rust | star=71 (+5) | pushed 2026-11-16->2026-11-26 | Cross-platform, performant driver for Nikon (coolscan) film scanners
+jhnnsrs/nd2-converter | Python | star=0 (+0) | pushed 2026-11-16->2026-11-25 | Converts Nikon ND2 files into mikro datasets natively, with NIS-Elements' own metadata (Arkitekt app)
+LuoStickmin/D750-QEMU | Python | star=2 (+1) | pushed 2026-11-16->2026-11-25 | D750 firmware research: QEMU validation prototype (M0), LCD dump, 1080p 64/60 Mbps bitrate patcher, bilingual docs
+lukaj99/ticoraw | Rust | star=2 (+1) | pushed 2026-11-19->2026-11-24 | Clean-room, bit-exact Rust decoder for Nikon High Efficiency (HE/HE*) NEF raw files — intoPIX TicoRAW / JPEG XS
+Andrew58555/PKG_2026_Nikonchuk_11b | JavaScript | star=0 (+0) | pushed 2026-11-19->2026-11-24 | 
+icxnc1/nikon-z8-project-status | HTML | star=0 (+0) | pushed 2026-11-21->2026-11-23 | Public, sanitized status monitor for Nikon Z8 firmware emulator research; no Nikon binaries or internal evidence
+A2Sumie/NijiN.WaveletRawDec | C++ | star=0 (+0) | pushed 2026-11-20->2026-11-23 | nijinWVDC — Clean-room multi-threaded C++17 decoder for the two wavelet-compressed camera RAW families with incomplete open support: Nikon TicoRAW (.NEV N-RAW, …
+jpereiranet/nef-inject | Python | star=1 (+1) | pushed 2026-11-17->2026-11-23 | Scientific Python library for Bayer mosaic synthesis and Nikon NEF (14-bit Lossless) RAW injection, featuring optical/sensor simulation, DNG profiles, and SHA-2…
+AbhinavA10/Keeper | Python | star=0 (+0) | pushed 2026-11-16->2026-11-22 | Sort through photos; plays nicely with Nikon
+haotiandi1011-lgtm/1dlut-z30-filters | Python | star=24 (+5) | pushed 2026-11-16->2026-11-22 | 双端独立写入，让你的 Z30 更容易直出
+wchyumo2009/nikon | Java | star=0 (+0) | pushed 2026-11-21->2026-11-27 | a piano metronome for android

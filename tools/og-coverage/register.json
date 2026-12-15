@@ -1,0 +1,165 @@
+{
+  "photo": "DSC_0097",
+  "photo_size": [
+    5568,
+    3712
+  ],
+  "model": "x=sx*u+tx, y=sy*v+ty; NCC of gradient images",
+  "clips": {
+    "DSC_0098": {
+      "coded": [
+        3840,
+        2160
+      ],
+      "ncc": 0.9585,
+      "sx": 1.44928,
+      "sy": 1.44876,
+      "pixel_aspect": 1.0004,
+      "rect_photo_px": [
+        2.9,
+        293.8,
+        5568.1,
+        3423.1
+      ],
+      "coverage_w": 0.9995,
+      "coverage_h": 0.843,
+      "coverage_area": 0.8426,
+      "offset_center_px": [
+        1.5,
+        2.4
+      ],
+      "margins_px": {
+        "left": 2.9,
+        "right": -0.1,
+        "top": 293.8,
+        "bottom": 288.9
+      },
+      "seen_aspect": 1.7784,
+      "coded_aspect": 1.7778
+    },
+    "DSC_0089": {
+      "coded": [
+        3840,
+        2560
+      ],
+      "ncc": 0.5234,
+      "sx": 1.19936,
+      "sy": 1.24094,
+      "pixel_aspect": 0.9665,
+      "rect_photo_px": [
+        -225.3,
+        279.8,
+        4380.2,
+        3456.6
+      ],
+      "coverage_w": 0.8271,
+      "coverage_h": 0.8558,
+      "coverage_area": 0.7079,
+      "offset_center_px": [
+        -706.5,
+        12.2
+      ],
+      "margins_px": {
+        "left": -225.3,
+        "right": 1187.8,
+        "top": 279.8,
+        "bottom": 255.4
+      },
+      "seen_aspect": 1.4497,
+      "coded_aspect": 1.5
+    },
+    "DSC_0094": {
+      "coded": [
+        3840,
+        2560
+      ],
+      "ncc": 0.9323,
+      "sx": 1.45591,
+      "sy": 1.45365,
+      "pixel_aspect": 1.0016,
+      "rect_photo_px": [
+        65.5,
+        -2.0,
+        5656.2,
+        3719.3
+      ],
+      "coverage_w": 1.0041,
+      "coverage_h": 1.0025,
+      "coverage_area": 1.0066,
+      "offset_center_px": [
+        76.9,
+        2.6
+      ],
+      "margins_px": {
+        "left": 65.5,
+        "right": -88.2,
+        "top": -2.0,
+        "bottom": -7.3
+      },
+      "seen_aspect": 1.5023,
+      "coded_aspect": 1.5
+    },
+    "DSC_0095": {
+      "coded": [
+        3216,
+        2160
+      ],
+      "ncc": 0.9462,
+      "sx": 1.72743,
+      "sy": 1.72603,
+      "pixel_aspect": 1.0008,
+      "rect_photo_px": [
+        43.6,
+        -6.0,
+        5599.0,
+        3722.2
+      ],
+      "coverage_w": 0.9977,
+      "coverage_h": 1.0044,
+      "coverage_area": 1.0021,
+      "offset_center_px": [
+        37.3,
+        2.1
+      ],
+      "margins_px": {
+        "left": 43.6,
+        "right": -31.0,
+        "top": -6.0,
+        "bottom": -10.2
+      },
+      "seen_aspect": 1.4901,
+      "coded_aspect": 1.4889
+    },
+    "DSC_0096": {
+      "coded": [
+        4096,
+        2304
+      ],
+      "ncc": 0.9422,
+      "sx": 1.36161,
+      "sy": 1.61278,
+      "pixel_aspect": 0.8443,
+      "rect_photo_px": [
+        4.9,
+        -0.4,
+        5582.1,
+        3715.4
+      ],
+      "coverage_w": 1.0016,
+      "coverage_h": 1.001,
+      "coverage_area": 1.0027,
+      "offset_center_px": [
+        9.5,
+        1.5
+      ],
+      "margins_px": {
+        "left": 4.9,
+        "right": -14.1,
+        "top": -0.4,
+        "bottom": -3.4
+      },
+      "seen_aspect": 1.5009,
+      "coded_aspect": 1.7778
+    }
+  }
+}

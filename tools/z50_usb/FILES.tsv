@@ -1,0 +1,53 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+compare_record_capture.py	1595	2026-11-05	Table of word registers across snapshots of one or more z50_record_capture reports.		
+emu_camera.py	4717	2026-11-06	S111 Ф5a-2: EmuCamera -- a transport for tools/z50_usb DebugClient that		
+examples.py	1811	2026-11-08	Example images of the ~28-row grid: plain crop, enhanced residue, row profile plot.	PIL, av, numpy	
+examples2.py	2194	2026-11-08	Visualise the static ~28-row grid: horizontally smoothed residue and band-passed row profile.	PIL, av, numpy	
+fft2d.py	1730	2026-11-08	2D spectrum of the static pattern: mean of N frames, high-pass, windowed FFT, list strongest peaks.	av, numpy	
+grid_anatomy.py	2668	2026-11-08	Where does the 27.9-row ripple live? Per channel, per frame (phase), per horizontal band.	av, numpy	
+grid_vertical.py	953	2026-11-08	Amplitude of the 27.9-row and 7.11-row patterns versus vertical position (PDAF band test).	av, numpy	
+keymap_scan.py	3816	2026-11-09	keymap_scan.py — read-only широкий сканер RAM для поиска состояния кнопок (S70R, FEE2).	z50_debug	
+lv_band.py	1639	2026-11-08	LV frame during recording: periodicity of the garbage band rows vs the picture rows.	PIL, numpy	
+rx_body.py	1521	2026-11-09	rx_body.py — тела кадров семейства 2 (кнопки) из лога keymap_scan.		
+rx_decode.py	1605	2026-11-09	rx_decode.py — восстановить кадры ExMCU из лога keymap_scan (область rx).		
+rx_wait.py	2227	2026-11-09	rx_wait.py — ждать нажатие кнопки (кадр семейства 2) в живом логе keymap_scan.		
+s132_capture.py	5100	2026-11-11	Bounded S131 baseline acquisition for S132 research. No memory writes.	z50_debug	
+s137_timeline.py	4057	2026-11-12		z50_debug	
+s139_playback.py	1750	2026-11-12	Read-only timeline of the LCD registers in playback (still of a clip, then Play).	z50_debug	
+s139_stop_fine.py	1965	2026-11-12	USB record, fine timeline of the LCD plane around the record stop. Read-only memory.	z50_debug	
+s139_stop_timeline.py	4069	2026-11-12	USB record with a read-only register timeline around the record stop (Open Gate preview fault).	z50_debug	
+s139_tasks.py	1512	2026-11-12	Read-only list of T-Kernel tasks (name, id, first 0x40 TCB bytes, +0xb0..0xd8) through FEE2.	z50_debug	
+s141_audio_state.py	2271	2026-11-12	Read-only timeline of the sound driver state (BAudioService / CSoundService RAM) while the camera plays a clip.	z50_debug	
+s141_diff.py	764	2026-11-12	Changes in a s141_audio_state.py timeline, mic level words left out.		
+s141_unlock.py	770	2026-11-12	USB: application mode + a 4 s movie record, then live view off. After this sequence the camera body		
+s143_still.py	4707	2026-11-13	S143 clip still on the camera: check the patch bytes, record over USB, watch the picture jobs, fetch the movie header.	z50_debug	
+z117_hang_probe.py	6303	2026-11-08	S117 hang probe: remote 4K record + read-only state DURING the freeze.	z50_debug	
+z122_session.py	14512	2026-11-09	S122 camera session: identify, USB record with LV frames, fetch movie, measure band/grid.	PIL, av, numpy, z50_debug	USERPATH FWREF
+z50_encoder_capture.py	5744	2026-11-14	Read the live H.264 encoder session over USB while the camera records (S70R debugger, read-only memory).	z50_debug	
+z50_fetch_object.py	2928	2026-11-05	Download camera objects (movies) over USB with GetObjectInfo + GetPartialObject (read-only).		
+z50_filter_override.py	3694	2026-11-05	Arm the S73+ vertical-filter override and read the S76 dual-IMP release snapshot.	z50_debug	FWREF
+z50_filter_sweep.py	4558	2026-11-05	S96: one clip per resizer filter at sensor window start 26, scored by fixed row ripple on a flat wall.	av, numpy	FWREF
+z50_grid_sweep.py	2756	2026-11-05	S108: how the period 28 grid depends on the unused right band: T1 output width sweep with T2 4000, plus level dependence.	av, numpy	FWREF
+z50_imp14_capture.py	5599	2026-11-08	TZ-S121 step 2: full IMP register file dumps (+0x000..+0x1400) on S120.	z50_debug	
+z50_imp_jobs.py	4505	2026-11-08	S121-ТЗ: fast read-only sampling of IMP job-geometry registers during recording.	z50_debug	
+z50_imp_wide.py	6091	2026-11-08	S121-ТЗ: read-only wide IMP dump (+0x000..+0x13ff of IMP0/IMP1) in preview and recording.	z50_debug	
+z50_mmio_scan.py	4250	2026-11-05	S86 MMIO scan: read (FEE2, 16 bytes) only registers the firmware itself writes with constant addresses		
+z50_nka_state.py	3057	2026-11-14	Read-only: the NKA loader state words (S138+, RAM 0xd0395ee0) over the S70R USB debugger.	z50_debug	
+z50_nka_watch.py	2824	2026-11-14	Read-only watcher of the NKA loader start over USB (S70R debugger).	z50_debug	
+z50_p0_monitor.py	4477	2026-11-07	P0 checklist monitor: watches the camera over USB while the user presses		
+z50_p4_journal.py	2267	2026-11-08	Read and decode the S115 P4 playback journal ring over FEE0.	z50_debug	
+z50_params.py	10718	2026-11-09	S84 live video parameters over USB (FEE5 writes, FEE2 read-back). Movie mode only.	z50_debug	FWREF
+z50_post_hang_read.py	2198	2026-11-05	Read-only attempt to recover S79 pre-activation snapshot and IRQ journal after a PTP abort.	z50_debug	
+z50_preview_compare.py	4814	2026-11-05	S106: compare the 4K preview with the recording field of view through live view frames, with and without a preview T2 record.	PIL, build_open_gate_s106, numpy, z50_debug, z50_firmware_identity	
+z50_preview_strict.py	3990	2026-11-05	S106: preview T2 variants one by one with a strict liveness check, stopping at the first stall.		
+z50_preview_sweep.py	2727	2026-11-05	S106: try preview T2 records live and score each frame: vertical scale against the record frame, and row line energy.	PIL, numpy	
+z50_probe.py	6106	2026-11-05	Read-only USB probe for the Nikon Z50 over WPD (Windows). No firmware change.		
+z50_ptp.py	13663	2026-11-05	Windows WPD transport for the Nikon Z50 PTP/MTP channel (host side, no firmware change).	comtypes, ctypes	
+z50_record_capture.py	8432	2026-11-07	Record over USB and take read-only S70R snapshots before, during and after recording.	z50_debug	
+z50_record_test.py	3599	2026-11-05	Record a short movie over USB and log every step (Z50, WPD).		
+z50_rect_probe.py	3819	2026-11-05	S103: journal of FUN_101681f4 in live view, and live replacement of one result rectangle, for the display window work.	build_open_gate_s106, z50_debug, z50_firmware_identity	
+z50_s101_sweep.py	4127	2026-11-05	S101: automatic takes on a flat wall: control, struct overrides, then rising 4K bitrate, stopping at the first failure.	av, numpy	FWREF
+z50_sensor_sweep.py	3628	2026-11-05	S96: record one short 4K clip per sensor setting, fetch it and count line rows, stopping when the camera stops answering.	av, numpy	FWREF
+z50_sequence_capture.py	34825	2026-11-05	Bounded video measurement, with checked commands and best-effort restoration.	read_finish_trace, z50_debug, z50_firmware_identity	
+z50_task_snapshot.py	3772	2026-11-05	Read-only RTOS task/stack snapshot through S70R+ FEE2.	z50_debug	
+z50_variant_test.py	3144	2026-11-05	S105: record one clip per frame variant and report the real coded size, aspect box, frames and row ripple.	av	FWREF

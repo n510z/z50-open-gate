@@ -1,0 +1,18 @@
+﻿21 ('take', '0x010000ab', '0xffffffff', '0x100b2dd7')
+3 ('lockcall', True, '0xc23332ac', '0xc2b7db28', '0x100aebeb')
+3 ('lockcall', True, '0xc23332ac', '0xc2b758f0', '0x100aebeb')
+2 ('lockcall', True, '0xc23332ac', '0xc2b798a0', '0x100aebeb')
+2 ('lockcall', True, '0xc23332ac', '0xc2b82cf8', '0x100aebeb')
+2 ('lockcall', True, '0xc23332ac', '0xc2b86ca8', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2b70d50', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2b75bc8', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2b79b78', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2b8e9b8', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2b92968', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2b971d8', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2b9b5a0', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2b9f550', '0x100aebeb')
+1 ('lockcall', True, '0xc23332ac', '0xc2ba3500', '0x100aebeb')
+hit counts: {'SEMTAKE': 24, '0x10034158': 1, 'JOB': 22, 'JOBEND': 22, 'LOCKCALL': 21}
+svc15 obj[0x60..0x68]= 0000000001000000 obj[0..8]= 0002000200200000
+final pwr 4 lv_lock 1 lvsvc 0201 sm 0012000007000000

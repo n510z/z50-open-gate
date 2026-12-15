@@ -1,0 +1,4 @@
+﻿   9.1s stop@0x10037228 r0=0x2c001000 r1=0x00020000 r2=0x00000000 lr=0x10034e08 sm=ec000001 lvsvc=0101
+  13.4s disp_903c r0=0x00000004 r1=0x1007ae35 r2=0xffffffff lr=0x10172e31 sm=ec000001 lvsvc=0101
+hit counts: {'0x10037228': 1, 'disp_903c': 724}
+final pwr 4 lv_lock 1 lvsvc 0101 sm 0012000007000000

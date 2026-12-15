@@ -1,0 +1,2267 @@
+{
+  "note": "Public GitHub search results, with unrelated matches retained. Each matches item indexes queries, starting from zero. All queries additionally use is:public. The fork flag is GitHub metadata. Presence in this list does not imply review or successful tests.",
+  "queries": [
+    "ZV-E10",
+    "ZVE10",
+    "ZVE-10",
+    "\"ZV-E10\" \"Open Gate\" in:readme",
+    "\"ZV-E10\" \"opengate\" in:readme",
+    "ZVE10 \"fps\" in:readme",
+    "\"ZV-E10\" \"BIONZ\" in:readme",
+    "\"ZV-E10\" \"4K\" in:readme firmware",
+    "ZVE10 fork:true in:name",
+    "ZV-E10 fork:true in:name"
+  ],
+  "results": {
+    "1214368261/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T14:41:37Z",
+      "matches": [
+        8
+      ]
+    },
+    "1642yxyaa-star/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T09:38:45Z",
+      "matches": [
+        8
+      ]
+    },
+    "2rever/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T20:13:57Z",
+      "matches": [
+        8
+      ]
+    },
+    "3376135811-prog/A7R3-BionzX-cRAW-Research": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-25T08:40:23Z",
+      "matches": [
+        6,
+        7
+      ]
+    },
+    "6greenhand/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "AMercyKiller/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T09:36:46Z",
+      "matches": [
+        8
+      ]
+    },
+    "Admiral-coder/guia-zve10": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-07-16T04:36:01Z",
+      "matches": [
+        1,
+        2,
+        8
+      ]
+    },
+    "Allan1110/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T18:14:37Z",
+      "matches": [
+        8
+      ]
+    },
+    "AlphaPrism-dev/prism-research": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T14:20:21Z",
+      "matches": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "inspected_tree_head": "475d1fb3384a9ee57b8efc64e042c1422a447ead"
+    },
+    "ArcaneLantern/zve10-open-gate-test": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T13:15:38Z",
+      "matches": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "inspected_tree_head": "e7255371b05d43a500448475b9567a6caf45b5ba"
+    },
+    "ArcaneLantern/zve10ii-open-gate-test": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-03T09:50:45Z",
+      "matches": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "inspected_tree_head": "5f9688170ec1ae5cfc412c5983e50143de686806"
+    },
+    "ArcticLuckyStar/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-18T11:03:14Z",
+      "matches": [
+        9
+      ]
+    },
+    "BadCodeZ/ZV-E10-ScreenCalibration-Only": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-11T09:38:27Z",
+      "matches": [
+        0,
+        1,
+        9
+      ]
+    },
+    "BeiYu23/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-08T18:35:16Z",
+      "matches": [
+        8
+      ]
+    },
+    "BookkillerRen/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-25T12:51:59Z",
+      "matches": [
+        8
+      ]
+    },
+    "CTLjava/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T00:51:23Z",
+      "matches": [
+        8
+      ]
+    },
+    "Ce1lo/zve10-studio-en": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-10T06:30:26Z",
+      "matches": [
+        0,
+        1,
+        2,
+        8
+      ]
+    },
+    "Cullisim/zve10-monitor-ios": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-02T15:49:33Z",
+      "matches": [
+        1,
+        2,
+        8
+      ]
+    },
+    "DASAOPANGZI/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-23T14:40:44Z",
+      "matches": [
+        8
+      ]
+    },
+    "DEL1O1/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-07T04:47:46Z",
+      "matches": [
+        9
+      ]
+    },
+    "DEL1O1/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T12:26:50Z",
+      "matches": [
+        8
+      ]
+    },
+    "DEL1O1/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T09:38:45Z",
+      "matches": [
+        8
+      ]
+    },
+    "DaCongJiang/dacong-a7r5": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T02:41:37Z",
+      "matches": [
+        3
+      ]
+    },
+    "Dad0802/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-18T11:03:14Z",
+      "matches": [
+        9
+      ]
+    },
+    "Dad0802/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T03:20:34Z",
+      "matches": [
+        9
+      ]
+    },
+    "DanFessler/cambridge": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-06-13T05:23:31Z",
+      "matches": [
+        0,
+        7
+      ]
+    },
+    "DeGuKe/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T14:34:13Z",
+      "matches": [
+        8
+      ]
+    },
+    "DevCrashDay/a6400": {
+      "fork": false,
+      "default_branch": "claude/project-thread-yzh2eh",
+      "upstream_updated": "2026-11-16T09:38:17Z",
+      "matches": [
+        6
+      ]
+    },
+    "DrPep/CamHold": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-06-17T22:59:07Z",
+      "matches": [
+        0
+      ]
+    },
+    "ETFoodie/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T04:46:53Z",
+      "matches": [
+        8
+      ]
+    },
+    "Empanthy/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T14:41:37Z",
+      "matches": [
+        8
+      ]
+    },
+    "EquinoxHZ/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T02:54:30Z",
+      "matches": [
+        8
+      ]
+    },
+    "EquinoxHZ/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-01T06:25:45Z",
+      "matches": [
+        8
+      ]
+    },
+    "FeifanW/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T03:20:34Z",
+      "matches": [
+        9
+      ]
+    },
+    "FeifanW/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T09:38:45Z",
+      "matches": [
+        8
+      ]
+    },
+    "GJH0210/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-26T16:17:30Z",
+      "matches": [
+        8
+      ]
+    },
+    "GJH0210/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T04:07:39Z",
+      "matches": [
+        8
+      ]
+    },
+    "Git201808/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "I3MC-eu/NP13CL_to_M42": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2025-11-04T10:47:38Z",
+      "matches": [
+        0
+      ]
+    },
+    "IRelapseIT/ZvezdinSA_ET-112_10": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-05-25T03:18:46Z",
+      "matches": [
+        2
+      ]
+    },
+    "Ikaris6699/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T03:07:15Z",
+      "matches": [
+        8
+      ]
+    },
+    "Isaacsol211/Pen-F-app": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T06:03:43Z",
+      "matches": [
+        7
+      ]
+    },
+    "JPBotelho/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-09-30T15:33:15Z",
+      "matches": [
+        9
+      ]
+    },
+    "Jarlin716/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-18T11:03:14Z",
+      "matches": [
+        9
+      ]
+    },
+    "Jovilam77/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T00:51:23Z",
+      "matches": [
+        8
+      ]
+    },
+    "Karry888/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T13:50:17Z",
+      "matches": [
+        8
+      ]
+    },
+    "Kevin2651486613/a7r3-ram-extension-menu": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T17:29:44Z",
+      "matches": [
+        6,
+        7
+      ]
+    },
+    "Linmrdr1/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T04:31:38Z",
+      "matches": [
+        8
+      ]
+    },
+    "LongKelvin/arwdeck": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T12:05:32Z",
+      "matches": [
+        6
+      ]
+    },
+    "Lost-week-1025/CXD90045-FPSU": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-10-19T12:10:38Z",
+      "matches": [
+        6
+      ]
+    },
+    "LynSiChen/recipe-lab-sony-pmca": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T06:47:16Z",
+      "matches": [
+        6
+      ]
+    },
+    "MTAlexKen/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T08:24:42Z",
+      "matches": [
+        9
+      ]
+    },
+    "MarioDexter/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-17T17:16:43Z",
+      "matches": [
+        9
+      ]
+    },
+    "Markus-web/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-07T16:42:51Z",
+      "matches": [
+        9
+      ]
+    },
+    "Markus-web/zv-e10-toolkit": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-11T22:06:12Z",
+      "matches": [
+        9
+      ]
+    },
+    "Markus-web/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-11T08:54:56Z",
+      "matches": [
+        8
+      ]
+    },
+    "Markus-web/zve10-qemu-emulator": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-05T21:55:06Z",
+      "matches": [
+        0,
+        1,
+        2,
+        8
+      ]
+    },
+    "Maximapple/zve10ii-open-gate-test": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T14:13:51Z",
+      "matches": [
+        8
+      ]
+    },
+    "Morning-Sea/SonyPhotoTransfer": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T15:15:52Z",
+      "matches": [
+        7
+      ]
+    },
+    "Mrliujunwen/zve10-shutter-sound-tool": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-07T12:09:34Z",
+      "matches": [
+        0,
+        1,
+        2,
+        8
+      ]
+    },
+    "Mutianxxx/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-10T10:46:55Z",
+      "matches": [
+        8
+      ]
+    },
+    "NaitikSanas/ESP32P4_USB_UVC_SonyZVE10Streaming": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-06T16:35:01Z",
+      "matches": [
+        2
+      ]
+    },
+    "P-Mz/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T20:13:57Z",
+      "matches": [
+        8
+      ]
+    },
+    "PYWKQ/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-27T06:19:42Z",
+      "matches": [
+        9
+      ]
+    },
+    "PYWKQ/ZVE-10-TEST": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-18T07:37:36Z",
+      "matches": [
+        2
+      ]
+    },
+    "PYWKQ/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T10:23:28Z",
+      "matches": [
+        8
+      ]
+    },
+    "PYWKQ/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-15T16:19:57Z",
+      "matches": [
+        8
+      ]
+    },
+    "Pro100zver25/Pro100zver25": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-07-20T13:26:04Z",
+      "matches": [
+        2
+      ]
+    },
+    "ReOmnipotent/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T12:26:50Z",
+      "matches": [
+        8
+      ]
+    },
+    "RebornTGW/Sony-Open-Gate-Lab": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T21:17:09Z",
+      "matches": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "inspected_tree_head": "4d58ca39f3f12e19fc7deaf180e49346ad16d2dd"
+    },
+    "RemingtonWilcox/RemoteCam": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T02:32:37Z",
+      "matches": [
+        3
+      ]
+    },
+    "Reset-And/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T14:34:13Z",
+      "matches": [
+        8
+      ]
+    },
+    "Sakura2222/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-16T15:36:53Z",
+      "matches": [
+        9
+      ]
+    },
+    "Sakura2222/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T12:26:50Z",
+      "matches": [
+        8
+      ]
+    },
+    "Shangjin-Xiao/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-11-30T14:57:58Z",
+      "matches": [
+        9
+      ]
+    },
+    "Sokol2008-slv/sony-zve10-site": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-09-07T23:14:46Z",
+      "matches": [
+        0,
+        1,
+        2,
+        8
+      ]
+    },
+    "Summer-S9/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "Taccimor/zve10-importer": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-13T11:50:25Z",
+      "matches": [
+        1,
+        2,
+        5,
+        7,
+        8
+      ]
+    },
+    "TrickyWhiteCat/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T14:58:03Z",
+      "matches": [
+        8
+      ]
+    },
+    "UpUpJieJ/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "VariadAgency/zve10ii-open-gate-test": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T19:13:18Z",
+      "matches": [
+        8
+      ]
+    },
+    "VarleyT/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-18T11:03:14Z",
+      "matches": [
+        9
+      ]
+    },
+    "VarleyT/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T00:51:23Z",
+      "matches": [
+        8
+      ]
+    },
+    "VarleyT/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-13T01:22:27Z",
+      "matches": [
+        8
+      ]
+    },
+    "VegaTF/ZV-E10-Mods": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T13:08:20Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "WataruKawamata/av-io-reference": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-04-10T12:24:55Z",
+      "matches": [
+        7
+      ]
+    },
+    "XPY2020/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-18T11:03:14Z",
+      "matches": [
+        9
+      ]
+    },
+    "XPY2020/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-16T04:14:19Z",
+      "matches": [
+        8
+      ]
+    },
+    "Xenia0922/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T15:12:49Z",
+      "matches": [
+        8
+      ]
+    },
+    "XiaoMengXinX/zve10-plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T00:51:23Z",
+      "matches": [
+        8
+      ]
+    },
+    "YN-error/a7r3-toolkit": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T20:15:52Z",
+      "matches": [
+        6
+      ]
+    },
+    "YS-Baron/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-27T09:26:12Z",
+      "matches": [
+        8
+      ]
+    },
+    "YS-Baron/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T14:41:37Z",
+      "matches": [
+        8
+      ]
+    },
+    "YUNYIsa/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-23T00:57:59Z",
+      "matches": [
+        8
+      ]
+    },
+    "YouYang-W/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T03:20:34Z",
+      "matches": [
+        9
+      ]
+    },
+    "YouYang-W/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T00:51:23Z",
+      "matches": [
+        8
+      ]
+    },
+    "ZhaoIs-666/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "ZhaoIs-666/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-09-17T20:33:12Z",
+      "matches": [
+        9
+      ]
+    },
+    "Zionlong/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T03:20:34Z",
+      "matches": [
+        9
+      ]
+    },
+    "a-M1NG/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-11T09:35:36Z",
+      "matches": [
+        8
+      ]
+    },
+    "a7818k/zve10-open-gate-raw": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T04:23:22Z",
+      "matches": [
+        8
+      ]
+    },
+    "alcherkas/camera-guide": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-06-24T05:19:34Z",
+      "matches": [
+        0
+      ]
+    },
+    "andiniprem454-ship-it/zve109-motnitor": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T05:25:23Z",
+      "matches": [
+        1,
+        2,
+        8
+      ]
+    },
+    "athos-23/Sony-ZV-E10-RE-Works": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-19T04:55:18Z",
+      "matches": [
+        9
+      ]
+    },
+    "aweeri/zv-e10m2-open-gate": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T22:02:56Z",
+      "matches": [
+        0,
+        3,
+        7,
+        9
+      ],
+      "inspected_tree_head": "3ab10cfa46b3330533918621c6e4d88bd4c90748"
+    },
+    "b0ydjk3/ZVE10-Pico-Recovery-Kit-vi": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T16:46:00Z",
+      "matches": [
+        0,
+        1,
+        2,
+        8
+      ]
+    },
+    "b0ydjk3/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T03:35:11Z",
+      "matches": [
+        8
+      ]
+    },
+    "b0ydjk3/zv-e10-toolkit": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T16:58:14Z",
+      "matches": [
+        9
+      ]
+    },
+    "bayko1126/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-25T11:56:48Z",
+      "matches": [
+        8
+      ]
+    },
+    "binbin0227/a7c-shutter-sound-research": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-03T15:43:25Z",
+      "matches": [
+        6
+      ]
+    },
+    "blanqpayje-star/ZVE10-Plugin-test": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "blanqpayje-star/bionz-x-research-ZV-E10": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T12:46:53Z",
+      "matches": [
+        9
+      ]
+    },
+    "brasseluke/gimbalpilot": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-09-10T13:34:00Z",
+      "matches": [
+        7
+      ]
+    },
+    "cdz-hy/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-09T12:02:34Z",
+      "matches": [
+        8
+      ]
+    },
+    "chanhf/sony-a7c-menu-touch-2.03": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T13:46:34Z",
+      "matches": [
+        6
+      ]
+    },
+    "chocotan/zve10-qemu": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-09T18:06:27Z",
+      "matches": [
+        0,
+        1,
+        2,
+        8
+      ]
+    },
+    "chunshuyun/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T03:48:31Z",
+      "matches": [
+        8
+      ]
+    },
+    "ciaizmai1024-sudo/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T12:26:50Z",
+      "matches": [
+        8
+      ]
+    },
+    "ciaizmai1024-sudo/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-09-17T20:33:12Z",
+      "matches": [
+        9
+      ]
+    },
+    "ciaizmai1024-sudo/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-14T10:13:21Z",
+      "matches": [
+        8
+      ]
+    },
+    "cokeenet/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T09:36:46Z",
+      "matches": [
+        8
+      ]
+    },
+    "cokeenet/zv-e10-re": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-10-17T01:29:19Z",
+      "matches": [
+        9
+      ]
+    },
+    "cokeenet/zve10-qemu": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-16T04:14:19Z",
+      "matches": [
+        0,
+        1,
+        2,
+        6,
+        8
+      ],
+      "inspected_tree_head": "1ce17f3802aaa736d19ab0fe0d4b6917546baf9d"
+    },
+    "cyh2333/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T12:09:31Z",
+      "matches": [
+        8
+      ]
+    },
+    "dalixingzi/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T03:20:34Z",
+      "matches": [
+        9
+      ]
+    },
+    "dancun-dc/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T00:51:23Z",
+      "matches": [
+        8
+      ]
+    },
+    "dayideal/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T22:12:44Z",
+      "matches": [
+        8
+      ]
+    },
+    "devAether666/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-10T01:37:07Z",
+      "matches": [
+        8
+      ]
+    },
+    "devil0927/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-09T13:45:05Z",
+      "matches": [
+        9
+      ]
+    },
+    "devil0927/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "devvie-DanEli/ZVE10-Plugin-English": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T17:43:09Z",
+      "matches": [
+        8
+      ]
+    },
+    "dgLyonWang/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-27T13:59:08Z",
+      "matches": [
+        9
+      ]
+    },
+    "dgLyonWang/zv-e10-toolkit": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-27T13:40:00Z",
+      "matches": [
+        9
+      ]
+    },
+    "dino2048/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-12T17:14:28Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "dino2048/ZV-E10-Custom-LUT": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T13:51:40Z",
+      "matches": [
+        0,
+        1,
+        6,
+        9
+      ]
+    },
+    "dino2048/ZV-E10-Mods": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T14:48:42Z",
+      "matches": [
+        0,
+        9
+      ],
+      "inspected_tree_head": "c5471d26c135d380f55908724c8a1aee599dc089"
+    },
+    "dino2048/zv-e10-toolkit": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-12T17:14:31Z",
+      "matches": [
+        0,
+        9
+      ],
+      "inspected_tree_head": "8845220e1a564fddf5157b15f54e85c569328baf"
+    },
+    "dionatansimioni/KamLynk": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-02T18:47:51Z",
+      "matches": [
+        0
+      ]
+    },
+    "edwardvon/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T11:18:43Z",
+      "matches": [
+        9
+      ]
+    },
+    "edwardvon/a7c_custom_lut": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T14:26:16Z",
+      "matches": [
+        6
+      ]
+    },
+    "ethanceng467-create/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T14:41:37Z",
+      "matches": [
+        8
+      ]
+    },
+    "ethanzzhub/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T04:07:39Z",
+      "matches": [
+        8
+      ]
+    },
+    "fantangCK/fx30-fw-research": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T09:24:39Z",
+      "matches": [
+        3,
+        7
+      ]
+    },
+    "fcx-Mars/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T14:41:37Z",
+      "matches": [
+        8
+      ]
+    },
+    "feiyunwill/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T03:26:51Z",
+      "matches": [
+        8
+      ]
+    },
+    "giovaaaaar/zve10ii-opengate-windows-notes": {
+      "fork": false,
+      "default_branch": "master",
+      "upstream_updated": "2026-12-10T05:52:27Z",
+      "matches": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "inspected_tree_head": "0e8f778b5b44030a86a7b9a7bd24dd0368cf2a28"
+    },
+    "gwlee920/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T04:46:53Z",
+      "matches": [
+        8
+      ]
+    },
+    "haitaocoder/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T14:41:37Z",
+      "matches": [
+        8
+      ]
+    },
+    "hanxiaoe/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T03:22:52Z",
+      "matches": [
+        9
+      ]
+    },
+    "hanxiaoe/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T03:21:46Z",
+      "matches": [
+        9
+      ]
+    },
+    "hanxiaoe/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-27T01:09:36Z",
+      "matches": [
+        8
+      ]
+    },
+    "hanxiaoe/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T03:10:15Z",
+      "matches": [
+        8
+      ]
+    },
+    "hanxiaoe/zv-e10-toolkit": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T03:22:18Z",
+      "matches": [
+        9
+      ]
+    },
+    "hanxiaoe/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-09T18:06:27Z",
+      "matches": [
+        8
+      ]
+    },
+    "harrisonzhenghanyu-web/a7c-look-picker": {
+      "fork": false,
+      "default_branch": "v5.0",
+      "upstream_updated": "2026-12-13T16:28:51Z",
+      "matches": [
+        6,
+        7
+      ]
+    },
+    "hbtmarc/zve10": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2025-11-14T20:00:40Z",
+      "matches": [
+        1,
+        2,
+        8
+      ]
+    },
+    "hengbaohengbao/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T09:36:46Z",
+      "matches": [
+        8
+      ]
+    },
+    "hoanhtu02/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T12:16:56Z",
+      "matches": [
+        8
+      ]
+    },
+    "huannanfeng/a7c-203-look-kit": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-12T05:46:00Z",
+      "matches": [
+        5
+      ]
+    },
+    "hyyz17200/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-10-27T13:44:44Z",
+      "matches": [
+        8
+      ]
+    },
+    "ifeelok/zve10-studio-releases": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T16:00:54Z",
+      "matches": [
+        0,
+        1,
+        2,
+        8
+      ]
+    },
+    "imcanxin/ZV-E10-Custom-LUT": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-03T09:02:29Z",
+      "matches": [
+        9
+      ]
+    },
+    "imcanxin/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T18:14:37Z",
+      "matches": [
+        8
+      ]
+    },
+    "importsmoba/camera-sony-zv-e10-kit-16-50mm": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2025-12-08T15:30:59Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "itmarck/bambulapse": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2025-09-20T20:09:40Z",
+      "matches": [
+        0
+      ]
+    },
+    "itsm0000/vibegrade": {
+      "fork": false,
+      "default_branch": "master",
+      "upstream_updated": "2026-06-09T22:31:29Z",
+      "matches": [
+        0
+      ]
+    },
+    "jaimealekos/volcado-sony": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-12T23:43:41Z",
+      "matches": [
+        7
+      ]
+    },
+    "jaluma/zv-e10ii-language-unlock": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-10-24T13:51:19Z",
+      "matches": [
+        0,
+        7,
+        9
+      ]
+    },
+    "jason9359/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "jeromykovatana/opengate-studio": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-11T14:57:29Z",
+      "matches": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "jeromykovatana/zve10ii-open-gate-test": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-10T14:56:51Z",
+      "matches": [
+        8
+      ]
+    },
+    "jiaobai114514/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-21T12:31:52Z",
+      "matches": [
+        8
+      ]
+    },
+    "jizhi2005/zv-e10-softbrick-postmortem": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-01T13:04:47Z",
+      "matches": [
+        0,
+        1,
+        9
+      ],
+      "inspected_tree_head": "71d6385c24ce7cd07d9e4b78e8f1b6df2958e4c2"
+    },
+    "jmluang/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-03T11:41:10Z",
+      "matches": [
+        8
+      ]
+    },
+    "joshleong/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-27T08:32:38Z",
+      "matches": [
+        8
+      ]
+    },
+    "khanhtd1108/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T10:59:38Z",
+      "matches": [
+        8
+      ]
+    },
+    "kidetong/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T10:23:28Z",
+      "matches": [
+        8
+      ]
+    },
+    "kvchung1012/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-03T13:47:17Z",
+      "matches": [
+        8
+      ]
+    },
+    "kylian1999/shutterbuddy": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T13:13:17Z",
+      "matches": [
+        0
+      ]
+    },
+    "l2685209197/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "liaoyoupeng/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "lifemeanin/lutbox": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T20:45:32Z",
+      "matches": [
+        7
+      ]
+    },
+    "lifran1883/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T09:36:46Z",
+      "matches": [
+        8
+      ]
+    },
+    "lostfoundead/arcane-lantern-bridge": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T04:00:22Z",
+      "matches": [
+        3
+      ]
+    },
+    "lppwlwzj/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T04:46:53Z",
+      "matches": [
+        8
+      ]
+    },
+    "martinprad0/camera-rig": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T18:11:42Z",
+      "matches": [
+        0,
+        5
+      ]
+    },
+    "mizmo635/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-04T13:27:22Z",
+      "matches": [
+        8
+      ]
+    },
+    "moheshmohan/tether-studio": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-24T13:30:00Z",
+      "matches": [
+        0,
+        5,
+        7
+      ]
+    },
+    "nadsol43-dot/GRAMMAR-articles-unit-10-Zverkh-REVIEW-exercises": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-14T16:21:31Z",
+      "matches": [
+        2
+      ]
+    },
+    "niklzz/OpenTimelapse": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-02T23:06:12Z",
+      "matches": [
+        0
+      ]
+    },
+    "nikpottbecker/trackflow-desktop": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T16:13:55Z",
+      "matches": [
+        0
+      ]
+    },
+    "ninenine96/camera_auto_sync": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-07-11T12:19:43Z",
+      "matches": [
+        0
+      ]
+    },
+    "nojimalalayokotool/SONY-ZV-E10-": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-07-31T11:10:39Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "nojitool/ZV-E10II_-": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-10-10T08:40:58Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "nolan2628/Sony-ZVE-10-Camtool": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T14:05:14Z",
+      "matches": [
+        0,
+        2
+      ]
+    },
+    "nolan2628/ZVE-10-Custom-Firmware-Public": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T10:00:04Z",
+      "matches": [
+        2
+      ]
+    },
+    "nolan2628/ZVE10-Astra-Public": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-26T16:17:30Z",
+      "matches": [
+        0,
+        1,
+        2,
+        8
+      ],
+      "inspected_tree_head": "7e459aa5e8315ba29c4de5bfa5c87ecbbea01986"
+    },
+    "nolan2628/ZVE10-Looks": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T02:06:09Z",
+      "matches": [
+        1,
+        2,
+        8
+      ]
+    },
+    "nolan2628/ZVE10-Plugin": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "inspected_tree_head": "07512df60e9c1f2a5ef437fa505661b7800c5eef"
+    },
+    "oksummer/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-27T13:31:46Z",
+      "matches": [
+        8
+      ]
+    },
+    "owenlinmz/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T03:44:28Z",
+      "matches": [
+        8
+      ]
+    },
+    "peiyuanix/zv-e10-creators-app-patcher": {
+      "fork": false,
+      "default_branch": "master",
+      "upstream_updated": "2026-09-17T20:33:12Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "peiyuanix/zv-e10-monitor-control-patcher": {
+      "fork": false,
+      "default_branch": "master",
+      "upstream_updated": "2026-09-16T17:34:01Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "plxdhong/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-09-17T20:33:12Z",
+      "matches": [
+        9
+      ]
+    },
+    "qkgoalkeeper/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-04T12:16:56Z",
+      "matches": [
+        8
+      ]
+    },
+    "qn06142/zv-e10-re": {
+      "fork": false,
+      "default_branch": "master",
+      "upstream_updated": "2026-12-12T02:07:37Z",
+      "matches": [
+        0,
+        5,
+        9
+      ],
+      "inspected_tree_head": "dd362bbd514527d1148d330ee7ee811d00dfc469"
+    },
+    "qxxwwyy/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-12-06T07:51:48Z",
+      "matches": [
+        9
+      ]
+    },
+    "realZnS/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "redmagikarp13/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-11T17:49:38Z",
+      "matches": [
+        8
+      ]
+    },
+    "rodolfostanic/zve10ii-open-gate-test": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T22:34:29Z",
+      "matches": [
+        8
+      ]
+    },
+    "rodrigosclosa/fpvflow": {
+      "fork": false,
+      "default_branch": "fpvflow",
+      "upstream_updated": "2026-12-03T00:48:14Z",
+      "matches": [
+        7
+      ]
+    },
+    "sansanstone/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-25T00:25:12Z",
+      "matches": [
+        8
+      ]
+    },
+    "sansanstone/oppo-watch-sony-remote": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-10-24T07:38:56Z",
+      "matches": [
+        0
+      ]
+    },
+    "seecyan/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "shujihui/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-09T12:25:13Z",
+      "matches": [
+        8
+      ]
+    },
+    "silverrrr/a7r3-qemu": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-23T16:09:54Z",
+      "matches": [
+        5
+      ]
+    },
+    "siungolai/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "skyfallstatus/ingest": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-03T14:53:39Z",
+      "matches": [
+        7
+      ]
+    },
+    "songrenqi/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T04:04:38Z",
+      "matches": [
+        8
+      ]
+    },
+    "sotrue249/photo-booth": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T14:49:23Z",
+      "matches": [
+        0
+      ]
+    },
+    "supportordervoltwave-bit/voltech": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-06-24T12:06:04Z",
+      "matches": [
+        7
+      ]
+    },
+    "t2r05/fx30-senser-map": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-10T13:09:02Z",
+      "matches": [
+        3,
+        6
+      ]
+    },
+    "theneao/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-26T16:17:30Z",
+      "matches": [
+        8
+      ]
+    },
+    "thetumbled/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "thomasborgogno/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-11-07T22:54:14Z",
+      "matches": [
+        9
+      ]
+    },
+    "tinthien7918/sony-a7c-lut-and-menu": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-09T11:58:15Z",
+      "matches": [
+        6
+      ]
+    },
+    "tomo0611/Sony-ZV-E10-RX-Android": {
+      "fork": false,
+      "default_branch": "master",
+      "upstream_updated": "2024-08-24T04:57:21Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "trongnghia0907/Photobooth-amazing-race": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-24T03:55:14Z",
+      "matches": [
+        5
+      ]
+    },
+    "volcano0491/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-11-27T07:41:58Z",
+      "matches": [
+        9
+      ]
+    },
+    "voxivoid/recipe-lab-sony-pmca": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-11T15:06:45Z",
+      "matches": [
+        6
+      ]
+    },
+    "waisiwei17/sony-a7c-open-plugin": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-11T17:23:01Z",
+      "matches": [
+        6
+      ]
+    },
+    "wangqiankun001/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-05T13:14:09Z",
+      "matches": [
+        8
+      ]
+    },
+    "wilkinszhang/zve10-qemu": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-16T04:14:19Z",
+      "matches": [
+        8
+      ]
+    },
+    "xX-AULGZ-Xx/AMEZI-LUMINA-STUDIO": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-13T15:38:39Z",
+      "matches": [
+        6
+      ]
+    },
+    "xhy200606/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T10:23:28Z",
+      "matches": [
+        8
+      ]
+    },
+    "xiaok622/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T12:26:50Z",
+      "matches": [
+        8
+      ]
+    },
+    "xiguaxiaoyumao/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-30T11:15:21Z",
+      "matches": [
+        8
+      ]
+    },
+    "xilovesyu/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-28T22:12:44Z",
+      "matches": [
+        8
+      ]
+    },
+    "xujian1636/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-10-22T15:17:53Z",
+      "matches": [
+        9
+      ]
+    },
+    "xujian1636/zv-e10-monitor-control-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-09-30T14:38:12Z",
+      "matches": [
+        9
+      ]
+    },
+    "yangyiZQ/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "ye-rm/Sony-ZV-E10-RE-Works": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-12T06:12:27Z",
+      "matches": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "inspected_tree_head": "4d1b12f3621aa333c8df1dd03ad1ca83b5bc8189"
+    },
+    "ye-rm/ZV-E10-Symbols": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T09:09:27Z",
+      "matches": [
+        0,
+        9
+      ],
+      "inspected_tree_head": "aae732bcf85790a2c7dcc9faac80f8b44d246201"
+    },
+    "ye-rm/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-23T15:34:52Z",
+      "matches": [
+        8
+      ]
+    },
+    "ye-rm/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-08T12:19:30Z",
+      "matches": [
+        8
+      ]
+    },
+    "ye-rm/zv-e10-creators-app-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-11-13T05:52:50Z",
+      "matches": [
+        9
+      ]
+    },
+    "ye-rm/zv-e10-monitor-control-patcher": {
+      "fork": true,
+      "default_branch": "master",
+      "upstream_updated": "2026-09-16T17:34:01Z",
+      "matches": [
+        9
+      ]
+    },
+    "ye-rm/zv-e10-toolkit": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-03T04:11:49Z",
+      "matches": [
+        9
+      ]
+    },
+    "yiyuyu-col/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-06T06:02:04Z",
+      "matches": [
+        8
+      ]
+    },
+    "yizuokaijiadechen/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-03T13:47:17Z",
+      "matches": [
+        8
+      ]
+    },
+    "yuanjiayang/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T10:23:28Z",
+      "matches": [
+        8
+      ]
+    },
+    "yyyyyyyxyyyyyy/zv-e10-preload-softbrick-log": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T16:20:18Z",
+      "matches": [
+        0,
+        9
+      ]
+    },
+    "z-mosquito/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-07T16:46:26Z",
+      "matches": [
+        8
+      ]
+    },
+    "z0rzi/alpha-wifi-liveview": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-07T17:19:25Z",
+      "matches": [
+        7
+      ]
+    },
+    "zaalifn/xrecord_beta": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-10-01T06:15:54Z",
+      "matches": [
+        0
+      ]
+    },
+    "zhaoloving/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T00:51:23Z",
+      "matches": [
+        8
+      ]
+    },
+    "zidong6344/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T14:26:09Z",
+      "matches": [
+        8
+      ]
+    },
+    "zioel7642-crypto/ZVBooth-Android": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2025-10-16T01:22:33Z",
+      "matches": [
+        0
+      ]
+    },
+    "ziqianwang9/ZVE10-Astra-Public": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-20T09:36:46Z",
+      "matches": [
+        8
+      ]
+    },
+    "zsyn666/zve10mk2-open-gate-test": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T06:20:09Z",
+      "matches": [
+        8
+      ]
+    },
+    "zuochao44/ZVE10-Plugin": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-29T16:19:02Z",
+      "matches": [
+        8
+      ]
+    },
+    "zven10/zven10.github.io": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-02T18:23:34Z",
+      "matches": [
+        2
+      ]
+    },
+    "zvezda1005/zvezda1005.github.io": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2025-12-14T13:15:54Z",
+      "matches": [
+        2
+      ]
+    },
+    "zyang0920/ZV-E10-5GHz-WiFi-Unlock": {
+      "fork": true,
+      "default_branch": "main",
+      "upstream_updated": "2026-11-18T11:03:14Z",
+      "matches": [
+        9
+      ]
+    },
+    "zzdevxx/ip26-production": {
+      "fork": false,
+      "default_branch": "main",
+      "upstream_updated": "2026-12-01T15:49:56Z",
+      "matches": [
+        3
+      ]
+    }
+  }
+}

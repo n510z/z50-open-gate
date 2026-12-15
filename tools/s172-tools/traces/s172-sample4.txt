@@ -1,0 +1,11 @@
+﻿48 ('held', '0x100b2d21', 'unlock_lr', '0x100b2d45', 0.0)
+17 ('held', '0x100b2dd7', 'unlock_lr', '0x100aebfd', 0.0)
+16 ('held', '0x100b2df3', 'unlock_lr', '0x100aebfd', 0.0)
+6 ('held', '0x100b2e0d', 'unlock_lr', '0x100b2e1b', 0.0)
+5 ('held', '0x100b2dbb', 'unlock_lr', '0x100b2dc7', 0.0)
+1 ('held', '0x100b2d21', 'unlock_lr', '0x100b2967', 0.0)
+1 ('held', '0x100b2d21', 'unlock_lr', '0x100b2dc7', 0.0)
+1 ('held', '0x100b2df3', 'unlock_lr', '0x100b2e1b', 0.0)
+hit counts: {'LOCK': 2581, 'UNLOCK': 2702, '0x10172dd0': 3, '0x10034148': 1, '0x10172db2': 3, 'JOB': 18, 'JOBEND': 18}
+svc15 obj[0x60..0x68]= 0000000001000000 obj[0..8]= 0002000200200000
+final pwr 4 lv_lock 1 lvsvc 0201 sm 0012000007000000

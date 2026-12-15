@@ -1,0 +1,739 @@
+
+===== page 1 =====
+Data Sheet
+  
+MB86R11F
+MB86R12
+MB86R13
+Rev1.00 | December 4, 2018
+Socionext Europe GmbH
+Graphic Competence Center – GCC
+Socionext Europe GmbH
+Graphic Competence Center - GCC
+ds-MB86R11F/12/13-rev1.00
+GCC-0294-E
+http://www.socionext.com/
+Copyright 2018
+
+===== page 2 =====
+Socionext Europe GmbH
+ii
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Preface
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+Preface
+Intention and Target Audience of this Document
+This document describes and gives you detailed insight to the stated Socionext semiconductor product.
+The  device belongs to the SoCs used for graphics applications.
+The target audience of this document is engineers developing products which will use the  device. It describes the
+function and operation of the device. Please read this document carefully.
+Trademarks
+ARM is a registered trademark of ARM Limited in UK, USA and Taiwan. 
+ARM is a trademark of ARM Limited in Japan and Korea. 
+ARM Powered logo is a registered trademark of ARM Limited in Japan, UK, USA, and Taiwan.
+ARM Powered logo is a trademark of ARM Limited in Korea. 
+PrimeCell® is owned by ARM Limited.
+CAN, Controller Area Network, Bosch® are trademarks or registered trademarks of Bosch Corporation in the
+United States and other countries.
+I2C, Inter-Integrated CircuitPhilips Semiconductor® are trademarks or registered trademarks of Philips
+Semiconductor® corporation in the United States and/or other countries.
+SPI, Serial Peripheral Interface, Motorola® are trademarks or registered trademarks of Motorola corporation in the
+United States and/or other countries.
+RSDS and PPDS are registered trademarks of National Semiconductor.
+Truevision is a registered trademark of Truevision, Inc.
+TGA is a trademark of Truevision, Inc.
+System names and product names which appear in this document are the trademarks of the respective company
+or organization.
+Licenses
+Under the conditions of Philips corporation I2C patent, the license is valid where the device is used in an I2C
+system which conforms to the I2C standard specification by Philips Corporation.
+The purchase of Socionext I2C components conveys a license under the Philips I2C Patent Rights to use these
+components in an I2C system, provided that the system conforms to the I2C Standard Specification as defined by
+Philips.
+Please acquire license of MediaLB from SMSC and request the following document: OS62400 MediaLB Device
+Interface Macro Advanced Product Data Sheet.
+Please contact your SNEU Sales representative to acquire license for SD Card and request the following
+document:  Hardware Manual - “29. SDIO Host Controller”.
+Contact Information
+For more information on Socionext products or sales inquiries please contact our support team and sales
+associates through our website www.eu.socionext.com.
+
+===== page 3 =====
+Socionext Europe GmbH
+iii
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+History
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+History
+Version
+Date
+Comment
+1.00
+20.11.2018
+First release of combined data sheet.
+
+===== page 4 =====
+Table of Contents
+Socionext Europe GmbH
+iv
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Datasheet
+ds-MB86R11F/12/13-rev1.00
+Table of Contents
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+1    Introduction ...................................................................................................................................... 1-1
+1.1.    Key Features ............................................................................................................................. 1-1
+1.2.    Block Diagrams ......................................................................................................................... 1-4
+1.2.1.    MB86R11F Block Diagram ............................................................................................... 1-4
+1.2.2.    MB86R12 Block Diagram ................................................................................................. 1-5
+1.2.3.    MB86R13 Block Diagram ................................................................................................. 1-6
+1.3.    Outline of Each Functional Block .............................................................................................. 1-6
+1.4.    System Configuration ................................................................................................................ 1-8
+1.5.    Function List ............................................................................................................................ 1-10
+1.6.    Package .................................................................................................................................. 1-14
+1.6.1.    MB86R11F Package ....................................................................................................... 1-14
+1.6.2.    MB86R12/13 Package .................................................................................................... 1-15
+1.7.    Device Handling ...................................................................................................................... 1-16
+1.7.1.    Latch-Up ......................................................................................................................... 1-16
+1.7.2.    Unused Pin ..................................................................................................................... 1-16
+1.7.3.    Power Supply Pin ........................................................................................................... 1-16
+1.7.4.    Oscillation Circuit ............................................................................................................ 1-16
+1.7.5.    Attention PLL Clock's Working ....................................................................................... 1-16
+1.8.    Pinning .................................................................................................................................... 1-17
+1.8.1.    Pin Assignment ............................................................................................................... 1-17
+1.8.2.    Functional Pin Assignment ............................................................................................. 1-18
+1.8.2.1.    MB86R11F Pin Assignment .................................................................................... 1-18
+1.8.2.2.    MB86R12/13 Pin Assignment.................................................................................. 1-19
+1.8.3.    Pin Descriptions .............................................................................................................. 1-19
+2.    Electric Characteristics .................................................................................................................. 2-1
+2.1.    Maximum Ratings ..................................................................................................................... 2-1
+2.2.    Recommended Operating Conditions ....................................................................................... 2-4
+2.3.    Power ON ................................................................................................................................. 2-6
+2.3.1.    Recommended Power ON/OFF Sequence ...................................................................... 2-6
+2.3.2.    Alternative Power ON/OFF Sequence (not recommended) ............................................. 2-6
+2.3.3.    Power ON Timing Chart .................................................................................................... 2-7
+2.3.4.    Power On Inrush Current .................................................................................................. 2-8
+2.4.    DC Characteristics .................................................................................................................... 2-9
+2.4.1.    3.3V Standard CMOS I/O ................................................................................................. 2-9
+2.4.1.1.    3.3V Standard CMOS I/O V-I Characteristic (Driving Capability 2mA).................... 2-10
+2.4.1.2.    3.3V Standard CMOS I/O V-I Characteristic (Driving Capability 4mA).................... 2-11
+2.4.1.3.    3.3V Standard CMOS I/O V-I Characteristic (Driving capability 6mA)..................... 2-12
+2.4.1.4.    3.3V Standard CMOS I/O V-I Characteristic (Driving capability 8mA)..................... 2-13
+2.4.2.    SSTL15 I/O ..................................................................................................................... 2-14
+2.4.3.    ADC I/O .......................................................................................................................... 2-18
+2.4.4.    SSCG I/O ........................................................................................................................ 2-20
+2.4.4.1.    PLL Clock Jitter ....................................................................................................... 2-21
+2.4.4.2.    Difference permission level of crystal (MB86R11F)................................................. 2-21
+2.4.5.    I2C Bus Fast Mode I/O ................................................................................................... 2-22
+2.4.5.1.    I2C IO V-I Characteristic Chart................................................................................ 2-23
+2.4.6.    RSDS I/O ........................................................................................................................ 2-23
+2.4.7.    USB I/O ........................................................................................................................... 2-24
+2.5.    AC Characteristics .................................................................................................................. 2-26
+2.5.1.    External Bus Controller Signal Timing ............................................................................ 2-26
+2.5.2.    DDR Controller Signal Timing ......................................................................................... 2-30
+2.5.3.    Display Controller Unit Signal Timing ............................................................................. 2-38
+2.5.3.1.    Clock........................................................................................................................ 2-38
+2.5.3.2.    Input Signal.............................................................................................................. 2-38
+
+===== page 5 =====
+Table of Contents
+Socionext Europe GmbH
+v
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Datasheet
+ds-MB86R11F/12/13-rev1.00
+Table of Contents
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+2.5.3.3.    Output Signal........................................................................................................... 2-39
+2.5.3.4.    TCON Active Display Timing DISP0 Interface ........................................................ 2-41
+2.5.3.5.    ITU-R BT656 Display Timing DISP1 Interface ....................................................... 2-44
+2.5.4.    Video Capture Unit Signal Timing ................................................................................... 2-45
+2.5.4.1.    Clock........................................................................................................................ 2-45
+2.5.4.2.    Input Signal.............................................................................................................. 2-45
+2.5.5.    I2S Signal Timing ............................................................................................................ 2-47
+2.5.6.    UART Signal Timing ....................................................................................................... 2-51
+2.5.7.    I2C Bus Timing ............................................................................................................... 2-52
+2.5.8.    SFI Signal Timing ........................................................................................................... 2-54
+2.5.9.    CAN Signal Timing ......................................................................................................... 2-55
+2.5.10.    MediaLB Signal Timing ................................................................................................. 2-56
+2.5.10.1.    MediaLB AC Spec Type A..................................................................................... 2-56
+2.5.10.1.1.    Clock.............................................................................................................  2-56
+2.5.10.1.2.    Input Signal...................................................................................................  2-56
+2.5.10.1.3.    Output Signal................................................................................................  2-57
+2.5.10.2.    MediaLB AC Spec Type B..................................................................................... 2-57
+2.5.10.2.1.    Clock.............................................................................................................  2-57
+2.5.10.2.2.    Input Signal...................................................................................................  2-58
+2.5.10.2.3.    Output Signal................................................................................................  2-58
+2.5.11.    USB Signal Timing - MB86R11F .................................................................................. 2-59
+2.5.12.    IDE66 Signal Timing ..................................................................................................... 2-61
+2.5.12.1.    IDE PIO Timing...................................................................................................... 2-61
+2.5.12.2.    IDE Ultra DMA Timing ........................................................................................... 2-63
+2.5.13.    USART Signal Timing  .................................................................................................. 2-65
+2.5.14.    Ethernet Signal Timing ................................................................................................. 2-67
+2.5.14.1.    MII Timing.............................................................................................................. 2-67
+2.5.14.2.    RMII Timing ........................................................................................................... 2-68
+2.5.14.3.    MDIO Timing ......................................................................................................... 2-69
+2.5.15.    TS Signal Timing .......................................................................................................... 2-70
+2.5.15.1.    TS CLK Not Inverted Mode ................................................................................... 2-70
+2.5.15.2.    TS CLK Inverted Mode .......................................................................................... 2-71
+2.5.15.3.    Host Interface Signal Timing ................................................................................. 2-72
+2.5.16.    HS_SPI Signal Timing .................................................................................................. 2-73
+
+===== page 6 =====
+Socionext Europe GmbH
+1 - 1
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Introduction
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+1   Introduction
+The MB86R11F, MB86R12 and MB86R13 devices are System-on-chip (SoC) solutions that incorporate an ARM
+Cortex A9 CPU and the Socionext’s Graphic Display Controller (GDC) MB86298 as its core. The MB86R11F/12/
+13 implements an LSI-architecture that contains peripheral I/O resources, such as in-vehicle LAN, HDD, etc. in a
+single chip solution. Many graphics solutions using only a single chip, where previously more complex and costly
+solutions using two separate chips, CPU and GDC, were required, are now possible. 
+Table 1.1 summarizes the differences between devices MB86R11F, MB86R12 and MB86R13.
+Technology
+CMOS 65nm
+Power supply voltage: 3.3 ±0.3V (IO), 1.2 ±0.1V (core), 1.5 ±0.1V (DDR3), 1.8 ±0.1V (DDR2)
+Package
+MB86R11F: PBGA-544
+MB86R12, MB86R13: TEBGA-544
+Ambient temperature range: -40 … +85°C
+Memory Interface
+MB86R11F: 32-bit DDR3-800 / DDR2-800
+32-bit/16-bit width mode (half of data pins are not used in 16-bit mode)
+MB86R12/13: 32-bit DDR3-800 / DDR3-1066 / DDR2-800/DDR2-667
+32-bit/16-bit width mode (half of data pins are not used in 16-bit mode)
+1.1.     Key Features
+CPU Core (ARM Cortex-A9) 
+Bus architecture: Multi-layer AXI/AHB/APB bus architecture
+Interrupts
+Built-in SRAM
+Clock/Reset Control
+General Purpose External Bus (32bit/16bit)
+Table 1.1. :   MB86R11F/12/13 specifications
+MB86R11F
+MB86R12
+MB86R13
+Package
+PBGA
+TEBGA
+TEBGA
+APIX
+No
+Yes
+No
+USB2.0
+Yes
+No
+No
+DDR
+DDR3-800
+DDR2-800/667
+DDR3-1066/800
+DDR2-800/667
+DDR3-1066/800
+DDR2-800/667
+Clock
+CPU:400MHz
+AXI:200MHz
+AHB:100MHz
+APB:50MHz
+CPU:533MHz
+AXI:266MHz
+AHB:133MHz
+APB:66MHz
+CPU:533MHz
+AXI:266MHz
+AHB:133MHz
+APB:66MHz
+
+===== page 7 =====
+Socionext Europe GmbH
+1 - 2
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Introduction
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+Unified 16-bit / 32-bit DDR3/DDR2 memory interface
+GDC - Graphics Display Controller
+SDIO/MMC - Memory Controller (CPRM: not supported) x 3 channels
+ADC - 12-bit Analog/Digital Converter (500 kS/s) x 2 channels
+I2C - Inter-Integrated Circuit - I/O voltage: 3.3V x 5 channels
+CAN - Controller Area Network (I/O voltage: 3.3V) x 2 channels
+MediaLB - Media Local Bus (3-pin) x 1 channel
+USART/UART - Universal Synchronous/Asynchronous Receiver Transmitter x 6 channels 
+GPIO - General Purpose Input/Output x 128bit
+SFI/SPI - Serial Flash Interface x 2 channels
+HS-SPI - High-speed Serial Peripheral Interface x 1 channel
+I2S - Serial Audio Interface x 4 ports (2 channels/port)
+PWM - Pulse Width Modulator  x 12 channels
+IrDA - Infrared Data Transfer (Ver.1.0) x 1 channel
+TS - Transport Stream Interface x 1 channel
+32-/16-bit timer x 2 channels
+DMAC - Direct Memory Access Controller x 16 channels
+SIG - Signature Unit x 3 channels
+Ethernet link x 1 channel
+IDE66 (ATA/ATAPI-5) x 1 channel
+RLD - Run-length decompression
+Embedded TCON - Timing controller function
+Host interface
+USB 2.0 Host/Function x 1 channel, USB 2.0 Host x 1 channel
+APIX (Tx 3 channels, Rx 1 channel -  only in MB86R12)
+Note: See Limitation of the APIX Interface below.
+Restrictions
+The DDR2/3 controller does not support small size WRAP burst (16bytes or less).
+Please replace it with INCR burst transfer or SINGLE transfer when you want to transfer 32-bit
+WRAP4 DMAC.
+GPIO peripheral mode is not supported.
+HDMAC external DMA request is not supported (only peripheral DMA requests are supported).
+8-bit SRAM and 8-bit NOR Flash are not supported by the External Bus Controller (8-bit NAND Flash
+is supported).
+External interrupt#3 signal is internal clipped. 7 external interrupts can be used (0-2, 4-7).
+UART flow function supports only channela 0-3 (channels 4 and 5 are not supported).
+The ethernet controller Tr/Tf characteristic specification at C_load 5pf is 1.50ns, which does not
+comply to the GMII specification. Therefore, the system designer should implement the buffer on the
+PCB in some other way in order to fulfill the Tr/Tf specification.
+SFI0_HOLD can use only SFI 1(Pix multiplex #B).
+Limitations of the APIX Interface: 
+When I2S is connected with APIX2TX, the following registers cannot be used. (I2S master mode):
+CNTREG.SMPL, CNTREG.RXDIS, CNTREG.BEXT, OPRREG.RXENB INTCNT.RFTH    -
+INTCNT.RPTMR 
+INTCNT.RXFIM, 
+INTCNT.RXFDM, 
+NTCNT.EOPM, 
+INTCNT.RXOVM,
+
+===== page 8 =====
+Socionext Europe GmbH
+1 - 3
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Introduction
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+INTCNT.RXUDM, 
+INTCNT.RBERM, 
+INTCNT.FERRM, 
+STATUS.RXNUM, 
+STATUS.RXFI,
+STATUS.EOPI, 
+STATUS.RXOVR, 
+STATUS.RXUDR, 
+STATUS.FERR, 
+STATUS.TBERR,
+DMAACT.RDMACT, DMAACT.RL1E0
+When I2S is connected with APIX2RX, the following registers cannot be used. (I2S slave mode):
+CNTREG.FSLN, 
+CNTREG.TXDIS, 
+CNTREG.FRUN, 
+CNTREG.ECKM, 
+CNTREG.MSKB,
+CNTREG.OVHD, 
+CNTREG.CKR, 
+OPRREG.TXENB, 
+NTCNT.TFTH, 
+INTCNT.TXFIM,
+INTCNT.TXFDM, INTCNT.TXOVM, INTCNT.TXUD0M, INTCNT.TBERM, INTCNT.TXUD1M,
+STATUS.TXNUM, 
+STATUS.TXFI, 
+STATUS.BSY, 
+STATUS.TXOVR, 
+STATUS.TXUDR0,
+STATUS.TXUDR1, STATUS.RBERR, DMAACT.TDMACT, DMAACT.TL1E0
+Please set the value of the CNTREG.ECKM register according to the value of the
+APIXCTL.I2S_CKSELregister of CCNT when you connect I2S with APIX2TX.
+The herein integrated APIX2 Transmitters are not compliant to the APIX2 Requirement Specification
+and Functionality Specification, max cable length in 3Gb/s mode is limited to 1.5m.
+
+===== page 9 =====
+Socionext Europe GmbH
+1 - 4
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Introduction
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+1.2.     Block Diagrams
+The functional figures show the functional blocks of MB86R11F/12/13 devices.
+1.2.1.     MB86R11F Block Diagram
+ Figure 1.1. :   MB86R11F block diagram
+Video Capture Unit 2
+Video Capture Unit 1
+Video Capture䢢Unit 0
+Video Capture Unit 3
+Display Ctrl
+2
+12x PWM
+5x I2C
+4x I2S
+128x GPIO
+7x EXIRC
+External Bus
+Controller
+3D Graphics Engine
+(Unified Shader Array)
+Pixel Engine
+ARM
+NEON
+DSP
+L1 I-Cache
+32k
+L1 D-Cache
+32k
+L2 Cache
+128k
+2x
+16/32bit Timer
+2x
+8ch DMA
+Watchdog
+Internal
+96KB SRAM
+ARM Cortex A9
+(1000 DMIPS)
+Display Ctrl
+0
+Display Ctrl
+1
+HOST I/F
+USB
+3x SDIO
+IrDA
+2x ADC
+DDR2/3
+16/32-bit
+Media LB
+SIG Unit
+TCON
+2 x CAN
+Media LB
+MOST 25/50
+Ethernet
+6x UART/USART
+TS I/F
+HS_SPI
+2x SFI
+IDE66
+
+===== page 10 =====
+Socionext Europe GmbH
+1 - 5
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Introduction
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+1.2.2.     MB86R12 Block Diagram
+ Figure 1.2. :   MB86R12 block diagram
+12 x PWM
+5x I2C
+4x I2S 
+Interface
+External 
+Bus
+3D Graphics Engine
+(Unified Shader Array)
+2x ADC
+DDR2/3
+16/32-bit
+MediaLB
+2 x CAN
+HS_SPI
+2x 16/32bit 
+Timer
+2x SFI
+2x TS 
+Interface
+L1
+I-Cache
+32K
+2x 8ch 
+DMA
+Watchdog
+ARM Cortex A9 + NEON
+(1000 DMIPS)
+L1
+D-Cache
+32K
+L2
+Cache
+128K
+Internal
+96kB 
+SRAM
+7x ext. IRQ
+IrDA
+3x SDIO
+APIX
+IDE66
+HOST 
+Interface
+122 x 
+GPIO
+Video Capture Unit 0
+Video Capture Unit 1
+Video Capture Unit 2
+Video Capture Unit 3
+Pixel Engine
+TCON
+SIG Unit
+Display 
+Ctrl 0
+Display 
+Ctrl 0
+Display 
+Ctrl 0
+MediaLB
+MOST 25/50
+Ethernet
+6 x UART/
+USART
+
+===== page 11 =====
+Socionext Europe GmbH
+1 - 6
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Introduction
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+1.2.3.     MB86R13 Block Diagram
+ Figure 1.3. :   MB86R13 block diagram
+1.3.     Outline of Each Functional Block
+AXI0 Bus (64bit)
+Cortex A9
+Video Capture Unit x 4
+Display Unit x 3
+Write Back Unit
+3D Graphics Engine
+Pixel Engine
+Command Sequencer x 2
+DDR2/DDR3 Controller
+AXI-DMA Controller (XDMAC) 8 channels
+12 x PWM
+5x I2C
+4x I2S 
+Interface
+External 
+Bus
+3D Graphics Engine
+(Unified Shader Array)
+2x ADC
+DDR2/3
+16/32-bit
+MediaLB
+2 x CAN
+HS_SPI
+2x 16/32bit 
+Timer
+2x SFI
+2x TS 
+Interface
+L1
+I-Cache
+32K
+2x 8ch 
+DMA
+Watchdog
+ARM Cortex A9 + NEON
+(1000 DMIPS)
+L1
+D-Cache
+32K
+L2
+Cache
+128K
+Internal
+96kB 
+SRAM
+7x ext. IRQ
+IrDA
+3x SDIO
+IDE66
+HOST 
+Interface
+122 x 
+GPIO
+Video Capture Unit 0
+Video Capture Unit 1
+Video Capture Unit 2
+Video Capture Unit 3
+Pixel Engine
+TCON
+SIG Unit
+Display 
+Ctrl 0
+Display 
+Ctrl 0
+Display 
+Ctrl 0
+MediaLB
+MOST 25/50
+Ethernet
+6 x UART/
+USART
+
+===== page 12 =====
+Socionext Europe GmbH
+1 - 7
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Introduction
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+Built-in SRAM (XSRAM) 32kB
+External Bus Controller
+IrDA
+TS Interface
+AHB0 Bus (32bit)
+USB 2.0 HOST
+USB 2.0 HOST/FUNC
+SDIO x 3
+MediaLB
+Built-in SRAM (HSRAM) 32kB
+Boot ROM 64kB
+HOST Interface
+AHB1 Bus (32bit)
+IDE66
+Ethernet Link
+Watchdog Timer B
+Built-in SRAM (HSRAM) 32kB
+AHB-DMA controller (HDMAC) 8channels
+Run-length Decompression (RLD)
+SFI x 2
+I2S x 4
+AHB2 Bus (32bit)
+SIG x 3
+Display Controller 2 (register access)
+Command Sequencer (register access)
+Pixel Engine (register access)
+DDR Memory Controller (register access)
+TCON
+HS_SPI
+APIX (Tx 3ch, Rx 1ch)
+APB0 Bus (32bit)
+UART/USART x 6
+Timers 32bit/2 channels
+Watchdog Timer A
+External Interrupt Controller 3 channels x 1; 4 channels x 1
+Boot Controller
+GPIO 128 channels
+Clock Reset Generator S (for SSCG)
+Clock Reset Generator P (for non SSCG)
+
+===== page 13 =====
+Socionext Europe GmbH
+1 - 8
+MB86R11F/12/13
+Graphic Competence Center - GCC
+Data Sheet
+ds-MB86R11F/12/13-rev1.00
+Introduction
+http://www.socionext.com/
+Rev1.00 | December 4, 2018
+External Bus Controller (register access)
+PWM (4 channels) x 3
+A/D Converter x 2
+CCNT
+I2C x 5
+CAN x 2
+Power Management Unit
+1.4.     System Configuration
+The following diagrams show an overview of the system configuration.
+ Figure 1.4. :   MB86R11F system configuration
+GDC
+GDC
+SD
+SDIO
+P-ATA
+IDE66
+HDD
+ARM926EJ-S
+Cortex-A9
+SD card
+LCD #1
+LCD #2
+UART
+UART/
+USART
+Audio
+codec
+JTAG
+JTAG
+CAN
+CAN
+Buttons
+16550
+ICE
+ADC
+ADC
+USB
+Host/Function
+USB
+Host/Func
+USB
+Host I/F
+USB
+Adapter
+USB Host
+CAN
+Device
+I2S
+I2S
+I2C
+I2C
+SPI
+SFI
+GPIO
+GPIO
+Speaker #1
+Speaker #䠎
+Microphone
+MOST
+MediaLB
+MediaLB
+㻹㻮㻤㻢㻾㻝㻝
+DDR2 IF
+DDRC
+DDRSDRAM
+EXTBUS
+EBC
+NOR
+Flash
+PWM
+PWM
+USB device
+BT656
+DVD
+Audio
+codec

@@ -1,0 +1,925 @@
+
+===== page 1 =====
+Application Catalog
+2019.4
+・″Arm″, ″Cortex″, and ″Mali″ are trademarks or registered trademarks of 
+   Arm Limited (or its subsidiaries) in the EU and/or elsewhere.
+・“HDMI” is a trademark or registered trademark of HDMI Licensing LLC.
+・“Blu-ray” and “Blu-ray Disc” are trademarks of Blu-ray Disc Association.
+All Rights Reserved.
+Socionext Inc., its subsidiaries and affiliates (collectively, "Socionext") reserves the right to make changes to the information contained in this document without notice. Please contact 
+your Socionext sales representatives before order of Socionext device. 
+Information contained in this document, such as descriptions of function and application circuit examples is presented solely for reference to examples of operations and uses of 
+Socionext device. Socionext disclaims any and all warranties of any kind, whether express or implied, related to such information, including, without limitation, quality, accuracy, 
+performance, proper operation of the device or non-infringement. If you develop equipment or product incorporating the Socionext device based on such information, you must assume 
+any responsibility or liability arising out of or in connection with such information or any use thereof. Socionext assumes no responsibility or liability for any damages whatsoever arising 
+out of or in connection with such information or any use thereof. 
+Nothing contained in this document shall be construed as granting or conferring any right under any patents, copyrights, or any other intellectual property rights of Socionext or any third 
+party by license or otherwise, express or implied. Socionext assumes no responsibility or liability for any infringement of any intellectual property rights or other rights of third parties 
+resulting from or in connection with the information contained herein or use thereof. 
+The products described in this document are designed, developed and manufactured as contemplated for general use including without limitation, ordinary industrial use, general office 
+use, personal use, and household use, but are not designed, developed and manufactured as contemplated (1) for use accompanying fatal risks or dangers that, unless extremely high 
+levels of safety is secured, could lead directly to death, personal injury, severe physical damage or other loss (including, without limitation, use in nuclear facility, aircraft flight control 
+system, air traffic control system, mass transport control system, medical life support system and military application), or (2) for use requiring extremely high level of reliability (including, 
+without limitation, submersible repeater and artificial satellite). Socionext shall not be liable for you and/or any third party for any claims or damages arising out of or in connection with 
+above-mentioned uses of the products. 
+Any semiconductor devices fail or malfunction with some probability. You are responsible for providing adequate designs and safeguards against injury, damage or loss from such 
+failures or malfunctions, by incorporating safety design measures into your facility, equipments and products such as redundancy, fire protection, and prevention of overcurrent levels 
+and other abnormal operating conditions. 
+The products and technical information described in this document are subject to the Foreign Exchange and Foreign Trade Control Law of Japan, and may be subject to export or import 
+laws or regulations in U.S. or other countries. You are responsible for ensuring compliance with such laws and regulations relating to export or re-export of the products and technical 
+information described herein. 
+All company names, brand names and trademarks herein are property of their respective owners.
+Socionext Inc.
+Nomura Shin-Yokohama Bldg., 2-10-23 Shin-Yokohama,
+Kohoku-ku, Yokohama, Kanagawa, 222-0033, Japan
+Tel. +81-45-568-1015
+http://socionext.com/en/
+Copyright 2015-2019 Socionext Inc.
+AD00-00002-11E April 2019
+Edited：Marketing Div.
+
+===== page 2 =====
+1
+2
+Home Entertainment・・・・・P.3
+Cameras・・・・・・・P.5
+Automotive・・・・・・・・・P.7
+Networking・・・・・・・P.14
+Networking
+Imaging
+Computing
+Our core technology that we have cultivated in the imaging, networking, and   computing fields has supported the evolution of a wide range of applications 
+through world-class solutions. As the world becomes more connected through   IoT, the challenges that accompany it are increasing in variety and sophistication. 
+In the face of these challenges, we continue to strive to create new value that   provides extraordinary experiences for people, and envision a better society.
+Awesome Technology Solution "for better quality of experience"
+ISP
+Image
+Recognition
+2D/3D
+Graphics
+Display
+Core
+High
+Performance
+Processor
+Low Power
+LSI Design
+Large-scale
+& High-speed
+LSI Design
+High-
+performance
+Packaging
+Low Power
+CMOS
+RF Design
+VR/AR
+Picture Quality
+Audio Quality
+High
+Compression
+Rate &
+Low-latency
+Codec
+High-speed
+Analog
+(SerDes/ADC/
+DAC)
+Smart Cities・・・・・・・・P.9
+Video Distribution・・・・・・・・P.11
+Offices・・・・・・・・P.10
+Medical/Healthcare・・・・・P.12
+Servers・・・・・・・P.13
+
+===== page 3 =====
+3
+4
+Home Entertainment
+In the ever-evolving world of broadcasting and web content, which includes 8K TVs that provide an 
+astonishingly immersive and fluid viewing experience, as well as IoT devices AI-equipped that are changing 
+our lives, sophisticated technological collaboration is essential to fully deliver excellent performance. We 
+provide a superb home entertainment experience through comprehensive solutions that utilize the latest 
+in video processing technology.
+We provide a superb home entertainment experience 
+through sophisticated technological collaboration 
+that delivers outstanding performance.
+［ Product Roadmap(TV) ］
+［ Main IPs ］ 
+［ Product Line-up ］ 
+Higher
+Precision
+MPEG2
+2000～
+H.264
+（FHD）
+HDMI 1.0
+（1.65Gbps）
+HDMI 2.0
+（6Gbps）
+HDMI 2.1
+2011～
+H.265
+（4K）
+2018～
+H.265
+（8K）
+HDMI
+Applications
+Global TV
+Solution
+World 1st
+8K Solution
+World 1st
+ Full-Spec
+Decoder
+Network /
+Multimedia
+Devices
+TV STB
+Internet
+Digital
+Broadcast
+Due to wider variety of viewing environment and high-resolution video format 
+like 4K, today's media boxes play the role of a hub, integrating playback, 
+recording, and distribution functions. We were among the first to meet these 
+needs, and we continue to provide new user experiences through our SoC for 
+compact, low-power media boxes that integrate encoders, as well as 
+transcoders.
+4K Media Player Solutions
+The evolution of playback devices and content resulted in the need to support new 
+methods for playback, recording, and distribution, such as time-shifted viewing of 
+full-channel recording and redistribution of content via networks. The solutions we 
+provide realize 4K Ultra HD Blu-ray™ recorders, STB equipment, and other 
+products that are fun and convenient to use. We integrate various codecs, including 
+H.265 (HEVC), the storage, and network functionality into a compact space.
+4K Ultra HD Blu-ray™/STB Solutions
+8K TV Solutions
+For latest TV, besides broadcast viewing, viewing content via networks is 
+bocoming more important.With our unique video engine supporting advanced 
+codec and security systems as well as state-of-the-art video and audio 
+technology, our total solution can fully convey the specatacular and 
+impressive power and excitement of 4K VOD content transmitted from all over 
+the world via network distribution service.
+2K/4K Global TV Solutions
+Use of multi channel audio, like 22.2 channel surround system, is becoming more 
+popular. Meanwhile, TV speakers have become thinner and smaller, making it more 
+difficult to reproduce powerful sound. Our audio solutions solve these issues. 
+With IP-based acoustic software technologies for reproducing powerful bass, 
+even with small diameter speakers, and localizing sound images at various 
+positions only with the front speakers, our technologies improve the reproduction 
+of sounds from a wide range of products.
+Audio Solutions
+Field
+Product
+Feature
+HDMI 2.0 Rx (4ch)
+HDMI 2.0 Tx/Panel output IF 
+(1-ch each)
+2K-4K conversion, 
+ultra-high resolution
+8K TV
+4K TV
+SC1400A
+(BONNY)
+H.265(HEVC) 8K/60p decoder
+SC1501A
+(ISDB-S3)
+SC1401A/SC1408A
+(LD20)
+4K Smart TV
+H.265(HEVC)/VP9 4K/60p
+Audio
+―
+Localization of audio sources 
+at the ear, harmonic bass
+ISDB-S3/ITU-T J.183 
+compatible demodulator
+2K Smart TV
+DDR on-chip
+ISDB(Japan, South America)
+ISDB(Japan, South America)
+For W tuners
+ATSC(North America)
+H.265(HEVC)/VP9
+4K/60p decoder
+AV recording and playback
+SC1405AP1
+(LD11)
+2K TV
+DDR on-chip
+MN2WS0290
+(sLD10e)
+MN86912x
+(HV2 series)
+MN884433
+MN884434
+MN88436
+SC1100A
+(PXs3)
+2K-4K
+Converter/
+Image 
+Interface 
+Conversion
+Digital
+Broadcast
+Demodulation 
+LSI
+AV-SoC
+2K TV
+H.265 (HEVC)
+8K/60p 1chip
+Decoder
+8K
+Ultra High
+Definition
+(UHD)
+ISDB-S3
+Demodulator
+ITU-T
+J.183 Channel
+Bonding
+We provided first chipset for 8K TV broadcasting in the world. By taking 
+advantage of video signal processing technologies developed while providing 
+2K and 4K TV solutions, we are producing video that is optimized for 8K 
+display panels of higher resolution and high-brightness. In collaboration with 
+broadcasters and TV makers, we will lead the diffusion and development of 8K 
+TV broadcasting services globally.
+●Our 8K chipset*
+1 can easily realize 8K TV systems.
+●8K video decoder, supporting the H.265(HEVC)*
+2 standard
+●Demodulator, supporting both ISDB-S3 and multiple-carrier transmission methods
+World’s first 8K
+*
+1: SC1400A(BONNY), SC1501A(ISDB-S3), SC1401A/SC1408A(LD20)
+*
+2: 8K/60P, ITU-R BT.2073
+●Blu-ray Disc™
+   recorder function
+●4K/8K video up-converter
+●Digital broadcast demodulation
+●Media processor（IPP）
+●Secure transaction 
+   processor
+●H.264 decoder/encoder
+●H.265（HEVC） decoder/
+   encoder
+●Resolution processing
+●Audio processing
+●AV input/
+   output control
+●HDMI 2.0 Rx/Tx
+●3D audio processing
+
+===== page 4 =====
+5
+6
+Cameras
+Cameras are moving with the times and expanding from devices such as DSCs, DSLRs and Action Cams 
+that are human eyes, to becoming the eyes of machines in the surveillance, automotive, and robotics 
+fields. Our camera solutions centered on Milbeaut® ASSP technology achieve stunning image quality and 
+low power consumption in each of these fields.
+Our Milbeaut® technology forms the core of camera solutions 
+that captures the world with stunning image quality 
+while consuming little power.
+［ Product Roadmap ］ 
+［ Main IPs ］ 
+［ Product Line-up ］ 
+In our 360-degree camera solutions, we provide solutions that enable 
+you to create 360-degree videos by stitching multiple camera images 
+together in real time.
+360-degree Camera Solutions
+Demand for high image quality has been on the rise, not only in the market of 
+consumer cameras, but also in markets of USB cameras (web camera 
+systems), which have seen rapid expansion in market share, cameras for 
+industrial use and wearable cameras. Our solutions will surely meet such 
+demand (for low power consumption and high image quality) in the latest 
+market.
+IoT Camera/Digital Camera Solutions
+Field
+Product
+Feature
+SC2000
+SC2002
+SC2000
+4K, H.264/H.265(HEVC),
+Dual-camera support,
+360-degree distortion correction
+4K, H.264/H.265(HEVC),
+Dual-camera support,
+360-degree distortion correction
+1080/60i, H.264
+3M/30p, H.264/H.265(HEVC)
+4K, H.264/H.265(HEVC),
+Dual-camera support,
+360-degree distortion correction
+16M/30,
+Dual-camera support, PDAF
+4K, H.264/H.265(HEVC),
+Dual-camera support,
+360-degree distortion correction
+MB86S22
+1080/30p, H.264
+MB91696B
+16M/30,
+Dual-camera support, PDAF
+MBG967
+SC2000
+MBG967
+SC2000
+ IoT Camera
+360-degree 
+Camera
+Action
+Camera
+Digital 
+Camera
+Surveillance
+Camera
+With high performance electronic image stabilization (EIS) and rolling shutter 
+compensation, we provide action camera solutions that enable action scenes 
+to be shot with stability. We also provide the latest solutions that are optimal 
+for shooting in various scenes, including a slow motion function for shooting 
+golf swing practice and other sports actions and the HDR function to control 
+the luminance to a desired level even in dark scenes.
+Action Camera Solutions
+Milbe
+aut C
+ompu
+ter Vi
+sion
+Milbea
+ut Vid
+eo 
+Milbeaut M
+obile/D
+SC 
+2003
+2009
+2016
+2020～
+2000
+Surveillance
+Camera
+Smart
+Phone
+Mobile
+Phone
+DSC
+DSLR
+Flying
+Camera
+Robotics
+Automotive
+Automotive Camera Solutions
+Robotics Camera Solutions
+As for surveillance camera solutions, our intelligent ASSP with low power 
+c o n s u m p t i o n s t ro n g l y s u p p o r t s i m a g e s e n s i n g s u c h a s d e te c t i o n , 
+identification and prediction. Moreover, equipped with the superior backlight 
+compensation function and the low luminance shooting function, our solutions 
+meet the ever increasing security needs in the world as well as the rising 
+surveillance camera market.
+Surveillance Camera Solutions
+Nowadays, cameras that serve as the eyes for the robots used in various 
+applications feature high-speed and high-precision technologies such as 
+human face recognition, object detection and recognition, and distance 
+measurement using stereo cameras. Our Milbeaut technology performs 
+strongly in dark places, meaning they can be used in a wide range of 
+environments.
+In the automotive field, there is an increasing need for rear-view cameras, 
+blind-spot cameras, cameras that combine images into panoramic views, and 
+other vision-assistance functions. Not to mention vehicle surveillance 
+functions that use infrared cameras, and image-sensing functions that can 
+detect paths, obstacles, and pedestrians. The various applications that 
+Milbeaut controls use these functions to improve driver visibility and support 
+safe navigation.
+●HybridAF
+●Dual Camera IP
+●Color Correction
+●Brightness Correction
+●Electronic Image 
+   Stabilization(EIS)
+●Video HDR
+●Face Detection/
+   Face Recognition
+●Auto Haze Density 
+   Detection
+●Haze Removal
+●Noise Reduction/
+   Sensitivity Optimization
+●3DNR
+Staff
+John Allen
+Executive Director
+Staff
+Mary Warren
+Senior Manager
+Staff
+Patty Hanks
+Secretary
+Visitor
+Female
+Visitor
+Male
+
+===== page 5 =====
+7
+8
+Automotive
+Today's on-board information systems display ever-increasing amounts of information, and more 
+advanced features such as improved design and visibility, as well as low power consumption are 
+demanded. We contribute to a safer and more comfortable driving experience, while improving 
+development efficiency and reducing costs with our comprehensive solutions. These solutions use 
+interactive technology to precisely visualize and audibly deliver a wide range of information.
+We contribute to a safer and more comfortable driving 
+experience through our interactive technology that accurately 
+visualizes and audibly delivers a wide range of information.
+Display Solutions
+■Integrated Human Machine Interface (HMI)
+We provide solutions to control various displays such as instrument clusters, 
+head-up displays, and in-vehicle infotainment systems. Through the uniform 
+control of information using products such as high-performance graphics SoC 
+(GDC) and display controllers, users can customize the display of information, 
+providing a more seamless HMI, a high-resolution display, and a safer system. 
+Another great advantage we offer is a common design that is compatible with 
+various car models and grades.
+●Ability to uniformly control multiple displays
+●Achieves lower BOM costs through a simple structure
+■360° Wrap-Around View Systems
+This system can display the area you want to see from the location and the 
+angle you want to see it from. For example, this system can seamlessly display 
+an image of your car as seen from above, providing a wide, 360° wrap-around 
+view of the vehicle without the viewer noticing differences in brightness. The 
+optimum LSI and basic software is provided in one package, allowing 
+customers to build systems in fewer man-hours.The 360° Wrap-Around View 
+System conforms to the Drive Monitoring System standards (IEC63033).
+●Advanced 3D technology that can apply camera images 
+　from all directions to provide binocular vision of the vehicle's surroundings
+●Users can freely set the direction of projection as needed 
+　for any car or situation
+3D Audio HMI Solutions
+We use our proprietar y audio localizing technology cultivated in our 
+experience in the video game industr y, and apply it to vehicles with 
+asymmetrically positioned speakers. This technology makes it possible to 
+control audio localization using only two speakers. By applying this technology 
+to driver support systems and in-vehicle infotainment systems, information 
+such as warning sounds create a sense of direction, achieving a more intuitive 
+way to communicate information through audio HMI.
+●Speakers can more intuitively communicate a sense of direction by producing sounds 
+　as if they were placed right by the driver's ears or at specified positions.
+●Drivers can experience the effects without installing or replacing hardware, 
+　as the built-in car speakers play sounds processed offline. 
+　(By placing additional dedicated speakers around the driver, even more effective results can be achieved.)
+［ Product Line-up ］ 
+［ Main IPs ］ 
+●360° wrap-around view
+●3D audio processing
+Field
+Product
+Feature
+MB86R11/12/13
+Cortex®-A9、3D GPU,
+SEERIS®(Socionext 2D GPU)
+MB86R24
+SC1810
+Cortex®-A9 Quad, 3D GPU,
+SEERIS®(Socionext 2D GPU),
+VPU(Vision processor unit), 
+CODEC(H.264),
+M-JPEG Decoder
+Cortex®-A9 Dual, 3D GPU,
+SEERIS®(Socionext 2D GPU)
+APIX2®3Gbps
+SEERIS®(Socionext 2D GPU)
+APIX3®12Gbps
+SEERIS®(Socionext 2D GPU)
+APIX IF 
+Conversion companion chip
+Localization of audio 
+sources at the ear
+MB88F334/336
+SC1711A
+3D Audio HMI
+Display
+*
+1: Integrated HMI
+*
+2: 360°wrap-around 
+      view
+―
+［ Product Roadmap ］ 
+Integrated HMI (instrument clusters,
+HuD, center displays)
+Entertainment (TV, video)
+Driver support,
+vehicle surveillance
+3D Audio HMI
+Drive recorder
+Driver surveillance,
+on-board surveillance
+*
+1
+SC1701A*
+1
+MB86R91*
+1
+*
+1 *
+2
+*
+1 *
+2
+*
+1 *
+2
+
+===== page 6 =====
+9
+10
+Smart Cities
+In smart cities, the free movement of people, information provision and use of renewable energy are important. To 
+fulfil these needs, demand is increasing for technology that visualizes a wide range of information, such as cameras, 
+various sensors, digital signage, and public screening systems. Through our application of imaging and sensing 
+technologies to networking and computing, we are contributing to the next generation of urban development.
+Taking advantage of our technological strength in visualizing 
+a wide range of information, we contribute to the development 
+of smart cities by connecting images and sensors.
+［ Product Line-up ］ 
+Field
+Product
+Feature
+Security 
+Systems
+SC2000
+4K, H.264/H.265(HEVC),
+Dual-camera support,
+360-degree distortion correction
+SC2002
+3M/30p、H.264/H.265(HEVC)
+Field
+Product
+Feature
+Public 
+Signage
+MN81010H
+(GARNET)
+Interactive signage
+Compatible with multi-screens
+8K Signage 
+BOX (s8)
+8K HEVC streaming playback
+(8K/60p)
+We also provide compact, lightweight, and energy-efficient ASSPs that are optimal for 
+edge devices that are used in applications such as face-recognition functions, detection 
+and recognition functions that perform strongly even in darkness, and 4K resolution 
+imaging that covers a wide field of vision. Furthermore, by combining these devices with 
+edge servers that use highly responsive AI recognition technology to search for vehicles 
+using their number plates and generate alerts by detecting accidents, we contribute to 
+the security market in a world that is rapidly becoming more sophisticated.
+Security System Solutions
+We provide digital signage solutions with SoCs used in display devices equipped with 
+various built-in interfaces. Taking advantage of our proprietary adjustment 
+technology, which is compatible with 10x10-panel multi-screen displays - the largest 
+in the industry - makes it possible for customers to develop new products more 
+efficiently. We've also developed 8K signage BOX (s8) that connect to existing 
+distribution-type digital signage systems that is compatible with IP connection.
+Public Signage Solutions
+Offices
+In recent years, companies have been accelerating their digital transformation to innovate their existing 
+business models and processes. We support work-style updates by helping customers to improve task 
+efficiency and safety through SoC solutions designed for applications in VDI (virtual desktop 
+infrastructure), multi-function machines, and printers.
+Companies can accelerate their digital transformation 
+with our SoC solutions for offices.
+［ Product Line-up ］ 
+Field
+Product
+Feature
+Document 
+（Platform SoC）
+MB86S71
+MB86S72
+Cortex®-A15 Dual/A7 Dual,
+Mali™-T624
+MB86S73
+Cortex®-A7 Dual,
+Mali™-T624
+Field
+Product
+Feature
+Virtual 
+Desktop
+SC1110
+（PXiV）
+PCoIP® hardware decoder
+2-channel, 4K video output
+We provide a comprehensive solution for the increasingly ubiquitous thin client, 
+optimizing server-client communications. This solution allows client terminals to 
+use cloud applications and remote desktop environments with ultra-low latency. 
+Also, using this solution eliminates the need to upgrade terminals to handle 
+different types of software, significantly lowering running cost.
+Thin Client Solutions
+By placing high-performance and highly extensible SoCs at the core, and 
+using a power saving sub-system （network standby/response）, interface 
+macro （LCD controller）, analog front end （scanner, touch panel）, and other 
+IPs, we provide custom SoCs that meet the needs of customers in a short 
+period. Also, by using our design service （LSI design verification, PCB 
+co-design）, customers can reduce costs and shorten development periods.
+Document Solutions
+
+===== page 7 =====
+11
+12
+*
+Enc :    Encoder
+Dec :   Decoder
+Trans : Transcoder
+RT :     Real time
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+Video Distribution
+A key advantage is that we can reduce users' data consumption while maintaining high-quality video. As the use of social 
+media and video streaming services expands, a vast amount of video data other than TV broadcasts is being transmitted. We 
+use cutting-edge video compression and expansion LSI technologies to meet customer needs for video distribution systems, 
+such as high-density, low energy consumption, and high performance to support an enhanced video viewing experience.
+We support an enhanced video viewing experience 
+by delivering high-resolution and high-density solutions.
+［ Product Line-up ］ 
+［ Product Roadmap ］ 
+Field
+Product
+Feature
+AV Codec
+SC2M50
+H.265(HEVC) 4K/60p
+Compact and low power 
+consumption codec
+H.265(HEVC)/H.264 compatible
+Video encoding/
+Transcoding accelerator card
+H.265(HEVC) 4K/60p 
+Multi-format codec
+MB86M30
+H.265(HEVC) 4K/60p 
+Real-time encoder
+MB86M31
+8K H.265(HEVC) 
+Real-time Encoder
+H.265(HEVC) 8K/60p 
+Real-time encoder
+(By application to codec products)
+Our video distribution solutions make communication easy and show content 
+that attracts viewers. These solutions don't just reduce the number of bands 
+required for video distribution; they also take advantage of our video 
+compression and expansion technologies to improve the storage capacity for 
+content. Offering the most advanced encoding, we achieve maximum value for 
+video distribution and provide new value to our customers.
+●Multi-format codec / real-time encode  ●Compact and low power consumption codec
+●Hybrid codec  ●Real-time transcode engine
+Video Distribution Solutions
+Medical/Healthcare
+With the technology cultivated in the system LSI business at our core, we provide new medical equipment 
+development solutions that are compact in size, no cable, lightweight and power-saving. We proactively pursue 
+innovation through strong collaboration with medical equipment makers and medical care professionals, helping 
+to formulate future medical care systems such as telemedicine and preventive medicine that apply IoT technology.
+We contribute to the future of medical care by developing 
+new solutions that use technology cultivated 
+in the system LSI business.
+［ Product Line-up ］ 
+Field
+Product
+Feature
+Mobile 
+Medical 
+Equipment
+viewphii
+Mobile ultrasound imaging
+Mobile continuous blood 
+pressure meter
+Mobile electrocardiogram
+Using our expertise in sensing technology, we have developed "viewphii™" a 
+mobile medical-device solution for non-invasive monitoring. We combine this 
+technology with tablet applications that display sensing data to provide a 
+technological platform that can be applied to the field of medical care.
+●Mobile Ultrasound Imaging Solution "viewphii US"　
+●Mobile Continuous Blood Pressure Solution "viewphii CBP"　
+●Mobile Electrocardiogram Solution "viewphii ECG"
+Mobile Medical Equipment Solutions
+MB86H46
+H.264 FullHD
+@60p
+RT Codec
+MB86M2x
+H.264 / MPEG2 HD
+Enc / Trans
+SC2M15
+Multi-ch
+H.264
+Enc / Trans
+MB86M31
+HEVC 4K@60p
+RT Enc
+SC2M50
+HEVC 4K@60p
+RT Codec
+Module,
+Solution
+Hybrid
+Codec
+Data Center
+Edge Server
+Professional
+AV System
+Next Generation
+SoC
+with New-Core
+Low power consumption 
+4:2:2 10bit 
+For
+IP Streaming
+Wireless Streaming
+MB86M30
+HEVC / H.264 / MPEG2
+Enc / Dec / Trans
+8K RT Enc
+Solution
+HEVC 8K@60p
+H.264
+H.265（HEVC）
+SoC Product
+Module, Solution
+［ Product Roadmap ］ 
+AI analysis
+Deep Learning
+Home medical care
+Telemedicine
+IoT
+Integrated solutions
+Mobile
+Stand-alone device
+2016
+2017
+2018
+2019
+2020～
+Mobile ultrasound
+imaging devices
+Continuous
+sphygmomanometer
+High-performance
+electrocardiograph
+Mobile Ultrasound
+Imaging Solution
+Mobile Continuous
+Blood Pressure Solution
+Mobile Electrocardiogram
+Solution
+Mobile Medical Solution
+M820L
+
+===== page 8 =====
+13
+14
+Servers
+As computing power continues to expand by rapid ICT evolution, we offer industry-leading server 
+solutions. Solving the challenges of power consumption, processing performance, scalability and cost, we 
+contribute to the deployment and operations of various online services and cloud applications which use 
+big data and AI based on deep learning.
+We provide cutting-edge solutions for various evolving 
+ICT fields by solving challenges of power consumption, 
+processing performance, scalability and cost.
+［ Product Line-up ］ 
+［ Product Roadmap ］ 
+Field
+Product
+Feature
+Server 
+System
+SC2A11
+(SynQuacer)
+Cortex®-A53 MPCore 24cores 1GHz
+2ch DDR4
+2ch PCIeG2 4-lane
+2ch LAN 1Gbps
+SC2A20
+(SynQuacerX)
+Socionext DDT(Direct Data Transaction)
+9ch PCIeG2 4-lane 
+1ch USB3.0(Host)
+1ch SATA2
+The application of big data has progressed from data analysis to AI deep 
+learning and inference. The scalability by SynQuacer™ and SynQuacer™X 
+enables us to propose optimal solutions for these applications to our 
+customers.
+●Power-saving multi-core CPU (SC2A11) is highly efficient
+●High-speed interconnect that scales out computer clusters, 
+　enabling big data analysis (SC2A20)
+●Various options for AI servers that expand data analysis
+Server Solutions
+Networking
+As the year 2020 approaches, when 5th generation (5G) ultrahigh-speed wireless communication is due to roll 
+out, demand in growing for optical fibers that transmit vast amounts of data. Our networking solutions, which 
+take advantage of our strength: high-performance IP installed on SoCs, are a key technology for expanding the 
+network traffic that connects all regions. These advanced custom SoCs meet our customers' various needs.
+We connect all regions and support ever-evolving 
+networking technology with advanced solutions.
+［ Product Roadmap ］ 
+［ Main IPs ］ 
+●ADC 30-128Gsps*
+1 / DAC 30-128Gsps
+●SerDes 1 to 56Gbps, Very Short Reach (VSR) to 
+   Long Reach (LR)
+*
+1: sps: samples per second
+Our low power consumption, custom SoCs, which use cutting-edge, 
+high-quality IPs, support IT infrastructure around the world. We 
+supported the launch of the world's leading 100, 200, 400-Gigabit and 
+1-Terabit optical communication technologies. As a leading provider of 
+advanced solutions for communications networks, our high-performance 
+designs evolve in step with the needs of our customers and their next 
+generation systems.
+●The world's leading high-speed ADC/DAC
+●High-speed SerDes  ●High performance package
+Network Solutions
+streaming
+recommendation
+e-commerce
+auction
+search engine
+cloud storage
+translation
+Optical
+Access
+Data Center
+Metro-
+Access
+Front-haul
+Tablet
+Metro-
+Regional
+3G, 4G, 5G
+smartphone
+Core & Submarine
+Back-haul
+ADC/DAC and SerDes
+FY17
+FY18
+FY19
+2010
+2013
+2016
+2019
+40nm
+・ Sampling rates: 
+  up to 65Gsps
+・ Digital gates count: 
+  >70M Gates
+・ 200Gbps Coherent ASIC
+28nm
+・ up to 92Gsps
+・ >200M Gates
+・ 400Gbps
+16nm
+・ up to 128Gsps
+・ >400M Gates
+・ 1Tbps
+Other
+LSI
+（System）
+DSP
+Optical
+fiber
+DAC
+SerDes
+Rx
+SerDes
+Tx
+ADC
+OTN（
+Optic
+al Tra
+nspo
+rt Ne
+twork
+）
+Dat
+a C
+ent
+er
+Wirel
+ess
+7nm/5nm
+CA53 base server（POC）
+AI server release（POC）
+Helios base 
+server（POC）
+BIG DATA
+Deep learning
+Index processing

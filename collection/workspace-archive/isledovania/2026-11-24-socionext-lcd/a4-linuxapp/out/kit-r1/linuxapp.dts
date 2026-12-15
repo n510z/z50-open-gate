@@ -1,0 +1,33 @@
+/dts-v1/;
+/ {
+    model = "Nikon Z50 (linuxapp: entered from the running stock)";
+    compatible = "nikon,z50", "socionext,milbeaut-m10v";
+    #address-cells = <1>;
+    #size-cells = <1>;
+    interrupt-parent = <&gic>;
+
+    chosen { linux,initrd-start=<0xa8100000>; linux,initrd-end=<0xa81ddbd0>; bootargs = "rdinit=/init loglevel=7 printk.devkmsg=on z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50_stages.pll_fix=0 z50_stages.r44=0 z50_stages.scan042=0"; };
+    /* Window from project note 16. Requires initialized DDR and a separate
+       reservation for every region still owned by firmware or DMA. */
+    memory@a0000000 { device_type = "memory"; reg = <0xa0000000 0x21000000>; };
+reserved-memory { #address-cells=<1>; #size-cells=<1>; ranges; region@dfc00000 { reg = <0xdfc00000 0x400000>; no-map; }; };z50-usb { compatible = "nikon,z50-usb-glue"; #address-cells = <1>; #size-cells = <1>; ranges; usb@2aa00000 { compatible = "snps,dwc3"; reg = <0x2aa00000 0x10000>; interrupts = <0 204 4>; dr_mode = "peripheral"; maximum-speed = "high-speed"; snps,dis_u3_susphy_quirk; snps,dis_u2_susphy_quirk; }; };framebuffer@dfc00000 { compatible = "simple-framebuffer"; reg = <0xdfc00000 0xa8c00>; width = <720>; height = <480>; stride = <1440>; format = "r5g6b5"; };z50-sd { compatible = "nikon,z50-sd-handover"; #address-cells = <1>; #size-cells = <1>; ranges; mmc@2a100000 { compatible = "socionext,milbeaut-m10v-sdhci-3.0"; reg = <0x2a100000 0x1000>; interrupts = <0 198 4>; bus-width = <4>; non-removable; no-1-8-v; cap-sd-highspeed; max-frequency = <25000000>; disable-wp; no-sdio; no-mmc; }; };
+    cpus {
+        #address-cells = <1>;
+        #size-cells = <0>;
+        enable-method="nikon,z50-rom-park";
+cpu@f00 { device_type="cpu"; compatible="arm,cortex-a7"; reg=<0xf00>; };
+cpu@f01 { device_type="cpu"; compatible="arm,cortex-a7"; reg=<0xf01>; };
+    };
+    gic: interrupt-controller@4301000 {
+        compatible = "arm,cortex-a7-gic";
+        interrupt-controller;
+        #interrupt-cells = <3>;
+        #address-cells = <0>;
+        reg = <0x04301000 0x1000>, <0x04302000 0x1000>;
+    };
+    timer {
+        compatible = "arm,armv7-timer";
+        interrupts = <1 13 0x308>, <1 14 0x308>, <1 11 0x308>, <1 10 0x308>;
+        clock-frequency = <48000000>; nikon,z50-global-counter;
+    };
+};

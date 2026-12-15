@@ -1,0 +1,19 @@
+# OS / editor junk
+Thumbs.db
+.DS_Store
+desktop.ini
+*~
+
+# Working files that must never leak into the public repo
+tmp/
+*.log
+*.tmp
+
+# Never commit camera firmware images, keys or raw dumps
+*.bi
+*.bin
+*.payload
+*eg16*.BIN
+*eg16*.bin
+firmware/
+keys/

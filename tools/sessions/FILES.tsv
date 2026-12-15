@@ -1,0 +1,232 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+analyze_match.py	4337	2026-11-05	Look up Z50 geometry/ISP functions in the Z30/Z6/Z7 match results of the server run.	capstone	FWREF
+analyze_movie_frames.py	3180	2026-11-05	Classify every decoded frame of a camera MOV: good, smeared (vertical streaks), repeated.	av, numpy, the	
+analyze_v11_capture.py	2997	2026-11-05	Reproduce offline hardware evidence from completed, hashed capture blocks.		
+audit_tkernel_abi.py	2578	2026-11-05	Check known Z50 ARM SVC wrappers in the selected decoded EG, not by filename.	build_z50, capstone, recording_lab	
+audit_usb_captures.py	2703	2026-11-05	Verify saved USB block files; this never opens a camera or proves MOV success.		
+build_diag_s138_read.py	5177	2026-11-11	S138-readtest: S137 + one appended routine that proves the file READ path in native QEMU (experiment E-03).	build_z50	FWREF
+build_diag_s139_sus.py	1677	2026-11-12	QEMU experiment, not for the camera: the S138 loader test image with SUSTEST.NKA instead of HELLO.NKA.	build_z50	
+build_diag_s142_dir.py	1978	2026-11-13	QEMU experiment, not for the camera: the S138 loader test image with a probe NKA instead of HELLO.NKA.	build_z50	
+build_diag_s20.py	14474	2026-11-05	S20-diag: S19 plus an SD-card log of the real capture state in movie mode.	build_z50	FWREF
+build_diag_s26.py	7554	2026-11-05	HISTORICAL BROKEN S26: preserved for exact reproduction, use build_diag_s27.py.	build_z50	FWREF
+build_diag_s27.py	7392	2026-11-05	S27: S24 capture configuration, corrected native task lifecycle and bounded logging.	build_z50	
+build_diag_s28.py	12635	2026-11-05	S28-diag: S24 capture + a time-series sampler that does no card I/O while recording.	build_z50	
+build_diag_s29.py	12933	2026-11-05	S29-diag: S24 capture + a ~19 s sampler started from ANY 1080p 0x1b builder call.	build_z50, the	
+build_diag_s30.py	11143	2026-11-05	S30-diag: S24 capture + whole frame-buffer pool table over time, 4K and 1080p.	build_z50	
+build_diag_s31.py	10893	2026-11-05	S31-diag: S24 capture + per-slot memory fingerprints of every frame-buffer pool.	build_z50	
+build_diag_s32.py	9615	2026-11-05	S32-diag: S24 capture + 33 ms per-stage write-rate sampler for the live pools.	build_z50	
+build_diag_s33.py	3919	2026-11-05	S33-diag: S33's 4K sensor-mode change + the hardware-run S22 sensor log and 5 TG/RAW words.	build_z50	FWREF
+build_diag_s34.py	3848	2026-11-05	S34-diag: S34's 4K geometry (sensor mode 21 + full size 5600x3728) + the S22/S33-diag stop logger.	build_z50	FWREF
+build_diag_s35.py	3387	2026-11-05	S35-diag: S35's 4K changes + the S34-diag stop logger (same 36 register words).	build_z50	
+build_diag_s36.py	8972	2026-11-05	S36-diag: S35's 4K changes + a hook on the RAW-block writer 0x101159d8.	build_z50	FWREF
+build_diag_s37.py	3946	2026-11-05	S37-diag: S35-diag (S34-diag stop logger, 36 register words) + S37's RAW-window hook.	build_z50	
+build_diag_s39.py	5282	2026-11-05	S39-diag: S38's 4K changes + stop logger over the ISP/processing register blocks.	build_z50	FWREF
+build_diag_s41.py	2766	2026-11-05	S41-diag: S39-diag + S40 resizer-table edits (did 3728 reach 0x20069d00/0x20069e78?).	build_z50	
+build_diag_s43.py	2747	2026-11-05	S43-diag: S41-diag + S42 vertical step 8/5 (why does 4K record turn pink?).	build_z50	
+build_diag_s46.py	6288	2026-11-05	S46-diag: S45's 4K chain + stop logger dumping the sensor serial setting blocks.	build_z50	FWREF
+build_diag_s47.py	10773	2026-11-05	S47-diag: S45's 4K chain + journal of every sensor serial (channel 8) command.	build_z50	FWREF
+build_diag_s48.py	9703	2026-11-05	S48-diag: full-length sensor serial command journal (setup frames only).	build_z50	
+build_diag_s56.py	2454	2026-11-05	S56-diag: H.264 encoder register dump at 4K record stop (where does the SPS VUI come from?).	build_z50	FWREF
+build_diag_s58.py	10689	2026-11-05	S58: video-only RAM/resource diagnostic on the camera-tested S54 capture path.	build_z50	FWREF
+build_diag_s64.py	4863	2026-11-05	S64-diag: why does resizer width 3446 (S62/S63) break 4K? Register logs control vs test.	build_z50	FWREF
+build_firmware_atlas.py	5191	2026-11-05	Index existing reconstructed C with hashes, warnings and explicit annotations.		
+build_hidh926.py	6428	2026-11-13	Build the ARM926 HID host (tools/nka/bt/hidh926.c) into tools/nka/bt/hidh926_blob.h for the EG application.		FWREF
+build_nka.py	8443	2026-11-13	Build NKA1 applications and the firmware-side loader blob (tools/nka/*.c) with arm-none-eabi-gcc.		
+build_nor_partitions.py	3055	2026-11-18	S159: NOR NVRAM partitions for QEMU (Z50_NOR_IMAGE) rebuilt from camera RAM copies of loaded items.		USERPATH
+build_open_gate_s100.py	3823	2026-11-05	S100: S96 plus FEE6, one live word write inside the RAW correction block 0x20068500..0x200685ff.		
+build_open_gate_s101.py	5197	2026-11-05	S101: S100 plus two USB-armed overrides: fields of the struct behind 0x2006b348.. and the 4K movie bitrate.		
+build_open_gate_s102.py	2691	2026-11-05	S102: S98 with three early chain edits back at stock: S34 capture height, S35 sensor block, S38 statistics height.	build_z50	FWREF
+build_open_gate_s103.py	4669	2026-11-05	S103: S101 with the S102 picture chain as ROM bytes, plus a journal and live override of the display rectangle function.		
+build_open_gate_s104.py	2906	2026-11-05	S104: S103 with the real 3:2 coded frame of S94: 3280x2160 square pixels, no pasp.		FWREF
+build_open_gate_s105.py	6491	2026-11-05	S105: S103 with the coded frame size selectable over USB: one build for 3840x2160 + pasp, 3280x2160 and trials of other sizes.	capstone	FWREF
+build_open_gate_s106.py	5400	2026-11-05	S106: S105 with the LCD window full screen in 4K movie mode, and a USB-selectable T2 record for the 4K preview.		FWREF
+build_open_gate_s107.py	4117	2026-11-05	S107 / S108: S106 with the open-gate preview baked: T2 type 4 becomes step 9/2 with a flat 9-tap kernel.		FWREF
+build_open_gate_s114.py	2011	2026-11-07	S114 = S108 geometry with coded width 3240 (exact 3:2 with 2160).	build_z50	FWREF
+build_open_gate_s115.py	12085	2026-11-07	S115 = S114-r1 + the P2 beat-free resizer plan baked + the P4 RAM journal.	build_z50, capstone	FWREF
+build_open_gate_s116.py	4217	2026-11-08	S116 = S115 + the two size-table words that S115 missed.	build_z50	FWREF
+build_open_gate_s117.py	4735	2026-11-08	S117 = S116 with the P4 journal ring moved out of kernel pool 0x1f.	build_z50	
+build_open_gate_s118.py	6812	2026-11-08	S118 = S117 + the two width couplings the S115 bake missed.	build_z50	FWREF
+build_open_gate_s119.py	7087	2026-11-08	S119 = S114-r1 (camera-proven split-stage 3248x2160 Open Gate) + P4 playback fix.	build_z50	FWREF
+build_open_gate_s120.py	7641	2026-11-08	S120 = S107 (full-width 3840x2160 Open Gate, pasp 56:65, 3:2 LCD) + complete P4 playback UV fix.	build_z50	USERPATH FWREF
+build_open_gate_s121.py	16215	2026-11-08	S121: S120 + honest square-pixel 3:2 open gate (3200x2160, no pasp).	build_z50	FWREF
+build_open_gate_s121r3.py	8750	2026-11-08	S121-r3: the S107/S120 DEEP width chain at 3200 + T1 7/4 + pasp off.	build_z50	
+build_open_gate_s122.py	8040	2026-11-08	S122 = S119 (camera-proven 3248x2160 square-pixel Open Gate) + S120 UV-offset hook for 3248 playback.	build_z50	USERPATH FWREF
+build_open_gate_s123.py	5103	2026-11-08	S123 = S122 + 4K-record IMP window 3980 -> 3426 (no garbage band on the LCD while recording).	build_z50	USERPATH FWREF
+build_open_gate_s124.py	5480	2026-11-08	S124 = S122 + 4K-record IMP window 3980 -> 3424 (no garbage band on the LCD while recording).	build_z50	USERPATH FWREF
+build_open_gate_s126.py	6686	2026-11-09	S126 = S122 with the 4K-record pyramid tables 0x113690e8 / 0x11369160 back to stock 1000 / 500.	build_z50	FWREF
+build_open_gate_s127.py	9243	2026-11-09	S127 = S126 with the coded width widened 3248 -> 3296: ~99.6 % of the photo width, same height.	build_z50	FWREF
+build_open_gate_s128.py	11863	2026-11-09	S128 = full sensor open gate: step 5/3 on both axes, sensor readout 3780 rows, coded 3216x2160.	build_z50	
+build_open_gate_s130.py	13062	2026-11-10	S130 = full-sensor square-pixel open gate 3248x2160, no comb, no LCD band, no post-resize.	S61, build_z50	FWREF
+build_open_gate_s131.py	9491	2026-11-10	S131 = S128 with the horizontal 5/3 filter stored the way Nikon stores short cycles (two cycles).	build_z50	
+build_open_gate_s132.py	6269	2026-11-11	S132 experimental LCD-only crop/stretch on exact S131; camera validation required.	build_z50	
+build_open_gate_s133.py	4502	2026-11-11	S133 experiment: S132 LCD transform, program scale once and reset on ISP T1 transition.		
+build_open_gate_s134.py	12494	2026-11-11	S134 = exact S131 + in-camera playback of 3216x2160 + full-screen LCD while recording.	build_z50	
+build_open_gate_s135.py	22928	2026-11-11	S135 = exact S134 + selectable 4K mode (Open Gate / stock 16:9) + LCD hold at record stop.	build_z50	FWREF
+build_open_gate_s136.py	19469	2026-11-11	S136 = exact S134 + S135 mode switch reworked after the S135P camera report (owner 2026-11-11).	build_z50	
+build_open_gate_s137.py	4614	2026-11-11	S137 = exact S136 + icons in the two Open Gate rows of the frame size page.	build_z50	FWREF
+build_open_gate_s138.py	9049	2026-11-11	S138 = exact S137 + application loader: the frame size page gets the row 'Apps: SNAKE.NKA'.	build_z50	FWREF
+build_open_gate_s139.py	8542	2026-11-12	S139 = exact S138 + LCD crop released when the frozen record frame leaves the screen.	build_z50	FWREF
+build_open_gate_s143.py	8066	2026-11-13	S143 = exact S139 + clip still without the right band: the preview pictures of an Open Gate clip are	build_z50	FWREF
+build_open_gate_s144.py	2440	2026-11-13	S144 = exact S139 + the S143 clip-still stub without the x = 0 condition.	build_z50	FWREF
+build_open_gate_s15.py	6207	2026-11-05	S15: bounded capture-area experiment on the exact hardware-tested S13 EG.	build_safe, build_z50, z30_extensions	FWREF
+build_open_gate_s16.py	4851	2026-11-05	S16: S15 plus guarded native photo-LV ISP row selection for FHD type 3.	build_safe, build_z50, z30_extensions	FWREF
+build_open_gate_s17.py	4298	2026-11-05	S17: S16-r1 with the stock 1080p preview readout type restored.	build_safe, build_z50	FWREF
+build_open_gate_s18.py	5466	2026-11-05	S18: S17 plus photo-LV 3A statistics record for 1080p recording type 3.	build_z50, z30_extensions	FWREF
+build_open_gate_s19.py	9787	2026-11-05	S19: S18 plus photo-LV post-ISP frame-buffer geometry for 1080p record type 3.	build_z50, readout_geometry_lab, recording_lab, z30_extensions	FWREF
+build_open_gate_s23.py	4853	2026-11-05	S23: 1080p movie runs entirely on the photo live-view sensor mode.	build_safe, build_z50	FWREF
+build_open_gate_s24.py	4693	2026-11-05	S24: 1080p movie requests the photo live-view sensor configuration (type 8).	build_safe, build_z50	FWREF
+build_open_gate_s25.py	6750	2026-11-05	S25: S24 plus photo-LV geometry for frame buffers 0x22 and 0x24.	build_z50, readout_geometry_lab, recording_lab, z30_extensions	FWREF
+build_open_gate_s33.py	5812	2026-11-05	S33: open-gate attempt on the working 4K pipeline (full sensor height, 4K line timing).	build_z50	FWREF
+build_open_gate_s34.py	4040	2026-11-05	S34: S33 + 4K capture full size 5600x3728 (readout types 4 and 8).	build_z50	
+build_open_gate_s35.py	3911	2026-11-05	S35: S34 + 4K request uses the sensor setting block of mode 21's native request.	build_z50	
+build_open_gate_s37.py	5065	2026-11-05	S37: S35 + RAW-window writer hook that turns the 4K mode-13 window into mode 21's.	build_z50	
+build_open_gate_s38.py	3756	2026-11-05	S38: S37 + 4K statistics/sensor-output rows 6/7 height 3174 -> 3728.	build_z50	
+build_open_gate_s40.py	4236	2026-11-05	S40: S38 + 4K ISP resizer input height 3174 -> 3728 (types 4 and 8).	build_z50	FWREF
+build_open_gate_s42.py	3771	2026-11-05	S42: S40 + 4K record vertical resize step 7/5 -> 8/5 (T2 type 8).	build_z50	FWREF
+build_open_gate_s44.py	3841	2026-11-05	S44: S40 + 4K record vertical resize step 7/5 -> 3/2 with Nikon's Z6 filter field.	build_z50	FWREF
+build_open_gate_s45.py	4349	2026-11-05	S45: S40 + complete Z6 C3.80 vertical 3/2 resizer configuration for 4K record.	build_z50	FWREF
+build_open_gate_s49.py	5336	2026-11-05	S49: S45 + sensor readout window rewrite in the serial command stream (open gate 4K).	build_z50	FWREF
+build_open_gate_s50.py	2072	2026-11-05	S50: S49 with an even sensor window start (32 instead of 31) to keep the Bayer phase.	build_z50	
+build_open_gate_s51.py	4443	2026-11-05	S51: S50 + computed vertical 8/5 polyphase configuration (97 % of sensor height).	build_z50	FWREF
+build_open_gate_s52.py	4191	2026-11-05	S52: full sensor height — computed 5/3 filter, resizer output 2236, crop offset 0.	build_z50	FWREF
+build_open_gate_s53.py	4422	2026-11-05	S53: S51 + computed 23/14 vertical filter — full sensor height, stock geometry.	build_z50	FWREF
+build_open_gate_s54.py	1931	2026-11-05	S54: S51 + computed 13/8 vertical filter (4 phases, 98.9 % of sensor height).	build_z50	
+build_open_gate_s55.py	3780	2026-11-05	S55: 100 % visible height — computed 5/3 filter + crop start row 0, sizes unchanged.	build_z50	FWREF
+build_open_gate_s57.py	6209	2026-11-05	S57: S54 + 'pasp' box in the MOV video sample entry (correct proportions in players).	build_z50	FWREF
+build_open_gate_s59.py	8776	2026-11-05	S59/S60: real 3:2 frame width for open-gate 4K (no pasp), built on S54.	build_z50	FWREF
+build_open_gate_s62.py	6810	2026-11-05	S62: S61 + horizontal resizer 13/8 -> undistorted 3:2 picture in a 3328x2160 frame.	build_z50	FWREF
+build_open_gate_s63.py	2358	2026-11-05	S63: bisect of S62 — S54 + only the S62 resizer/ISP width edits (encoder stays 3840).	build_z50	FWREF
+build_open_gate_s65.py	4430	2026-11-05	S65a/S65b: split the S63 edit into horizontal filter vs width (both on camera-proven S54).	build_z50	FWREF
+build_open_gate_s66.py	3932	2026-11-05	S66 / S66-diag: S63 (horizontal 13/8, width 3446) + T1 tail cycle length 14 -> 13.	build_z50	
+build_open_gate_s67.py	4771	2026-11-05	S67 / S67-diag: S66 + the hard-coded 4K resizer output buffer (stride/width/frame size).	build_z50	
+build_open_gate_s68.py	4802	2026-11-05	S68 / S68-diag: full chain = S62 (S61 coded 3328x2160 + horizontal 13/8, width 3446)	build_z50	FWREF
+build_open_gate_s71.py	4604	2026-11-05	S71: S70R (read-only USB debugger) + the S67 4K width-3446 resizer chain, for LIVE debugging.	build_z50	FWREF
+build_open_gate_s72.py	3793	2026-11-05	S72: S71 + six IMP tiles in dual-IMP mode (tile split 0x100bc20a), for LIVE debugging.	build_z50	FWREF
+build_open_gate_s73.py	8457	2026-11-05	S73: S72 + live override of the 4K vertical-filter record over USB (no reflash per try).	build_z50	FWREF
+build_open_gate_s74.py	3516	2026-11-05	S74: S73 with the native IMP tile split restored (S72 edit at 0x100bc236 undone).	build_z50	FWREF
+build_open_gate_s75.py	4240	2026-11-05	S75: S74 + the S61 movie-chain width 3328 (15 one-byte runs S54 -> S61), live b override kept.	build_z50	FWREF
+build_open_gate_s76.py	5809	2026-11-05	S76: S75 + one-shot snapshot of the dual IMP job at release (0x10110c30), read over USB.	build_z50	FWREF
+build_open_gate_s77.py	5776	2026-11-05	S77: S76 + log of the IMP interrupt callbacks (group, status) while the override is armed.	build_z50	FWREF
+build_open_gate_s78.py	4259	2026-11-05	Offline diagnostic S78: keep IRQ slots for group 1 of a dual IMP job.	build_z50	FWREF
+build_open_gate_s79.py	3803	2026-11-05	S79: S78 plus a bounded pre-activation register snapshot, no geometry change.	build_z50	FWREF
+build_open_gate_s80.py	4095	2026-11-05	S80: control build = S79 diagnostics on the working 4K width 4000.	build_z50	FWREF
+build_open_gate_s81.py	6104	2026-11-05	S81: S79 + RAM-gated single-IMP experiment for 4K record at width 3446.	build_z50	FWREF
+build_open_gate_s82.py	6404	2026-11-05	S82 / S82c: wide IMP IRQ journal (all groups, IMP state registers per event).	build_z50	FWREF
+build_open_gate_s83.py	4674	2026-11-05	S83: S82 with the 4K resizer output width 3440 (16 x 215) instead of 3446.	build_z50, capstone	FWREF
+build_open_gate_s84.py	11169	2026-11-05	S84: universal 4K video build - pipeline parameters written live over USB, no reflash per trial.	build_z50	FWREF
+build_open_gate_s85.py	5324	2026-11-05	S85: S84 + IMP tile count as a live USB parameter.	build_z50	FWREF
+build_open_gate_s86.py	4757	2026-11-05	S86: S85 + FEE2 word reads allowed in the image-pipeline MMIO blocks the firmware itself programs.	build_z50, capstone	FWREF
+build_open_gate_s87.py	4141	2026-11-05	S87: S86 + the 0x2020 unit's width record as a live USB parameter.	build_z50	FWREF
+build_open_gate_s88.py	3831	2026-11-05	S88: S87 + the IMP output rectangle as a live USB parameter.	build_z50	FWREF
+build_open_gate_s89.py	4988	2026-11-05	S89: S88 + the quarter/eighth-scale 4K record buffers as a live USB parameter.	build_z50	FWREF
+build_open_gate_s90.py	6239	2026-11-05	S90: S89 plus RAM breadcrumbs around native movie finalization calls.	build_z50	FWREF
+build_open_gate_s90r1.py	3252	2026-11-05	S90-r1 also traces native drain/wait before per-file finalization.		FWREF
+build_open_gate_s91.py	7482	2026-11-05	S91: S90-r1 plus a RAM journal of the per-frame completion path in CaptureService.		FWREF
+build_open_gate_s92.py	3789	2026-11-05	S92: S91-r1 plus ISP interrupt journal and an optional, USB-armed frame-end substitute.		FWREF
+build_open_gate_s93.py	3570	2026-11-05	S93: S92 plus a USB-armed substitute for the ISP stop interrupt.		
+build_open_gate_s94.py	4382	2026-11-05	S94: open-gate 3:2 4K baked into EG: square pixels, coded 3280x2160, no pasp, no live parameters.	build_z50	FWREF
+build_open_gate_s95.py	3485	2026-11-05	S95: S94 with step 8/5 on both axes and encoder width 3328 (26*128).		FWREF
+build_open_gate_s96.py	4744	2026-11-05	S96: S93 plus a USB-armed patch table for sensor setup frames: one build for every sensor value we want to compare.	the	
+build_open_gate_s97.py	2629	2026-11-05	S97: S94 with sensor window start 26: the fixed 12-row line pattern is gone, one byte changed.	build_z50	
+build_open_gate_s98.py	2496	2026-11-05	S98: S70R with sensor window start 26: anamorphic open gate 3840x2160 with pasp 56:65, no right band, no line pattern.	build_z50	FWREF
+build_open_gate_s99.py	3067	2026-11-05	S99: reference build, not open gate: S96 with the full-height chain back at stock bytes, USB debugger and FEE2 scan kept.	build_z50	FWREF
+build_s14_split.py	3317	2026-11-05	S14A/S14B: bisect the hardware-failed S14 into its two selector immediates.	build_safe, build_z50	FWREF
+build_usb_debug_s69.py	15330	2026-11-05	S69-dbg: S57 + three READ-ONLY service sub-commands on the Nikon PTP service channel.	build_z50	FWREF
+build_usb_debug_s70r.py	7724	2026-11-05	S70R: read-only debugger with measured movie predicate and data-phase recheck.		
+build_video_v3.py	5586	2026-11-05	Integrate three-profile record code into a Z50 EG research image.	build_video_v2, build_z50, z30_extensions	FWREF
+build_video_v4.py	8739	2026-11-05	Z50 C2.60 video research build v4: selectable 4K bitrate + raised time cap.	build_video_v2, build_z50, z30_extensions	FWREF
+build_video_v5.py	8903	2026-11-05	Z50 C2.60 video research build v5: three-row movie-quality menu.	build_z50	FWREF
+build_video_v6.py	4896	2026-11-05	Z50 C2.60 video research build v6: three bitrate profiles for 4K and Full HD.	build_z50	FWREF
+build_video_v8.py	2026	2026-11-05	Z50 C2.60 video research build v8: v7 with readable menu labels.	build_video_v7, build_z50	FWREF
+check_bake_coverage.py	5387	2026-11-08	Bake-completeness contract for open-gate builders (S119+ split-stage rule).	build_z50, capstone	FWREF
+collect_evidence.py	5099	2026-11-05	Record source provenance, issue context, and bounded local disassembly.	capstone, concurrent	FWREF
+compare_diag_registers.py	1396	2026-11-05	Compare register snapshots of several decoded stop-logger reports (read_diag_s20.py output).		
+compare_imp_blocks.py	2123	2026-11-05	Compare full IMP0/IMP1 register blocks: working S80 record vs S79 failure (S76 release copy).		
+compare_imp_capture.py	1990	2026-11-05	Compare hashed historical running IMP registers with an S78 release snapshot.		
+decompile_z50.ps1	2549	2026-11-05			FWREF
+desqueeze_open_gate.py	2284	2026-11-05	Restore correct proportions of an open-gate 4K clip (S45/S50 family).	av	
+dump_ptp_optable.py	3018	2026-11-05	Dump the Nikon PTP operation / service sub-command tables (0x1c-byte records).	build_z50	FWREF
+dump_resizer_records.py	2632	2026-11-05	Dump every ISP resizer (T2) record of the Z50, Z30, Z6 and Z7 EG images.		FWREF
+dump_service_table.py	1842	2026-11-05	Dump the EG service-name table: 0x18-byte rows, 16-byte truncated name + two words.		FWREF
+dump_t1_records.py	3501	2026-11-05	Dump every horizontal resizer (T1) record of the Z50/Z30/Z6/Z7 stock EGs.	build_z50, fractions	FWREF
+eg_atlas.py	12167	2026-11-05	Build a whole-image atlas of a decoded Z50 EG: calls, functions, literals, constants, strings.	numpy	FWREF
+eg_query.py	10532	2026-11-05	Query an EG atlas built by tools/eg_atlas.py.	capstone	FWREF
+eg_sibling.py	4310	2026-11-08	Query the sibling reconstruction data (reports/ghidra-typed-sibling/).		
+export_video_map.py	7624	2026-11-05	Export connected video limits, units, quality namespaces and candidate xrefs.	build_z50	FWREF
+extract_z6.py	2741	2026-11-05	Decrypt official Nikon Z6 C3.80 locally and extract its modules (reference only).	decrypt_firmware, numpy, z30_extensions	
+extract_z7.py	2660	2026-11-05	Decrypt official Nikon Z7 C3.80 locally and extract its modules (reference only).	decrypt_firmware, numpy, z30_extensions	
+fetch_tkernel_archive.py	2779	2026-11-05	Cache linked primary-source T-Kernel documentation with source URL and SHA.		
+find_calls.py	981	2026-11-05		numpy	
+find_flow.py	1694	2026-11-05	Candidate direct Thumb/ARM branches and literal pointers; not a reachability proof.	numpy	
+find_homologs.py	1238	2026-11-05			FWREF
+find_homologs_z7.py	3137	2026-11-05	Z7 C3.80 -> Z50 C2.60 homolog candidates for the z7-qemu live-view startup recipe.		FWREF
+find_service_ops.py	4062	2026-11-05	Does the Z50 EG contain the Nikon service-mode PTP channel found in Z6/Z7 C3.80?	build_z50	FWREF
+fov_edge_check.py	4152	2026-11-09	FOV registration of a 4K clip against an FHD clip of the same static scene + right-edge colour.	av, numpy	
+fps_timing_analysis.py	5793	2026-11-06	S111 Ф6c (П7 fps): sensor-timing register analysis from the S47/S48		
+fps_timing_cross_mode.py	7404	2026-11-06	S111 П7: cross-mode fps analysis of the NEW S48 camera journal		
+fps_timing_run3_diff.py	5751	2026-11-06	S111 П7 run 3: frame-rate diff of the run-3 S48 camera journal		
+ghidra_server.ps1	3281	2026-11-05	Control the whole-EG Ghidra run on a rented server. powershell -File tools/ghidra_server.ps1 upload   # entries.tsv + scripts + EG -> /opt/z50/in		FWREF
+grid_precise_fit.py	2862	2026-11-09	Precise row-grid fit of decoded MOV clips (S126): mean of 24 frames, relative high-pass row profile,	av, numpy	
+h264_sps.py	3445	2026-11-05	Minimal H.264 SPS parser/writer (enough for Nikon Z50 movie SPS templates).		
+inspect_code.py	1257	2026-11-05		capstone	
+inspect_firmware.py	5068	2026-11-05	Local, read-only firmware analysis. Never writes an installable update.	decrypt_firmware, numpy, z30_extensions	FWREF
+inspect_movie.py	4596	2026-11-05	Read-only summary of Nikon MOV/MP4 files: geometry, H.264 profile/level, bitrate.		
+make_z50_svd.py	15833	2026-11-05	Generate a research CMSIS-SVD for the Nikon Z50 (EXPEED 6, EG C2.60).		FWREF
+map_constants_z7.py	2603	2026-11-05	Map Z7 C3.80 setting/property immediates to Z50 C2.60 via homologous code sites.		FWREF
+open_gate_fix.py	3310	2026-11-05	Convert an S24 1080p open-gate movie into a playable 3:2 clip on the PC.	PIL, av, fractions	
+p1_diff_s112.py	4336	2026-11-07	S112 Захват 2 analysis: 4K30 vs 1080p30 live-record diff on S108 [К].		
+pack_emulator_kit.py	9241	2026-11-05	Pack the Z50 emulator sources, tools and documentation into one small zip.		
+pack_project_backup.py	4610	2026-11-05	Pack a complete, junk-free backup of the Z50 project into one zip.		FWREF BAK
+pack_release.py	4747	2026-11-05	Pack the emulator, tools, documents, decoded evidence and key EG builds into one clean zip.		
+pack_s111_changes.py	3035	2026-11-06	S111 delivery packer: only changed/new files relative to the extracted		
+probe_boot.py	2263	2026-11-05	Report where an unassisted ROM-start attempt stops in CPU-only Unicorn.	build_z50, unicorn	FWREF
+probe_header_immediates.py	5410	2026-11-05	Bounded Z50 seed search among nearby Thumb MOVW/MOVT constants.	build_z50	
+probe_z50_header.py	3582	2026-11-05	Bounded recovery attempt using observed Z50 header-key transform.	build_z50	
+read_capture_finish.py	2274	2026-11-05	Decode the CaptureService/BACKEND state saved by z50_sequence_capture (S90-r1).		
+read_diag_s20.py	6445	2026-11-05	Decode S20-diag WD*.BIN files from a card and evaluate the S15-S19 guards.		
+read_diag_s24.py	3040	2026-11-05	Decode S24-diag WD11B.BIN / WD12C.BIN: buffer pool table and heap window.		
+read_diag_s26.py	5217	2026-11-05	Decode S26-diag WT<s>.BIN files written by the background logger task.	PIL, numpy	
+read_diag_s28.py	8297	2026-11-05	Decode S28-diag WS<s>.BIN time series (layout in output/diag-s28/EG1630SX.json).	PIL, numpy	
+read_diag_s30.py	5029	2026-11-05	Decode S30-diag WG<k><z>.BIN: frame-buffer pool table over ~20 s.		
+read_diag_s31.py	4341	2026-11-05	Decode S31-diag WH<k><z>.BIN: per-slot memory fingerprints of every pool over ~20 s.		
+read_diag_s32.py	4159	2026-11-05	Decode S32-diag WR<k><z>.BIN: per-pool write rate, 33 ms samples (~8-9 s).		
+read_diag_s36.py	2549	2026-11-05	Decode S36-diag WHK<z>0.BIN: calls of the RAW-block writer 0x101159d8.		
+read_diag_s46.py	3367	2026-11-05	Decode S46-diag WD21B.BIN: registers, sensor mode records and the sensor serial		
+read_diag_s47.py	3096	2026-11-05	Decode S47-diag WSN20.BIN: sensor serial (channel 8) command journal.		
+read_diag_s48.py	3335	2026-11-05	Decode S48-diag WSN20.BIN (64 KiB): linear journal of sensor setup frames.		
+read_diag_s58.py	2700	2026-11-05	Validate an S58 log, export its resource image, and describe geometry inputs.		
+read_finish_trace.py	1686	2026-11-05	Decode S90/S90-r1 RAM boundaries; does not infer deadlock from one sample.		
+read_frame_journal.py	1581	2026-11-05	Decode the S91 frame journal from a z50_sequence_capture report. Order is logged order across two cores.		
+read_s77_irq.py	6279	2026-11-05	Decode a bounded S77 IRQ capture. Reads files only; never arms or contacts a camera.		
+read_s82_log.py	3623	2026-11-05	Decode the S82/S82c wide IMP IRQ journal from a z50_sequence_capture folder. Files only.		
+resizer_filter_model.py	4131	2026-11-05	Model of the EXPEED 6 vertical resizer polyphase filter (T2 record), fitted	fractions	
+s125_capture.py	4607	2026-11-09	One baseline recording plus read-only descriptor capture; never arm RAM overrides.	z122_session, z50_debug, z50_params, z50_ptp	
+s125_clip_audit.py	3969	2026-11-09	Full-file decode and reproducible, unretouched frame exports for S125 research.	PIL, av, numpy	
+s125_display_probe.py	3778	2026-11-09	Offline display-path byte evidence. Does not touch the camera or build images.	capstone, unicorn	FWREF
+s125_grid_measure.py	3902	2026-11-09	Normalized row-pattern measurements. Reports scene-confounded evidence, not a sensor diagnosis.	PIL, numpy, scipy	
+s125_inspect_camera.py	2023	2026-11-08	Bounded read-only S125 baseline: no camera properties or RAM are written.	z50_debug, z50_params, z50_ptp	
+s125_scaler_probe.py	9422	2026-11-09	S125 bounded native geometry experiment; no camera, QEMU, or firmware writes.	build_z50, capstone, unicorn	FWREF
+s128_pattern_scan.py	4371	2026-11-10	S128: find the band/comb period in any orientation, not only the known 27.94 / 55.88 / 7.14 rows.	av, numpy	
+s132_display_probe.py	2996	2026-11-10	Execute S131's actual display descriptor writer, offline; never touches USB.	unicorn	
+s59_probe_check.py	2513	2026-11-05	Judge an S59 probe MOV: did the last ISP scaler obey a 3328-wide descriptor?	av, numpy	
+scan_service_handlers.py	263	2026-11-05	Classify the 146 Nikon service sub-command handlers of the Z50 service table.		
+validate_camera_movie.py	3468	2026-11-05	Decode every video frame of a saved camera object; no camera access.	av	
+verify_header_logic.py	2696	2026-11-05	Test stock Z50 digest verification with explicitly synthetic seed/payloads.	build_z50	FWREF
+verify_menu_addresses.py	1977	2026-11-05	Check Z50 page contracts through native page registration/lookup helpers.	z50_addresses	FWREF
+verify_native_labels.py	2213	2026-11-05	Pass v3 Russian labels through Z50's original Unicode text routine.	z50_addresses	FWREF
+verify_open_gate.py	4554	2026-11-05	Evidence for an actual selected EG: inherited UI + recording + capture/ISP.	build_safe, build_z50, capture_packet_lab, isp_selection_lab, recording_lab	FWREF
+verify_safe_s12.py	1848	2026-11-05	Verify S12 (EG1630SC.BIN): three-row Movie quality page and 0xb04 rates.	build_safe, build_z50	FWREF
+verify_safe_s8.py	3541	2026-11-05	Unicorn check of the S8 4K-normal hook against the stock record reader.	build_safe, build_z50	FWREF
+verify_video_v2.py	11090	2026-11-05	Native logic regressions, with service substitutions explicitly reported.	build_video_v2, build_z50, unicorn	FWREF
+verify_video_v3.py	4227	2026-11-05	Execute the integrated EG entry point, not a separately loaded ARM demo.	build_z50, unicorn	FWREF
+verify_video_v4.py	4239	2026-11-05	Verify v4: integrated bitrate reader + per-mode structural recording caps.	build_z50	FWREF
+verify_video_v5.py	10466	2026-11-05	Verify v5: three-row quality menu on top of the v4 video changes.	build_z50, unicorn, z50_addresses	FWREF
+verify_video_v6.py	5290	2026-11-05	Verify v6: 4K and Full HD bitrate profiles plus the v5 three-row menu.	build_z50, unicorn	FWREF
+verify_video_v7.py	5463	2026-11-05	Verify v7: "Movie quality" is available in 4K; every other rule unchanged.	build_video_v7, build_z50, unicorn	FWREF
+verify_video_v8.py	2962	2026-11-05	Verify v8: v7 behaviour with ASCII labels on the 8-bit text-slot path.	build_z50	FWREF
+verify_z50.py	4221	2026-11-05	Execute native Z50 index + copy + ARM memcpy in Unicorn for every mode.	build_z50, unicorn	FWREF
+video_geometry_report.py	3442	2026-11-05	Distinguish coded H.264 dimensions from MOV display geometry, read-only.		
+video_profiles_lab.py	2177	2026-11-05	Three-choice ARM prototype. Not wired into the camera's menu or flash map.	build_z50, keystone	
+z50_keycodec.py	2411	2026-11-12	Key map of the Z50 from the stock key codec 0x10245fd6 (family 2 frame -> decoded state), run in Unicorn.	unicorn	
+z50_msgscan.py	848	2026-11-12	Literal words in the stock EG in a given range, with the function (INDEX.csv) that holds each.		USERPATH FWREF
+z50_native.py	2754	2026-11-05	Bounded native Z50 ARM execution. No sensor, encoder, RTOS or SD model.	build_z50, unicorn	

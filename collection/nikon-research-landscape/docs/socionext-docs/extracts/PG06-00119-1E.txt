@@ -1,0 +1,4653 @@
+
+===== page 1 =====
+Custom SoC(ASIC)
+
+===== page 2 =====
+Improve the value of your products with 
+We have a full line-up of application-specific standard products (ASSPs) 
+geared toward the consumer, industrial, and automotive markets. 
+We also provide development services for custom SoCs according to 
+your unique specifications. Our custom SoC development ranges flexibly 
+from development based on our ASSP assets to fully customized 
+development, meeting your needs with regard to performance, electric 
+power, and downsizing.
+
+===== page 3 =====
+Socionext's system LSI solutions.
+１
+２
+３
+４
+５
+６
+Custom SoC Solution
+Development Support Service (Design Express™)
+Subsystem Service
+IP Macro Service
+Design Technology
+Manufacturing Technology Package
+1
+8
+16
+25
+32
+39
+C O N T E N T S
+
+===== page 4 =====
+1
+High
+performance
+processor
+technology
+High-speed
+analog technology
+(SerDes/
+ADC/DAC)
+Large-scale
+high-speed
+LSI design
+technology
+Low power
+CMOS
+RF design
+technology
+High
+performance
+implementation
+technology
+Low power
+consumption
+LSI design
+technology
+High
+compression
+/low delay
+codec
+High quality
+image and
+high sound quality
+technology
+2D/3D
+graphics
+display
+cores
+Image
+processors
+VR/AR
+Image
+recognition
+Socionext's ASSP Products/Core Technologies
+Custom SoC Solution
+Our custom SoCs achieve downsizing, power saving, and cost reduction by integrating functional 
+components. By incorporating value (functionality) that has yet to be commercialized, we help differentiate 
+your products. With our wealth of IPs and subsystems, we fully utilize our design services for development 
+support and our leading SoC design technology to optimize our products to your specification 
+requirements, and provide high-quality and optimized custom SoCs.
+System LSI solutions that offer new value
+
+===== page 5 =====
+Custom SoC
+Custom SoC Solution
+2
+Customer's Products
+On-vehicle
+electronic
+devices
+Original SoC
+Custom SoC
+Solutions
+Customer's
+logic ideas
+Mobile
+communication
+devices
+OA
+network
+devices
+Industrial
+amusement
+devices
+Digital
+audio visual
+devices
+Developing a custom SoC based on an ASSP with a proven track record in the market not only makes it easy to 
+design the components surrounding the CPU and the subsystems. It also has the advantage of easier development 
+and evaluation because related software is also already provided.
+Solution for Development Based on Existing Products
+Socionext's ASSP products for
+various purposes
+Combining extracted functional IP
+and customer's logic
+ASSP-based custom SoC
+8K/4K/2K TV
+2K-4K/8K converter
+Security camera
+Digital camera
+Mobile camera
+AV codec
+General-purpose processor
+AI processor
+Arm peripheral reference
+Standard I/F, including
+USB, SD, GMAC, and DDRC
+Extract
+functional
+IPs
+Application
+IP
+Application
+IP
+Customer's
+logic
+Customer's
+logic
+Standard IP
+Standard IP
+
+===== page 6 =====
+3
+Benefits of ASSP-based Development
+Where a product is designed based on our ASSP product, the development period will be six months shorter than 
+that by conventional design. We achieve this rapid time-to-market by shortening the hardware design period for SoC 
+development and by developing software in advance.
+・ Delivery time of sample SoC 
+: Six months ahead of schedule
+・ Advance development of software : Eight months ahead of schedule
+・ Product shipping 
+: Six months ahead of schedule
+Example of ASSP-based Development
+This section introduces one example of ASSP-based development.
+① Extracting necessary application IP from ASSP
+We extract application IPs which are required for customer's development from our proven ASSP.
+② Combining base platform and extracted application IP
+After cutting down unnecessary IPs and Interfaces from base platform, then we combine this optimise platform 
+and extracted application IP.
+Socionext's ASSP products
+8K/4K/2K TV
+2K-4K/8K converter
+Security camera
+Digital camera
+Mobile camera
+AV codec
+General-purpose processor
+AI processor
+Extract
+functions
+required for
+applications
+Application IP
+Specification
+Logic design/verification ES manufacturing
+Specification Logic design and verification ES manufacturing
+Specification Advance evaluation/development
+HW
+SW
+HW
+SW
+Full Custom Development
+ASSP
+-based Development
+Advance development of software:
+Eight months ahead of schedule
+Specification
+Software development
+Shortening period for CPU 
+peripheral design/verification
+Six month 
+earlier for ES out
+Software development
+CPU and Memory IF Block 
+I2S
+MIPI
+MIPI
+Multimedia Engine
+PCIe
+USB
+Host
+SDIO
+High Speed IO
+Media Processing Block
+System Control Block
+CCI （Cache Coherent Interconnect）
+Arm®
+Cortex™-A15
+Arm® Neon™
+L1 Cache
+L2 Cache
+Arm®
+Cortex™-A15
+Arm® Neon™
+L1 Cache
+Arm®
+Cortex™-A7
+Arm® Neon™
+L1 Cache
+Arm®
+Cortex™-A7
+Arm® Neon™
+L1 Cache
+L2 Cache
+Arm®
+Mali™-T624
+L2 Cache
+LCDC
+DDR
+System
+CTRL
+GPIO
+I2C
+UART
+SPI
+eMMC
+NOR
+GbE
+NAND
+USB
+Device
+Cut
+down
+CPU and Memory IF Block 
+I2S
+MIPI
+MIPI
+Multimedia Engine
+PCIe
+USB
+Host
+SDIO
+High Speed IO
+Media Processing Block
+System Control Block
+CCI （Cache Coherent Interconnect）
+Arm®
+Cortex™-A15
+Arm® Neon™
+L1 Cache
+L2 Cache
+Arm®
+Cortex™-A15
+Arm® Neon™
+L1 Cache
+Arm®
+Cortex™-A7
+Arm® Neon™
+L1 Cache
+Arm®
+Cortex™-A7
+Arm® Neon™
+L1 Cache
+L2 Cache
+Arm®
+Mali™-T624
+L2 Cache
+LCDC
+DDR
+System
+CTRL
+GPIO
+I2C
+UART
+SPI
+eMMC
+NOR
+GbE
+NAND
+USB
+Device
+Application IP
+
+===== page 7 =====
+Custom SoC
+Custom SoC Solution
+4
+③ Adding your special functions to differentiate from others
+By adding your special functions to differentiate from others, your special SoC design is now created.
+④ Evaluating and verifying functions, performance, and power
+The functions, performance, and power can be evaluated and verified using a dedicated hardware emulator at 
+approximately 1000 times as fast as an HDL simulator.
+For your software development, we provide a prototype environment such as an FPGA board and CPU board. This 
+allows customers to develop software before manufacturing SoC.
+ 
+⑤ PCB (printed circuit board) co-design
+Implementing high-speed components (DDR, PCIe, USB, etc.) and SoC on a PCB tends to cause a electrical issue 
+such as electromagnetic noise, crosstalk, and clock jitter. We analyze such issue creating PCB prototype and offer 
+proposed measures.
+This reduces risk associated with developing a PCB and thereby reduces cost for PCB design and manufacturing.
+Full Custom Development
+To achieve the best performance of your SoC, we have full custom development option that allows you to customize as you 
+like. For your full custom SoC development, we fully support for 1. proposing system architecture, 2. providing subsystem and a 
+various of IPs, 3. optimized CPU peripheral design, and 4. system verification by hardware emulator and FPGA prototype. We also 
+provide a device driver development service under contract as part of our software development support.
+Application IP
+Special
+functions
+of customer's
+product
+New SoC
+CPU and Memory IF Block 
+I2S
+MIPI
+MIPI
+Multimedia Engine
+PCIe
+USB
+Host
+SDIO
+High Speed IO
+Media Processing Block
+System Control Block
+CCI （Cache Coherent Interconnect）
+Arm®
+Cortex™-A15
+Arm® Neon™
+L1 Cache
+L2 Cache
+Arm®
+Cortex™-A15
+Arm® Neon™
+L1 Cache
+Arm®
+Cortex™-A7
+Arm® Neon™
+L1 Cache
+Arm®
+Cortex™-A7
+Arm® Neon™
+L1 Cache
+L2 Cache
+Arm®
+Mali™-T624
+L2 Cache
+LCDC
+DDR
+System
+CTRL
+GPIO
+I2C
+UART
+SPI
+eMMC
+NOR
+GbE
+NAND
+USB
+Device
+Application IP
+Special
+functions
+of customer's
+product
+New SoC
+Hardware
+emulator
+Software can be developed prior to a 
+manufacturing SoC by our provided 
+FPGA board and CPU(Linux BSP) board.
+Functions, performance, 
+power are evaluated by 
+hardware emulator.
+CPU and Memory IF Block 
+I2S
+MIPI
+MIPI
+Multimedia Engine
+PCIe
+USB
+Host
+SDIO
+High Speed IO
+Media Processing Block
+System Control Block
+CCI （Cache Coherent Interconnect）
+Arm®
+Cortex™-A15
+Arm® Neon™
+L1 Cache
+L2 Cache
+Arm®
+Cortex™-A15
+Arm® Neon™
+L1 Cache
+Arm®
+Cortex™-A7
+Arm® Neon™
+L1 Cache
+Arm®
+Cortex™-A7
+Arm® Neon™
+L1 Cache
+L2 Cache
+Arm®
+Mali™-T624
+L2 Cache
+LCDC
+DDR
+System
+CTRL
+GPIO
+I2C
+UART
+SPI
+eMMC
+NOR
+GbE
+NAND
+USB
+Device
+Reflection
+Cross Talk
+SSO
+Clock
+Jitter
+EMS
+EMI
+EMI
+EMS
+SSO
+Reflection
+Cross Talk
+Clock
+Jitter
+SI
+PI
+EMC
+
+===== page 8 =====
+5
+System-
+level
+design
+Issue definition
+Requirement specification formulation
+Development planning
+System specification formulation
+System-level design
+Function verification
+Logic synthesis
+Verification
+Design planning
+Test circuit
+insertion
+Creating
+prototyping board
+FPGA
+fitting
+Board selection/
+New development
+FPGA
+prototyping
+Standard Design and Development Flow
+Customer’s part
+Socionext’s part
+Software design
+and
+development flow
+Specification
+formulation
+Test design
+OS migration
+Boot development
+Driver development
+App
+development
+PCB
+Specification
+formulation
+PCB
+prototyping
+PCB
+design
+Creating evaluation
+board with ES
+Evaluating evaluation
+board with ES
+Test pattern
+generation
+Gate
+simulation
+Layout
+Variation timing
+analysis
+Crosstalk
+noise analysis
+Physical
+verification
+Power rail
+analysis
+Power
+consumption
+analysis
+Sample shipment
+Mass-production shipment
+Lithography
+verification
+Algorithm design
+C rewriting
+High-level synthesis
+RTL design
+Front-
+end
+design
+Back-end
+design
+DFT
+Sign-off
+Planning
+Specification
+Logic Design
+Logic
+Synthesis
+Physical
+Design
+Verification
+Manufacture/
+Testing/Shipment
+Packaging
+Package
+selection
+Package
+prototyping
+Package
+design
+Custom SoC Solution Map
+At Socionext, we apply an optimized flow according to the features of the SoC to be developed, according to the following design flow.
+
+===== page 9 =====
+Custom SoC
+Custom SoC Solution
+6
+Interface with Customer
+Contents
+Consulting
+service
+Provision
+of subsystems
+Provision
+of IP
+Design
+technology
+SoC logic design service 
+▼
+ 
+▼
+ 
+▼
+ 
+P.11
+High-level synthesis 
+support service
+ 
+▼
+ 
+▼
+ 
+▼
+ 
+P.10
+High-speed logic verification service 
+▼
+ 
+▼
+ 
+▼
+ 
+P.12
+Virtual environment 
+creation service
+Provision of ASSP
+design asset
+ 
+▼
+ 
+▼
+ 
+▼
+ 
+P.09
+Brainstorming
+Customer
+Customer
+Socionext
+Socionext
+Customer
+Socionext
+Software development service 
+▼
+ 
+▼
+ 
+▼
+ 
+P.15
+Prototype board development service 
+▼
+ 
+▼
+ 
+▼
+ 
+P.13
+LPB co-design support service 
+▼
+ 
+▼
+ 
+▼
+ 
+P.14
+UPF
+・
+CPF 
+▼
+ 
+▼
+ 
+▼
+ 
+P.34
+Consulting service
+Low power consumption technology 
+▼
+ 
+▼
+ 
+▼
+ 
+P.33
+Provision of front design kit 
+▼
+ 
+▼
+ 
+▼
+ 
+P.32
+Provision of subsystems 
+▼
+ 
+▼
+ 
+▼
+ 
+P.16
+Provision of IP 
+▼
+ 
+▼
+ 
+▼
+ 
+P.25
+LPB co-design 
+▼
+ 
+▼
+ 
+▼
+ 
+P.37
+Mode-corner 
+optimization  
+▼
+ 
+▼
+ 
+▼
+ 
+P.36
+Physical aware 
+synthesis
+ 
+▼
+ 
+▼
+ 
+▼
+ 
+P.36
+ 
+▼
+ 
+▼
+ 
+▼
+ 
+P.36
+Packaging/
+manufacturing technology
+Consideration of 
+design method
+Algorithm design 
+support
+Specification
+I/F
+RTL
+I/F
+Netlist
+I/F
+Planning
+Specification
+Logic Design
+Logic
+Synthesis
+Physical
+Design
+Verification
+Manufacture/
+Testing/Shipment
+Development 
+support service
+▼
+ 
+▼
+ 
+▼
+ 
+P.39
+Power supply/
+crosstalk analysis
+
+===== page 10 =====
+7
+User Interface
+Socionext provides the three types of basic design interface shown below. The optimal combination of customers' 
+design assets and our design technologies improves the efficiency of SoC development projects. We also provide 
+a design flow that incorporates upstream verification and FPGA prototyping, supporting ever higher-quality projects 
+and shorter development periods.
+Three Types of Development Interface
+Customer
+Socionext
+Specification
+I/F
+Customer
+Socionext
+RTL I/F
+Customer
+Socionext
+Netlist I/F
+Socionext’s
+part
+Planning
+Specification
+Logic Design
+Logic Synthesis
+Physical Design
+Verification
+Manufacture/Testing/
+Shipment
+Customer’s
+part
+・Specification interface
+The specification interface method is used to interface with the customer based on the SoC design specifications. 
+The customer will prepare a design specification document for the SoC to be developed. We will create an SoC 
+development specification document based on those specifications, verify the logic design, and take care of 
+everything right through to delivery of the SoC.
+・Interface RTL
+The interface RTL method is used to interface with the customer based on design data (RTL) created by the 
+customer through functional design. The customer will perform functional design through to verifying RTL. We will 
+examine the test specifications, build a test circuit, and manage all processes through to SoC delivery.
+・Netlist interface
+The netlist interface method is used to interface with the customer based on a netlist composed of our cells. The 
+customer will perform tasks up to logic synthesis for netlist creation.
+
+===== page 11 =====
+Custom SoC
+Development Support Service
+8
+This design service provides you with consistent development support for everything from system specification to 
+evaluation, as well as for PCB design, in every facet of custom SoC development. This service enables you to focus 
+on your product development while shortening the development period, reducing risks associated with reworking, 
+improving product quality, and reducing power consumption.
+Development Support Service (DesignExpress™)
+Development Support Service (DesignExpress™)
+Spec fix
+Tape-out
+Evaluation sample
+Development complete
+Review
+specs
+RTL design/implementation design
+Production
+Software development, system verification
+Effectiveness of
+period-shortening:
+3 to 6 months
+Use case fix/software
+development in advance
+Performance analysis
+SoC logic verification/
+software development
+Software development
+Example of Custom SoC Development Schedule
+Use case fix/
+software development
+in advance
+Performance
+analysis
+SoC logic verification/
+software development
+（～4MHz）
+Software
+development
+（～50MHz）
+Prototype
+development
+High-speed
+logic verification
+SoC logic design
+Set up virtual
+environment
+Design service
+Development stage
+Development Stages and Design Services
+
+===== page 12 =====
+9
+Virtual environment creation service (Cedar™-ESL)
+When considering SoC specifications and architecture, you only need to choose the services you actually need. 
+Select from the following four menu items from the virtual environment creation service.
+・ Virtual environment creation service for feasibility studies
+・ Environment for measuring detailed bus architecture performance + Performance evaluation
+・ Environment for advance development of software
+・ Environment for software-driven performance evaluation
+Advance development of
+software
+Software driven
+performance evaluation
+Architecture performance
+evaluation
+・Software development
+・Rough architecture design
+・Use case extraction
+・Detailed architecture design
+CPU
+DMA
+IP
+MEM
+TIM
+IRC
+SW
+CPU
+DMA
+FPGA
+(RTL)
+SCEMI-I/F
+SCEMI-I/F
+Cross Bar
+MEM
+TIM
+IRC
+SW
+BUS
+CPU
+DMA
+IP
+MEM
+TIM
+IRC
+SW
+BUS
+Determine software
+architecture,IPs to use,
+memory mapping, and data flow
+Determine bus width, frequency,
+bus architecture
+Determine detailed 
+configuration, cross-bar and 
+number of FIFO stages.
+BUS
+Service Category
+Service Description
+Item Submitted by Customer
+Deliverable from Socionext (Example)
+Provide of development 
+environment for advance 
+development of software
+A virtual platform for 
+software development is 
+provided
+Block diagram
+Block functional 
+specification
+High-speed virtual platform
+(for software development)
+Provide of environment for 
+software driven performance 
+evaluation
+A virtual platform 
+for software driven 
+performance evaluation is 
+provided
+Block diagram
+Block functional 
+specification
+Software scenario
+High-speed virtual platform
+(for architecture design)
+Provide of environment 
+for detailed architecture 
+performance evaluation
+A virtual platform for 
+architecture performance 
+evaluation is provided.
+Performance is measured
+Architecture construction
+diagram
+Evaluation scenario
+High-accuracy virtual platform
+Performance measurement 
+report
+
+===== page 13 =====
+Custom SoC
+Development Support Service
+10
+High-level synthesis support service (Cedar™-HLS)
+The high-level synthesis support service rewrites source code and provides a library that can be synthesized with that code. 
+This tunes your source code into a high-level language (SystemC/C/C++) for adaption to the applicable process technology. 
+After checking the consistency between the high-level synthesis results and the process technology to be used, we 
+provide you with rewritten source code and the like.
+Service Category
+Service Description
+Item Submitted by Customer
+Deliverable from Socionext (Example)
+Handing off of RTL 
+designed with high level 
+synthesis RTL hand-off
+Rewriting of a language in 
+accordance with the tool
+Rewriting of a language in 
+accordance with constraints
+Functional specifications
+Constraint conditions
+High level language
+Rewritten high level language
+Library for high level synthesis
+RTL designed with high level 
+synthesis
+RTL Rule Set
+Netlist
+Customer's tasks
+Socionext's tasks
+RTL Style Check
+Logic synthesis
+RTL
+Style Check
+Equivalence verification
+Placement and routing
+High level synthesis optimization/verification
+Performance report option
+(Timing)
+Code, high level synthesis
+constraints, verification report
+Specifications, test bench
+Verification/high level synthesis
+Logic synthesis
+Placement and routing
+Provided
+RTL hand-off
+Cedar™-HLS service
+Netlist hand-off
+Algorithm 
+C/C++
+High level synthesizable
+C/C++
+Library
+RTL
+Netlist
+Cedar™-HLS Service Outline
+
+===== page 14 =====
+11
+SoC logic design service
+With the SoC logic design service, Socionext will do the logic design on your behalf. In addition to complete SoC design, 
+we can also do partial design. By combining various functional macros that we handle, we provide design data that best 
+suits your system. Note that design data includes a functional specification document, RTL, and a verification report.
+SoC Logic Design Outline
+Specification
+design
+Customer's
+logic system
+requirements
+Reference design
+Socionext's
+design assets
+Customer's
+logic review
+&
+approval
+Functional macros
+Operation patterns
+SoC specifications
+　CPU, IP
+　Bus configuration
+Verification plan
+　Verification method
+　Operation scenario
+RTL design
+Construction of
+design environment
+  Test bench
+  scenario
+Functional verification
+Performance verification
+Customer's
+logic review
+&
+approval
+Verification
+specifications
+Verification
+result reports
+Application Example of SoC Logic Design Service
+Software block diagram
+Mass storage
+class
+TCP/IP
+protocol stack
+USB HOST
+driver
+②
+①
+①
+②
+Ethernet
+driver
+Memory map
+CPU selection
+Cache capacity
+SRAM capacity
+Bus topology
+FIFO, QoS
+Command queue
+FIFO, QoS
+HW/SW
+coordination
+Resistor
+ReMAP control
+Dedicated
+hardware
+assist line
+TCM
+FLASH
+I/O
+SRAM
+DRAM
+CPU
+CPU Block
+Storage Block
+MEMC
+DMAC
+SRAM
+Network
+Network Block
+Inter Connect (AXI/AHB/APB)
+DRAM Block
+Security
+GMAC
+PCIe
+UDL-A
+UDL-B
+USB
+DDR
+Controller
+SDIO
+Extract functions required for applications
+RTOS
+User Block
+Proposal on optimized
+performance, energy-saving, and cost combination
+based on the balance between hardware and software!
+Service Category
+Service Description
+Item Submitted by Customer
+Deliverable from Socionext (Example)
+SoC Logic Design
+Specification design
+Requirement specifications
+  Macros to be installed
+  Use cases
+  Functional and performance
+  requirements
+SoC specifications
+RTL design
+RTL
+RTL verification
+Verification specifications,result 
+reports
+
+===== page 15 =====
+Custom SoC
+Development Support Service
+12
+High-speed logic verification service (Cedar™-EMU)
+The high-speed logic verification service uses emulators and the like to perform high-speed logic verification and 
+compute SoC power consumption. We can prototype a circuit by mapping a circuit of the system to be developed to 
+an emulator. It can also compute your proposed system's power consumption. Since the emulator runs 500 to 1,000 
+times faster than a software simulator, you can significantly reduce verification time.
+design
+RTL
+Verification
+data
+Result
+collection
+Created with
+Created with
+Created with
+Created with
+④Verification
+①Formulation of verification
+　specifications
+③Preparation of verification
+　data
+②Construction of verification
+　environment
+CPU, etc.
+Simulator
+(ISS)
+Input RAM
+CPU, etc.
+Actual chip
+0
+100
+200
+300
+400
+500
+600
+700
+262
+282
+302
+323
+343
+363
+384
+Time[ms]
+Power consumption[mW]
+SDRAM bandwidth occupancy rate
+P-VOP
+P-VOP
+P-VOP
+P-VOP
+I-VOP
+100%
+50%
+0%
+80%
+50ms
+Software
+(Created with 
+Cedar®-ESL)
+Verification
+data
+design
+RTL
+Output RAM
+Cedar ™-EMU Service Outline
+＜Simulation environment＞
+＜Emulation environment＞
+Power consumption analysis
+Performance analysis with bus monitor
+Software debugging with ICE
+Service Category
+Service Description
+Item Submitted by Customer
+Deliverable from Socionext (Example)
+Chip level verification
+Formulation of verification specifications
+Creation of verification data
+Construction of verification environment
+verification
+Outline block diagram
+Design data (RTL or netlist)
+Input/expected value data
+Verification specifications
+Verification data
+Emulation verification results
+System level 
+verification
+System level verification using
+software developed in an ESL
+environment
+Design data (RTL or netlist)
+Input/expected value data
+Test programs
+Emulation verification 
+environment
+Verification result reports
+Power consumption 
+reduction
+Measurement of power 
+consumption
+Power measurement 
+program
+Reports on results of power
+consumption measurement
+
+===== page 16 =====
+13
+Prototype Board Development Service (Cedar™-PROT)
+The prototype board development service provides a prototype board for system-level verification and advance 
+development of software. By implementing an IP equivalent to the IP to be installed on the system on an FPGA, this service 
+provides a board that is equivalent to the target system. Since we can perform system-level verification and advanced 
+software development before the SoC is completed, you can improve its quality and shorten the development period.
+Arm
+（EVA chip）
+Arm
+（EVA chip）
+ROM
+RAM
+FPGA
+（User）
+FPGA
+（Custom SoC IP）
+I/F
+Logic design based on presented
+specifications
+Semi-custom board
+FPGA prototype board
+Record of applications of Cedar™-PROT
+Prototype development using
+custom SoC IP
+IP verification with implemented driver
+Software platform can be provided
+Printed board design
+supporting high-speed
+interface
+System development that
+enables verification
+on actual equipment
+custom SoC
+custom SoC
+Software development technology
+High equivalence with
+custom SoC
+Custom SoC/FPGA design technology
+Arm core can also be implemented
+Board design
+technology
+　・ Controller custom SoC for network  
+・ Image processing custom SoC for documents
+　・ Custom SoC for measuring instruments ・ Many others
+Service Category
+Service Description
+Item Submitted by Customer
+Deliverable from Socionext (Example)
+System level verification
+Provide of a prototype 
+board
+Requirement specifications
+(specified circuit information,etc.)
+Board unit
+Board specifications
+FPGA ROM data
+
+===== page 17 =====
+Custom SoC
+Development Support Service
+14
+LPB Co-design Support Service (PLACATE™)
+The LPB co-design support service analyzes noise and supports countermeasures based on an integrated LSI and Board 
+model that help you to significantly shorten the system development period and reduce costs through reduced BOM.
+By applying this service from the upstream phase of LSI design and Board design, we help to cut your design time 
+by reducing the amount of LSI and Board design rework that needs to be done, thereby improving their systems and 
+significantly shrinking the evaluation workload.
+Reflection
+Cross Talk
+SSO
+Clock
+Jitter
+EMS
+EMI
+EMI
+EMS
+SSO
+Reflection
+Cross Talk
+Clock
+Jitter
+SI
+PI
+EMC
+PLACATETM Service Description
+Deliverable (Example)
+1.LPB design solution
+2.Core PI solution
+3.Advanced PI solution
+4.EMC design solution
+5.DDRx solution
+6.SerDes solution
+7.LVCMOS solution
+8.Board DRC solution
+1.Reference design
+2.DC-DC converter, report of 
+   LPB integrated analysis results
+3.Reduce no. of parts by 
+   centralizing power sources
+4.Report of EMC analysis results
+5.DDRx analysis report/simulation kit
+6.SerDes analysis report/simulation kit
+7.LVCMOS analysis report/IBIS model
+8.Socionext's proprietary DRC rule database
+Structure of Simulation Kit
+Reference Design
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+A
+USB_I
+CLK
+USB_V
+DU
+USB_
+RX_P
+USB_V
+DN
+USB_T
+X_P
+USB_V
+SN
+A
+B
+USB_V
+SU
+USB_V
+DU
+USB_
+RX_N
+USB_V
+DN
+USB_T
+X_N
+USB_V
+SN
+B
+C
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+USB_V
+SN
+USB_V
+SN
+C
+D
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+D
+E
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+E
+F
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+F
+G
+G
+H
+H
+J
+J
+K
+K
+L
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+L
+M
+USB_V
+SU
+USB_V
+SN
+USB_V
+DN
+M
+N
+N
+P
+P
+R
+R
+T
+T
+U
+U
+V
+V
+W
+W
+Y
+Y
+AA
+AA
+AB
+AB
+AC
+AC
+AD
+AD
+AE
+AE
+AF
+AF
+AG
+AG
+AH
+AH
+AJ
+AJ
+AK
+AK
+AL
+AL
+AM
+AM
+AN
+AN
+AP
+AP
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+TopView Ball Pitch=1.0mm
+Chip Size:6.00
+×6.00mm
+■WireBonding
+位置
+3段Wire
+Signal/VDN/VDU:Wire
+長≒3.0mm
+VSU:Wire
+長≒2.0mm
+VSN/VSU:Wire
+長≒1.5mm
+Signal/VDN/VDU
+VSU
+VSN/VSU
+■Ball数
+・VSN：15
+・VSU：7
+・VDN：3
+・VDU：2
+・CLK：1
+・DATA：2ペア
+計：32Ball
+■JEDEC.pin.M21
+のVDNについて
+USBマクロ以外の配線によって困難な場合に
+はVDNにしなくとも良い。その代わりとして
+JEDEC.pin.L21
+にVDNをアサインする
+Simulation Kit
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+A
+USB_I
+CLK
+USB_V
+DU
+USB_
+RX_P
+USB_V
+DN
+USB_T
+X_P
+USB_V
+SN
+A
+B
+USB_V
+SU
+USB_V
+DU
+USB_
+RX_N
+USB_V
+DN
+USB_T
+X_N
+USB_V
+SN
+B
+C
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+USB_V
+SN
+USB_V
+SN
+C
+D
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+D
+E
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+E
+F
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+F
+G
+G
+H
+H
+J
+J
+K
+K
+L
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+L
+M
+USB_V
+SU
+USB_V
+SN
+USB_V
+DN
+M
+N
+N
+P
+P
+R
+R
+T
+T
+U
+U
+V
+V
+W
+W
+Y
+Y
+AA
+AA
+AB
+AB
+AC
+AC
+AD
+AD
+AE
+AE
+AF
+AF
+AG
+AG
+AH
+AH
+AJ
+AJ
+AK
+AK
+AL
+AL
+AM
+AM
+AN
+AN
+AP
+AP
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+TopView Ball Pitch=1.0mm
+Chip Size:6.00
+×6.00mm
+■WireBonding
+位置
+3段Wire
+Signal/VDN/VDU:Wire
+長≒3.0mm
+VSU:Wire
+長≒2.0mm
+VSN/VSU:Wire
+長≒1.5mm
+Signal/VDN/VDU
+VSU
+VSN/VSU
+■Ball数
+・VSN：15
+・VSU：7
+・VDN：3
+・VDU：2
+・CLK：1
+・DATA：2ペア
+計：32Ball
+■JEDEC.pin.M21
+のVDNについて
+USBマクロ以外の配線によって困難な場合に
+はVDNにしなくとも良い。その代わりとして
+JEDEC.pin.L21
+にVDNをアサインする
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+A
+USB_I
+CLK
+USB_V
+DU
+USB_
+RX_P
+USB_V
+DN
+USB_T
+X_P
+USB_V
+SN
+A
+B
+USB_V
+SU
+USB_V
+DU
+USB_
+RX_N
+USB_V
+DN
+USB_T
+X_N
+USB_V
+SN
+B
+C
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+USB_V
+SN
+USB_V
+SN
+C
+D
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+D
+E
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+E
+F
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+F
+G
+G
+H
+H
+J
+J
+K
+K
+L
+USB_V
+SU
+USB_V
+SN
+USB_V
+SN
+L
+M
+USB_V
+SU
+USB_V
+SN
+USB_V
+DN
+M
+N
+N
+P
+P
+R
+R
+T
+T
+U
+U
+V
+V
+W
+W
+Y
+Y
+AA
+AA
+AB
+AB
+AC
+AC
+AD
+AD
+AE
+AE
+AF
+AF
+AG
+AG
+AH
+AH
+AJ
+AJ
+AK
+AK
+AL
+AL
+AM
+AM
+AN
+AN
+AP
+AP
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+TopView Ball Pitch=1.0mm
+Chip Size:6.00
+×6.00mm
+■WireBonding
+位置
+3段Wire
+Signal/VDN/VDU:Wire
+長≒3.0mm
+VSU:Wire
+長≒2.0mm
+VSN/VSU:Wire
+長≒1.5mm
+Signal/VDN/VDU
+VSU
+VSN/VSU
+■Ball数
+・VSN：15
+・VSU：7
+・VDN：3
+・VDU：2
+・CLK：1
+・DATA：2ペア
+計：32Ball
+■JEDEC.pin.M21
+のVDNについて
+USBマクロ以外の配線によって困難な場合に
+はVDNにしなくとも良い。その代わりとして
+JEDEC.pin.L21
+にVDNをアサインする
+Measurement
+Simulation
+Stimulus
+Ball Assign
+Board Guide
+Sim Result
+Eye Mask
+Rx Model
+Board Artwork
+Bit Pattern
+Tx Model
+IBIS-AMI
+IBIS-AMI
+S-Para 
+S-Para 
+S-Para 
+S-Para 
+PKG 
+Model
+Board
+Model
+Compliance
+Cable+BP
+Simulation Deck
+Design Flow Image
+・Identiﬁcation of issues through integrated LPB analysis
+・Feedback to LPB design
+During custom LSI development
+Prototyping
+Actual design
+After custom LSI development
+LSI design
+PKG design
+Board design
+Prototyping
+Pre Board model
+Actual design
+Post Board model
+Post model
+Prototyping
+Pre LSI model
+Analysis and measures with PLACATE™
+Veriﬁcation with PLACATE™
+Difference analysis with
+"during LSI development"
+Actual design
+Post LSI model
+Board model
+Board design
+Board model
+Board model
+Product A
+Board model
+Product B
+Board model
+PKG model
+PKG design
+PKG model
+PKG model
+LSI model
+LSI design
+LSI model
+LSI model
+Simulation Kit
+・Easy difference analysis when changing components
+Case of Advanced PI Solution
+100%
+50%
+25%
+0%
+Power supply current component
+Power supply quality
+Number of bypass
+capacitors implemented［％］
+Bad
+Good
+Good
+Many
+Many
+Few
+Few
+Initial proposal
+Conﬁrmed that capacitors can be reduced 
+by up to 25% of the initial proposal based on 
+the integrated LSI-PKG-Board veriﬁcation
+Impedance analysis
+Power supply noise analysis
+Case of Board DRC Solution
+Socionext's proprietary
+DRC rule database
+PCle-Gen3
+DDR4
+HDMI2.0
+USB3.1
+After applying service
+Past
+Found and corrected by DRC check
+Small margins
+Criteria are
+widely split
+Improved margins
+Criteria deviation
+improved
+Repeat
+iterations until
+solution is
+achieved
+4 levels
+2 levels
+Design limitation
+Cost-cutting
+design limitation
+
+===== page 18 =====
+15
+Software Development Service
+When reviewing the hardware specifications, it is important to examine the factors that form the basis of your SoC, such as 
+the system startup sequence and power-saving features. After deciding on the specifications, these need to be embodied in 
+software and checked in terms of the logic verification and board verification phases. We offer development support during such 
+phases from the boot sequence to middleware development. In addition, through our services that cover the implementation of 
+various OSs and the provision and development of device drivers, we support your system development efforts.
+ 
+●DPI (Device Programming Interface)
+We provide basic functions such as the initialization, 
+operation startup, and suspension of IP macros 
+through program code.
+・ To check IP operation at an early stage (to be 
+reflected in hardware verification scenarios)
+・ To develop device drivers in a short time (assisting 
+the user in understanding specification documents, 
+use of API)
+・ To quickly evaluate engineering samples (IP 
+communication check, analysis)
+ 
+ 
+●Middleware for Subsystems
+We provide middleware for subsystems and offer 
+customization services that meet your specification 
+requirements. For details, see the section on 
+subsystems.
+ 
+●Linux/RTOS Support
+We offer implementation of various OSs in addition to 
+providing and developing device drivers. 
+Examples of Development Support Services
+Category
+Service Details
+Boot
+・Support for considering boot-sequence
+  specifications
+・Boot code design
+・MAIN system startup-code design
+・Secure boot-development support
+　　・Proposal on secure boot sequence
+　　・Secure boot implementation
+　　・Secure boot-operation check support
+IP driver
+・Providing DPI for Socionext IP
+Linux support
+・OS migration support
+・Operation check support for provided drivers
+RTOS support
+・OS migration support
+・Operation check support for provided drivers
+Power saving
+・Power-saving code design
+・Providing and embedding network standby
+   response code
+Hardware
+Development Phase
+Development Support with Software
+Specification study
+Design
+Driver
+Testing
+・Boot sequence
+・Power saving and control
+・Security
+・Code development/
+  provision of considered
+  specification items
+・Provision of DPI
+・Driver provision/
+  development
+・Hardware verification support
+・Board testing support
+・Checking operation of
+  developed items
+Overall
+system design
+SoC logic design
+SoC
+logic verification
+Board evaluation
+IP
+macro
+specifications
+OS-specific drivers
+Customization
+Performance
+tuning
+DPI
+(Device Programming I/F)
+IP macros
+Hardware verification scenario
+Engineering sample (ES) evaluation scenario
+DPI
+Low Level
+API
+Low Level
+API
+Low Level
+API
+[Software Development Service]
+
+===== page 19 =====
+Custom SoC
+Subsystem Service
+16
+Socionext provides subsystems featuring specific 
+functions enabled by combining various types of IP. 
+By incorporating a subsystem, the main system can 
+achieve high performance with a specific function and 
+low power consumption.
+Provide of Subsystems
+Subsystem Service
+Arm CPU
+Subsystem
+Other IP s
+Codec
+Subsystem
+Other IP s
+Security
+Subsystem
+Arm CPU
+Subsystem
+Other IP s
+Other IP s
+User
+Logic
+Security
+Subsystem
+Arm CPU
+Subsystem
+Codec
+Subsystem
+Existing ASSP
+New Custom SoC
+Lineup
+IP Block
+Function
+B2B
+Bayer domain
+processing
+Noise reduction, resizing,
+defective pixel correction, 3A 
+(AE/AWB/AF) statistics, shading 
+correction
+B2R
+Demosaic 
+processing
+White balance gain, color 
+interpolation
+LTM
+Local tone mapping Local tone mapping
+R2Y
+RGB to YUV 
+conversion
+Color correction, tone correction, 
+gamma correction, multi axis 
+color correction, YUV conversion 
+(444/422/420), edge enhancement 
+luminance noise reduction, 
+resizing, Y histogram 
+CNR
+Color noise 
+reduction
+Color noise reduction,
+purple fringing correction
+3DNR
+Multi-frame
+noise reduction
+Noise reduction with reference to 
+multiple images
+HDR
+High dynamic
+range synthesis
+Dynamic range expansion by 
+synthesizing two different exposure 
+images
+LDC
+Lens distortion 
+correction
+Correction of image distortion 
+caused by optical characteristics
+ 
+●Background and Initiatives
+Under the current circumstances in which camera 
+solutions continue to advance, it is extremely difficult 
+to keep offering differentiating features. To address this 
+issue, in 2017, we created IP for the image macro part of 
+Milbeaut®, and began providing it as a high-resolution, 
+high-performance subsystem. Furthermore, to meet future 
+needs, we offer a line-up of IPs that are optimized for an 
+extensive variety of applications in addition to high-grade 
+cameras, which has been our main target in the past.
+ 
+●Outline
+By creating IP for an image macro for each functional 
+block, it is possible to build a flexible platform. Each IP 
+has the AXI interface so SoC integration is easy.
+ 
+ 
+●Features
+・ High-performance 4Kp60 600Mpix/sec (ex TSMC 
+28nm HPC+)
+・ API for effectively using image macros is provided.
+・ An image adjustment simulator is provided to 
+emphasize the individuality of images.
+Image Signal Processor Subsystem
+ Low light intensity noise reduction Defective pixel correction 
+Lens distortion correction
+400lux
+0.01lux
+
+===== page 20 =====
+17
+Arm® Processor Core Subsystem
+Arm Cores and Design Kits
+The comprehensive license agreement with Arm allows 
+customers to select the most suitable Arm core to meet 
+their requirements. We provide the most suitable Arm 
+core and SNAP-DK (design kit), a design environment, 
+for custom SoC for a wide range of applications such 
+as microcontrollers, embedded device, and application 
+equipment.
+These Arm Cores in the line-up are available on all 
+process technologies that Socionext offers.
+Socionext Arm Platform (SNAP)
+Use of the SNAP (Socionext Arm based SoC Platform) 
+reduces development time and risks in Arm core-based 
+SoC development. SNAP consist of the following.
+ 
+●Design Kits: SNAP-DK, ADK, SDK
+・SNAP-DK :  Consists of an Arm core and minimum 
+required peripheral IPs.
+・ SNAP-ADK :  SNAP-DK-based design kit that al-ready 
+implements an interface macro, GPU, etc.
+・ SNAP-SDK :  This design kit provides a fully customized 
+dedicated subsystem for customers 
+using a design tool in accordance with 
+the requirement specifications.
+By selecting the most suitable design kit based on the 
+specifications customers require, development time can 
+be reduced significantly.
+These design kits, containing a simulation environment, 
+test bench, sample boot code, etc., contribute to the 
+shortening of time to launch the design environment 
+and creation of an appropriate Arm core boot program.
+ 
+●Prototyping: SNAP-PK
+・ The SNAP-PK provides Socionext's unique FPGA 
+board with SNAP-DK. By implementing a user logic 
+on the FPGA side, it achieves prototyping of an SoC.
+・ This product can be used for system operation 
+verification of hardware, performance evaluation, 
+and early development of software.
+SNAP Design Kits
+Type
+Content
+Advantage
+SNAP-DK
+(Basic Design Kit)
+CPU
++ small-scale 
+peripheral IPs
+Bootable CPU
+ subsystems can be 
+used
+SNAP-ADK
+(Advanced Design 
+Kit)
+SNAP-DK
++ high performance IPs
+(system with guaran-
+teed performance)
+High performance 
+CPU subsystems 
+including an OS 
+can be used
+SNAP-SDK
+(System Design Kit)
+Consultation-based
+full custom design kit
+(system with guaran-
+teed performance)
+Dedicated subsystems 
+based on requirement 
+specifications and 
+existing systems can 
+be used
+SNAP-PK
+Customer's logic
+Semi-custom board
+(Example) SNAP-DK-M3
+Line-up of Arm Core, GPU and SNAP-DK
+Arm core
+available
+planning
+Arm v7
+Arm v8
+Arm v8
+Cortex-A
+Cortex-A72
+Cortex-R52
+Cortex-A35
+Cortex-R
+Cortex-A53
+Cortex-M33
+Cortex-A34
+Cortex-M
+Cortex-M23
+Cortex-A32
+GPU
+Utgard
+Midgard
+Bifrost
+G52
+G31
+SNAP-DK
+DK-Av7
+DK-A53
+DK-Av8
+DK-Rv7
+DK-Rv8
+DK-Mv7
+DK-Mv8
+
+===== page 21 =====
+Custom SoC
+Subsystem Service
+18
+ 
+●Background and Initiatives
+Due to an imbalance between the advance of DDR 
+memory to the ultra-high speed generation along with 
+an increase in the burst length and access by video 
+codec processes handling small size rectangular 
+image data to the DDR, a reduction in the efficiency 
+of using the DDR memory band width has become an 
+issue. This subsystem enables high efficiency video 
+codec processing that can save the band width using 
+Socionext’s unique technology.
+ 
+●Outline
+We have developed our unique bus protocol 
+methodology that can improve memory access 
+efficiency in the codec process without being 
+significantly affected by advances in DDR.
+Tightly coupling our codec engine and our memory 
+controller with the methodology enables the memory 
+Video Codec Subsystem
+Example: When using LPDDR4 2400 Mbps
+Processing details
+Socionext’s 
+conventional 
+system
+Video codec 
+subsystem
+Decode
+4k 60p 4:2:2 10bit
+112bit
+64bit
+4k 60p 4:2:0 10bit
+96bit
+48bit
+4k 60p 4:2:0 8bit
+64bit
+32bit
+Encode
+4k 60p 4:2:2 10bit
+96bit
+48bit
+4k 60p 4:2:0 10bit
+80bit
+48bit
+4k 60p 4:2:0 8bit
+64bit
+32bit
+controller to efficiently access DRAM by taking into 
+account a physical memory map based on the 2D 
+information on image data accessed by the codec 
+engine, reducing the required memory band width 
+significantly.
+ 
+●Features
+・ Achieves various types of HEVC codec processing 
+with a smaller bus width (bit) as listed below.
+ General Relationship between Codec IP Core
+ and DDR Memory
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+General-purpose bus
+Bank +
+Physical address
+12 commands
+X
+position
+Y position
+X size
+Y size
+Information regarding
+2D data is lost
+Frequent small memory access
+Codec engine
+Memory
+controller
+Bank 0
+Bank 0 Bank 1
+Bank 1
+Bank 0
+Bank 0 Bank 1
+Bank 1
+DDR memory
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Socionext’s unique
+bus protocol
+(1) Access with a large
+ 
+rectangular size by
+ 
+taking into account memory
+ 
+access efficiency
+(2) Sharing of information
+ 
+on 2D data between
+ 
+the Codec IP and
+ 
+memory controller
+Bank + 
+Physical address
+2 commands
+Y position
+X
+position
+Efficient memory access
+Logical ->
+Physical conversion
+Bank 0
+Bank 0
+Bank 1
+Bank 1
+Socionext’s
+Codec engine
+Socionext’s
+Memory controller
+DDR memory
+Y size
+X size
+Relationship between Socionext Codec IP 
+Core and DDR Memory
+
+===== page 22 =====
+19
+ 
+●Background and Initiatives
+With the spread of the Internet, demand for video 
+streaming is exploding. Typical examples are media 
+servers for downstreaming and network monitoring 
+cameras for upstreaming. In such target areas, Socionext 
+carries out fragmentation and IP packetization of video 
+data after codec processing, significantly reducing the 
+processing load of the main system.
+ 
+●Outline
+This subsystem encapsulates video and audio data 
+into an IP packet and encapsulates the IP packet into 
+an Ethernet frame. The high-performance IP macro 
+executes the following series of processes just by 
+placing data after codec processing.
+・ Packetizing video data (ES: elementary stream, 
+loaded into DRAM) into TS packets
+・ Encapsulating ES, TS, or JPEG data into RTP 
+packets
+・ Encapsulating RTP packets into IP packets
+・ Encapsulating IP packets into Ethernet frames and 
+performing GMAC control (video transmission) 
+ 
+●Features
+・ Support for RTP/UDP offloading
+[Supported formats]
+- ES over RTP: Video (H.264), Audio (G.771, AAC)
+- JPEG over RTP
+- TS over RTP
+- Metadata over RTP
+・ Support for Max. 32 streams
+・ Integration with security (encryption) functionality
+IP Video Streaming Subsystems
+Transfer band (Mbps)
+Offloading available
+CPU load factor (%)
+Offloading not available
+CPU load factor (%)
+10
+23
+-
+30
+62
+-
+50
+100
+15
+150
+21
+300
+29
+500
+39
+Actual measurement
+of products
+Load reduced
+by 25 times
+DRAM
+CPU
+Video codec macro
+DRAMC
+Ether Frame
+IP packet
+RTP packet
+Ether Frame
+TS 
+TS 
+TS 
+TS 
+TS 
+TS 
+TS 
+TS 
+TS 
+TS 
+TS 
+TS 
+GMAC
+IP video streaming
+subsystem
+Video data loaded into DRAM is automatically
+converted to network packet data following
+instructions from the CPU
+Video data
+(ES : Elementary Stream)
+
+===== page 23 =====
+Custom SoC
+Subsystem Service
+20
+ 
+●Background and Initiatives
+The HDMI 2.1 specifications were defined in 2017. It has 48-Gbps bandwidth, 2.7x that of conventional HDMI 2.0, and
+enables the transmission of extremely large data sets, including 8K video, with very low latency while maintaining high
+image and sound quality. With our extensive knowledge in developing of data-transmission technologies for consumer
+video equipment such as recorders and 4K TVs, as well as for high-speed, serial data transmission used in large-scale
+servers, Socionext offers HDMI 2.1 compatible data transmission and reception subsystem (Link/PHY).
+ 
+●Outline
+This subsystem supports the HDMI 2.1 (High-Definition Multimedia Interface) specification. It supports video resolution 
+of up to 4320 x 7680p and color depth of 8, 10, and 12 bits, and covers a bandwidth of 48 Gbps (4Lane). While 
+supporting L-PCM audio data and compressed audio data, the subsystem supports high bit-rate audio (up to 768 kHz) 
+as well as sampling rates from 32 kHz to 192 kHz.
+ 
+●Features
+・ Support for VESA DSC 1.2a
+・ Support for Dynamic HDR and eARC
+・ Support for game mode VRR/QMS
+・ Support for HDCP2.3
+・ Support for hot plug detection
+HDMI 2.1-Compatible Data Transmission and Reception Subsystem
+HDMI 2.1-Tx output waveform ＠ 12 Gbps
+Compliance test (protocol) evaluation environment
+
+===== page 24 =====
+21
+ 
+●Background and Initiatives
+In step with SoCs becoming more functional and highly integrated recently, providing a power-saving mode has 
+become an absolute essential. For example, network standby mode keeps the minimum required interfaces, mainly 
+network functions, awake and places the remaining functions in standby to save power. Sleep mode keeps only 
+subsystems awake to make the system enter a deeper sleep, and there are various ways to implement power-saving 
+mode. We provide a power-saving system to satisfy such needs.
+ 
+●Outline
+A power-saving subsystem is composed of an Arm microcomputer, minimum required peripheral IP, RAM, and others, 
+and operates separately from the main system. By doing so, this subsystem allows you to achieve the following functions.
+・ Transition and return from power-saving mode with a simple instruction from the main system to the subsystem
+・ Achieve deep-sleep mode by keeping only the subsystem awake
+・ Integrate the power-up and shut-down sequences
+Power-saving Subsystem
+We offer the following support services that make it easy to introduce the subsystem.
+・ Support for considering system power-saving sequences between the main system and subsystem
+・ Software design support for main system sleep and wake-up scenarios
+・ Design support for controlling the subsystem power supply
+During Operation
+Power-saving Mode
+SoC
+SoC
+Main system
+(power-saving
+mode)
+Main system
+(CPU)
+Power
+Domain A
+Power
+Domain B
+Power
+Domain A
+Power
+Domain B
+Power-saving mode
+transition instruction
+DRAM
+DRAM
+PMIC
+Unified control of internal/
+external power, clock, and reset
+Maintaining and returning 
+from the power-saving condition 
+by the microcomputer
+Power-saving
+subsystem
+PMU
+Micro-
+computer
+CRG
+Power-saving
+subsystem
+PMU
+Micro-
+computer
+CRG
+Power-saving condition
+
+===== page 25 =====
+Custom SoC
+Subsystem Service
+22
+Network Standby Response
+Network standby response is a function in which the subsystem carries out packet processing on behalf of the main 
+system when it is in a standby state. This function also supports the following functions.
+[Supported functions]
+・ Main system wake-up assistance when a packet requiring processing by the main system is received
+・ The acceleration function that accelerates packet processing in a normal state
+Network Standby Response Outline
+SoC
+Power-saving subsystem
+Main system
+Standby
+response IP
+GMAC
+PHY
+CPU (x n) (AP)
+DMAC
+User Logic1
+CPU (microcomputer)
+SRAM
+MEMORY Ctrl.
+During system standby:
+Maintains network functionality by
+using the subsystem's firmware
+During normal times:
+Provides a network acceleration function
+from the standby response IP
+Always-on power supply ON
+Actual Network Standby Response Performance Values
+Function/Performance
+Stand-by power
+Communication performance
+Normal
+2 W to several W
+300Mbps
+Comparison
+<1/20
+Approx. 3 times
+When using proprietary technology
+<100mW
+900 Mbps (20% reduction in CPU load)
+Actual measurements with MB86S73 board
+
+===== page 26 =====
+23
+ 
+●Example Function Using Subsystem: Secure Boot
+The boot code is executed at the beginning of system 
+startup, and whether a correct program is used or not 
+must be examined on the basis of the boot code. It 
+is the key for a security system where such important 
+code is encrypted and stored, and a mechanism is in 
+place to detect whether such code has been altered. 
+The security subsystem provides a mechanism to 
+protect and securely execute such important code.
+ 
+●Background and Initiatives
+With the recent progress of the IoT (Internet of Things), a security system has become an essential item. Although a high 
+level of protection for secret information and high-speed algorithm processing by hardware are indispensable for a security 
+system, it is not easy to develop such hardware and software from scratch. Using Socionext's security subsystem can 
+reduce the burden of such development, making it possible for you to introduce a security system efficiently.
+ 
+●Outline
+The security subsystem includes a dedicated key storage box to store highly secret key information. It also incorporates 
+a hardware engine that uses the stored key to perform high-speed encryption and authentication processing, achieving 
+a high-level security system.
+[Features of the security subsystem]
+　①Secure key generation and input through 
+　　a dedicated e-mail box
+　②Secure key storage through locating 
+　　key storage in a module
+　③A dedicated engine that uses a key 
+　　in a secure key storage box
+The following presents an example function using this 
+subsystem and system configuration.
+Security Subsystem
+①Mail BOX
+②
+Key storage
+box
+③
+Encryption
+engine
+Plain Data ⇔
+Encryption 
+Data
+Security Subsystem
+Secure
+Mail Box
+Non Secure
+Mail Box 
+Key input/
+generation 
+instruction
+Boot Device
+Public key
+Signature
+Wrapped key
+Boot code
+(encrypted)
+Subsystem
+① Tamper check of public key
+② Verification of boot code 
+　 signature
+③ Decryption of wrapped key
+④ Decryption of boot code 
+　 and decompression 
+　 in built-in RAM with DMA
+
+===== page 27 =====
+Custom SoC
+Subsystem Service
+24
+ 
+●Example of System Configuration Using Subsystem
+The security subsystem can be applied as follows for 
+the entire system.
+　①Secure boot from a micro computer in a secure
+　　sub-block and ROM
+　②Creation of a dedicated key storage route and
+　　encryption processing for a non-secure main block
+　③Key management for another encryption engine 
+　　by using the security subsystem 
+　　and a microcomputer in a secure sub-block
+ 
+●Hardware Accelerator
+The following shows a list of security algorithm accelerators installed in the subsystem.
+System
+Key Length (bit)
+Common key encryption
+3DES-ECB
+168
+3DES-CBC
+168
+AES-ECB
+128/192/256
+AES-CBC
+128/192/256
+AES-CTR
+128/192/256
+AES-GCM
+128/192/256
+Hash
+SHA-1
+-
+SHA-256
+-
+SHA-512
+-
+HMAC
+SHA-1
+160
+SHA-256
+256
+SHA-512
+512
+Electronic signature 
+generation/verification
+RSA
+2048 - 3072
+ECDSA
+256/384/521
+Main block (non-secure)
+Sub-block (secure)
+Security subsystem
+Key3
+Encryption
+engine
+Sub-block (secure)
+SATA
+encryption
+engine
+SATA
+IF
+①
+②
+Key1
+Key3
+Key2
+Mail Box
+(S)
+Mail Box
+(NS)
+CM3
+CA53
+③
+
+===== page 28 =====
+25
+ 
+●High Speed Interface Macros
+Category
+Function
+Process Technology
+90nm
+65nm/55nm
+40nm
+28nm
+16nm/12nm
+7nm/6nm
+USB
+USB3.1 Gen2 Host/Device
+
+
+
+USB3.1 Gen1 (USB3.0) Host/Device
+
+
+
+
+
+USB2.0 Host/Hub/Device
+
+
+
+
+
+
+ Ethernet
+Gigabit Ethernet MAC
+
+
+
+
+
+
+ Video
+HDMI2.0
+
+
+
+
+
+
+HDMI2.1
+
+
+
+V-By-One HS
+
+
+FPD-Link
+
+
+
+
+LVDS
+LVDS
+
+
+
+
+
+
+SubLVDS
+
+
+
+
+
+
+MIPI
+DSI TX
+
+
+
+
+
+
+CSI-2 TX/RX
+
+
+
+
+
+
+D-PHY
+
+
+
+
+
+
+C/D-PHY
+
+
+
+M-PHY
+
+
+
+PCI
+Express
+PCIe Gen4 RT/EP
+
+
+PCIe Gen3 RT/EP 
+
+
+
+PCIe Gen2 RT/EP
+
+
+
+
+(continued on the following page)
+Socionext's IP macros with their proven track records support customers in advanced SoC development.
+ 
+●Functional/Interface Macros
+Category
+Function
+Process Technology
+90nm
+65nm/55nm
+40nm
+28nm
+16nm/12nm
+7nm/6nm
+Arm Cores
+Cortex-A
+
+
+
+
+
+
+Cortex-R
+
+
+
+
+
+
+Cortex-M
+
+
+
+
+
+
+Arm11, Arm9, Arm7
+
+
+
+
+
+
+Mali
+
+
+
+
+
+
+Image Core
+JPEG
+
+
+
+
+
+
+H.264
+
+
+
+
+
+
+H.265
+
+
+
+
+
+
+Security Core
+SHA
+
+
+
+
+
+
+PKA
+
+
+
+
+
+
+3DES
+
+
+
+
+
+
+AES
+
+
+
+
+
+
+Interface 
+Controller Core
+OSPI/QSPI
+
+
+
+
+
+
+UART
+
+
+
+
+
+
+SD
+UHS-I
+
+
+
+
+
+
+UHS-II
+
+
+
+IP Macro Service
+Line-up of IP Macros
+：Available　：In development
+
+===== page 29 =====
+Custom SoC
+IP Macro Service
+26
+ 
+●High Speed Interface Macros
+Category
+Function
+Process Technology
+90nm
+65nm/55nm
+40nm
+28nm
+16nm/12nm
+7nm/6nm
+Serial ATA
+SATA3 AHCI
+
+
+
+SATA2 AHCI
+
+
+
+SATA3 Device
+
+
+
+DRAM
+Interface
+（PHY）
+DDR3
+
+
+
+
+
+DDR3L
+
+
+
+
+
+DDR4
+
+
+
+LPDDR3
+
+
+
+LPDDR4
+
+
+LPDDR4X
+
+LPDDR5
+
+
+HBM2
+
+ 
+●Analog Macros
+Category
+Function
+Process Technology
+90nm
+65nm/55nm
+40nm
+28nm
+16nm/12nm
+7nm/6nm
+ADC
+10bit, up to 600MS/s
+
+
+
+
+
+12bit, up to 200MS/s
+
+
+
+
+
+
+16bit
+
+
+
+DAC
+10bit, up to 220MS/s
+
+
+
+
+12bit, up to 110MS/s
+
+
+
+16bit
+
+
+AFE
+Audio
+
+
+Video
+
+
+Scanner
+
+
+Temperature 
+sensor
++/-5deg.C accuracy (without trimming)
+
+
+
+
+
+Power 
+management
+Vin=3.3V, Vout=1.0-1.2V, Iout≦400mA LDO
+
+
+
+
+
+Power on reset
+
+
+
+Standard PLL
+Fout: ~1200MHz, Fin:10~200MHz
+
+
+
+
+
+Fout: ~1600MHz, Fin:16~200MHz
+
+
+
+
+
+Fout: ~2400MHz, Fin:16~200MHz
+
+
+
+
+Fout: ~3200MHz, Fin:16~200MHz
+
+
+
+Fout: ~5000MHz, Fin:20~100MHz
+
+
+
+Low Jitter PLL
+Fout: ~600MHz, Fin:11~100MHz
+
+
+
+
+
+Fout: ~1000MHz, Fin:10~40MHz
+
+
+
+
+Fout: ~6400MHz, Fin:20~100MHz
+
+
+
+Fractional -N 
+PLL
+Fout: ~1600MHz, Fin:10~50MHz
+
+
+
+
+
+Fout: ~3200MHz, Fin:10~50MHz
+
+
+
+SSCG
+Fout: ~1600MHz, Fin:10~50MHz
+
+
+
+
+
+Fout: ~2400MHz, Fin:20~50MHz
+
+
+
+
+Fout: ~3200MHz, Fin:10~50MHz
+
+
+
+：Available　：In development
+
+===== page 30 =====
+27
+Memory Controllers
+Socionext provides various memory solutions for system optimization. 
+We also offer consulting services on memory systems including 
+memory channels and the system bus to maximize SoC performance.
+ 
+●Memory controller IP
+・ Controller for maximizing high DRAM utilization
+ 
+●QoS-Arbiter IP
+・ High performance QoS-Arbiter featuring multiple functions
+ 
+●BusIP
+・ Original low power consumption bus with high layout flexibility
+ 
+●MonitorIP
+・ Visualizes memory system performance in real-time
+・ Monitors performance (bandwidth, latency) and 
+provides an environment for tuning parameters
+Interface Macros
+DDR Interface
+Socionext provides various DDR interface macros from low-to-middle 
+speed forwarding bandwidth to high-speed forwarding bandwidth or 
+low power, with various process technologies. Moreover, we support 
+development for signal quality and cost optimization through design 
+support by Chip-Package-Board co-design.
+ 
+●DDR interface macros
+・ High-speed/high-bandwidth 
+DDR3/DDR4
+・ Low power 
+ LPDDR4X/4/3/2 DDR3L
+・ DFI compliant (all macro)
+・ Compatible with many different DRAM configurations and 
+PKG options, such as Fly-by, PoP, and DIMM thanks to 
+the PHY function (training function).
+ 
+●DDR interface design support (Chip-Package-Board codesign)
+・ Timing verification :  Verifies the timing of all DDR-IF systems 
+including delays between LSI I/O and DRAM
+・ Power Integrity :  Optimizes the parasitic inductance, 
+resonant frequency, and power supply 
+(PKG, PCB) impedance as part of the 
+power supply impedance design
+・ Signal Integrity :  Optimizes Driver strength, terminator 
+resistance, and interconnect topology
+・ Bus switching verification  
+ 
+ 
+ 
+： Optimizes the write and read  bus switch timing
+DDR Interface Configuration Diagram
+Memory
+Controller
+User I/F
+（APB）
+DFI
+DRAM vendors
+OR
+Test
+CK, ADO,
+CMD, DM
+DQ, DQS
+DDR
+DDR
+DDR
+DDR
+DDR
+DDR
+DDR
+SSTL
+HSUL
+I/O
+DDR
+PHY
+LPDDR4-3733 DQ Waveforms
+Bus Switching Waveforms
+DRAMController
+QoS
+Abiter
+Data Buffer
+Bank
+ACSpec
+Bank
+Bank
+DRAMController
+QoS
+Abiter
+Data Buffer
+Bank
+ACSpec
+Bank
+ACSpec
+Bank
+DDRｘｘ
+DDRｘｘ
+DDRｘｘ
+DDRｘｘ
+DDRｘｘ
+DDRｘｘ
+DDRｘｘ
+DDRｘｘ
+Physical Limit Line 
+DRAM AC O.H
+2666MB/s
+H.264@FHD
+Decode B.W
+28%
+10%
+90%
+Maximize engine performance
+SystemBus IP
+QoS-Arbiter IP
+Performance Monitor IP
+Memory Controller IP
+Decoder
+Encoder
+Graphic
+CPU
+Consulting
+Consulting
+Consulting
+Memory performance (bandwidth, efficiency)
+Station0
+Station1
+ACSpec
+I/O Interface Core
+I/O Interface Core
+Actual measurement data
+Bandwidth estimation
+Other company measurement data
+Panasonic DTV_SoC
+Panasonic DTV_SoC
+AnotherCompany DTV_SoC
+Memory channel configuration
+InterConnectIF
+InterConnect IF
+
+===== page 31 =====
+Custom SoC
+IP Macro Service
+28
+PCI Express Interface
+As a result of the recent rapid improvement in CPU processing 
+capability and an increase in the need for high capacity 
+data transfer, it has become extremely difficult to achieve 
+the expected system performance with existing buses. The 
+PCI Express technology is a high-speed interface capable 
+of transferring several hundred megabytes of data that can 
+overcome this issue.
+Socionext’s PCI Express macro supports up to 8 GT/s (Gen3) 
+and passed the PCI Express standard compliance test hosted 
+by the Peripheral Component Interconnect Special Interest 
+Group (PCI-SIG), and its interconnectivity and reliability have 
+been confirmed with many PCI Express interfaces.
+ 
+●PCI Express LINK macro
+・ Compliant with the PCI Express Base Specification 
+rev.3.0 standard specification
+・ Support for x1, x4, and x8 lanes
+・ DualMode (RootComplex or Endpoint is selectable)
+・ Possible to select AMBA3 I/F as the user interface
+・ Built-in DMAC
+ 
+●PCI Express PHY macro
+・ Maximum transfer bit rate of 64 GT/s
+・ High-speed signal transmission with the de-
+emphasis function is guaranteed
+・ The LINK macro interface is compliant with the 
+PIPE3 and PIPE4 standard specifications
+MIPI Interface 
+This high-speed interface is used to build a camera and 
+display system by combining high-speed, high resolution 
+CMOS image sensors. This interface provides a solution 
+for highly expressive images.
+ 
+●MIPI D-PHY TX macro
+Small footprint, high-performance macro with the 　
+maximum speed of 4.5 Gbps
+・ 4-data lane + 1-clock lane configuration
+・ Transmission speed: 80 Mbps to 4.5 Gbps per lane
+・ Equalization function
+・ The world’s smallest footprint
+・ D-PHY2.0 compliant
+D-PHY TX Output Waveforms at 4.5 Gbps
+PCI Express Gen3 Evaluation Environment
+
+===== page 32 =====
+29
+10G-28Gbps SerDes Interface
+With transmission performance of 10Gbps–28Gbps 
+per channel and a configuration comprised of multiple 
+channels, we provide a high-performance SerDes 
+macro for constructing 100G/200G/400G optical 
+networks or 100G Ether systems.
+The built-in low-jitter, high-performance PLL enables 
+robust transmission up to 28 Gbps per channel.
+It also supports various standards including OIF-CEI-11G-
+SR, OIF-CEI- 28G-SR, OIF-CEI-28G-VSR, IEEE802.3ba 
+CAUI, IEEE802.3bm CAUI4, XFI and so forth.
+　　　　　　
+ ×1, ×4 lane configuration.
+・ Comprised of Transmitter/Receiver/PLL and capable 
+of bidirectional communication with 1 macro.
+・ Up to 112.8 Gbps per macro (for unidirectional, ×4 
+configuration).
+・ Support for power-down control on each lane.
+・ Support for power-down control for the entire 
+macro.
+・ Implementing Clock-Data Recovery for each 
+Receiver lane.
+・ Transmitter Equalization supported.
+・ Receiver Equalization supported.
+・ Built-in termination resistor in Transmitter/Receiver.
+・ Organic flip chip package. 
+(0.8 mm/1.0 mm Ball Pitch, HDBU Package)
+Serial
+I/F
+Transmitter
+PLL
+Receiver
+Parallel
+I/F
+28 Gbps Output Waveforms with Test Chip
+
+===== page 33 =====
+Custom SoC
+IP Macro Service
+30
+We offer various analog macros (data converter, power management, temperature sensor, analog front-end) for our 
+customers' development to address various applications including communication, image processing, sensors and control.
+・ All macros are silicon verified.
+・ Implemented on many custom SoCs with a track record in mass production.
+Data Converters
+We offer various data converter macros addressing 
+low power consumption and a small area which are 
+demanded in SoCs.
+ 
+●Pipeline & high speed SAR ADC
+・ 10-bit/12-bit resolution, maximum 600MSPS 
+conversion rates
+・ The world's smallest class power consumption
+ 
+●ΔΣADC
+・ Applicable to 16bit to 24bit resolutions
+・ Power consumption of up to 1 mW with high 
+precision SINAD 85 dB
+ 
+●ΔΣDAC
+・ Applicable to 16bit to 24bit resolutions
+・ SINAD 90 dB. Power consumption is 1 mW or less
+Power Management
+We offer various power management macros that 
+enable single power supply development which is 
+demanded in SoCs.
+ 
+●LDO for low-noise power supply applications
+・ Lineup of small-area versions such as the integrated 
+I/O type
+・ Safety protection functions such as short-circuit 
+detection
+・ Supports power supply to analog IPs such as ADC 
+and PLL
+ 
+●Power-ON reset
+・ Customizable voltage-detection level and reset time
+・ Supports brown-out reset
+Example Application of Power Management Macro
+（1.2V）
+External
+3.3-V power
+supply
+POR
+LDO
+Logic
+circuit
+ADC
+Data Converters
+0.01 0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+22
+24
+10
+1
+100
+0.1
+1000
+10000
+Resolution [bit]
+Conversion Frequency [MHz]
+Voice/Audio Codec
+Sensor/ΔΣ ADC
+Communication and Image/
+Pipeline ADC
+Current DAC
+High-speed IF/Flash ADC
+Current DAC
+Communication/
+High-speed SAR ADC
+Current DAC
+Control/SAR ADC
+Low-speed DAC
+Analog Macros
+
+===== page 34 =====
+31
+Sensors and Analog Front-End (AFE)
+We offer a sensor macro for measuring temperature and 
+voltage inside the chip and a low power-consumption 
+AFE for processing signals from various external 
+sensors.
+ 
+●Temperature sensor macro
+・ Can monitor temperature inside the chip at high 
+resolution (0.125°C)
+・ Low power consumption and small area allow 
+installation of multiple sensors on one chip
+・ Realizes temperature-dependent voltage and 
+frequency control system
+ 
+●Scanner AFE
+・ Supports both CCD and CIS
+・ Includes gain and offset adjustment function
+・ Comes with 12-bit, 50 MS/s ADC
+・ Low power consumption (19 mW)
+ 
+●Custom AFE that supports various sensor signals 
+and external signals
+・ AFE for optical sensor, humidity sensor, and gyro 
+sensor
+・ Video AFE
+・ Audio AFE
+・ Digital TV AFE
+Example Application of Scanner AFE
+High-speed
+serial I/F
+Custom SoC
+CIS
+CCD
+AFE
+Offset gain
+adjustment
+12-bit
+50MS/s
+ADC
+Logic
+circuit
+Example Application of Temperature Sensor
+Control circuit
+PLL
+Temperature sensor
+Temperature sensor
+CPU1
+CPU2
+Power supply
+
+===== page 35 =====
+Custom SoC
+Design Technology
+32
+ 
+●Design specification I/F
+Designing an SoC requires not only RTL and netlist as 
+logic design data, but the power intent, such as the SDC 
+describing timing specifications including clock frequency, 
+and CPF/UPF containing power supply specifications, 
+including power gating design and multi-power/multi-
+voltage design. We provide interface files in our unique 
+format for such SDC and power intent. Using such files 
+allows you to improve efficiency in writing and reviewing 
+specifications and quickly verify the consistency between 
+the handed-off RTL, power supply specifications, and 
+timing specifications as well as layout compatibility.
+ 
+●Physical aware logic synthesis
+Due to progress in technology, logic design that 
+takes layout into account is becoming important for 
+improving SoC design efficiency as well as optimizing 
+area and timing. For this reason, we adopt physical 
+aware synthesis that performs optimization by taking 
+the actual layout into account. Through this co-design 
+between the logic design and layout design, we can 
+efficiently design sophisticated SoCs for your product.
+Design Technology
+set_max_delay
+macroA
+macroB
+out
+data
+POSS (Socionext format): Improves efficiency in writing and reviewing power supply specifications
+Design DS (Socionext's format): Improves efficiency in writing and reviewing timing specifications
+POSS
+create_supply_set …
+create_power_domain…
+add_power_state …
+create_pst
+add_pst_state
+set_isolation…
+set_level_shifter …
+       :
+regA
+clk
+regB
+GCLK
+clk1
+CLK
+Power Gating
+AVS
+0.9V
+0.9V
+0.9V
+OFF
+Multi-Voltage
+DVFS
+0.9V
+0.7V
+0.9V
+0.7V-
+0.9V
+PWR
+CTRL
+0.7V
+0.9V
+OFF
+Design DS
+create_clock –name CLK –period 3 
+                      –waveform {0 1.5} clk 
+create_generated_clock –name GCLK
+   -divide_by 2 regA/Q –source clk …
+…
+…
+…
+set_max_delay –from macroA/out 
+                           –to macroB/data
+Netlist
+RTL
+Logic synthesis
+Logic
+specification
+Power supply
+specification
+Timing
+specification
+Low-power design requirements
+SoC
+specification
+RTL
+Power
+intent
+SDC
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+Optimistic optimization
+Appropriate optimization
+R
+O
+M
+R
+O
+M
+R
+O
+M
+R
+O
+M
+R
+O
+M
+R
+O
+M
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+RAM
+FF
+FF
+Automatically 
+generated 
+floor plan
+Actual floor plan
+Front-end Design
+ 
+●Front-end Design kit
+We offer a development environment using standard EDA tools as a SoC development environment for customers and 
+a tool we created for improving design efficiency as a design kit. The front-end design kit, which is uniquely optimized 
+by Socionext, enables the development of high performance, small chip size, low power LSIs.
+EDA tools supported by Socionext front-end design kit
+High level synthesis
+Catapult
+＊3, C-to-Silicon Compiler
+＊1, Stratus
+＊1
+RTL style check
+SpyGlass
+＊2
+Functional verification
+Verilog-HDL
+Incisive Enterprise Simulator
+＊1, Questa
+＊3, VCS-MX,VCS
+＊2
+VHDL
+Incisive Enterprise Simulator
+＊1, Questa
+＊3, VCS-MX
+＊2
+CPF/UPF
+Incisive Enterprise Simulator-XL
+＊1, Questa
+＊3, VCS-NLP
+＊2
+Logic synthesis
+Design Compiler
+＊2, Encounter RTL Compiler
+＊1, Genus Synthesis Solution
+＊1
+Equivalence verification
+Encounter Conformal Equivalence Checker
+＊1, Formality
+＊2
+Timing constraint verification
+Encounter Conformal Constraint Designer
+＊1, SpyGlass Constraints
+＊2
+MV verification
+Encounter Conformal Lowpower
+＊1, VC Static Low Power
+＊2
+Analysis/debugger
+Verdi
+＊2
+Netlist check
+＊
+SpyGlass
+＊2
+Pre-DFT check
+＊
+SpyGlass DFT
+＊2
+＊1 : Cadence, Inc.
+＊2 : Synopsys, Inc.
+＊3 : Mentor Graphics Co.
+＊   : We provide a checker we developed in-house to suit the technology.
+
+===== page 36 =====
+33
+The demand for reducing the power consumption of LSIs 
+has been getting stronger in recent years. In our SoC 
+design efforts, we are undertaking various initiatives to 
+meet customers' demands for lower power consumption. 
+In order to achieve low power consumption LSIs, it is 
+effective to combine various kinds of technologies as 
+well as using individual technologies. Socionext's design 
+environment "Reference Design Flow" supports various low 
+power consumption technologies and enables the power 
+consumption of LSIs to be reduced during both operation 
+and standby. By controlling the power supply in particular, 
+we develop methodologies for systematically achieving low 
+power consumption. Also, by fully adopting UPF/CPF, we 
+make low power consumption design, easy for customers 
+while minimizing changes to their design assets. The use 
+of UPF/CPF allows for high reliability designs even with 
+low power consumption technology, which it has been 
+extremely difficult to verify in the past.
+ 
+●Multi voltage design
+With this technology, different voltages are supplied to an 
+LSI to reduce power consumption during the operation 
+of circuit blocks for a high-speed operation circuit block, 
+a high voltage is supplied, and for a low-speed operation 
+circuit block, a low voltage is supplied.
+Using UPF/CPF allows physical design and verification 
+of circuit blocks with different voltages to be performed 
+together, minimizing extension of the development period 
+for low power consumption design.
+ 
+●Clock gating
+Clock gating enables the power consumption of LSIs 
+during operation to be reduced by stopping the supply of 
+clock signals to circuit blocks that do not need to operate.
+ 
+●Power management
+We provide power management technology to control 
+power gating, SRAM sleep, and shut-down mode in a 
+comprehensive manner. By thoroughly eliminating useless, 
+this technology contributes to low power consumption. 
+With its unique power switch controlling system, 
+Socionext's power management technology suppresses 
+the rush current noise generated when the power supply is 
+turned on and off to prevent LSIs from malfunctioning.
+In addition, using UPF/CPF allows physical design and 
+verification of circuit blocks that have a power shutdown 
+circuit to be performed together, minimizing extension of 
+the development period.
+ 
+●Adaptive power supply control　　　　
+(DVFS
+＊1, AVS
+＊2/Advanced-AVS)
+We can use DVFS, which is for varying the voltage and 
+frequency according to the required throughput. 
+Low Power Design Solutions
+Low power SRAM
+Power Management
+Power switch
+Multi voltage design, DVFS
+AVS/A-AVS
+Finishing of process
+Voltage
+Throughput
+Voltage/frequency
+Low power clock tree
+Standard cell/low power cell
+Enable
+Enable
+Clock gating
+PMU/
+CGU
+Sleep/Shutdown
+Low Power Design Solutions
+Design Level
+Design Technology
+Logic synthesis
+System
+level design
+RTL design
+Layout
+Power Management
+Dynamic Voltage and Frequency Scaling
+Memory access reduction
+Computation reduction
+Architecture selection
+Effective use of cache
+Netlist optimization
+Multi power-supply design
+Clock gating
+DVFS, AVS/A-AVS
+Low power standard cell
+Low power SRAM
+RTL optimization
+Low Power Design Solutions
+
+===== page 37 =====
+Custom SoC
+Design Technology
+34
+ 
+●Standard cell
+In the area of advanced technology, in addition to the 
+standard cell area, routability contributes to the low power 
+consumption of LSIs.We provide our original standard 
+cell that is far superior to that of other companies. In 
+addition, we offer a rich line-up of cells that are effective for 
+achieving low power consumption of the clock system.
+ 
+●Low power design environment that fully adopts UPF/CPF
+Socionext offers a total solution that supports power gating, 
+multi power supply, and multi-voltage design through 
+consistent power supply specification management with 
+UPF
+＊1 and CPF
+＊2, RTL simulation for complicated power 
+supply design due to an increased number of integrated IPs, 
+multi power supply verification, and physical design. This 
+solution allows power shutdown verification to be performed 
+based on RTL simulation by managing power supply 
+specifications as separate logical and physical specifications 
+and defining only the logical specification. Verified RTL and 
+the logical specification for the power supply are handed off 
+to physical design, the power supply physical specification 
+that defines the power supply connection is prepared, and 
+then physical design is performed based on these power 
+supply specifications(UPF/CPF). Managing the power supply 
+specification with UPF/CPF in this way and using it through 
+a design flow clarifies the power supply specification and 
+allows for high reliability design.
+＊1 :  UPF (Uniﬁed Power Format) is a standard specification that 
+defines the Low power design guidelines standardized as IEEE 
+Std. 1801. (http://www.ieee.org/)
+＊2 :  CPF (Common Power Format) is a standard specification that 
+defines the Low power design guidelines standardized as Si2. 
+(http://www.si2.org/?page=811)
+ 
+●Low power SRAM
+An LSI with high-capacity SRAM may have a problem 
+with the power consumption of the SRAM macro. In such 
+cases, power consumption may be reduced by using a 
+multi-mode SRAM. Multi-mode SRAM features a standby 
+mode, sleep mode, and shut-down mode, as well as a 
+normal operation mode. The standby mode allows for the 
+operating power of an SRAM macro to be 0 by stopping 
+the clock operation inside the macro. In sleep mode, 
+leakage power is reduced by deactivating peripheral 
+circuits of the SRAM macro. Power can only be shut down 
+with an SRAM in shutdown mode. The optimization of the 
+SRAM configuration to be used contributes to low power 
+consumption as well. We help customers select the best 
+SRAM from the logic design phase.
+Operating Mode
+Function
+Effect
+Normal
+To operate RAM normally
+－
+Standby
+To stop the SRAM operation
+The operating power is 0
+Sleep
+To retain data
+Leakage power is reduced to one-third
+＊
+Shutdown
+To shut down the power with only the SRAM
+Leakage power is reduced to one-sixth
+＊
+＊: Depends on the SRAM structure
+RTL
+RTL Simulation
+Synthesis
+DFT
+physical
+UPF/CPF
+Design Planning
+P&R
+Verification
+Isolation Cell/Level Shifter Insertion
+logical
+UPF/CPF
+Power supply
+connection definition
+Power domain definition
+Power state definition
+ISO/LS rule definition
+Hand-off
+Shut-off Simulation
+Isolation cell/level shifter insertion
+Power switch insertion and placement
+Power domain-aware placement/routing
+Multi-voltage rule check, Multi-voltage-aware sign-off verification
+This technology also adaptively determines the operating 
+voltage according to voltage variation due to manufacturing 
+variability and operates the LSI at the lowest voltage at 
+which its operation is guaranteed, leading to reduced power 
+consumption of the LSI during both operation and standby.
+＊1 : DVFS (Dynamic Voltage Frequency Scaling)
+＊2 : AVS (Adaptive Voltage Scaling)
+
+===== page 38 =====
+35
+SoC testing is becoming more complicated as processes become more refined, circuit scale increases, circuit 
+operation becomes faster, and much less power is consumed. To resolve this issue, in addition to compressed scan, 
+memory BIST, and boundary scan DFT, we perform high quality testing using various types of DFT technology for 
+improved test quality and yield.
+［DFT Technologies Adopted by Socionext］
+ 
+●At-speed and low power test technologies for 
+improved test quality
+・ Test using on-chip PLL clocks
+・ Test that controls power consumption during testing
+ 
+●Memory redundancy repair process and fault 
+diagnosis technologies for improved yield
+Yield improvement technology:
+Memory redundancy relieving
+process can be performed.
+Low power test technology:
+Test that controls power consumption during
+testing is supported.
+At-speed test technology:
+Test using on-chip PLL clocks is supported.
+IO
+Memory
+Logic
+PLL
+Compressed scan
+OCC
+Boundary scan
+Memory BIST
+DFT (Design For Test) Technology
+
+===== page 39 =====
+Custom SoC
+Design Technology
+36
+We layout customer design with our high-accuracy analysis technology, high performance synthesis, placement, routing, and 
+high speed technology, and low noise design technology.
+ 
+●Physical aware logic synthesis
+Due to the increase in circuit size and routing load 
+caused by the progress of refinement, the gap between 
+the estimate at the time of logic synthesis and layout is 
+widening. At Socionext, we minimize the gap with the layout 
+by taking into account layout information from the logic 
+synthesis step. This allows for early confirmation of timing 
+convergence, thereby shortening the development period.
+ 
+●UPF and CPF support
+We support UPF and CPF and perform physical design and 
+physical verification based on power supply specifications 
+for which functional verification is conducted. This enables 
+high design quality to be achieved even for complex low 
+power consumption technologies.
+ 
+●Multiple mode/corner-aware optimization
+As refinement progresses, the processes, voltage, and 
+temperature conditions (corner conditions) that should 
+be taken into account are increasing. In addition, the 
+number of operation modes is increasing to enhance 
+multifunctionality and secure the reliability of LSIs. In our 
+physical design, placement, routing, and optimization 
+that take into account multiple corner conditions and 
+operation modes are performed. This makes it possible to 
+reduce the iteration of timing optimization due to conflicts 
+between different corners and modes, which shortens the 
+development period.
+ 
+●Power rail analysis/crosstalk noise analysis
+As refinement progresses and voltages become lower, the 
+delay variation due to an IR drop (voltage drop) in LSIs and 
+crosstalk noise increases.
+Through high accuracy IR drop and crosstalk noise 
+analysis, we have verified that they do not affect system 
+operations.
+Physical aware logic synthesis
+Conventional logic synthesis
+Physical aware logic synthesis
+Corner
+conditions
+Multiple Mode/Corner Optimization
+Timing
+constraints
+Power rail analysis/Crosstalk Noise Analysis
+Back-end Design
+
+===== page 40 =====
+37
+Prototyping
+Socionext
+Customer
+Chip
+Package
+I/O selection
+Pad-ball placement consideration
+IR drop/SSO noise estimation
+Decoupling capacity cell estimation
+Electrical characteristic estimation
+Critical area routing consideration
+PKG design
+Board art work design
+LSI design
+Electrical characteristic extraction
+LSI・PKG verification
+LSI manufacturing
+Electrical characteristic extraction
+Final Board verification
+Board manufacturing
+Prototyping
+Actual design Verification
+Ball placement/IBIS
+Timing/LSI power supply model
+Ball placement/IBIS
+Timing/LSI power supply model
+Ball placement/IBIS
+Timing/LSI power supply model
+Reference
+design
+Feedback
+Feedback
+Board design constraint
+consideration
+Signal waveform analysis
+Ball-Board leader consideration
+Bypass capacitor placement consideration
+Power supply impedance analysis
+Critical area
+Routing consideration
+Socionext achieves perfect operation on the first attempt through LSI development based on the LPB co-design flow. While 
+offering a good design forecast through reference design, we develop and improve LSI models (IBIS, timing model, LSI power 
+supply model) necessary for transmission line analysis of DDR4, LPDDR4, and other memory interfaces, as well as USB 3.1, 
+PCIe-Gen3, and other SerDes interfaces to achieve total optimization in each design phase based on LPB integrated analysis. 
+This allows for an issue that used to only be discovered in the actual design phase to be addressed in the prototyping phase.
+We offer customers IBIS and a timing model (reference design) early on in the design stage so that they can conduct 
+transmission line analysis taking waveform quality and timing into account.
+Using Socionext's proprietary DC-DC converter modeling technology and LPB integrated analysis technology, the 
+state of actual equipment can be visualized using noise analysis. Furthermore, by integrating core power supply 
+fluctuation control technology, customers can achieve low power consumption for their boards.
+LPB (LSI package board) co-design that addresses noise
+DDR4/LPDDR4 Waveform/Timing Analysis by Customer
+USB3.1/PCIe-Gen3 Waveform Analysis by Customer
+IBIS-AMI
+Channel Analysis
+①
+100MHz
+①
+100MHz
+↓
+②
+10KHz
+②
+10KHz
+↓
+③
+DC
+③
+DC
+↓
+0us
+20us
+40us
+Time ［s］
+Frequency ［Hz］
+Impedance ［ohm］
+Voltage ［V］
+60us
+80us
+100us
+MAX
+TYP
+MIN
+LSI terminal impedance quality
+Ball terminal core power supply voltage
+DC-DC
+converter
+Inductor
+Output
+condenser
+On Board
+Decap
+LSI
+PKG
+Board
+Proprietary DC-DC converter modeling, LPB integrated analysis technology
+Ball end
+LSI end
+Operating
+current
+DC-DC
+converter
+model
+LPB integrated analysis technology
+DC-DC converter modeling
+technology
+Achieved ±50mV in advance test results
+Power saving due to reduction
+from ±75mV to ±50mV
+LCR
+circuit
+3.Simple model
+2.Speciﬁcation
+1.Technology for converting 
+   complex feedback circuits
+2.into a simple model
+3.by inputting spec documents
+1.Feedback circuit
+Voltage waveform (Ball end)
+Core power supply ﬂuctuation control technology
+Power saving
+
+===== page 41 =====
+Custom SoC
+Design Technology
+38
+Case) Stress Analysis of Solder Joint Sections
+Model
+Analysis results
+Paste
+Solder
+bump
+Underfill
+LSI
+PKG board
+Heat sink
+Simulation
+Utilizing advanced simulation technologies, we offer the best package solution.
+ 
+●Mechanism simulation
+Incorporating mechanism simulation into package design allows customers to propose high reliability packages.
+ 
+●Thermal design simulation
+By combining actual measurement of thermal resistors and thermofluid simulation, we perform high accuracy thermal 
+resistance analysis reproducing the operating environment of products. 
+JEDEC Environment
+with FIN+FAN
+Thermal Distribution on Chip
+with Heatsink TV Case
+Model
+Profile
+ 
+●Thermal resistance measurements
+Measurement of transient thermal resistance values in accordance with the JEDEC standard JESD51-14 is possible.
+
+===== page 42 =====
+39
+Manufacturing Technology Package
+Technologies and Device Products
+Our device products from 90 nm to 7 nm include standard cell types supporting a wide range of technologies. 
+Socionext is working with multiple foundry partners. Thanks to the synergy effect of their manufacturing capability and 
+the quality control system and design engineering ability of Socionext, we will continue to lead the industry in design 
+and manufacture of cutting-edge custom SoCs.
+ 
+●Standard cell
+Technology
+Device Product Name
+Power Supply Voltage (Typ.)
+7 nm FinFET CMOS
+CS801 series
+＋0.65V±0.065V / ＋0.75V±0.075V
+12 nm FinFET CMOS
+CS661 series
+＋0.7V±0.07V / ＋0.8V±0.08V 
+16 nm FinFET CMOS
+CS602 series
+＋0.7V±0.07V / ＋0.8V±0.08V
+28 nm Metal Gate CMOS
+CS407 series
+＋0.8V±0.08V / ＋0.9V±0.09V
+28 nm Metal Gate CMOS
+CS405 series
+＋0.9V±0.09V
+40 nm Si Gate CMOS
+CS302 series
+＋1.1V±0.1V
+55 nm Si Gate CMOS
+CS251 series
+＋1.2V±0.1V
+65 nm Si Gate CMOS
+CS201 series
+＋0.9 V to ＋1.3 V (supports a wide range)
+90 nm Si Gate CMOS
+CS101 series
+＋0.9 V to ＋1.3 V (supports a wide range)
+Advanced Processes
+ 
+●Gate scale comparison
+ 
+●Power consumption comparison
+Number of gates installed
+10M
+100M
+1G
+1M
+40nm
+CS302
+28nm
+CS405/CS407
+55nm
+CS251
+65nm
+CS201
+90nm
+CS101
+16nm
+CS602
+12nm
+CS661
+7nm
+CS801
+: The vertical axis shows the relative ratio of each technology using the total power
+  (sum of the dynamic component and leakage component) of CS101 as the criterion
+Total Power  ratio ＊
+technology node
+90nm
+65nm
+55nm
+40nm
+28nm
+16nm
+12nm
+7nm
+CS101
+CS201
+CS251
+CS302
+CS405
+CS407
+CS602
+CS661
+CS801
+1.0
+0.1
+0.05
+
+===== page 43 =====
+Custom SoC
+Manufacturing Technology Package
+40
+Package Roadmap
+Through a strong partnership with outsource assembly and test (OSAT) in Japan and overseas, we provide packages 
+with well balanced technology, cost, quality, and reliability.
+Package System
+From high performance models for high end use to high cost performance models for consumer use, we provide a 
+wide range of packages.
+POP
+SiP
+Module
+FO-Package
+FO-POP
+＊FO : Fan Out
+＊POP : Package On Package
+2.xD/3D
+Memory mount
+High density
+Embedded passive
+Embedded die
+Wide bus memory
+POP comprising
+intermediate board
+Wide-band wide-bus memory
+Si-photonics
+Wide bandwidth
+High density (pseudo-SoC)
+Electrical characteristic
+Thin design
+Wide bus memory
+Extract functions
+required for applications
+Server/Network
+TV/MFP
+Automotive
+Current technology
+Next generation
+Mobile/IoT
+P・TEBGA
+FBGA・FCCSP
+WL-CSP
+LQFP/QFN
+FCBGA
+P・TEBGA
+FBGA
+SiP / Module
+FCBGA
+Consumer
+use
+High end
+use
+: Reference value. The thermal resistance value varies depending on the chip size or package specification. Inquire to us regarding individual cases.
+FC-CBGA
+Package Structure
+Package Type
+7～
+Servers,
+high-speed large capacity network,
+etc.
+Factory automation, office equipment,
+medical care, health care,
+satellite broadcasting, digital TVs,
+set-top boxes,
+digital signage,
+etc.
+Mobile devices,
+digital still cameras,
+camcorders,
+action cameras,
+drones,
+security devices,
+wearable devices,
+etc.
+7～
+13～
+15～
+17～60
+20～40
+25～60
+Example Purposes
+Thermal Resistor Θja＊（ºC /W）
+FC-PBGA
+（Low loss tanδBU）
+9～
+FC-PBGA
+（Conventional）
+TEBGA
+PBGA
+FBGA
+FCCSP
+QFN
+WL-CSP
+15～100
+LQFP
+TEQFP
+＊
+Advanced Packages
+
+===== page 44 =====
+・DesignExpress, Cedar, PLACATE, and CoolAdjust are trademarks of Socionext Inc.
+・Arm is the registered trademark of Arm Limited in the EU and other countries.
+・AMBA, Arm1176JZF-S, Arm7TDMI-S, Arm926EJ-S, Arm946E-S, ETM11, Cortex are the trademarks of Arm Limited
+　in the EU and other countries.
+・HDMI, the HDMI logo, and High-Definition Multimedia Interface are trademarks or registered trademarks of HDMI
+　Licensing LLC.
+Other company names and product names are trademarks or registered trademarks of the respective companies.
+Copyright 2019 Socionext Inc.
+PG06-00119-1E  November 2019
+Edited:　Sales & Business Development Group　Business Development Division

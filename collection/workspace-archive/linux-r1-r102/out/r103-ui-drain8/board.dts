@@ -1,0 +1,71 @@
+/dts-v1/;
+/ {
+    model = "Nikon Z50 bring-up (sapp2)";
+    compatible = "nikon,z50", "socionext,milbeaut-m10v";
+    #address-cells = <1>;
+    #size-cells = <1>;
+    interrupt-parent = <&gic>;
+
+    chosen { linux,initrd-start=<0xa8100000>; linux,initrd-end=<0xa8b965db>; bootargs = "rdinit=/init loglevel=3 printk.devkmsg=on z50log=00000000,000,000 z50led=0x04282020 z50.testcpus=2 z50_stages.pgdump=0 z50_stages.sd_handover_ms=1000 z50_stages.rampd=0 z50_stages.lcd_mode=0 z50.logdev=/dev/mmcblk0p1"; };
+    /* Window from project note 16. Requires initialized DDR and a separate
+       reservation for every region still owned by firmware or DMA. */
+    memory@80000000 { device_type = "memory"; reg = <0x80000000 0x80000000>;
+    };
+reserved-memory { #address-cells=<1>; #size-cells=<1>; ranges;
+        h264_pool: h264-dma-pool {
+            compatible = "shared-dma-pool";
+            no-map;
+            size = <0x14000000>;
+            alignment = <0x100000>;
+            alloc-ranges = <0xa9000000 0x14000000>;
+        };
+     region@a0000000 { reg = <0xa0000000 0x4000>; }; radio@c1000000 { reg = <0xc1000000 0x60a000>; no-map; }; bt-config@c509d000 { reg = <0xc509d000 0x1000>; no-map; }; region@dfc00000 { reg = <0xdfc00000 0x400000>; no-map; }; };z50-usb { compatible = "nikon,z50-usb-glue"; #address-cells = <1>; #size-cells = <1>; ranges; usb@2aa00000 { compatible = "snps,dwc3"; reg = <0x2aa00000 0x10000>; interrupts = <0 204 4>; dr_mode = "peripheral"; maximum-speed = "high-speed"; snps,dis_u3_susphy_quirk; snps,dis_u2_susphy_quirk; }; };z50-sd { compatible = "nikon,z50-sd-handover"; #address-cells = <1>; #size-cells = <1>; ranges; mmc@2a100000 { compatible = "socionext,milbeaut-m10v-sdhci-3.0"; reg = <0x2a100000 0x1000>; interrupts = <0 198 4>; bus-width = <4>; non-removable; no-1-8-v; cap-sd-highspeed; max-frequency = <25000000>; disable-wp; no-sdio; no-mmc; }; };
+    cpus {
+        #address-cells = <1>;
+        #size-cells = <0>;
+        enable-method="nikon,z50-rom-park";
+cpu@f00 { device_type="cpu"; compatible="arm,cortex-a7"; reg=<0xf00>; };
+cpu@f01 { device_type="cpu"; compatible="arm,cortex-a7"; reg=<0xf01>; };
+    };
+    gic: interrupt-controller@4301000 {
+        compatible = "arm,cortex-a7-gic";
+        interrupt-controller;
+        #interrupt-cells = <3>;
+        #address-cells = <0>;
+        reg = <0x04301000 0x1000>, <0x04302000 0x1000>;
+    };
+    bt_uart_clk: clock-bt-uart { compatible = "fixed-clock"; #clock-cells = <0>; clock-frequency = <100000000>; };
+    bt-uart@2c090020 { compatible = "socionext,milbeaut-usio-uart"; reg = <0x2c090020 0x10>; interrupts = <0 158 4>, <0 159 4>; interrupt-names = "rx", "tx"; clocks = <&bt_uart_clk>; };
+    sdio1_clk: clock-sdio1 { compatible = "fixed-clock"; #clock-cells = <0>; clock-frequency = <50000000>; };
+    mmc@2a200000 {
+        compatible = "nikon,z50-wifi-sdio";
+        reg = <0x2a200000 0x1000>;
+        interrupts = <0 201 4>;
+        clocks = <&sdio1_clk>, <&sdio1_clk>;
+        clock-names = "core", "iface";
+        bus-width = <4>;
+        max-frequency = <50000000>;
+        cap-sd-highspeed;
+        fujitsu,cmd-dat-delay-select;
+        sdhci-caps-mask = <0x7 0>; /* cap at SD high speed, 50 MHz */
+        non-removable;
+        no-sd;
+        no-mmc;
+        #address-cells = <1>;
+        #size-cells = <0>;
+        wifi@1 { compatible = "brcm,bcm4329-fmac"; reg = <1>; };
+    };
+    timer {
+        compatible = "arm,armv7-timer";
+        interrupts = <1 13 0x308>, <1 14 0x308>, <1 11 0x308>, <1 10 0x308>;
+        clock-frequency = <48000000>; nikon,z50-global-counter;
+    };
+    video-codec@24070000 {
+        compatible = "nikon,z50-h264";
+        reg = <0x24070000 0x1000>, <0x04287000 0x1c>,
+              <0x04281000 0x244>, <0x04280080 4>;
+        reg-names = "codec", "pmu", "resources", "clock-stop";
+        interrupts = <0 78 4>;
+        memory-region = <&h264_pool>;
+    };
+};

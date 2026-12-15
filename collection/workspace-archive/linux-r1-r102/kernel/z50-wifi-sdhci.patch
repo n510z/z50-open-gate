@@ -1,0 +1,66 @@
+--- a/drivers/mmc/host/sdhci-milbeaut.c
++++ b/drivers/mmc/host/sdhci-milbeaut.c
+@@ -71,6 +71,11 @@
+ 	ctrl &= ~F_SDH30_CRES_O_DN;
+ 	sdhci_writel(host, ctrl, F_SDH30_IO_CONTROL2);
+ 	usleep_range(2500, 3000);
++
++	/* Nikon uses fixed 1.8 V I/O with normal command checking. */
++	if (of_device_is_compatible(mmc_dev(host->mmc)->of_node,
++				    "nikon,z50-wifi-sdio"))
++		return;
+ 
+ 	ctrl = sdhci_readl(host, F_SDH30_TUNING_SETTING);
+ 	ctrl |= F_SDH30_CMD_CHK_DIS;
+@@ -143,6 +148,8 @@
+ static void sdhci_milbeaut_bridge_init(struct sdhci_host *host,
+ 						int rate)
+ {
++	bool z50_wifi = of_device_is_compatible(mmc_dev(host->mmc)->of_node,
++						"nikon,z50-wifi-sdio");
+ 	u32 val, clk;
+ 
+ 	/* IO_SDIO_CR_SET should be set while reset */
+@@ -161,12 +168,25 @@
+ 		val |= clk << MLB_CR_SET_CR_TOCLKFREQ_SFT;
+ 	}
+ 
+-	clk = MLB_CAL_BCLKFREQ(rate);
++	/* The Z50 DT rate is the SD base clock after the platform divider. */
++	clk = z50_wifi ? rate / 1000000 : MLB_CAL_BCLKFREQ(rate);
+ 	clk = min_t(u32, MLB_BCLKFREQ_MAX, clk);
+ 	clk = max_t(u32, MLB_BCLKFREQ_MIN, clk);
+ 	val |=  clk << MLB_CR_SET_CR_BCLKFREQ_SFT;
+ 	val &= ~MLB_CR_SET_CR_RTUNTIMER_MASK;
+ 	sdhci_writel(host, val, MLB_CR_SET);
++
++	/* Z50 C2.60 channel 1 (FUN_1026adfe): keep card-detect and
++	 * write-protect overrides for the soldered SDIO function. */
++	if (z50_wifi) {
++		val = sdhci_readl(host, MLB_CDR_SET);
++		sdhci_writel(host, (val & ~GENMASK(3, 0)) | 1, MLB_CDR_SET);
++		val = sdhci_readl(host, MLB_WP_CD_LED_SET);
++		val &= ~(BIT(8) | GENMASK(1, 0));
++		val |= BIT(17) | BIT(16) | BIT(9);
++		sdhci_writel(host, val, MLB_WP_CD_LED_SET);
++		return;
++	}
+ 
+ 	sdhci_writel(host, MLB_CDR_SET_CLK2POW16, MLB_CDR_SET);
+ 
+@@ -294,6 +314,15 @@
+ 		ret = clk_prepare_enable(priv->clk);
+ 		if (ret)
+ 			goto err_clk;
++	}
++
++	if (of_device_is_compatible(dev->of_node, "nikon,z50-wifi-sdio")) {
++		/* The soldered radio answers the initial CMD5 at 1.8 V.
++		 * Keep card power separate from the signal pad voltage.
++		 */
++		host->flags &= ~SDHCI_SIGNALING_330;
++		host->flags |= SDHCI_SIGNALING_180;
++		dev_info(dev, "Z50 SDIO fixed 1.8 V signaling\n");
+ 	}
+ 
+ 	sdhci_milbeaut_init(host);

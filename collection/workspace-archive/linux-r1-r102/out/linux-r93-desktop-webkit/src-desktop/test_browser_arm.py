@@ -1,0 +1,121 @@
+"""Boot the camera desktop on a Cortex-A7 lacking VFP and verify an actual DOM click."""
+import argparse
+import gzip
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from threading import Thread
+import hashlib
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import time
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from pack import entry
+
+
+class Fixture(BaseHTTPRequestHandler):
+    def do_GET(self):
+        pages = {
+            "/": ("text/html", b'<title>Network JavaScript</title><output id="result">Loading</output><script src="/app.js" defer></script>'),
+            "/app.js": ("text/javascript", b'fetch("/data.json").then(r => r.json()).then(data => document.getElementById("result").textContent = data.message)'),
+            "/data.json": ("application/json", b'{"message":"Fetched from the network"}'),
+        }
+        if self.path not in pages:
+            self.send_error(404)
+            return
+        mime, body = pages[self.path]
+        self.send_response(200)
+        self.send_header("Content-Type", mime)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def log_message(self, *_):
+        pass
+
+
+def main():
+    args = argparse.ArgumentParser(description=__doc__)
+    for name in ("qemu", "kernel", "initrd", "init", "squashfs"):
+        args.add_argument(name, type=Path)
+    args.add_argument("--modules", type=Path, help="Matching modules when testing a generic Debian kernel")
+    args.add_argument("--card", type=Path, help="Boot from an exFAT disk image containing DESK93.SFS and use the packaged /init")
+    args.add_argument("--log", type=Path, required=True)
+    opt = args.parse_args()
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Fixture)
+    Thread(target=server.serve_forever, daemon=True).start()
+    files = []
+    def add(name, data=b"", mode=0o100644):
+        files.append(entry(name, mode, data, len(files)+120))
+    add("etc/z50-desktop", mode=0o40755)
+    for name in ["browser.py","input.py","smoke.py","mount.sh","jwmrc","session.sh"]:
+        if opt.card and name not in ("session.sh", "smoke.py"):
+            continue
+        data = (ROOT/"desktop"/name).read_text(encoding="utf-8")
+        if name == "smoke.py":
+            data = data.replace("http://fixture.invalid/", f"http://10.0.2.2:{server.server_port}/")
+        if name == "session.sh":
+            data = data.replace("python3 /opt/z50/browser.py &", "python3 /opt/z50/smoke.py &")
+        add("etc/z50-desktop/"+name, data.encode())
+    if not opt.card:
+        with opt.squashfs.open("rb") as f:
+            add("etc/z50-desktop/image.sha256", hashlib.file_digest(f,"sha256").hexdigest().encode())
+        add("desktop-init", opt.init.read_bytes(), 0o100755)
+    modules = []
+    if opt.modules:
+        add("mods", mode=0o40755)
+        for name in ("crc32c_generic","failover","net_failover","virtio_mmio","virtio_blk","virtio_net","squashfs","overlay","loop"):
+            path=opt.modules/(name+".ko")
+            if path.exists():
+                add("mods/"+path.name,path.read_bytes())
+                modules.append("/bin/busybox insmod /mods/"+path.name+" || true")
+    script="""#!/bin/busybox sh
+set -eu
+B=/bin/busybox
+$B mount -t devtmpfs devtmpfs /dev
+$B mount -t proc proc /proc
+$B mount -t sysfs sysfs /sys
+""" + "\n".join(modules) + f"""
+$B date -s @{int(time.time())}
+$B ip link set lo up
+$B ip link set eth0 up
+$B ip addr add 10.0.2.15/24 dev eth0
+$B ip route add default via 10.0.2.2
+echo nameserver 10.0.2.3 >/etc/resolv.conf
+$B grep -m1 Features /proc/cpuinfo
+exec {"/init" if opt.card else "/desktop-init"}
+"""
+    add("web-probe",script.encode(),0o100755)
+    with tempfile.TemporaryDirectory(prefix="z50-web-test-") as work:
+        rd=Path(work)/"initrd.gz"
+        rd.write_bytes(opt.initrd.read_bytes()+gzip.compress(b"".join(files)+entry("TRAILER!!!",0),mtime=0))
+        args=[str(opt.qemu.resolve()),"-M","virt,highmem=off","-cpu","cortex-a7,neon=off,vfp-d32=off,vfp=off",
+              "-m","1450","-smp","2","-kernel",str(opt.kernel.resolve()),"-initrd",str(rd),
+              "-append","console=ttyAMA0 rdinit=/web-probe panic=3 "+("z50.logdev=/dev/vda1" if opt.card else "z50.desktop_test=1"),
+              "-netdev","user,id=net","-device","virtio-net-device,netdev=net",
+              "-drive","if=none,id=disk,format=raw,"+("snapshot=on,file="+str(opt.card.resolve()) if opt.card else "readonly=on,file="+str(opt.squashfs.resolve())),
+              "-device","virtio-blk-device,drive=disk","-display","none","-serial","stdio","-monitor","none","-no-reboot"]
+        with opt.log.open("wb") as log, subprocess.Popen(args,stdout=log,stderr=subprocess.STDOUT) as vm:
+            try:
+                until=time.monotonic()+900
+                while time.monotonic()<until:
+                    log.flush()
+                    output=opt.log.read_bytes()
+                    if b"Z50-WEB-SMOKE-PASS" in output:
+                        print("Verified WebKit DOM input and HTTPS on ARM without VFP")
+                        return
+                    if vm.poll() is not None or any(s in output for s in (b"Z50-WEB-FAIL",b"stage=desktop.failed",b"Kernel panic",b"Traceback (most recent call last)")):
+                        break
+                    time.sleep(2)
+                raise SystemExit(output[-3500:].decode(errors="replace"))
+            finally:
+                server.shutdown()
+                server.server_close()
+                if vm.poll() is None:
+                    vm.terminate()
+                    vm.wait()
+
+if __name__ == "__main__":
+    main()

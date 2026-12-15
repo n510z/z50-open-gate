@@ -1,0 +1,15 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+download_a1_arcanelantern.sh	1697	2026-12-03	Скачивание репозиториев ArcaneLantern по отчёту A1, раунд 2026-12-03 Приоритет 1 (4) + приоритет 2 (4) + a7s (маленький, эталон минимального патча).		USERPATH
+download_a2_sony.sh	3263	2026-12-03	Скачивание репозиторий по отчёту A2 (Sony/Sigma/Fujifilm), раунд 2026-12-03 Приоритеты A (11) -> B (10) -> C (3). depth=1, последовательно.		USERPATH
+download_a3_nikon.sh	3864	2026-12-03	Скачивание репозиториев по отчёту A3 (nikon-поиск), раунд 2026-12-03 P1 (5) -> P2 (4) -> P3 (11+2 опц.) + refresh-pull 12 существующих.		USERPATH
+a3-nikon-search/scripts/build_table.py	3935	2026-12-03	--- 1. new results ---		USERPATH
+a3-nikon-search/scripts/mk_table.py	2050	2026-12-03	keyword tagging for relevance		USERPATH
+research/emu-sources/e2a-expeed6/tools/bench_z50.c	12209	2026-12-04	Хост-стенд: прогон последовательности регистров драйвера Z50 (C 2.60) через порт модели abaeyens expeed6_h264.c.		
+research/emu-sources/e2a-expeed6/tools/bench_z50.py	16695	2026-12-04	---------------- модель (порт expeed6_h264.c) ----------------		
+research/emu-sources/e2a-expeed6/tools/disasm.py	895	2026-12-04	parse loop inside 104d5356 (ARM); start a bit before the loop	capstone	USERPATH FWREF
+research/emu-sources/e2a-expeed6/tools/disasm2.py	494	2026-12-04		capstone	USERPATH FWREF
+research/emu-sources/e2a-expeed6/tools/disasm3.py	441	2026-12-04		capstone	USERPATH FWREF
+research/emu-sources/e2a-expeed6/tools/hexdump.py	351	2026-12-04			USERPATH FWREF
+research/emu-sources/e2a-expeed6/tools/lits.py	344	2026-12-04			USERPATH FWREF
+research/emu-sources/e2a-expeed6/tools/parse_accessors.py	1886	2026-12-04	wrapper -> kind		USERPATH
+research/emu-sources/e2a-expeed6/tools/show_accessors.py	531	2026-12-04			USERPATH

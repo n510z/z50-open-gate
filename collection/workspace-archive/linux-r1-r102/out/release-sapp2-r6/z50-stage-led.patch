@@ -1,0 +1,1037 @@
+diff --git a/arch/arm/boot/compressed/head.S b/arch/arm/boot/compressed/head.S
+index 9f406e9..d4d0432 100644
+--- a/arch/arm/boot/compressed/head.S
++++ b/arch/arm/boot/compressed/head.S
+@@ -7,6 +7,7 @@
+  */
+ #include <linux/linkage.h>
+ #include <asm/assembler.h>
++#include <asm/z50-stage.h>
+ #include <asm/v7m.h>
+ 
+ #include "efi-header.S"
+@@ -246,6 +247,8 @@ not_angel:
+ 		msr	spsr_cxsf, r9		@ Save the CPU boot mode in
+ 						@ SPSR
+ #endif
++		z50_card_mark 0x11
++		z50_mark_phys 1, r0, r1, r2, r3	@ r7/r8/r9 hold the boot arguments
+ 		/*
+ 		 * Note that some cache flushing and other stuff may
+ 		 * be needed here - is there an Angel SWI call for this?
+@@ -627,11 +630,13 @@ not_relocated:	mov	r0, #0
+  *   r7  = architecture ID
+  *   r8  = atags pointer
+  */
++		z50_card_mark 0x12
+ 		mov	r0, r4
+ 		mov	r1, sp			@ malloc space above stack
+ 		add	r2, sp, #MALLOC_SIZE	@ 64k max
+ 		mov	r3, r7
+ 		bl	decompress_kernel
++		z50_card_mark 0x13
+ 
+ 		get_inflated_image_size	r1, r2, r3
+ 
+@@ -1432,6 +1437,7 @@ __hyp_reentry_vectors:
+ #endif /* CONFIG_ARM_VIRT_EXT */
+ 
+ __enter_kernel:
++		z50_card_mark 0x14
+ 		mov	r0, #0			@ must be 0
+ 		mov	r1, r7			@ restore architecture number
+ 		mov	r2, r8			@ restore atags pointer
+diff --git a/arch/arm/include/asm/fixmap.h b/arch/arm/include/asm/fixmap.h
+index 707068f..9b496f7 100644
+--- a/arch/arm/include/asm/fixmap.h
++++ b/arch/arm/include/asm/fixmap.h
+@@ -11,6 +11,10 @@
+ 
+ enum fixed_addresses {
+ 	FIX_EARLYCON_MEM_BASE,
++#ifdef CONFIG_Z50_STAGE_LED
++	FIX_Z50_SD,
++	FIX_Z50_GATE,
++#endif
+ 	__end_of_permanent_fixed_addresses,
+ 
+ 	FIX_KMAP_BEGIN = __end_of_permanent_fixed_addresses,
+diff --git a/arch/arm/include/asm/z50-stage.h b/arch/arm/include/asm/z50-stage.h
+new file mode 100644
+index 0000000..6d0a0b6
+--- /dev/null
++++ b/arch/arm/include/asm/z50-stage.h
+@@ -0,0 +1,87 @@
++/* SPDX-License-Identifier: GPL-2.0 */
++/*
++ * Nikon Z50 bring-up marks for the decompressor and the kernel entry.
++ *
++ * z50_mark_phys: LED pulses with the MMU and caches off (physical addresses).
++ * Clobbers the four registers.
++ *
++ * z50_card_mark: one record on the SD card through the boot-mark service the SAPP loader
++ * (linux-r2) leaves in DDR (sapp/z50_service.py): mailbox 0xA0001000 with magic 0x5A00005A,
++ * entry 0xA0002040. Works wherever 0xA0000000 and the SD/gate registers are reachable at their
++ * physical addresses: MMU off, the decompressor's 1:1 map, and the kernel until paging_init
++ * (head.S adds 1:1 sections for them). Preserves every register and the flags: r0, lr and CPSR
++ * are parked in TPIDRURW/TPIDRURO/TPIDRPRW (only used here before start_kernel sets the per-cpu
++ * offset). Both run only when CBAR reads 0x04300000 (the Z50 GIC base measured on the camera),
++ * so other machines, QEMU included, skip them.
++ */
++#ifndef __ASM_ARM_Z50_STAGE_H
++#define __ASM_ARM_Z50_STAGE_H
++
++#define Z50_MB_PHYS	0xa0001000
++#define Z50_MB_MAGIC	0x5a00005a
++#define Z50_SVC_ASM	0xa0002040
++#define Z50_SVC_C	0xa0002044
++
++#ifdef __ASSEMBLY__
++	.macro	z50_mark_phys, n, ra, rb, rc, rd
++#ifdef CONFIG_Z50_STAGE_LED
++	mrc	p15, 4, \ra, c15, c0, 0		@ CBAR
++	movw	\rb, #0
++	movt	\rb, #0x0430
++	cmp	\ra, \rb
++	bne	9998f
++	movw	\rb, #0x2020
++	movt	\rb, #0x0428
++	mov	\rc, #\n
++9997:	mov	\ra, #0x02000000		@ LED off
++	str	\ra, [\rb]
++	movw	\rd, #0x8480
++	movt	\rd, #0x1e
++9995:	subs	\rd, \rd, #1
++	bne	9995b
++	movw	\ra, #0x0200
++	movt	\ra, #0x0200			@ LED on
++	str	\ra, [\rb]
++	movw	\rd, #0x8480
++	movt	\rd, #0x1e
++9996:	subs	\rd, \rd, #1
++	bne	9996b
++	subs	\rc, \rc, #1
++	bne	9997b
++	movw	\rd, #0x1200
++	movt	\rd, #0x7a
++9994:	subs	\rd, \rd, #1
++	bne	9994b
++9998:
++#endif
++	.endm
++
++	.macro	z50_card_mark, id
++#ifdef CONFIG_Z50_STAGE_LED
++	mcr	p15, 0, r0, c13, c0, 2		@ TPIDRURW = r0
++	mcr	p15, 0, lr, c13, c0, 3		@ TPIDRURO = lr
++	mrs	r0, cpsr
++	mcr	p15, 0, r0, c13, c0, 4		@ TPIDRPRW = CPSR
++	mrc	p15, 4, r0, c15, c0, 0		@ CBAR
++	subs	r0, r0, #0x04300000
++	bne	9990f
++	mov	r0, #0xa0000000
++	orr	r0, r0, #0x1000
++	ldr	r0, [r0]			@ mailbox magic
++	sub	r0, r0, #0x5a000000
++	subs	r0, r0, #0x5a
++	bne	9990f
++	mov	r0, #0xa0000000
++	orr	r0, r0, #0x2000
++	orr	r0, r0, #0x40
++	blx	r0				@ service returns past the id word
++	.long	\id
++9990:	mrc	p15, 0, r0, c13, c0, 4
++	msr	cpsr_f, r0
++	mrc	p15, 0, lr, c13, c0, 3
++	mrc	p15, 0, r0, c13, c0, 2
++#endif
++	.endm
++#endif
++
++#endif
+diff --git a/arch/arm/kernel/head-common.S b/arch/arm/kernel/head-common.S
+index 42cae73..55fc419 100644
+--- a/arch/arm/kernel/head-common.S
++++ b/arch/arm/kernel/head-common.S
+@@ -75,6 +75,7 @@ ENDPROC(__vet_atags)
+  */
+ 	__INIT
+ __mmap_switched:
++	z50_card_mark 0x24
+ 
+ 	mov	r7, r1
+ 	mov	r8, r2
+diff --git a/arch/arm/kernel/head.S b/arch/arm/kernel/head.S
+index 21930b9..670c2a0 100644
+--- a/arch/arm/kernel/head.S
++++ b/arch/arm/kernel/head.S
+@@ -13,6 +13,7 @@
+ #include <linux/pgtable.h>
+ 
+ #include <asm/assembler.h>
++#include <asm/z50-stage.h>
+ #include <asm/cp15.h>
+ #include <asm/domain.h>
+ #include <asm/ptrace.h>
+@@ -103,12 +104,15 @@ ENTRY(stext)
+ #endif
+ 	@ ensure svc mode and all interrupts masked
+ 	safe_svcmode_maskall r9
++	z50_card_mark 0x21
++	z50_mark_phys 2, r3, r4, r5, r6	@ r0-r2 are the boot arguments
+ 
+ 	mrc	p15, 0, r9, c0, c0		@ get processor id
+ 	bl	__lookup_processor_type		@ r5=procinfo r9=cpuid
+ 	movs	r10, r5				@ invalid processor (r5=0)?
+  THUMB( it	eq )		@ force fixup-able long branch encoding
+ 	beq	__error_p			@ yes, error 'p'
++	z50_card_mark 0x22
+ 
+ #ifdef CONFIG_ARM_LPAE
+ 	mrc	p15, 0, r3, c0, c1, 4		@ read ID_MMFR0
+@@ -169,7 +173,8 @@ ENTRY(stext)
+ 	ldr	r12, [r10, #PROCINFO_INITFUNC]
+ 	add	r12, r12, r10
+ 	ret	r12
+-1:	b	__enable_mmu
++1:	z50_card_mark 0x23
++	b	__enable_mmu
+ ENDPROC(stext)
+ 	.ltorg
+ 
+@@ -370,6 +375,41 @@ __create_page_tables:
+ 	str	r3, [r0]
+ #endif
+ #endif
++#ifdef CONFIG_Z50_STAGE_LED
++	/*
++	 * Z50 (linux-r2): 1:1 sections for the SAPP boot-mark service until paging_init:
++	 * DDR 0xA00 (mailbox + service, kernel memory flags), LED 0x042, gate 0x280, SD host 0x2a1.
++	 */
++	mrc	p15, 4, r0, c15, c0, 0		@ CBAR
++	movw	r3, #0
++	movt	r3, #0x0430
++	cmp	r0, r3
++	bne	9f
++	ldr	r7, [r10, #PROCINFO_MM_MMUFLAGS]
++	movw	r6, #0
++	movt	r6, #0xa000
++	orr	r6, r6, r7
++	movw	r3, #(0xa00 << PMD_ENTRY_ORDER)
++	str	r6, [r4, r3]
++	ldr	r7, [r10, #PROCINFO_IO_MMUFLAGS]
++	orr	r7, r7, #PMD_SECT_XN
++	movw	r6, #0
++	movt	r6, #0x0420
++	orr	r6, r6, r7
++	movw	r3, #(0x042 << PMD_ENTRY_ORDER)
++	str	r6, [r4, r3]
++	movw	r6, #0
++	movt	r6, #0x2800
++	orr	r6, r6, r7
++	movw	r3, #(0x280 << PMD_ENTRY_ORDER)
++	str	r6, [r4, r3]
++	movw	r6, #0
++	movt	r6, #0x2a10
++	orr	r6, r6, r7
++	movw	r3, #(0x2a1 << PMD_ENTRY_ORDER)
++	str	r6, [r4, r3]
++9:
++#endif
+ #ifdef CONFIG_ARM_LPAE
+ 	sub	r4, r4, #0x1000		@ point to the PGD table
+ #endif
+diff --git a/arch/arm/kernel/setup.c b/arch/arm/kernel/setup.c
+index cb88c6e..c3aeb08 100644
+--- a/arch/arm/kernel/setup.c
++++ b/arch/arm/kernel/setup.c
+@@ -42,6 +42,7 @@
+ #include <asm/psci.h>
+ #include <asm/sections.h>
+ #include <asm/setup.h>
++#include <linux/z50-stage.h>
+ #include <asm/smp_plat.h>
+ #include <asm/mach-types.h>
+ #include <asm/cacheflush.h>
+@@ -1097,10 +1098,13 @@ void __init setup_arch(char **cmdline_p)
+ 	const struct machine_desc *mdesc = NULL;
+ 	void *atags_vaddr = NULL;
+ 
++	z50_early_mark(0x32, 0);
++	z50_early_console();
+ 	if (__atags_pointer)
+ 		atags_vaddr = FDT_VIRT_BASE(__atags_pointer);
+ 
+ 	setup_processor();
++	z50_early_mark(0x33, read_cpuid_id());
+ 	if (atags_vaddr) {
+ 		mdesc = setup_machine_fdt(atags_vaddr);
+ 		if (mdesc)
+@@ -1118,6 +1122,7 @@ void __init setup_arch(char **cmdline_p)
+ 		dump_machine_table();
+ 	}
+ 
++	z50_early_mark(0x34, __atags_pointer);
+ 	machine_desc = mdesc;
+ 	machine_name = mdesc->name;
+ 	dump_stack_set_arch_desc("%s", mdesc->name);
+@@ -1133,6 +1138,8 @@ void __init setup_arch(char **cmdline_p)
+ 
+ 	early_fixmap_init();
+ 	early_ioremap_init();
++	z50_early_mark(0x35, 0);
++	z50_early_fixmap();
+ 
+ 	parse_early_param();
+ 
+diff --git a/arch/arm/mach-milbeaut/Kconfig b/arch/arm/mach-milbeaut/Kconfig
+index 6a576fd..22bb3de 100644
+--- a/arch/arm/mach-milbeaut/Kconfig
++++ b/arch/arm/mach-milbeaut/Kconfig
+@@ -17,4 +17,12 @@ config ARCH_MILBEAUT_M10V
+ 	help
+ 	  Support for Socionext's MILBEAUT M10V based systems
+ 
++config Z50_STAGE_LED
++	bool "Nikon Z50 bring-up: boot stage marks on the card LED"
++	depends on ARCH_MILBEAUT_M10V
++	help
++	  Pulse the Z50 card LED at early boot stages and blink it on panic.
++	  Physical marks run only on a CPU whose CBAR is 0x04300000; the
++	  C marks need z50led=<phys> on the command line.
++
+ endif
+diff --git a/arch/arm/mach-milbeaut/Makefile b/arch/arm/mach-milbeaut/Makefile
+index a95d274..e621fa8 100644
+--- a/arch/arm/mach-milbeaut/Makefile
++++ b/arch/arm/mach-milbeaut/Makefile
+@@ -1,2 +1,3 @@
+ # SPDX-License-Identifier: GPL-2.0-only
+ obj-$(CONFIG_SMP) += platsmp.o
++obj-$(CONFIG_Z50_STAGE_LED) += z50-stages.o
+diff --git a/arch/arm/mach-milbeaut/z50-stages.c b/arch/arm/mach-milbeaut/z50-stages.c
+new file mode 100644
+index 0000000..d9270d2
+--- /dev/null
++++ b/arch/arm/mach-milbeaut/z50-stages.c
+@@ -0,0 +1,596 @@
++// SPDX-License-Identifier: GPL-2.0
++/*
++ * Nikon Z50 bring-up: boot stage marks on the card LED and a kernel console on the SD card.
++ *
++ * The camera has no reachable UART. Two channels exist before a real SD driver:
++ *
++ * LED: GPIO port register 0x04282020, bit 9, write mask in bit 25 (the card LED that the
++ * DSC BootLoader and all SAPP stages use). "z50led=<phys>". A mark N = N short LED-off
++ * pulses and a long LED-on pause; the LED stays on afterwards. On panic it blinks evenly.
++ *
++ * Card console: "z50log=<arg0>,<step>,<count>" (hex), written into the DTB by the SAPP loader
++ * after it proved that KERNLOG.BIN is <count> consecutive card sectors: sector i is the SD
++ * command argument arg0 + i*step (step 1 = SDHC block addressing, 0x200 = SDSC bytes).
++ * The SDHCI host at 0x2a100000 is still set up by the boot ROM; sectors are written by PIO
++ * CMD24 exactly like the loader's BOOTLOG.BIN journal (mv10/apps/fwpatch/sapp_pio_log.py),
++ * with the host gate [0x28000000]=7 held only during the write, as the loader does after its
++ * 0x854 step. A console is registered with CON_PRINTBUFFER, so the whole log from the first
++ * line is replayed and then every printk line (and /dev/kmsg write) reaches the card before
++ * printk returns: the card log ends where the kernel stopped.
++ *
++ * KERNLOG.BIN layout: sector 0 = status header (written at stage marks), sectors 1..count-1 =
++ * a ring of console text, 480 bytes per sector. Every sector keeps a 32-byte trailer at +480:
++ * magic "KLOG", index, sequence (increases with every sector write), boot id, nonce. The newest
++ * sector has the highest sequence; the reader starts after it when the ring has wrapped and
++ * ignores sectors with another boot id (left from an earlier run).
++ *
++ * Both are off unless the arguments are present, so the same image runs on QEMU virt.
++ * Registers are mapped through permanent fixmap slots, which paging_init keeps
++ * (early_fixmap_shutdown), so everything works from parse_early_param() onwards.
++ * Put z50log= before z50led= on the command line: z50led= starts the console and mark 3.
++ *
++ * linux-r2: the SAPP loader leaves a boot-mark service and a mailbox in DDR (sapp/z50_service.py,
++ * asm/z50-stage.h). Then the card console starts at the top of setup_arch() already, from the
++ * mailbox, through the 1:1 sections head.S adds for the SD host, gate and LED, and moves to the
++ * fixmap right after early_ioremap_init(), before paging_init drops the 1:1 sections.
++ * z50_early_mark() records C marks into the service's record sector (the last KERNLOG sector);
++ * the text ring is sectors 1..count-2.
++ */
++#include <linux/console.h>
++#include <linux/init.h>
++#include <linux/io.h>
++#include <linux/kernel.h>
++#include <linux/panic.h>
++#include <linux/printk.h>
++#include <linux/spinlock.h>
++#include <linux/string.h>
++#include <linux/z50-stage.h>
++#include <linux/smp.h>
++#include <linux/math64.h>
++#include <asm/ptrace.h>
++#include <asm/traps.h>
++#include <linux/of_platform.h>
++#include <linux/of.h>
++#include <linux/delay.h>
++#include <linux/sizes.h>
++#include <asm/fixmap.h>
++#include <asm/smp_plat.h>
++#include <asm/z50-stage.h>
++
++#define Z50_LED_BIT	9
++#define Z50_TICKS_MS	48000u
++#define Z50_SD_PHYS	0x2a100000
++#define Z50_GATE_PHYS	0x28000000
++#define KLOG_TEXT	480
++#define KLOG_MAX	512
++#define KLOG_MAGIC	0x474f4c4b	/* "KLOG" */
++
++static void __iomem *z50_led;
++static void __iomem *sd;
++static void __iomem *gate;
++static u32 klog_arg0, klog_step, klog_count;
++static u32 klog_seq, klog_errors, klog_stage, klog_wraps, klog_boot;
++static size_t klog_pos;			/* bytes written into the ring */
++static DEFINE_RAW_SPINLOCK(klog_lock);
++static const u32 klog_nonce[4] = { 0x5a3c9e21, 0x0b7d4f66, 0xd2e81a93, 0x6c45b0f7 };
++static char klog_ring[(KLOG_MAX - 1) * KLOG_TEXT];
++static u32 klog_sector[128];
++static bool z50_identity = true;	/* 1:1 sections from head.S, until z50_early_fixmap() */
++
++static bool z50_on_camera(void)
++{
++	u32 cbar;
++
++	asm volatile("mrc p15, 4, %0, c15, c0, 0" : "=r" (cbar));
++	return cbar == 0x04300000;
++}
++
++/* the loader's mailbox through the 1:1 section, or NULL */
++static u32 *z50_mailbox(void)
++{
++	u32 *mb = (u32 *)Z50_MB_PHYS;
++
++	if (!z50_identity || !z50_on_camera() || READ_ONCE(mb[0]) != Z50_MB_MAGIC)
++		return NULL;
++	return mb;
++}
++
++void z50_early_mark(unsigned int id, unsigned long value)
++{
++	if (z50_mailbox())
++		((void (*)(u32, u32))Z50_SVC_C)(id, value);
++}
++
++static u64 z50_counter(void)
++{
++	u64 v;
++
++	asm volatile("isb\n\tmrrc p15, 0, %Q0, %R0, c14" : "=r" (v));
++	return v;
++}
++
++static void z50_wait_ms(unsigned int ms)
++{
++	u64 start = z50_counter();
++	u64 ticks = (u64)ms * Z50_TICKS_MS;
++	unsigned long spins = 0;
++
++	while (z50_counter() - start < ticks && ++spins < 20000000UL)
++		cpu_relax();
++}
++
++static void z50_led_set(bool on)
++{
++	writel_relaxed((1u << (Z50_LED_BIT + 16)) | (on ? 1u << Z50_LED_BIT : 0), z50_led);
++	dsb(st);
++}
++
++/* --- SDHCI PIO, a C transcription of the loader's camera-proven pio_write --- */
++
++static int sd_poll(u32 bit)
++{
++	unsigned long n;
++
++	for (n = 0x200000; n; n--) {
++		u32 s = readl(sd + 0x30);
++
++		if (s & 0xffff8000)
++			return -EIO;
++		if (s & bit)
++			return 0;
++	}
++	return -ETIMEDOUT;
++}
++
++static int sd_idle(void)
++{
++	unsigned long n;
++
++	for (n = 0x200000; n; n--)
++		if (!(readl(sd + 0x24) & 3))
++			return 0;
++	return -ETIMEDOUT;
++}
++
++static void sd_reset(void)
++{
++	unsigned long n;
++
++	writel(readl(sd + 0x2c) | 0x06000000, sd + 0x2c);
++	for (n = 0x200000; n && (readl(sd + 0x2c) & 0x06000000); n--)
++		;
++	writel(~0u, sd + 0x30);
++}
++
++static int sd_write_sector(u32 arg, const u32 *buf)
++{
++	u32 sig, en, g;
++	int i, err;
++
++	/*
++	 * Open the host gate before touching any SD host register: with the gate closed (as the
++	 * loader leaves it after 0x854) a host register read never completes (camera run 2,
++	 * 2026-11-21: the kernel stopped in its first card write right after mark 0x32).
++	 */
++	g = readl(gate);
++	writel(7, gate);
++	dsb(sy);
++	sig = readl(sd + 0x38);
++	en = readl(sd + 0x34);
++	writel(0, sd + 0x38);
++	writel(~0u, sd + 0x34);
++	writel(~0u, sd + 0x30);
++	err = sd_idle();
++	if (!err) {
++		writel(0x00010200, sd + 0x04);
++		writel(arg, sd + 0x08);
++		writel(0x183a0000, sd + 0x0c);		/* CMD24, R1, data */
++		err = sd_poll(1);
++		if (!err && (readl(sd + 0x10) & 0xfdffe008))
++			err = -EIO;
++		if (!err)
++			err = sd_poll(0x10);
++		if (!err) {
++			writel(0x10, sd + 0x30);
++			for (i = 0; i < 128; i++)
++				writel(buf[i], sd + 0x20);
++			err = sd_poll(2);
++		}
++		if (!err)
++			err = sd_idle();
++	}
++	if (err)
++		sd_reset();
++	writel(~0u, sd + 0x30);
++	writel(en, sd + 0x34);
++	writel(sig, sd + 0x38);
++	writel(g, gate);
++	return err;
++}
++
++/* klog_sector[0..119] already hold the text; add the trailer and write sector @index */
++static void klog_put(u32 index)
++{
++	klog_sector[120] = KLOG_MAGIC;
++	klog_sector[121] = index;
++	klog_sector[122] = ++klog_seq;
++	klog_sector[123] = klog_boot;
++	memcpy(&klog_sector[124], klog_nonce, sizeof(klog_nonce));
++	if (sd_write_sector(klog_arg0 + index * klog_step, klog_sector))
++		klog_errors++;
++}
++
++static void klog_put_ring(u32 slot)
++{
++	memcpy(klog_sector, klog_ring + slot * KLOG_TEXT, KLOG_TEXT);
++	klog_put(slot + 1);
++}
++
++static void klog_header(void)
++{
++	memset(klog_sector, 0, KLOG_TEXT);
++	scnprintf((char *)klog_sector, KLOG_TEXT,
++		  "Z50 KERNLOG v2\nstage=%#x pos=%zu wraps=%u errors=%u counter=%llu\n",
++		  klog_stage, klog_pos, klog_wraps, klog_errors, z50_counter());
++	klog_put(0);
++}
++
++static void z50_con_write(struct console *con, const char *s, unsigned int n)
++{
++	size_t cap = (klog_count - 2) * KLOG_TEXT;
++	u32 first = U32_MAX, slot = 0;
++	unsigned long flags;
++
++	raw_spin_lock_irqsave(&klog_lock, flags);
++	while (n--) {
++		size_t at = klog_pos % cap;
++
++		if (at % KLOG_TEXT == 0) {
++			/* entering a slot: drop what the previous lap left there */
++			if (first != U32_MAX)
++				klog_put_ring(slot);
++			slot = at / KLOG_TEXT;
++			memset(klog_ring + at, 0, KLOG_TEXT);
++			if (at == 0 && klog_pos)
++				klog_wraps++;
++			first = slot;
++		} else if (first == U32_MAX) {
++			slot = at / KLOG_TEXT;
++			first = slot;
++		}
++		klog_ring[at] = *s++;
++		klog_pos++;
++	}
++	if (first != U32_MAX)
++		klog_put_ring(slot);
++	raw_spin_unlock_irqrestore(&klog_lock, flags);
++}
++
++static struct console z50_card_console = {
++	.name	= "z50card",
++	.write	= z50_con_write,
++	.flags	= CON_PRINTBUFFER | CON_ANYTIME,
++	.index	= -1,
++};
++
++void z50_log_flush(void)
++{
++	unsigned long flags;
++
++	if (!sd)
++		return;
++	raw_spin_lock_irqsave(&klog_lock, flags);
++	klog_header();
++	raw_spin_unlock_irqrestore(&klog_lock, flags);
++}
++
++void z50_boot_stage(unsigned int n)
++{
++	if (!z50_led)
++		return;
++	pr_notice("stage=z50.led-%u\n", n);
++	klog_stage = n;
++	z50_log_flush();
++	while (n--) {
++		z50_led_set(false);
++		z50_wait_ms(200);
++		z50_led_set(true);
++		z50_wait_ms(300);
++	}
++	z50_wait_ms(1500);
++}
++
++void z50_led_final(bool on)
++{
++	if (z50_led)
++		z50_led_set(on);
++}
++
++static long z50_panic_blink(int state)
++{
++	static bool noted;
++
++	if (!noted && sd) {
++		noted = true;
++		klog_stage = 0x100;
++		z50_log_flush();
++	}
++	z50_led_set(state);
++	return 0;
++}
++
++static int __init z50_log_param(char *arg)
++{
++	u32 v[3];
++	int i;
++
++	for (i = 0; i < 3; i++) {
++		char *next = arg ? strchr(arg, ',') : NULL;
++
++		if (!arg)
++			return -EINVAL;
++		if (next)
++			*next++ = 0;
++		if (kstrtou32(arg, 16, &v[i]))
++			return -EINVAL;
++		arg = next;
++	}
++	if (sd || v[2] < 3 || v[2] > KLOG_MAX || (v[1] != 1 && v[1] != 0x200))
++		return 0;
++	klog_arg0 = v[0];
++	klog_step = v[1];
++	klog_count = v[2];
++	return 0;
++}
++early_param("z50log", z50_log_param);
++
++static int __init z50_led_param(char *arg)
++{
++	unsigned long pa;
++
++	if (!arg || kstrtoul(arg, 0, &pa) || !pa || (pa & 3))
++		return -EINVAL;
++	set_fixmap_io(FIX_EARLYCON_MEM_BASE, pa & PAGE_MASK);
++	z50_led = (void __iomem *)(fix_to_virt(FIX_EARLYCON_MEM_BASE) + (pa & ~PAGE_MASK));
++	if (sd) {
++		pr_notice("z50: card console already running (SAPP mailbox)\n");
++	} else if (klog_count) {
++		set_fixmap_io(FIX_Z50_SD, Z50_SD_PHYS);
++		set_fixmap_io(FIX_Z50_GATE, Z50_GATE_PHYS);
++		sd = (void __iomem *)fix_to_virt(FIX_Z50_SD);
++		gate = (void __iomem *)fix_to_virt(FIX_Z50_GATE);
++		klog_boot = (u32)(z50_counter() >> 4) | 1;
++		klog_header();
++		register_console(&z50_card_console);
++		pr_notice("z50: card console arg0=%#x step=%#x sectors=%u\n", klog_arg0, klog_step, klog_count);
++	}
++	panic_blink = z50_panic_blink;
++	z50_boot_stage(3);
++	return 0;
++}
++early_param("z50led", z50_led_param);
++
++/* top of setup_arch(): start the card console from the loader's mailbox, if there is one */
++void __init z50_early_console(void)
++{
++	u32 *mb = z50_mailbox();
++
++	if (!mb || sd || mb[4] < 3 || mb[4] > KLOG_MAX || (mb[3] != 1 && mb[3] != 0x200))
++		return;
++	klog_arg0 = mb[2];
++	klog_step = mb[3];
++	klog_count = mb[4];
++	klog_boot = mb[8];
++	z50_led = (void __iomem *)0x04282020;
++	gate = (void __iomem *)Z50_GATE_PHYS;
++	sd = (void __iomem *)Z50_SD_PHYS;
++	klog_header();
++	register_console(&z50_card_console);
++	pr_notice("z50: early card console from the SAPP mailbox arg0=%#x step=%#x sectors=%u boot=%#x\n",
++		  klog_arg0, klog_step, klog_count, klog_boot);
++}
++
++/* after early_ioremap_init(): leave the 1:1 sections before paging_init removes them */
++void __init z50_early_fixmap(void)
++{
++	unsigned long flags;
++
++	if (sd && z50_identity) {
++		set_fixmap_io(FIX_EARLYCON_MEM_BASE, 0x04282000);
++		set_fixmap_io(FIX_Z50_SD, Z50_SD_PHYS);
++		set_fixmap_io(FIX_Z50_GATE, Z50_GATE_PHYS);
++		raw_spin_lock_irqsave(&klog_lock, flags);
++		z50_led = (void __iomem *)(fix_to_virt(FIX_EARLYCON_MEM_BASE) + 0x20);
++		sd = (void __iomem *)fix_to_virt(FIX_Z50_SD);
++		gate = (void __iomem *)fix_to_virt(FIX_Z50_GATE);
++		z50_identity = false;
++		raw_spin_unlock_irqrestore(&klog_lock, flags);
++		pr_notice("z50: card console moved to fixmap\n");
++	}
++	z50_identity = false;
++}
++
++/*
++ * linux-r4: second core through the boot ROM's park loop (HWBOOT 0x127ac, camera-dumped): core 1
++ * waits in WFE until [0x04008ff8] == 0xbabebabe, clears it and jumps to [0x04008ff0] (ARM state,
++ * MMU off). DT: cpus { enable-method = "nikon,z50-rom-park"; }.
++ */
++#define Z50_PARK_PHYS	0x04008000
++#define Z50_PARK_ENTRY	0xff0
++#define Z50_PARK_FLAG	0xff8
++#define Z50_PARK_MAGIC	0xbabebabe
++
++static int z50_boot_secondary(unsigned int cpu, struct task_struct *idle)
++{
++	void __iomem *park = ioremap(Z50_PARK_PHYS, SZ_4K);
++
++	if (!park)
++		return -ENOMEM;
++	pr_notice("z50: releasing cpu%u (mpidr %#x) from the ROM park loop, entry %#lx\n",
++		  cpu, cpu_logical_map(cpu), (unsigned long)__pa_symbol(secondary_startup));
++	writel_relaxed(__pa_symbol(secondary_startup), park + Z50_PARK_ENTRY);
++	dsb(sy);
++	writel_relaxed(Z50_PARK_MAGIC, park + Z50_PARK_FLAG);
++	dsb(sy);
++	sev();
++	iounmap(park);
++	return 0;
++}
++
++static void z50_secondary_init(unsigned int cpu);
++
++static const struct smp_operations z50_smp_ops __initconst = {
++	.smp_boot_secondary	= z50_boot_secondary,
++	.smp_secondary_init	= z50_secondary_init,
++};
++CPU_METHOD_OF_DECLARE(z50_rom_park, "nikon,z50-rom-park", &z50_smp_ops);
++
++/*
++ * linux-r6: VFP. Run 5 showed NSACR=0 and CPACR=0 after vfp_init. The stock EG firmware itself
++ * clears NSACR cp10/cp11 and CPACR (0x100356e0, Secure code), so the FPU may exist and only be
++ * switched off. Try to switch it back on: an NSACR write is UNDEFINED in Non-secure state, so it is
++ * guarded by an undef hook that records the trap and skips the instruction.
++ */
++static int z50_nsacr_trapped;
++
++static int z50_nsacr_trap(struct pt_regs *regs, unsigned int instr)
++{
++	z50_nsacr_trapped = 1;
++	regs->ARM_pc += 4;
++	return 0;
++}
++
++static struct undef_hook z50_nsacr_hook = {
++	.instr_mask	= 0xffff0fff,
++	.instr_val	= 0xee010f51,		/* mcr p15, 0, Rt, c1, c1, 2 (NSACR) */
++	.cpsr_mask	= MODE_MASK | PSR_T_BIT,
++	.cpsr_val	= SVC_MODE,
++	.fn		= z50_nsacr_trap,
++};
++
++static void z50_vfp_unlock(const char *when)
++{
++	u32 ns, ns2, cp, cp2;
++
++	asm volatile("mrc p15, 0, %0, c1, c1, 2" : "=r" (ns));
++	z50_nsacr_trapped = 0;
++	asm volatile("mcr p15, 0, %0, c1, c1, 2\n\tisb" : : "r" ((ns | 0xc00) & ~0x8000) : "memory");
++	asm volatile("mrc p15, 0, %0, c1, c1, 2" : "=r" (ns2));
++	asm volatile("mrc p15, 0, %0, c1, c0, 2" : "=r" (cp));
++	asm volatile("mcr p15, 0, %0, c1, c0, 2\n\tisb" : : "r" ((cp | 0xf00000) & ~0xc0000000) : "memory");
++	asm volatile("mrc p15, 0, %0, c1, c0, 2" : "=r" (cp2));
++	pr_notice("z50: vfp unlock (%s): NSACR %#x -> %#x (%s), CPACR %#x -> %#x (%s)\n", when, ns, ns2,
++		  z50_nsacr_trapped ? "write trapped: CPU is Non-secure" : "write accepted: CPU is Secure",
++		  cp, cp2, (cp2 & 0xf00000) == 0xf00000 ? "cp10/cp11 on" : "cp10/cp11 stay off: no FPU access");
++}
++
++/* what the CPU allows: VFP needs CPACR cp10/cp11, which Non-secure code only gets via NSACR */
++static void z50_cpu_regs(const char *when)
++{
++	u32 nsacr, cpacr, pfr1, actlr, mpidr, cntkctl;
++	u64 vct, pct;
++
++	asm volatile("mrc p15, 0, %0, c1, c1, 2" : "=r" (nsacr));
++	asm volatile("mrc p15, 0, %0, c1, c0, 2" : "=r" (cpacr));
++	asm volatile("mrc p15, 0, %0, c0, c1, 1" : "=r" (pfr1));
++	asm volatile("mrc p15, 0, %0, c1, c0, 1" : "=r" (actlr));
++	asm volatile("mrc p15, 0, %0, c0, c0, 5" : "=r" (mpidr));
++	asm volatile("mrc p15, 0, %0, c14, c1, 0" : "=r" (cntkctl));
++	isb();
++	asm volatile("mrrc p15, 1, %Q0, %R0, c14" : "=r" (vct));
++	asm volatile("mrrc p15, 0, %Q0, %R0, c14" : "=r" (pct));
++	pr_notice("z50: cpu regs (%s) NSACR=%#x CPACR=%#x ID_PFR1=%#x ACTLR=%#x MPIDR=%#x CNTKCTL=%#x"
++		  " CNTVCT=%#llx CNTPCT=%#llx virt-phys=%lld s online=%u\n",
++		  when, nsacr, cpacr, pfr1, actlr, mpidr, cntkctl, vct, pct,
++		  (long long)div_s64((s64)(vct - pct), 48000000), num_online_cpus());
++}
++
++static void z50_secondary_init(unsigned int cpu)
++{
++	if (z50_on_camera()) {
++		z50_vfp_unlock("secondary");
++		z50_cpu_regs("secondary");
++	}
++}
++
++static int __init z50_cpu_report_early(void)
++{
++	if (z50_on_camera()) {
++		register_undef_hook(&z50_nsacr_hook);
++		z50_vfp_unlock("boot cpu");
++		z50_cpu_regs("boot cpu, before smp");
++	}
++	return 0;
++}
++early_initcall(z50_cpu_report_early);
++
++static int __init z50_cpu_report(void)
++{
++	if (z50_on_camera())
++		z50_cpu_regs("late");
++	return 0;
++}
++late_initcall(z50_cpu_report);
++
++/*
++ * linux-r6: USB. Stock firmware analysis (EG 2.60): Synopsys DWC3 at 0x2AA00000, IRQ INTID 236
++ * (tk_def_int in FUN_10368f98), core init FUN_10369890. Before the core it runs FUN_103697ca:
++ *   [0x2AA20000] = (v & ~0xf) | 3            glue: clocks / resets on
++ *   [0x2B100000] = 0x100, 1 ms, = 0x101       PHY reset pulse (FUN_10330770)
++ *   [0x2AA0C2C0] &= ~0x58000                  GUSB3PIPECTL
++ *   [0x2AA31080] = 0x1026, [0x2AA31084] = 1
++ *   DCTL.CSFTRST, wait; [0x2AA20008] = ((v & ~0x3f) | 0x10) & ~0x80000040
++ * The same is done here, step by step with a card log line before every access (an access to a
++ * block whose clock is off hangs the bus, see the SD gate), then GSNPSID decides whether the DWC3
++ * node (a child of "nikon,z50-usb-glue", not populated automatically) is created.
++ */
++static void __iomem *z50_map(phys_addr_t pa)
++{
++	void __iomem *p = ioremap(pa & PAGE_MASK, PAGE_SIZE);
++
++	return p ? p + (pa & ~PAGE_MASK) : NULL;
++}
++
++static int __init z50_usb_start(void)
++{
++	struct device_node *np;
++	void __iomem *glue, *rst, *phy, *core;
++	u32 v, id;
++
++	np = of_find_compatible_node(NULL, NULL, "nikon,z50-usb-glue");
++	if (!np || !z50_on_camera())
++		return 0;
++	glue = z50_map(0x2aa20000);
++	rst = z50_map(0x2b100000);
++	phy = z50_map(0x2aa31080);
++	core = z50_map(0x2aa0c000);
++	if (!glue || !rst || !phy || !core)
++		return -ENOMEM;
++	pr_notice("z50: usb: reading glue 0x2aa20000\n");
++	v = readl(glue);
++	pr_notice("z50: usb: glue +0 = %#x +8 = (next), +0x800 = (next)\n", v);
++	writel((v & ~0xfu) | 3, glue);
++	pr_notice("z50: usb: glue +0 <- %#x; PHY reset 0x2b100000 = 0x100, then 0x101\n", (v & ~0xfu) | 3);
++	writel(0x100, rst);
++	mdelay(1);
++	writel(0x101, rst);
++	mdelay(1);
++	pr_notice("z50: usb: reading glue +8 / +0x800\n");
++	pr_notice("z50: usb: glue +8 = %#x +0x800 = %#x\n", readl(glue + 8), readl(glue + 0x800));
++	pr_notice("z50: usb: reading DWC3 GSNPSID 0x2aa0c120\n");
++	id = readl(core + 0x120);
++	pr_notice("z50: usb: GSNPSID = %#x GCTL = %#x GUSB2PHYCFG = %#x GUSB3PIPECTL = %#x DCTL = %#x\n",
++		  id, readl(core + 0x110), readl(core + 0x200), readl(core + 0x2c0), readl(core + 0x704));
++	writel(readl(core + 0x2c0) & ~0x58000u, core + 0x2c0);
++	writel(0x1026, phy);
++	writel(1, phy + 4);
++	v = readl(glue + 8);
++	writel(((v & ~0x3fu) | 0x10) & ~0x80000040u, glue + 8);
++	if ((id & 0xffff0000) != 0x55330000 && (id & 0xffff0000) != 0x33310000) {
++		pr_notice("z50: usb: no DWC3 ID, USB stays off\n");
++		return 0;
++	}
++	pr_notice("z50: usb: DWC3 revision %#x, creating the controller (dwc3 + g_serial, console ttyGS0)\n", id);
++	return of_platform_populate(np, NULL, NULL, NULL);
++}
++late_initcall(z50_usb_start);
+diff --git a/drivers/clocksource/arm_arch_timer.c b/drivers/clocksource/arm_arch_timer.c
+index ddcbf2b..20a424e 100644
+--- a/drivers/clocksource/arm_arch_timer.c
++++ b/drivers/clocksource/arm_arch_timer.c
+@@ -86,6 +86,7 @@ static enum arch_timer_ppi_nr arch_timer_uses_ppi __ro_after_init = ARCH_TIMER_V
+ static bool arch_timer_c3stop __ro_after_init;
+ static bool arch_timer_mem_use_virtual __ro_after_init;
+ static bool arch_counter_suspend_stop __ro_after_init;
++static bool arch_timer_z50_cntpct __ro_after_init;
+ #ifdef CONFIG_GENERIC_GETTIMEOFDAY
+ static enum vdso_clock_mode vdso_default = VDSO_CLOCKMODE_ARCHTIMER;
+ #else
+@@ -1088,7 +1089,9 @@ static void __init arch_counter_register(unsigned type)
+ 	if (type & ARCH_TIMER_TYPE_CP15) {
+ 		u64 (*rd)(void);
+ 
+-		if ((IS_ENABLED(CONFIG_ARM64) && !is_hyp_mode_available()) ||
++		if (arch_timer_z50_cntpct) {
++			rd = arch_counter_get_cntpct;
++		} else if ((IS_ENABLED(CONFIG_ARM64) && !is_hyp_mode_available()) ||
+ 		    arch_timer_uses_ppi == ARCH_TIMER_VIRT_PPI) {
+ 			if (arch_timer_counter_has_wa())
+ 				rd = arch_counter_get_cntvct_stable;
+@@ -1103,6 +1106,10 @@ static void __init arch_counter_register(unsigned type)
+ 
+ 		arch_timer_read_counter = rd;
+ 		clocksource_counter.vdso_clock_mode = vdso_default;
++		if (arch_timer_z50_cntpct) {
++			clocksource_counter.vdso_clock_mode = VDSO_CLOCKMODE_NONE;
++			pr_notice("z50: clocksource reads CNTPCT (counter shared by all cores)\n");
++		}
+ 	} else {
+ 		arch_timer_read_counter = arch_counter_get_cntvct_mem;
+ 	}
+@@ -1399,6 +1406,7 @@ static int __init arch_timer_of_init(struct device_node *np)
+ 	arch_timer_of_configure_rate(rate, np);
+ 
+ 	arch_timer_c3stop = !of_property_read_bool(np, "always-on");
++	arch_timer_z50_cntpct = of_property_read_bool(np, "nikon,z50-global-counter");
+ 
+ 	/* Check for globally applicable workarounds */
+ 	arch_timer_check_ool_workaround(ate_match_dt, np);
+diff --git a/include/linux/z50-stage.h b/include/linux/z50-stage.h
+new file mode 100644
+index 0000000..3deaa0d
+--- /dev/null
++++ b/include/linux/z50-stage.h
+@@ -0,0 +1,23 @@
++/* SPDX-License-Identifier: GPL-2.0 */
++#ifndef _LINUX_Z50_STAGE_H
++#define _LINUX_Z50_STAGE_H
++
++#include <linux/types.h>
++
++#ifdef CONFIG_Z50_STAGE_LED
++void z50_boot_stage(unsigned int n);
++void z50_led_final(bool on);
++void z50_log_flush(void);
++void z50_early_mark(unsigned int id, unsigned long value);
++void z50_early_console(void);
++void z50_early_fixmap(void);
++#else
++static inline void z50_boot_stage(unsigned int n) { }
++static inline void z50_led_final(bool on) { }
++static inline void z50_log_flush(void) { }
++static inline void z50_early_mark(unsigned int id, unsigned long value) { }
++static inline void z50_early_console(void) { }
++static inline void z50_early_fixmap(void) { }
++#endif
++
++#endif
+diff --git a/init/main.c b/init/main.c
+index 5964815..688d956 100644
+--- a/init/main.c
++++ b/init/main.c
+@@ -25,6 +25,7 @@
+ #include <linux/delay.h>
+ #include <linux/ioport.h>
+ #include <linux/init.h>
++#include <linux/z50-stage.h>
+ #include <linux/initrd.h>
+ #include <linux/memblock.h>
+ #include <linux/acpi.h>
+@@ -952,6 +953,7 @@ asmlinkage __visible void __init __no_sanitize_address start_kernel(void)
+ 	char *command_line;
+ 	char *after_dashes;
+ 
++	z50_early_mark(0x31, 0);
+ 	set_task_stack_end_magic(&init_task);
+ 	smp_setup_processor_id();
+ 	debug_objects_early_init();
+@@ -973,6 +975,7 @@ asmlinkage __visible void __init __no_sanitize_address start_kernel(void)
+ 	early_security_init();
+ 	setup_arch(&command_line);
+ 	pr_notice("stage=kernel.arch-ready\n");
++	z50_boot_stage(4);
+ 	setup_boot_config();
+ 	setup_command_line(command_line);
+ 	setup_nr_cpu_ids();
+@@ -1056,6 +1059,7 @@ asmlinkage __visible void __init __no_sanitize_address start_kernel(void)
+ 	early_irq_init();
+ 	init_IRQ();
+ 	pr_notice("stage=kernel.irq-init-returned\n");
++	z50_boot_stage(5);
+ 	tick_init();
+ 	rcu_init_nohz();
+ 	init_timers();
+@@ -1065,6 +1069,7 @@ asmlinkage __visible void __init __no_sanitize_address start_kernel(void)
+ 	timekeeping_init();
+ 	time_init();
+ 	pr_notice("stage=kernel.time-init-returned\n");
++	z50_boot_stage(6);
+ 
+ 	/* This must be after timekeeping is initialized */
+ 	random_init();
+@@ -1552,6 +1557,8 @@ static int __ref kernel_init(void *unused)
+ 	do_sysctl_args();
+ 
+ 	if (ramdisk_execute_command) {
++		pr_notice("stage=kernel.exec-init\n");
++		z50_boot_stage(7);
+ 		ret = run_init_process(ramdisk_execute_command);
+ 		if (!ret)
+ 			return 0;

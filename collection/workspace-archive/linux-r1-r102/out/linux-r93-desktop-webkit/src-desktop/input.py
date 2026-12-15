@@ -1,0 +1,24 @@
+"""Deliver camera pointer events to the local X display without polling."""
+import ctypes as c
+import sys
+
+x11 = c.CDLL("libX11.so.6")
+xtst = c.CDLL("libXtst.so.6")
+x11.XOpenDisplay.restype = c.c_void_p
+display = c.c_void_p(x11.XOpenDisplay(None))
+if not display:
+    sys.exit("could not open the desktop display")
+for line in sys.stdin:
+    fields = line.split()
+    if len(fields) != 3:
+        continue
+    op, x, y = fields
+    xtst.XTestFakeMotionEvent(display, -1, int(x), int(y), 0)
+    if op == "click":
+        xtst.XTestFakeButtonEvent(display, 1, 1, 0)
+        xtst.XTestFakeButtonEvent(display, 1, 0, 0)
+    elif op == "tab":
+        code = x11.XKeysymToKeycode(display, 0xff09)
+        xtst.XTestFakeKeyEvent(display, code, 1, 0)
+        xtst.XTestFakeKeyEvent(display, code, 0, 0)
+    x11.XFlush(display)

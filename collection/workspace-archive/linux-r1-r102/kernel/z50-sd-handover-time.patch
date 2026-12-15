@@ -1,0 +1,20 @@
+--- a/arch/arm/mach-milbeaut/z50-stages.c
++++ b/arch/arm/mach-milbeaut/z50-stages.c
+@@ -1637,11 +1637,16 @@
+ 		clk_hw_register_clkdev(hw, "iface", "2a100000.mmc");
+ }
+ 
++/* Early PIO logging and SDHCI share one controller. The flusher and
++ * spinlocked ownership transfer below remain mandatory at every delay. */
++static unsigned int sd_handover_ms = 20000;
++module_param(sd_handover_ms, uint, 0444);
++
+ static int z50_sd_handover(void *np)
+ {
+ 	unsigned long flags;
+ 
+-	msleep(20000);
++	msleep(clamp_val(sd_handover_ms, 1000, 60000));
+ 	pr_notice("z50: sd: hand-over: PIO card console stops, sdhci-milbeaut takes the host\n");
+ 	z50_log_flush();
+ 	raw_spin_lock_irqsave(&klog_lock, flags);

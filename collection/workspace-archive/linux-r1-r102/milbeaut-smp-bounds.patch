@@ -1,0 +1,58 @@
+--- a/arch/arm/mach-milbeaut/platsmp.c
++++ b/arch/arm/mach-milbeaut/platsmp.c
+@@ -19,6 +19,7 @@
+ #define KERNEL_UNBOOT_FLAG	0x12345678
+ 
+ static void __iomem *m10v_smp_base;
++static unsigned int m10v_slots;
+ 
+ static int m10v_boot_secondary(unsigned int l_cpu, struct task_struct *idle)
+ {
+@@ -31,7 +32,7 @@
+ 	cpu = MPIDR_AFFINITY_LEVEL(mpidr, 0);
+ 	cluster = MPIDR_AFFINITY_LEVEL(mpidr, 1);
+ 
+-	if (cpu >= M10V_MAX_CPU)
++	if (cpu >= m10v_slots)
+ 		return -EINVAL;
+ 
+ 	pr_info("%s: cpu %u l_cpu %u cluster %u\n",
+@@ -47,12 +48,20 @@
+ {
+ 	unsigned int mpidr, cpu, cluster;
+ 	struct device_node *np;
++	struct resource res;
+ 
+ 	np = of_find_compatible_node(NULL, NULL, "socionext,milbeaut-smp-sram");
+ 	if (!np)
+ 		return;
+ 
++	if (of_address_to_resource(np, 0, &res)) {
++		of_node_put(np);
++		return;
++	}
++	m10v_slots = min_t(resource_size_t, M10V_MAX_CPU,
++               resource_size(&res) / sizeof(u32));
+ 	m10v_smp_base = of_iomap(np, 0);
++	of_node_put(np);
+ 	if (!m10v_smp_base)
+ 		return;
+ 
+@@ -61,7 +70,7 @@
+ 	cluster = MPIDR_AFFINITY_LEVEL(mpidr, 1);
+ 	pr_info("MCPM boot on cpu_%u cluster_%u\n", cpu, cluster);
+ 
+-	for (cpu = 0; cpu < M10V_MAX_CPU; cpu++)
++	for (cpu = 0; cpu < m10v_slots; cpu++)
+ 		writel(KERNEL_UNBOOT_FLAG, m10v_smp_base + cpu * 4);
+ }
+ 
+@@ -80,6 +89,8 @@
+ 	mpidr = cpu_logical_map(l_cpu);
+ 	cpu = MPIDR_AFFINITY_LEVEL(mpidr, 0);
+ 
++	if (!m10v_smp_base || cpu >= m10v_slots)
++		return 0;
+ 	writel(KERNEL_UNBOOT_FLAG, m10v_smp_base + cpu * 4);
+ 
+ 	return 1;

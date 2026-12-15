@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.py.bak
+.ipynb_checkpoints/
+
+# Temp / scratch and build outputs
+*.tmp
+tmp/
+out/
+build/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Never commit Nikon stock firmware in any form: containers, whole modules (EG / K1 / *.bi),
+# extracted images (EG1630*.BIN, Z_*.bin), card dumps, .NKA app binaries, and the LUTLAB.BIN
+# stock-curve capture (it contains Nikon's own curve bytes). Large deliverables ship as GitHub
+# Release assets instead (see release/README.md; release/make_release.py assembles them from
+# locally provided paths). The repo's own deliverables (.NKC, .diff.json, builders, docs) stay
+# tracked.
+Z_*.bin
+*.bi
+*.BIN
+*.NKA
+z50-eg-stock.bin
+release/out/

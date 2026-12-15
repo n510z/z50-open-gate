@@ -1,0 +1,48 @@
+path	bytes	date	first comment	non-stdlib imports	flags
+c2.py	20667	2026-12-05	Cascade C2 on top of the live S149 layout (live_layout.py must have run: pool 0x1B = 2 x 3984 x 2688 x 2).		
+live_layout.py	4647	2026-12-05	never-written RAM here reads as the power-up pattern 0x55 with a few flipped bits	build_s149	
+livecore.py	15381	2026-12-06	Z50 LIVE: change the ISP / IMP / encoder chain of a running camera over USB, revert, measure.	encprobe, z50_ptp	
+og_geometry.py	5487	2026-12-05	Offline geometry calculator for tall Open Gate recipes (no camera access, nothing is written to the camera).	fractions	
+pdaf_fields.py	1664	2026-11-20	Bounded inputs for the existing S101/S144 PdAf structure-copy hook.		
+pdaf_range_probe.py	9049	2026-12-05	READ-ONLY probe: where does the vertical range of the PDAF-row correction come from (docs/25 par. 3), and which		
+pdaf_register_audit.py	2334	2026-11-20	Offline decode of saved B300 snapshots. Does not contact the camera.		
+pdaf_start.py	3934	2026-12-05	Live test of the PDAF-row law: move the Open Gate sensor window start and record a plain take.		
+pools_mode.py	1890	2026-11-15	Pool layout of one camera mode, exactly as 0x1012177A builds the base array: common pointer table 0x11369B48, then the		USERPATH FWREF
+pools_static.py	1652	2026-11-15	Static pool table of the S144 image: records {bytes, slot, ?, base, attr, desc} of 24 bytes; join with the live runtime table.		USERPATH FWREF
+profiles.py	4685	2026-12-06	Cascade profiles for Z50 LIVE, built from the real image bytes (S144 + stock C2.60), checked before use.		
+ring_test.py	2690	2026-12-05	Live test: shorter encoder input ring. The take reserves pool 0x2D as one region of N frames, N = immediate of		
+s149_check.py	3082	2026-11-15	Camera check of S149-MEM (apps/fwpatch/build_s149.py), read-only except one normal take.	build_s149	
+scout_alias.py	784	2026-11-16	Read-only: find the writable RAM alias of the appended stub page 0x11e13xxx (1 MiB sections keep the low 20 bits).		
+scout_c2.py	1764	2026-11-15	Read-only scout for cascade c2: one plain take in the current mode; during it read the encoder context, both		
+scout_c2b.py	846	2026-11-15	Scout 2 for c2: a c1 take (2688 rows) reading the full IMP0 block, IMP1 head, unit 0x2020 and resizer channel 2.		
+scout_clk.py	1426	2026-11-15	Read-only, word by word: does the Z50 TOP block have an M10V-like CLKSEL/PLLCNT page at 0x2B201000?		
+scout_free.py	1341	2026-11-15	Read-only: find RAM never written since boot (0x55 fill with rare decayed bits) in gaps of the pool table.		
+scout_img.py	1934	2026-11-15	Read-only: which parts of the image region (pool 0x2D 30 x 26 MB, 0x2E, 0x26) does movie mode write?		
+scout_mem.py	1765	2026-11-15	Read-only: are pool 0x30 (0xF4575C00, 4 MiB) and movie cfg+0x08 (0xF4975C00, 0xBDD800) used during a 4K take?		
+scout_pool.py	2389	2026-11-15	Read-only: Nikon pool objects (table 0xC1D89768, 0x5C bytes each, +0x18 free list, +0x38 used list) for given pool		
+scout_pool2d.py	2391	2026-11-15	Read-only: chunks taken from the variable-size pool 0x2D (Nikon allocator 0x101ABDD8, objects 0xC1D8A96C + idx*32128;		
+scout_pool2d_raw.py	3952	2026-11-15	Read-only: raw state of the variable-size pool 0x2D object (0xC1D8A96C + idx*32128): header, the 31 free size-class		
+scout_region.py	2430	2026-11-15	Read-only: region manager (0x1019083E create / 0x1019091E delete; table 0xC1F20934 + id*56: [0] parent desc, [4..0x28]		
+scout_sro.py	838	2026-11-15	Read-only: the ISP register block 0x20068000..0x2006A000 in the current preview (ranges read before by S39/S70R dumps).		
+scout_sro_rec.py	1305	2026-11-15	Read-only during a plain take (no live patches): the ISP block 0x20068000..0x2006A000, to diff stock 4K against		
+test_c2b.py	4251	2026-11-15	Bench for c2.py stage b: the real S144 code in Unicorn.	unicorn	
+test_live.py	6131	2026-11-15	Bench for Z50 LIVE: runs the real S144 hook code in Unicorn with the PRM1 pages the profiles build,	unicorn	
+test_pdaf_fields.py	3792	2026-11-20	Execute the real S144 hook and register writer; this does NOT emulate ISP pixels.	unicorn	
+test_record_cleanup.py	1268	2026-11-20	Fault injection: a failed read during recording must disarm before stop.		
+z50_live.py	7407	2026-11-15	Z50 LIVE: change and measure the ISP / IMP / encoder chain over USB (S148-USBW on S144). No flash writes.	z50_enctest2	
+analysis/band_noise.py	1332	2026-11-20	Temporal luma noise per row band and bright-speck count (static scene): python band_noise.py A.MOV [B.MOV ...]		
+analysis/botcrop.py	723	2026-11-16	Bottom strip of the first frame (3 x 400-column pieces, nearest-neighbour x3) + row means of the last rows.	PIL	
+analysis/cmpscan.py	1704	2026-11-15	Every Thumb instruction in the code region whose immediate is one of the given values (cmp/sub/mov/movw...).	capstone	USERPATH FWREF
+analysis/dis2.py	811	2026-11-15	Disassemble S148 at addr,count; mark instructions whose bytes differ from stock.	capstone	USERPATH FWREF
+analysis/impdump.py	681	2026-11-15			
+analysis/noise.py	1137	2026-11-15	Row-wise noise (temporal std over frames, static scene) of Y/U/V in 20-row bands: does anything change near the pyramid end?		
+analysis/pdaf_rowfix.py	12209	2026-11-20	Remove the fixed PDAF-row stripe from Z50 Open Gate movies (post-processing, no camera access).	av, fractions, numpy	
+analysis/repsnap.py	614	2026-11-15			
+analysis/seam.py	1363	2026-11-15	Locate the chroma seam: per-row vertical discontinuity in Y/U/V near the bottom, and its x extent, over frames.		
+analysis/seam2.py	953	2026-11-15	Seam finder: rows whose left-vs-right U imbalance stands out (the seam is antisymmetric in x, zero in the centre).		
+analysis/seam3.py	1791	2026-11-15	Column profile of the seam error: signed deviation of rows vs clean neighbours, in 64-column bins, plus fine structure.		
+analysis/seam4.py	710	2026-11-15		PIL	
+analysis/seam5.py	1632	2026-11-15	PDAF-row signature over the whole frame, averaged over frames: per chroma row, U(left) - U(right) minus its local trend;		
+analysis/seamcrop.py	994	2026-11-15		PIL	
+analysis/srodiff.py	379	2026-11-15			
+analysis/vreg.py	1366	2026-11-15	Vertical registration of a stock 4K take against an Open Gate take of the same scene (row profiles of the central		

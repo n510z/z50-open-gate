@@ -1,0 +1,14 @@
+﻿   9.0s stop@0x10036838 r0=0x00000000 r1=0x00000000 r2=0x00000000 lr=0x10036838 sm=ed000001 lvsvc=0101
+  13.3s H_msg r0=0x041f0001 r1=0xc510e7a8 r2=0x10078197 lr=0x101e29e5 sm=ed000001 lvsvc=0101
+  15.5s H_msg r0=0x0419001f r1=0x00000000 r2=0x10078197 lr=0x100caa55 sm=ed000001 lvsvc=0101
+python : Traceback (most recent call last):
+At line:1 char:1089
++ ... r\emulator; python "%USERPROFILE%\AppData\Local\Temp\claude\s\9065506 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "%USERPROFILE%\AppData\Local\Temp\claude\s\906550633262\scratchpad\s172_trace19.py", line 66, in <module>
+    print('hit counts:', {POINTS.get(k, hex(k)): v for k, v in hits.items()})
+                                        ^^^^^^
+TypeError: 'tuple' object cannot be interpreted as an integer

@@ -1,0 +1,4 @@
+﻿20 ('take', '0x010000ab', '0xffffffff', '0x100b2dd7')
+hit counts: {'SEMTAKE': 25, '0x10034148': 1, 'JOB': 21, 'JOBEND': 20}
+svc15 obj[0x60..0x68]= 0000000001000000 obj[0..8]= 0002000200200000
+final pwr 4 lv_lock 1 lvsvc 0201 sm 0b12000007000000

@@ -1,0 +1,27 @@
+﻿  job3 +0.016s r0x101450bc
+  job3 +0.016s r0x101450f6
+  job3 +0.016s r0x10145154
+  job3 +0.016s r0x1014515c
+  job3 +0.016s r0x1014516a
+  job3 +0.016s r0x1014519c
+  job3 +0.235s r0x10145dc8
+  job3 +0.235s JOBEND
+  job4 +0.015s r0x101450bc
+  job4 +0.015s r0x101450f6
+  job4 +0.015s r0x10145154
+  job4 +0.015s r0x1014515c
+  job4 +0.015s r0x1014516a
+  job4 +0.015s r0x1014519c
+  job4 +0.265s r0x10145dc8
+  job4 +0.265s JOBEND
+  job5 +0.000s r0x101450bc
+  job5 +0.000s r0x101450f6
+  job5 +0.000s r0x10145154
+  job5 +0.000s r0x1014515c
+  job5 +0.000s r0x1014516a
+  job5 +0.000s r0x1014519c
+  job5 +0.266s r0x10145dc8
+  job5 +0.266s JOBEND
+hit counts: {'0x10034148': 1, 'JOB': 21, 'r0x101450bc': 21, 'r0x101450f6': 21, 'r0x10145154': 21, 'r0x1014515c': 21, 'r0x1014516a': 21, 'r0x1014519c': 21, 'r0x10145dc8': 21, 'JOBEND': 20}
+svc15 obj[0x60..0x68]= 0000000001000000 obj[0..8]= 0002000200200000
+final pwr 4 lv_lock 1 lvsvc 0101 sm 0012000007000000

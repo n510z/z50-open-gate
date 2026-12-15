@@ -1,0 +1,36 @@
+/dts-v1/;
+/ {
+    model = "Nikon Z50 bring-up (sapp2)";
+    compatible = "nikon,z50", "socionext,milbeaut-m10v";
+    #address-cells = <1>;
+    #size-cells = <1>;
+    interrupt-parent = <&gic>;
+
+    chosen { linux,initrd-start=<0xa8100000>; linux,initrd-end=<0xa81cf706>; bootargs = "rdinit=/init loglevel=7 printk.devkmsg=on z50log=00000000,000,000 z50led=0x04282020 z50.testcpus=2"; };
+    /* Window from project note 16. Requires initialized DDR and a separate
+       reservation for every region still owned by firmware or DMA. */
+    memory@a0000000 {
+        device_type = "memory";
+        reg = <0xa0000000 0x40000000>;
+    };
+
+    cpus {
+        #address-cells = <1>;
+        #size-cells = <0>;
+        enable-method="nikon,z50-rom-park";
+cpu@f00 { device_type="cpu"; compatible="arm,cortex-a7"; reg=<0xf00>; };
+cpu@f01 { device_type="cpu"; compatible="arm,cortex-a7"; reg=<0xf01>; };
+    };
+    gic: interrupt-controller@4301000 {
+        compatible = "arm,cortex-a7-gic";
+        interrupt-controller;
+        #interrupt-cells = <3>;
+        #address-cells = <0>;
+        reg = <0x04301000 0x1000>, <0x04302000 0x1000>;
+    };
+    timer {
+        compatible = "arm,armv7-timer";
+        interrupts = <1 13 0x308>, <1 14 0x308>, <1 11 0x308>, <1 10 0x308>;
+        clock-frequency = <48000000>;
+    };
+};

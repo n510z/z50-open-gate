@@ -1,0 +1,33 @@
+/dts-v1/;
+/ {
+    model = "Nikon Z50 bring-up (single CPU)";
+    compatible = "nikon,z50", "socionext,milbeaut-m10v";
+    #address-cells = <1>;
+    #size-cells = <1>;
+    interrupt-parent = <&gic>;
+
+    chosen { bootargs = "rdinit=/init loglevel=7"; };
+    /* Window from project note 16. Requires initialized DDR and a separate
+       reservation for every region still owned by firmware or DMA. */
+    memory@e0000000 {
+        device_type = "memory";
+        reg = <0xe0000000 0x17000000>;
+    };
+    cpus {
+        #address-cells = <1>;
+        #size-cells = <0>;
+        cpu@0 { compatible = "arm,cortex-a7"; device_type = "cpu"; reg = <0>; };
+    };
+    gic: interrupt-controller@4301000 {
+        compatible = "arm,cortex-a7-gic";
+        interrupt-controller;
+        #interrupt-cells = <3>;
+        #address-cells = <0>;
+        reg = <0x04301000 0x1000>, <0x04302000 0x1000>;
+    };
+    timer {
+        compatible = "arm,armv7-timer";
+        interrupts = <1 13 0x108>, <1 14 0x108>, <1 11 0x108>, <1 10 0x108>;
+        clock-frequency = <48000000>;
+    };
+};

@@ -1,0 +1,194 @@
+package main
+
+// USB debug console (linux-r8): once the DWC3 gadget is up, g_serial creates /dev/ttyGS0 and the PC
+// sees a USB serial port (CDC ACM, 115200, any terminal). Line commands:
+//
+//	help | dmesg [N] | cat FILE | ls DIR | write FILE TEXT | peek ADDR [WORDS] | poke ADDR VALUE | reboot
+//
+// peek/poke map /dev/mem in a child process ("/init peek ..."): a read of an unclocked block
+// raises an external abort, which then only kills that child, never init.
+
+import (
+	"bufio"
+	"fmt"
+	"io"
+	"log"
+	"os"
+	"os/exec"
+	"strconv"
+	"strings"
+	"syscall"
+	"time"
+	"unsafe"
+)
+
+// read32 / reg32: one 32-bit LDR / STR. binary.LittleEndian compiles to four byte accesses on GOARCH=arm,
+// which some register blocks do not accept (the MIPI DSI VERSION word read back only its low byte).
+func read32(m []byte, off int) uint32 { return *(*uint32)(unsafe.Pointer(&m[off])) }
+
+func reg32(m []byte, off int, v uint32) { *(*uint32)(unsafe.Pointer(&m[off])) = v }
+
+// memTool runs as "/init peek ADDR WORDS" or "/init poke ADDR VALUE".
+func memTool(args []string) int {
+	if len(args) < 2 {
+		fmt.Println("usage: peek ADDR [WORDS] | poke ADDR VALUE")
+		return 2
+	}
+	addr, err := strconv.ParseUint(args[1], 0, 32)
+	if err != nil || addr%4 != 0 {
+		fmt.Println("bad address (hex, 4-byte aligned)")
+		return 2
+	}
+	count := uint64(1)
+	var value uint64
+	if args[0] == "peek" && len(args) > 2 {
+		if count, err = strconv.ParseUint(args[2], 0, 32); err != nil || count == 0 || count > 1024 {
+			fmt.Println("bad word count (1..1024)")
+			return 2
+		}
+	}
+	if args[0] == "poke" {
+		if len(args) < 3 {
+			fmt.Println("usage: poke ADDR VALUE")
+			return 2
+		}
+		if value, err = strconv.ParseUint(args[2], 0, 32); err != nil {
+			fmt.Println("bad value")
+			return 2
+		}
+	}
+	f, err := os.OpenFile("/dev/mem", os.O_RDWR|os.O_SYNC, 0)
+	if err != nil {
+		fmt.Println(err)
+		return 1
+	}
+	defer f.Close()
+	base := addr &^ 0xfff
+	size := int((addr - base + count*4 + 0xfff) &^ 0xfff)
+	m, err := syscall.Mmap(int(f.Fd()), int64(base), size, syscall.PROT_READ|syscall.PROT_WRITE, syscall.MAP_SHARED)
+	if err != nil {
+		fmt.Println("mmap:", err)
+		return 1
+	}
+	defer syscall.Munmap(m)
+	off := int(addr - base)
+	if args[0] == "poke" {
+		reg32(m, off, uint32(value))
+		fmt.Printf("%08x <- %08x, reads %08x\n", addr, value, read32(m, off))
+		return 0
+	}
+	for i := 0; i < int(count); i++ {
+		if i%4 == 0 {
+			fmt.Printf("%08x:", addr+uint64(i*4))
+		}
+		fmt.Printf(" %08x", read32(m, off+i*4))
+		if i%4 == 3 || i == int(count)-1 {
+			fmt.Println()
+		}
+	}
+	return 0
+}
+
+func shellCommand(w io.Writer, line string) {
+	f := strings.Fields(line)
+	if len(f) == 0 {
+		return
+	}
+	switch f[0] {
+	case "help":
+		fmt.Fprintln(w, "help | dmesg [N] | cat FILE | ls DIR | write FILE TEXT | peek ADDR [WORDS] | poke ADDR VALUE | reboot")
+	case "dmesg":
+		n := 60
+		if len(f) > 1 {
+			n, _ = strconv.Atoi(f[1])
+		}
+		buf := make([]byte, 1<<17)
+		k, err := syscall.Klogctl(3, buf)
+		if err != nil {
+			fmt.Fprintln(w, err)
+			return
+		}
+		lines := strings.Split(strings.TrimRight(string(buf[:k]), "\n"), "\n")
+		if n > 0 && len(lines) > n {
+			lines = lines[len(lines)-n:]
+		}
+		fmt.Fprintln(w, strings.Join(lines, "\n"))
+	case "cat":
+		if len(f) < 2 {
+			fmt.Fprintln(w, "usage: cat FILE")
+			return
+		}
+		b, err := os.ReadFile(f[1])
+		if err != nil {
+			fmt.Fprintln(w, err)
+			return
+		}
+		if len(b) > 1<<16 {
+			b = b[:1<<16]
+		}
+		w.Write(b)
+		fmt.Fprintln(w)
+	case "ls":
+		dir := "/"
+		if len(f) > 1 {
+			dir = f[1]
+		}
+		es, err := os.ReadDir(dir)
+		if err != nil {
+			fmt.Fprintln(w, err)
+			return
+		}
+		for _, e := range es {
+			fmt.Fprintln(w, e.Name())
+		}
+	case "write":
+		if len(f) < 3 {
+			fmt.Fprintln(w, "usage: write FILE TEXT")
+			return
+		}
+		if err := os.WriteFile(f[1], []byte(strings.Join(f[2:], " ")+"\n"), 0644); err != nil {
+			fmt.Fprintln(w, err)
+		} else {
+			fmt.Fprintln(w, "ok")
+		}
+	case "peek", "poke":
+		c := exec.Command("/proc/self/exe", f...)
+		c.Stdout, c.Stderr = w, w
+		if err := c.Run(); err != nil {
+			fmt.Fprintln(w, "["+f[0]+" ended: "+err.Error()+"]")
+		}
+	case "reboot":
+		syscall.Sync()
+		syscall.Reboot(syscall.LINUX_REBOOT_CMD_RESTART)
+	default:
+		fmt.Fprintln(w, "unknown command; try help")
+	}
+}
+
+func usbShell() {
+	for {
+		tty, err := os.OpenFile("/dev/ttyGS0", os.O_RDWR, 0)
+		if err != nil {
+			time.Sleep(time.Second)
+			continue
+		}
+		log.Print("stage=usb.console /dev/ttyGS0")
+		w := &crlf{tty}
+		fmt.Fprintf(w, "\nZ50 Linux debug console. %s\nz50> ", memory())
+		sc := bufio.NewScanner(tty)
+		for sc.Scan() {
+			shellCommand(w, sc.Text())
+			fmt.Fprint(w, "z50> ")
+		}
+		tty.Close()
+		time.Sleep(time.Second)
+	}
+}
+
+// crlf turns \n into \r\n for terminals on the PC side.
+type crlf struct{ w io.Writer }
+
+func (c *crlf) Write(p []byte) (int, error) {
+	_, err := c.w.Write([]byte(strings.ReplaceAll(string(p), "\n", "\r\n")))
+	return len(p), err
+}

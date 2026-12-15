@@ -1,0 +1,912 @@
+
+===== page 1 =====
+Preliminary Data Sheet 
+SC1701BK3-200
+SC1701BH5-200
+SC1701BH5-300
+    
+Rev0.70 | July 30, 2020
+Socionext Europe GmbH
+Graphic Competence Center – GCC
+                                   
+            
+            
+Socionext Europe GmbH
+Graphic Competence Center - GCC
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+GCC-0286-E
+https://www.eu.socionext.com/
+Copyright 2020
+PUBLIC
+
+===== page 2 =====
+Socionext Europe GmbH
+ii
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+Preface
+https://www.eu.socionext.com/
+Rev 0.70| July 30, 2020
+PUBLIC
+Preface
+Intention and Target Audience of this Document
+This document describes and gives you detailed insight to the stated Socionext Europe GmbH product.
+The SC1701 family devices belong to the SoC Family used for graphics applications.
+This document is intended for engineers developing products that use the SC1701BK3-200 or SC1701BH5-200
+devices. The document describes the function and operation of the devices. Please read this document carefully.
+Trademarks
+System names and product names which appear in this document are the trademarks of the respective company or
+organization.
+Licenses
+Under the conditions of Philips corporation I2C patent, the license is valid where the device is used in an I2C system
+which conforms to the I2C standard specification by Philips Corporation.
+The purchase of Socionext I2C components conveys a license under the Philips I2C Patent Rights to use these
+components in an I2C system, provided that the system conforms to the I2C Standard Specification as defined by
+Philips.
+Contact Us
+For more information on Socionext products, as well as for support and sales inquiries, please visit us at
+www.eu.socionext.com.
+
+===== page 3 =====
+Socionext Europe GmbH
+iii
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+History
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+History
+Revision
+Date
+Description
+0.01
+10.04.2018
+First release - for review
+0.10
+02.05.2018
+First preliminary release
+0.15
+12.07.2018
+1. Overview: updated “1.3.2. Video-Related Features”: Max pixel clock
+2. Electrical Characteristics: added “Figure 2.3. : Power-On Sequence”
+0.16
+28.09.2018
+1. Overview: updated SRAM feature in System Features. 
+2. Electrical Characteristics: Updated notes in Table 2.5, “Clock Input Specifications”, 
+added Section “2.7. Flash Memory Program / Erase Characteristics”.
+0.25
+09.11.2018
+Updated attached files.
+1. Overview: updated“1.2. Features”, “1.3. Device Comparison”, “1.4. Block Diagrams”, 
+“1.7.2. SC1701BH5-200/300 Pin Overview”.
+0.30
+08.03.2019
+Throughout document changed SC1701A... → SC1701B...
+1. Overview: Added Test section to “1.2. Features” and section “1.6. Part Number Code”.
+2. Electrical Characteristics: Updated “2.5. Reset Timing” and “2.9.2. Configuration 
+Pins”.
+0.40
+22.07.2019
+Updated attached pinlists to rev1.21.
+1. Overview: Removed “On chip power on reset” from “System Features”; updated “1.4. 
+Block Diagrams”. 
+2. Electrical Characteristics: Updated “2.2. Power Consumption”; removed On-Chip 
+Power On reset (POR) Characteristics; added “2.8. ADC Sampling Time”.
+0.50
+31.03.2020
+Throughout manual: Added new variant SC1701BH5-300 and its relevant information. 
+Removed MIPI and VESA DSC (Display Stream Compression Decoder) information, will 
+not be supported.
+Attachments: Added attachment Pinmux_MII_RMII.xlsx. Updated pinlists to version 
+1.22. Pinout version renamed to 1.22.
+1. Overview: Added specifications for SC1701BH5-300. Updated “1.2. Features”; Video 
+Input Interfaces Table 1.5 , Table 1.6 ; “1.3. Device Comparison”; “1.4. Block Dia-
+grams”;“1.7.2. SC1701BH5-200/300 Pin Overview”.
+7. Electrical Characteristics: Added Junction temperature (Tj) values to Table 2.2, “Rec-
+ommended Operating Conditions”; “2.3. Thermal Design Considerations”; “2.10.9. RMII 
+Interface”. Updated “2.6. Power-On Sequence”; “2.10.8. MII Interface”; “2.8.1. ADC 
+Electrical Characteristics”; Table 2.24, “IO circuit types” see VOS values for RSDS, 
+LVDS, and miniLVDS.
+0.60
+11.05.2020
+Attachments: Updated SC1701BH5-300 pinlist to rev1.23.
+DISP1 or DISP0 now supported in SC1701BH5-300.
+2. Electrical Characteristics: Added Junction Temp. (TJ) and OSC values to Table 2.1, 
+“Absolute Maximum Ratings”; “2.3. Thermal Design Considerations”; “2.10.9. RMII Inter-
+face”. Updated “2.1.2. Recommended Operating Conditions”; “2.2. Power Consump-
+tion”; “2.6. Power-On Sequence”; Figure 2.4, “ADC input signal; “2.10.8. MII Interface”; 
+Table 2.24 .
+0.70
+30.07.2020
+1. Overview: Updated Table 1.1, “Overview of SC1701 Series”, and “1.6. Part Number 
+Code”.
+2. Electrical Characteristics: Updated “2.10.3.3. LVDS Mode”. Restructured “2.11. IO Cir-
+cuit Types” and updated all “2.11.6. MSIO (Multi Standard IO)” circuits.
+
+===== page 4 =====
+Table of Contents
+Socionext Europe GmbH
+iv
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+Table of Contents
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+1.    Overview .......................................................................................................................................... 1-1
+1.1.    General ..................................................................................................................................... 1-1
+1.2.    Features .................................................................................................................................... 1-1
+1.3.    Device Comparison ................................................................................................................... 1-8
+1.3.1.    General Features .............................................................................................................. 1-8
+1.3.2.    Video-Related Features .................................................................................................... 1-8
+1.4.    Block Diagrams ......................................................................................................................... 1-9
+1.4.1.    SC1701BK3-200 Overview Block Diagram ...................................................................... 1-9
+1.4.2.    SC1701BH5-200 Overview Block Diagram .................................................................... 1-10
+1.4.3.    SC1701BH5-300 Overview Block Diagram .................................................................... 1-11
+1.5.    Package .................................................................................................................................. 1-12
+1.5.1.    SC1701BK3-200 Package .............................................................................................. 1-12
+1.5.2.    SC1701BH5-200/300 Package ....................................................................................... 1-13
+1.6.    Part Number Code .................................................................................................................. 1-15
+1.7.    Pinning .................................................................................................................................... 1-16
+1.7.1.    SC1701BK3-200 Pin Overview ....................................................................................... 1-16
+1.7.2.    SC1701BH5-200/300 Pin Overview ............................................................................... 1-17
+1.7.3.    Pin Descriptions and Multiplexing ................................................................................... 1-17
+2.    Electrical Characteristics ............................................................................................................... 2-1
+2.1.    Operating Conditions ................................................................................................................ 2-1
+2.1.1.    Absolute Maximum Ratings .............................................................................................. 2-1
+2.1.2.    Recommended Operating Conditions ............................................................................... 2-2
+2.2.    Power Consumption ................................................................................................................. 2-3
+2.3.    Thermal Design Considerations ................................................................................................ 2-3
+2.4.    Clock Input ................................................................................................................................ 2-4
+2.5.    Reset Timing ............................................................................................................................. 2-5
+2.6.    Power-On Sequence ................................................................................................................ 2-6
+2.7.    Flash Memory Program / Erase Characteristics ....................................................................... 2-7
+2.8.    ADC Sampling Time ................................................................................................................. 2-8
+2.8.1.    ADC Electrical Characteristics .......................................................................................... 2-9
+2.8.2.    Timing Characteristics ...................................................................................................... 2-9
+2.9.    PCB Layout Recommendations .............................................................................................. 2-10
+2.9.1.    High Speed Interfaces .................................................................................................... 2-10
+2.9.2.    Configuration Pins .......................................................................................................... 2-10
+2.10.    AC Limits .............................................................................................................................. 2-13
+2.10.1.    Host SPI Characteristics ............................................................................................... 2-13
+2.10.1.1.    Host SPI Interface ................................................................................................. 2-13
+2.10.2.    Config Interface ............................................................................................................ 2-14
+2.10.3.    Display Interface ........................................................................................................... 2-15
+2.10.3.1.    TTL Mode .............................................................................................................. 2-15
+2.10.3.2.    RSDS Mode........................................................................................................... 2-16
+2.10.3.3.    LVDS Mode ........................................................................................................... 2-17
+2.10.4.    SPI Interface (External SPI and Flash SPI) .................................................................. 2-18
+2.10.5.    I2C Interface ................................................................................................................. 2-19
+2.10.6.    USART/LIN Interface .................................................................................................... 2-19
+2.10.7.    I2S Interface ................................................................................................................. 2-20
+2.10.8.    MII Interface .................................................................................................................. 2-21
+2.10.9.    RMII Interface ............................................................................................................... 2-23
+2.11.    IO Circuit Types .................................................................................................................... 2-25
+2.11.1.    OSC .............................................................................................................................. 2-25
+2.11.2.    INPUT, INPUTH ............................................................................................................ 2-25
+2.11.3.    BIDI33 ........................................................................................................................... 2-26
+2.11.4.    Output ........................................................................................................................... 2-27
+
+===== page 5 =====
+Table of Contents
+Socionext Europe GmbH
+v
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+Table of Contents
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+2.11.5.    Analog ........................................................................................................................... 2-28
+2.11.6.    MSIO (Multi Standard IO) ............................................................................................. 2-29
+2.11.6.1.    LVDS TX................................................................................................................ 2-29
+2.11.6.2.    LVDS RX ............................................................................................................... 2-31
+2.11.6.3.    miniLVDS TX ......................................................................................................... 2-32
+2.11.6.4.    RSDS TX SST (Single Sided Termination) ........................................................... 2-34
+2.11.6.5.    RSDS TX DST (Double Sided Termination).......................................................... 2-35
+2.11.6.6.    TTL ........................................................................................................................ 2-37
+
+===== page 6 =====
+Socionext Europe GmbH
+1 - 1
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+1.  Overview
+This document describes the features and functions of the SC1701 family devices SC1701BK3-200, SC1701BH5-
+200 and SC1701BH5-300.
+Note:   The content of this document is subject to minor changes. Please check the “History” page for a record of
+the latest updates and modifications.
+1.1.     General
+The SC1701 devices are state-of-the-art graphics controllers especially designed for remote display applications in
+the automotive industry.
+The target application areas are dashboard displays, HUD (Head-Up Display) systems, CID (Central Information
+Displays) and any other display systems within a car.
+1.2.     Features
+The SC1701 devices are system-on-chip solutions for graphics applications which incorporate  graphics engines and
+graphics display controllers. The features of the SC1701BK3-200 and SC1701BH5-200/300 devices are listed below.
+Technology
+CMOS 55nm NVM
+Power supply voltages:
+3.3V IO supply
+1.2V core supply
+Temperature Range
+Ta= -40...105°C
+Table 1.1. :   Overview of SC1701 Series 
+Device type
+Variants and differentiation 
+SC1701BK3
+SC1701BK3-100: Fully featured device.
+SC1701BK3-10N: No HDCP functionality at APIX link.
+SC1701BK3-200: No APIX or HDCP functionality.
+SC1701BH5
+SC1701BH5-100: Fully featured device.
+SC1701BH5-10N: No HDCP functionality at APIX link.
+SC1701BH5-200: No APIX or HDCP functionality.
+SC1701BH5-300: No APIX or HDCP functionality, no mini-LVDS output.
+Note: ES1 (Engineering Sample 1) refers to SC1701AK3 and SC1701AH5 devices.
+For a breakdown of the part number code see “1.6. Part Number Code”.
+
+===== page 7 =====
+Socionext Europe GmbH
+1 - 2
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+Package
+SC1701BK3-200: HS-BGA-319 
+23x23mm
+1.0mm ball pitch
+SC1701BH5-200/300: EP-LQFP-216
+24x24mm
+0.4mm pin pitch
+Clock Generation
+On-chip oscillator (with external 30.0MHz crystal, 100ppm accuracy)
+On-Chip low-jitter 1.5GHz video PLL for each pixel pipeline and each LVDS capture input                 
+(overall: 4 instances of video PLL)
+System Features
+SC1701BK3-200: 2 display support
+SC1701BH5-200/300: 1 display support
+SC1701BK3-200: 300MHz system clock
+SC1701BH5-200/300: 200MHz system clock
+128kB embedded FLASH memory with ECC
+256kB embedded SRAM video memory
+9kB embedded SRAM with ECC (1kB freely usable, 8kB used by internal modules like Command 
+Sequencer)
+Embedded programmable core (Command Sequencer, 2 cores)
+DMA controller
+Touch controller support (hardware accelerated communication with external touch devices)
+Configuration FIFO (to decouple host command stream and generate isochronous reconfiguration with 
+internal peripherals)
+High-speed quad-mode SPI to connect external Flash or RAM devices
+Spread Spectrum Clock Modulation (for pixel clocks and system clock)
+Watchdog, Alive sender
+CRC checksum calculation unit for checking of memory content
+PVT monitor
+Configuration interfaces
+Host SPI configuration interface
+Ethernet controller (thru ext-PHY)
+High-speed interfaces for video streams
+SC1701BK3-200
+2x RX LVDS single mode
+1x RX LVDS dual mode
+1x TX RSDS single/dual mode
+2x TX LVDS single/dual mode
+2x TX miniLVDS 3/6 pair mode
+
+===== page 8 =====
+Socionext Europe GmbH
+1 - 3
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+1x TX LVDS quad mode
+SC1701BH5-200/300
+1x RX LVDS single mode
+1x RX LVDS dual mode
+1x TX RSDS single mode
+1x TX LVDS single/dual mode
+1x TX miniLVDS 3/6 pair mode (only in SC170BH5-200)
+SEERIS MVL3 graphics features
+SC1701BK3-200: 2 display controllers (display output)
+SC1701BH5-200/300: 1 display controller (display output)
+For each display controller:
+Up to 30bit color resolution
+SC1701BK3-200: Up to 266Mpix/s in single (533Mpix/s in dual) display controller mode
+SC1701BH5-200: Up to 160Mpix/s (only single display controller mode)
+SC1701BH5-300: Up to 140Mpix/s (only single display controller mode)
+Timing controller with up to 12 signal generators
+Safety display layer for critical content
+Signature unit (up to 16 windows / 8 in SC1701BH5-300 )
+IDHash unit (up to 4 windows per pipeline)
+Dithering, Matrix and Gamma units
+SC1701BK3-200: 2 capture controllers (video input)
+SC1701BH5-200/300: 1 capture controller
+For each capture controller:
+Video timing analyzer
+Histogram measurement
+Test image generator
+Line splitter (not supported in SC1701BH5-300)
+Upscaling/Downscaling (not supported in SC1701BH5-300)
+Memory stream
+Safety layer/memory layer inside
+Boot-logo or default stream
+Debug overlay
+
+===== page 9 =====
+Socionext Europe GmbH
+1 - 4
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+Peripherals
+Note:   Peripherals share pins; the following list represents the maximum number of available peripherals.
+6x stepper motor controller (3.3V)
+2x I2C + slave function
+4x SPI (shared with one HS-SPI)
+2x HS-SPI 
+2x USART/LIN
+SC1701BK3-200: 10-channel ADC
+SC1701BH5-200/300: 8-channel ADC
+16x PWM 
+SC1701BK3-200: Max 139 GPIO
+SC1701BH5-200/300: Max 133 GPIO
+CRC unit
+Ethernet arbiter
+I2S
+Sound generator
+Memory and peripheral protection units
+8 external interrupts
+16 reload timers
+CAN in Listen-Only mode
+Diagnostics
+Failure unit
+Panic switch
+Alive sender
+System watchdog
+CRC unit
+FLASH with ECC
+SRAM with ECC
+Privileged Access
+Test Register
+HW analysis support for video freeze detection (evaluation cluster)
+Video signature unit (8 per display output)
+Test
+Support for boundary scan (IEEE 1149.1-2001)
+
+===== page 10 =====
+Socionext Europe GmbH
+1 - 5
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+Display Interfaces
+Table 1.2. :   SC1701BK3-200 Display Interfaces
+#
+Interface
+Color 
+depth
+#Pins
+TCON
+Max Pin
+ Freq.
+Max Pix 
+Freq.(*1)
+Example 
+resolution(*4)
+2x
+LVDS single 
+mode(*2)
+18bit
+4x2 Diff
+External
+1050Mbit/s
+150Mpix
+~1920x1080
+24bit
+5x2 Diff
+30bit
+6x2 Diff
+2x
+LVDS dual 
+mode(*2)
+18bit
+8x2 Diff
+External
+1050Mbit/s
+300Mpix(*3)
+~2560x1600@60Hz 
+(>270Mpix)
+~2880x1080@60Hz 
+(>205Mpix/s)
+24bit
+10x2 Diff
+30bit
+12x2 Diff
+1x
+LVDS quad 
+mode(*2)
+18bit
+16x2 Diff
+External
+1050Mbit/s
+533Mpix
+~3840x2160@60Hz
+24bit
+20x2 Diff
+30bit
+24x2 Diff
+2x
+Mini LVDS 
+3 pair(*2)
+18bit
+8x2 Diff
+Up to 12 CMOS
+Internal
+450Mbit/s
+150Mpix
+~1920x1080
+24bit
+600Mbit/s
+2x
+Mini LVDS 
+6 pair(*2)
+18bit
+14x2 Diff
++ Up to 12 CMOS
+Internal
+450Mbit/s
+300Mpix
+~2560x1600@60Hz 
+(>270Mpix)
+~2880x1080@60Hz 
+(>205Mpix/s)
+24bit
+600Mbit/s
+1x
+RGB(*2)
+18bit
+18 CMOS
+4 CMOS
+External
+85Mbit/s Data
+170Mbit/s Clk
+85Mpix
+~1440x900
+1x
+RSDS 
+single
+ mode(*2)
+18bit
+10x2 Diff +12 CMOS
+Internal
+170Mbit/s
+85Mpix
+~1440x900
+24bit
+13x2 Diff +12 CMOS
+30bit
+16x2 Diff +12 CMOS
+1x
+RSDS dual 
+mode(*2)
+18bit
+20x2 Diff +12 CMOS
+Internal
+144Mbit/s
+144Mpix
+~1920x1080 (RB),
+1220x720 (90Mpix)
+24bit
+26x2 Diff +12 CMOS
+30bit
+32x2 Diff +12 CMOS
+(*1) Speed applies to panel interface only.
+(*2) Shared multi-standard IO cell is used.
+(*3) Two pixel pipelines needed to transport 2x150Mpix/s.
+(*4) These are only example resolutions. Maximum resolutions are determined by the maximum pixel frequencies.
+RB: Reduced blanking
+
+===== page 11 =====
+Socionext Europe GmbH
+1 - 6
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+Table 1.3. :   SC1701BH5-200 Display Interfaces
+#
+Interface
+Color 
+depth
+#Pins
+TCON
+Max Pin
+ Freq.
+Max Pix 
+Freq.(*1)
+Example 
+resolution(*3)
+1x
+LVDS single 
+mode(*2)
+18bit
+4x2 Diff
+External
+800Mbit/s
+114Mpix/s
+~1920x720
+24bit
+5x2 Diff
+30bit
+6x2 Diff
+1x
+LVDS dual 
+mode(*2)
+18bit
+8x2 Diff
+External
+600Mbit/s
+160Mpix/s
+~1920x1200 
+24bit
+10x2 Diff
+30bit
+12x2 Diff
+1x
+Mini LVDS 
+3 pair(*2)
+18bit
+8x2 Diff
+Up to 12 CMOS
+Internal
+450Mbit/s
+150Mpix/s
+~1920x1080
+24bit
+600Mbit/s
+1x
+Mini LVDS 
+6 pair(*2)
+18bit
+14x2 Diff
++ Up to 12 CMOS
+Internal
+450Mbit/s
+160Mpix/s
+~1920x1080
+24bit
+600Mbit/s
+1x
+RGB(*2)
+18bit
+18 CMOS
+4 CMOS
+External
+85Mbit/s Data
+170Mbit/s Clk
+85Mpix/s
+~1440x900
+1x
+RSDS single
+ mode(*2)
+18bit
+10x2 Diff +12 CMOS
+Internal
+170Mbit/s
+85Mpix/s
+~1440x900
+24bit
+13x2 Diff +12 CMOS
+30bit
+16x2 Diff +12 CMOS
+(*1) Speed applies to panel interface only.
+(*2) Shared multi-standard IO cell is used.
+(*3) These are only example resolutions. Maximum resolutions are determined by the maximum pixel frequencies.
+Table 1.4. :   SC1701BH5-300 Display interfaces
+#
+Interface
+Color 
+depth
+#Pins
+TCON
+Max Pin
+ Freq.
+Max Pix 
+Freq.(*1)
+Example 
+resolution(*3)
+1x
+LVDS single 
+mode(*2)
+18bit
+4x2 Diff
+External
+800Mbit/s
+114Mpix/s
+~1920x720
+24bit
+5x2 Diff
+30bit
+6x2 Diff
+1x
+LVDS dual 
+mode(*2)
+18bit
+8x2 Diff
+External
+500Mbit/s
+140Mpix/s
+~1920x1080 (RB)
+24bit
+10x2 Diff
+30bit
+12x2 Diff
+1x
+RGB(*2)
+18bit
+18 CMOS
+4 CMOS
+External
+85Mbit/s Data
+170Mbit/s Clk
+85Mpix/s
+~1440x900
+1x
+RSDS single
+ mode(*2)
+18bit
+10x2 Diff +12 CMOS
+Internal
+170Mbit/s
+85Mpix/s
+~1440x900
+24bit
+13x2 Diff +12 CMOS
+30bit
+16x2 Diff +12 CMOS
+(*1) Speed applies to panel interface only.     (*2) Shared multi-standard IO cell is used.
+(*3) These are only example resolutions. Maximum resolutions are determined by the maximum pixel frequencies.
+
+===== page 12 =====
+Socionext Europe GmbH
+1 - 7
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+Video Input Interfaces
+Table 1.5. :   SC1701BK3-200 Video Input Interfaces
+#
+Interface
+Color depth
+#Pins
+Max Pin 
+Freq.
+Max Pix 
+Freq.
+Example
+resolution
+1x
+LVDS dual 
+mode(*1)
+18bit
+8x2 Diff
+560Mbit/s
+160Mpix
+~1920x1080
+24bit
+10x2 Diff
+30bit
+12x2 Diff
+2x
+LVDS single 
+mode(*1)
+18bit
+4x2 Diff
+1050Mbit/s
+150Mpix
+~1920x1080
+24bit
+5x2 Diff
+30bit
+6x2 Diff
+(*1) Multi-standard IO cell is used
+Capture pins are not shared with Display pins!
+Table 1.6. :   SC1701BH5-200 Video Input Interfaces
+#
+Interface
+Color depth
+#Pins
+Max Pin 
+Freq.
+Max Pix 
+Freq.
+Example
+resolution
+1x
+LVDS dual 
+mode(*1)
+18bit
+8x2 Diff
+560Mbit/s
+160Mpix
+~1920x1080
+24bit
+10x2 Diff
+30bit(*2)
+12x2 Diff
+1x
+LVDS single 
+mode(*1)
+18bit
+4x2 Diff
+1050Mbit/s
+150Mpix/s
+~1920x1080
+24bit
+5x2 Diff
+30bit(*2)
+6x2 Diff
+(*1)Multi-standard IO cell is used
+(*2) Not supported by FPD0
+Capture pins are not shared with Display pins!
+Table 1.7. :   SC1701BH5-300 Video Input Interfaces
+#
+Interface
+Color depth
+#Pins
+Max Pin 
+Freq.
+Max Pix 
+Freq.
+Example
+resolution
+1x
+LVDS dual 
+mode(*1)
+18bit
+8x2 Diff
+490Mbit/s
+140Mpix/s
+~1920x1080
+24bit
+10x2 Diff
+30bit(*2)
+12x2 Diff
+1x
+LVDS single 
+mode(*1)
+18bit
+4x2 Diff
+980Mbit/s
+140Mpix/s
+~1920x1080
+24bit
+5x2 Diff
+30bit(*2)
+6x2 Diff
+(*1)Multi-standard IO cell is used
+(*2) Not supported by FPD0
+Capture pins are not shared with Display pins!
+
+===== page 13 =====
+Socionext Europe GmbH
+1 - 8
+Graphic Competence Center - GCC 
+Preliminary Data Sheet
+ds-SC1701BK3/BH5-200-300-rev0.70
+https://www.eu.socionext.com/
+Rev0.70 | July 30, 2020
+PUBLIC
+1.3.     Device Comparison
+The following tables summarize the unique specifications of the SC1701BK3-200 and SC1701BH5-200/300.
+1.3.1.     General Features
+1.3.2.     Video-Related Features
+Table 1.8. :   General Feature Comparison
+SC1701BK3-200
+SC1701BH5-200/300
+FLASH memory
+128kB
+128kB
+SRAM
+256kB
+256kB
+Dimensions
+23x23mm
+24x24mm
+Package
+HS-BGA319
+EP-LQFP216
+Table 1.9. :   Video-Related Features
+SC1701BK3-200
+SC1701BH5-200
+SC1701BH5-300
+Number of display controllers
+2
+1
+1
+RSDS support
+1x single/dual RSDS
+1x single RSDS
+1x single RSDS
+LVDS support
+2x single/dual LVDS
+1x single/dual LVDS
+1x single/dual LVDS
+miniLVDS support
+2x 3/6 pair miniLVDS
+1x 3/6 pair miniLVDS
+-
+Max Htotal
+16384
+16384
+16384
+Max Vtotal
+16384
+16384
+16384
+Max Hactive
+8192
+4096
+4096
+Hactive per video pipeline
+4096
+4096
+4096
+Max Hactive (input for scaling)
+2048
+2048
+2048
+Max pixel clock
+1x 533Mpix/s
+2x 266Mpix/s
+1x 160Mpix/s (*1)
+1x 140Mpix/s
+Example display resolution
+1x 3840x2160 @ 60Hz
+2x 2560x1600 @ 60Hz
+1x 1920x1200 @ 60Hz
+1x 1920x1080 @ 60Hz
+Signature unit
+up to 16 windows
+up to 16 windows
+up to 8 windows
+Safety layer
+Yes
+Yes
+Yes
+Histogram unit
+Yes
+Yes
+Yes
+Color pipeline
+10Bit / channel
+10Bit / channel
+10Bit / channel
+(*1) Max pixel clock can be increased if customer ensures the appropriate thermal design.

@@ -1,0 +1,102 @@
+
+===== page 1 =====
+Milbeaut® Image Processor: SC2000
+▪ Overview
+▪ Milbeaut ISP Solution
+“SC2000” is the latest SoC of the “Milbeaut series” Equipped with a digital signal processor 
+optimized for computer vision, and features advanced functionalities such as 360-degree 
+real-time spherical stitching with multi cameras, image stabilization without mechanical 
+gimbals, and rolling shutter correction.
+It provides image processing performance up to 1.2Giga pixel per second, three times faster 
+than the previous processor, while keeping power consumption is lower than 1.7 Watts.
+Since its first release the Milbeaut series of 
+image processors has established a track 
+record of success for the surveillance cameras 
+and other various cameras.  
+In recent years, video shooting by equipment 
+such as drones, action cameras and security 
+cameras has becoming more demanding for 
+high definition picture quality. 
+The SC2000 delivers high-speed processing of 
+increased image data at low power and is 
+essential component for these new 
+applications.
+
+===== page 2 =====
+▪ Key Features
+● 4-Camera Stitching
+● HDR (High Dyanamic Range)
+It's possible to stitch the video captured from
+at most 4 cameras. (Max : 4K 30fps) 
+When using a fish-eye lens, it's possible to 
+capture a video by the wider field angle by 
+correcting the distortion in real time.    
+HDR feature prevents under/over exposures and captures more vivid and detailed image in difficult 
+senes such as backlight, high contrast, and night scenes. Available for both Still and Video captures up 
+ to 30fps in full HD size.
+Socionext America, Inc. 
+1250 E. Arques Ave. M/S 335, Sunnyvale, CA 94085
+Tel: (408)737-5400 Fax:(408) 737-5444
+sna_inquiry@us.socionext.com
+http://socionextus.com/milbeaut
+xt America, Inc. 
+All company and product names are trademarks 
+or registered trademarks of their respective owners.
+ISP-FS-30139-03/2018
+©2018 Socione
+Feature
+Specification
+Feature
+Specification
+Video Codec
+Chorma NR
+Bayer NR(ELF)
+Lens Distortion Correction
+Face Detection
+Smile/Blink Detection
+High Dynamic Range(HDR)
+EIS (Electronic Image 
+Stabilization)
+Defect Pixel Correction
+H.264 4K p30/ HEVC 4K p60
+○ (Hardware)
+○ (Hardware)
+○ (Hardware)
+Color Aberration
+○ (Hardware)
+○ (Hardware Assist)
+○ (Hardware Assist)
+○ (Hardware)
+○ (Hardware)
+○ (Hardware)
+○ (Hardware)
+3D NR
+▪ Specification
+Feature
+Specification
+Feature
+Specification
+ISP Process
+Product Structure 
+CPU
+Package size
+SDRAM type
+Image Processing rate
+Max Pixel Size
+Sensor I/F
+Host I/F
+LCD I/F
+28nm
+PoP
+CortexA7-Quad 650MHz
+15x15mm, 0.5mm pitch
+LPDDR-3
+Max 1.2Gpixel/sec.
+No Limitation
+MIPI Rx (4lane) 2.5Gbps x 4CH
+S-LVDS (16lane/4clk) 1.0Gbps
+SLVS-EC (8lane) 2.5Gbps x 4CH
+None(PCIe, USB3.0)
+TV I/F
+HDMI 2.0
+MIPI-DSI/16bit Paralle

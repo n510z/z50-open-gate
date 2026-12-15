@@ -1,0 +1,211 @@
+
+===== page 1 =====
+Инженерного PDF-даташита (Data Sheet / Hardware Manual с картой регистров 
+и распиновкой) на SC2000 (Milbeaut M10V) в открытом интернете не 
+существует — в отличие от автомобильных графических контроллеров серии 
+MB86Rxx (таких как ds-MB86R11F), подразделение камерных ISP-
+процессоров Milbeaut никогда не выкладывало документацию на веб-серверы 
+Socionext, а распространяло её исключительно через закрытые порталы под 
+NDA вместе с SDK.
+Однако инженеры самой Socionext официально залили поддержку Milbeaut 
+M10V (SC2000) в основную ветку ядра Linux (mainline kernel). Вся 
+низкоуровневая спецификация чипа — физическая карта памяти (Memory 
+Map), смещения регистров (Register Offsets), прерывания (GIC IRQ), 
+управление тактированием и мультиплексирование пинов (Pinmux) — 
+находится в открытом виде в исходниках драйверов и Device Tree.
+1. Физическая карта памяти и базовые адреса периферии M10V 
+(SC2000)
+Из официального дерева устройств Socionext (arch/arm/boot/dts/
+socionext/milbeaut-m10v.dtsi):
+Блок / 
+Контрол
+лер
+Совместимый 
+драйвер 
+(compatible)
+Базовы
+й адрес 
+(Hex)
+Разме
+р
+Прерыв
+ания 
+(GIC 
+SPI)
+SMP 
+SRAM 
+(Trampoli
+ne)
+socionext,milbea
+ut-smp-sram
+0x0000
+0000
+0x100
+00
+—
+SDHCI 
+3.0 (UHS-
+I/II)
+socionext,milbea
+ut-m10v-
+sdhci-3.0
+0x1B0
+10000
+0x100
+00
+IRQ 265
+EXIU 
+(Ext. 
+Interrupt 
+Unit)
+socionext,milbea
+ut-m10v-pinctrl
+0x1C2
+6F000
+0x100
+0
+—
+GIC-400 
+(Distribut
+or)
+arm,cortex-a7-
+gic
+0x1D0
+01000
+0x100
+0
+—
+
+===== page 2 =====
+GIC-400 
+(CPU 
+Interface)
+arm,cortex-a7-
+gic
+0x1D0
+02000
+0x100
+0
+—
+CCU 
+(Clock 
+Control 
+Unit)
+socionext,milbea
+ut-m10v-ccu
+0x1D0
+21000
+0x100
+0
+—
+Pinctrl / 
+GPIO
+socionext,milbea
+ut-m10v-pinctrl
+0x1D0
+22000
+0x100
+0
+—
+32-bit 
+Reload 
+Timers
+socionext,milbea
+ut-timer
+0x1E0
+00050
+0x20
+IRQ 91
+USIO / 
+UART0
+socionext,milbea
+ut-usio-uart
+0x1E7
+00010
+0x10
+RX: 141, 
+TX: 149
+DRAM 
+(DDR)
+System Memory 
+(memory@4000
+0000)
+0x4000
+0000
+0x800
+00000
+—
+2. Прямые ссылки на первоисточники с описанием регистров и 
+битовых полей
+Если вам нужны конкретные смещения регистров (register offsets) и маски 
+битов для реверс-инжиниринга прошивок или написания эмулятора 
+(например, в QEMU), они полностью расписаны в #deﬁne внутри следующих 
+файлов от инженеров Socionext:
+1
+Дерево устройств (Memory Map, IRQ, Clocks): 
+◦
+arch/arm/boot/dts/socionext/milbeaut-m10v.dtsi — основная схема 
+адресного пространства чипа M10V. 
+◦
+arch/arm/boot/dts/socionext/milbeaut-m10v-evb.dts — конфигурация 
+отладочной платы M10V Evaluation Board. 
+2
+Запуск ядер Cortex-A7 (SMP Boot / Reset Vectors): 
+◦
+arch/arm/mach-milbeaut/platsmp.c — содержит адреса регистров 
+запуска вторичных ядер Cortex-A7 
+(M10V_SMP_TRAMPOLINE в SRAM и регистры управления 
+питанием/сбросом ядер). 
+
+===== page 3 =====
+3
+Карта регистров Pinctrl / GPIO и внешних прерываний (EXIU): 
+◦
+drivers/pinctrl/pinctrl-milbeaut.c — полная таблица банков GPIO, 
+побитовая раскладка регистров PDR (Data), DDR (Direction), 
+EPCR (Function Select) и PUDER/PUDCR (Pull-up/down).
+◦
+drivers/irqchip/irq-milbeaut-exiu.c — регистры контроллера внешних 
+прерываний (EIMASK, EISRCSEL, EIREQSTA, 
+EIRAWREQSTA, EIREQCLR, EILVL, EIEDG, EISIR).
+4
+Регистры тактового генератора (PLL и делители частот):
+◦
+drivers/clk/clk-milbeaut.c — смещения регистров CLKSEL, 
+делителей шин AHB/APB, частот DSP/ISP и ARM Cortex-A7. 
+5
+Последовательный интерфейс (USIO / UART) и таймеры: 
+◦
+drivers/tty/serial/milbeaut_usio.c — регистры 
+MLB_USIO_REG_SMR, SCR, ESCR, SSR, DR, BGR, 
+FCR, FBYTE. 
+◦
+drivers/clocksource/timer-milbeaut.c — регистры таймеров 
+MLB_TMR_TMCSR, TMR, TMRLR1, TMRLR2.
+6
+Контроллеры DMA (HDMAC и XDMAC) и SDHCI: 
+◦
+drivers/dma/milbeaut-hdmac.c и drivers/dma/milbeaut-xdmac.c — 
+структура дескрипторов и регистров прямого доступа к памяти.
+◦
+drivers/mmc/host/sdhci_milbeaut.c — специфичные для Socionext 
+вендорные регистры SD-контроллера (MLB_HC_RG_...).
+3. Какие настоящие PDF-даташиты остались на socionextus.com
+Если вам нужны именно оригинальные многостраничные PDF-даташиты (с 
+электрическими характеристиками, таймингами и BGA ballout) из 
+директории /wp-content/uploads/ на американском сайте Socionext, то там 
+лежат только чипы графических дисплейных контроллеров (бывшая линейка 
+Fujitsu GDC на ядрах ARM926EJ-S и Cortex-A9). Найти все такие файлы на 
+сервере можно запросом по специфичным терминам таблиц даташита:
+Plaintext
+
+===== page 4 =====
+site:socionextus.com ﬁletype:pdf ("Pin Assignment" OR "Absolute 
+Maximum Ratings" OR "Block Diagram")
+А для поиска утёкших в сеть даташитов от родственных японских платформ 
+Socionext (включая серию UniPhier на базе ARM Cortex-A7 / A9 / A53 и старые 
+MB86Sxx):
+Plaintext
+ﬁletype:pdf ("Socionext Inc." OR "FUJITSU SEMICONDUCTOR") 
+("Hardware Manual" OR "Data Sheet") ("Cortex-A7" OR "MB86S" OR 
+"SC20")
