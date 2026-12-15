@@ -25,7 +25,7 @@ Every folder is a self-contained repository with a Russian and an English README
 | `z50-cpu-perf` | CPU facts, absence of FPU/NEON, clocking, performance | — |
 | `nikon-research-landscape` | survey of external projects and index of the sources mirror (247 entries, snapshot of 2026-12-03) | — |
 
-The files in the root (`README.md`, `README.ru.md`, `TIMELINE.md`, `TIMELINE.ru.md`, this guide, the `publishing/` folder) are the overview of the whole collection. They need their own "overview" repository (for example `nikon-z50-research`) or an organisation profile page.
+The files in the root ([`README.md`](README.md), [`README.ru.md`](README.ru.md), [`TIMELINE.md`](TIMELINE.md), [`TIMELINE.ru.md`](TIMELINE.ru.md), this guide, the `publishing/` folder) are the overview of the whole collection. They need their own "overview" repository (for example `nikon-z50-research`) or an organisation profile page.
 
 ## 2. What is already absent from the trees (and must not appear)
 
@@ -82,7 +82,7 @@ git push -u origin main
 
 Verify your account before pushing with `gh api user --jq .login`.
 
-**4.4. Overview repository.** After step 4.2 the root `README.md`, `README.ru.md`, `TIMELINE.md`, `TIMELINE.ru.md` already contain absolute links. Put them (and, if you wish, this guide) into a separate repository.
+**4.4. Overview repository.** After step 4.2 the root [`README.md`](README.md), [`README.ru.md`](README.ru.md), [`TIMELINE.md`](TIMELINE.md), [`TIMELINE.ru.md`](TIMELINE.ru.md) already contain absolute links. Put them (and, if you wish, this guide) into a separate repository.
 
 **4.5. Releases.** Four repositories have a `release/` folder with a bilingual instruction; three of them also have a build script:
 
@@ -91,18 +91,18 @@ Verify your account before pushing with `gh api user --jq .login`.
 | `z50-linux` | archive of the SD-card kit (kernel, initramfs, desktop layers) + `SHA256SUMS.txt`; the r103-ui candidate (build kit-7 of 2026-12-07) — publish only after acceptance on the camera: its manifest says `hardware_validation: pending` and the stand has no runs on that build | the r102 kit folder in the workspace; r103-ui — the kit-7 kit folder |
 | `z50-open-gate` | modules K1 / K1b + `SHA256SUMS.txt` + `INSTALL.txt` | the module build folder in the workspace |
 | `z50-apps-menu` | WO-A1 image + checksums | built by `wo-a1/build_apps_early_label.py` |
-| `z50-firmware-reconstruction` | `EG-RECON.BIN`, `EG-RECON-V2.BIN`, `EG-RECON.elf`, `EG-RECON-V2.elf` — our own build products | built from the sources of the repository itself (`make image`, GNU Arm Embedded 15.2.1); sizes and SHA-256 are in its `release/README.md` |
+| `z50-firmware-reconstruction` | `EG-RECON.BIN`, `EG-RECON-V2.BIN`, `EG-RECON.elf`, `EG-RECON-V2.elf` — our own build products | built from the sources of the repository itself (`make image`, GNU Arm Embedded 15.2.1); sizes and SHA-256 are in its [`release/README.md`](../release/README.md) |
 
-The exact arguments, file names and SHA-256 values are in the `release/README.md` of each repository. The script takes paths as arguments and refuses to run when a checksum does not match. **Neither K1/K1b, nor WO-A1, nor the EG-RECON images were ever flashed onto a camera — and they must not be flashed.** Attach the resulting files to the repository's release on GitHub (Releases → Draft a new release).
+The exact arguments, file names and SHA-256 values are in the [`release/README.md`](../release/README.md) of each repository. The script takes paths as arguments and refuses to run when a checksum does not match. **Neither K1/K1b, nor WO-A1, nor the EG-RECON images were ever flashed onto a camera — and they must not be flashed.** Attach the resulting files to the repository's release on GitHub (Releases → Draft a new release).
 
 **4.6. Check after publishing.** Open the README of every repository in the browser in both languages, click 2–3 links to siblings, open the screenshot gallery in `z50-apps-menu` and the `TIMELINE`. A few links of the form `../../z50-xxx/...` may remain in files added after the script ran — find them by searching for `(../../z50-` in the published trees.
 
 ## 5. Legal and safety
 
 - Everything here is the result of independent research. Nikon does not support or endorse these materials; trademarks belong to their owners.
-- Flashing modified modules and writing to the memory of a running camera can render the camera inoperable. Every hardware-related repository starts with a warning; `z50-qemu-emulator/SAFETY.md` and `z50-sapp` are mandatory reading.
+- Flashing modified modules and writing to the memory of a running camera can render the camera inoperable. Every hardware-related repository starts with a warning; [`z50-qemu-emulator/SAFETY.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/SAFETY.md) and `z50-sapp` are mandatory reading.
 - Do not publish camera serial numbers, memory-card contents or logs containing personal data.
-- Card contents get into logs unintentionally: the camera log `z50-linux/out/camera-runs/h264-clock-baseline.txt` contained a listing of the card root — it was removed before publishing (noted in `z50-linux/docs/artifacts.md`). Check every new camera run log for card listings.
+- Card contents get into logs unintentionally: the camera log `z50-linux/out/camera-runs/h264-clock-baseline.txt` contained a listing of the card root — it was removed before publishing (noted in [`z50-linux/docs/artifacts.md`](https://github.com/n510z/z50-linux/blob/main/docs/artifacts.md)). Check every new camera run log for card listings.
 - The frames that show a room interior (20) and the desktop wallpaper are published by the decision of the project maintainers (2026-12-06). Look through every new photograph before adding it: nothing personal belongs in the repository.
 - Emulator screen frames (720×480 OSD) are published in the orientation of the camera screen. The raw frames of some runs (the QEMU frames of 2026-12-04 in `z50-apps-menu`, the `boot_health.py`-recipe runs of 2026-12-06 in `z50-qemu-emulator`) are mirrored left-to-right — such frames are mirrored back, and the captions say so. The frame with the error dialog and "Err" is kept once — in `z50-qemu-emulator/images/boot-error-dialog.png`; `z50-apps-menu` points to it with a text link.
 

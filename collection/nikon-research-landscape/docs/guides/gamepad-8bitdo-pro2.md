@@ -6,7 +6,7 @@ Date: 2026-11-13. Image: `emulator/firmware/extracted/z50-eg-stock.bin` (C2.60, 
 Markers: **[STATIC]** verified against the image bytes, **[DOC]** taken from an external source (named),
 **[HYP]** from memory or an assumption, not verified. Scripts: `evidence/scripts/`.
 
-The earlier conclusion (`emulator/docs/research/AUDIO-STACK-RU.md` §8) was "no HID, hard to do".
+The earlier conclusion ([`emulator/docs/research/AUDIO-STACK-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/AUDIO-STACK-RU.md) §8) was "no HID, hard to do".
 The refinement below: the right stack and radio ARE in the camera; only the HID profile itself is missing.
 
 ## 1. What the camera has (new)
@@ -99,7 +99,7 @@ To test without the camera, the ARM926 stack needs a "radio". Options, simple to
    the adapter survives the BCM4345 `.hcd` patch — the patch must be **filtered** (do not forward Broadcom
    vendor commands to a foreign adapter).
 3. Where the UART is: the BT UART controller address in the ARM926 block is not found yet (there is a
-   `UartDriver.c`). First — does the emulator execute the ARM926 at all; per `TZ-EMULATOR-RU.md` the A7
+   `UartDriver.c`). First — does the emulator execute the ARM926 at all; per [`TZ-EMULATOR-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/TZ-EMULATOR-RU.md) the A7
    cores are modeled (as A15) with the EG, ARM926 execution is not stated in the spec. If not — step 2
    starts with running the ARM926 block in a separate machine (QEMU `arm926` or Unicorn) with IPCU and
    HCI-UART models.

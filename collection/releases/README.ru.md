@@ -26,7 +26,7 @@ YA · [Сборка из одного репозитория](https://github.com
 | [base-v32-full-20261215-162602/](linux/base-v32-full-20261215-162602) | полный выпуск v32 (стоял на карте 15.12), основа цепочки |
 | [updates/](linux/updates) | исходные инкрементальные пакеты по порядку: 01 33A←v32 (+откат), 02 33B←33A (ядро с DMA, +откат), 03 33B.2←33B, 04 SEGA, 05 SEGA2, 06 RETRO3 (все три — поверх 33B.2) |
 | [sources/](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) | архивы исходников SEGA, SEGA2, RETRO3 (изменения дерева linux4-stageB2, включая FCEUmm) |
-| [build-kit-stageB2/](linux/build-kit-stageB2) | сборочный комплект для `z50-linux/src-linux4-stageB2`: `kit/` (компилятор, Go, исходники пакетов, QEMU для Windows с DLL, prebuilt) и `py/` (встроенный Python). Для RETRO3 также нужен Zig, см. инструкцию Linux |
+| [build-kit-stageB2/](linux/build-kit-stageB2) | сборочный комплект для [`z50-linux/src-linux4-stageB2`](https://github.com/n510z/z50-linux/tree/main/src-linux4-stageB2): [`kit/`](linux/build-kit-stageB2/kit/) (компилятор, Go, исходники пакетов, QEMU для Windows с DLL, prebuilt) и [`py/`](linux/build-kit-stageB2/py/) (встроенный Python). Для RETRO3 также нужен Zig, см. инструкцию Linux |
 
 ## firmware/ — модифицированные образы EG (ветка SD-дополнений и Open Gate)
 
@@ -50,7 +50,7 @@ README сборки). Откат — установить предыдущий �
 
 `card-addons-XL/` — все файлы карты кроме образа: `.Z3D`, `.D4P`, `.NKC`, `.GDE`, `.NKA`, `MOD01–10.Z50`,
 `SCROLL.NES`; `cube-sources/` — исходные `.cube` (EMBER, IRVIBES, NORDIC, SILVER, LOG10/12→Stock);
-`h32-hue/`, `d4p-direct/`; `tools/` — конвертеры `pack_cube.py`, `pack_hue.py`, `library.py`, `cube3d.h`.
+`h32-hue/`, `d4p-direct/`; [`tools/`](../tools/) — конвертеры `pack_cube.py`, `pack_hue.py`, `library.py`, `cube3d.h`.
 
 ## emulator-windows/ — эмулятор Z50 (QEMU 10.2.4 + модели Z50) под Windows x64
 

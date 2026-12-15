@@ -49,7 +49,7 @@ Socionext основана 02.03.2015 (слияние LSI-бизнесов Fujit
 | **M-10V** | **SC2000A / SC2000** (4× Cortex-A7 660 МГц + Cortex-M0, 28 нм; SLVS-EC, MIPI D-PHY/C-PHY, subLVDS; USB3.0 Device; HEVC+H.264) | GoPro GP1 (HERO6/7 Black), Pentax K-3 III (+Mono), Ricoh GR III/IV; **Nikon Z50 (EXPEED 6, 2× A7 — тот же класс)** | `m10v_mono`, `m10v_ca7_rtos`, `hypoxic_*`, `stubby-1.60.1`, `GR-*`, `yunhyok_pentax-k3iii-*` |
 | M-11S | SC2002 | — | factsheet в списке Wayback (не скачан) |
 | m20v = GP2 | 12FFC, 4×A53, CEVA-XM6 | GoPro HERO11/12 | `hypoxic_GP2-linux-4.19.124`, тексты hypoxic GP2 |
-| GP3 | 5 нм, 2026 | GoPro | только тексты (`dcrainmaker_gopro_gp3.md`) |
+| GP3 | 5 нм, 2026 | GoPro | только тексты ([`dcrainmaker_gopro_gp3.md`](../a1-github/web/dcrainmaker_gopro_gp3.md)) |
 | Nikon EXPEED | EXPEED 6 = наш класс; EXPEED 7 (TSMC N16/N12, 125,06 мм², intoPIX TicoRAW) | Nikon Z | `WonderLantern_z7-qemu`, `tylermcm_WonderLanternZ7`, `youyli03_z5mod`, `RdWing_z63patch` … |
 | Leica MAESTRO I–III | Milbeaut | Leica M8…M11 | `matnetik_m11-firmware-notes`, `Issue421_leica-m10-toolkit`, `LeicaM8-*` |
 | Sigma TRUE | MB91680A-T (FR80) | Sigma fp | `wjhrdy_fpl-modkit`, `charlatanshost_fp-codec-lab` |
@@ -62,7 +62,7 @@ Die shot EXPEED 6/Milbeaut в открытом доступе нет (у Kurnal 
 
 ## 2. Что найдено на GitHub (по семьям)
 
-Полная таблица с оценками 0–5 и путями: `a1-github\INTERIM-RU.md` §1–2. Ниже — только то, что важно для Z50.
+Полная таблица с оценками 0–5 и путями: [`a1-github\INTERIM-RU.md`](../a1-github/INTERIM-RU.md) §1–2. Ниже — только то, что важно для Z50.
 
 ### 2.1 Nikon EXPEED 6 (наш класс)
 
@@ -84,7 +84,7 @@ Die shot EXPEED 6/Milbeaut в открытом доступе нет (у Kurnal 
 - `ADCDS_gopro-root` — root-шелл на HERO8 Black (GP1) через сервисную команду gpNet: метод «искать
   factory-команду в сетевом сервисе» (аналог cmd65 у Hasselblad).
 - `hypoxic_m16c-interface` — программатор Renesas M16C через UART-boot: метод для чтения чужого MCU.
-- Тексты: `a1-github\web\hypoxic_gp1_sc2000a_study.md` и др. (кто стартует Linux, T-Kernel на 3 ядрах, IPCU).
+- Тексты: [`a1-github\web\hypoxic_gp1_sc2000a_study.md`](../a1-github/web/hypoxic_gp1_sc2000a_study.md) и др. (кто стартует Linux, T-Kernel на 3 ядрах, IPCU).
 
 ### 2.3 Pentax / Ricoh (Milbeaut + Linux + RTOS)
 
@@ -106,7 +106,7 @@ Linux/BusyBox для Z5II, `FirmwareChkLib.c` (чекаут неполный). �
 
 ## 3. Что скачано и в каком состоянии
 
-- `mv10\sources`: **186 папок, 69 новых за 24.11** (список имён — `a1-github\INTERIM-RU.md` §2).
+- `mv10\sources`: **186 папок, 69 новых за 24.11** (список имён — [`a1-github\INTERIM-RU.md`](../a1-github/INTERIM-RU.md) §2).
   Только дерево: `ahonn_GRKit`, `gopro_OpenGoPro`, `i-am-shodan_PHDK`, `simeonpilgrim_nikon-firmware-tools`.
   Неполный чекаут: `Fly-beep-256_z62_qemu`, `He0xD4C0_Nikon_Z5_2-firmware-research`.
 - Веб-архив (20+ текстов, `a1-github\web\`): Wikipedia Milbeaut/EXPEED, hypoxic GP1/GP2/GP3, TechInsights GP2,
@@ -172,7 +172,7 @@ E — справочно; «—» — не получено.
 `LSI-Line-up_AD04-00082-2E-2020-1-1.pdf`, `Socionext_PlatformSoC_Catalog.pdf`, неопознанные
 `AD04-00085/00086/00087-1E`, `AD04-00078-2E`, `AD04-00129-4E-2020`; пресс-релизы GP1 `sn_pr20171002_01e`,
 MB86S27 `sn_pr20151022_01e`, `pr2017069`, `sn_pr20180320/20180928/20190717_01e`. Формальный отчёт о пробелах:
-`a6-docs\lists\gap-report-wayback.md` (196 «нет», из них ~40 — те же файлы под другими именами).
+[`a6-docs\lists\gap-report-wayback.md`](../a6-docs/lists/gap-report-wayback.md) (196 «нет», из них ~40 — те же файлы под другими именами).
 
 ---
 
@@ -192,13 +192,13 @@ MB86S27 `sn_pr20151022_01e`, `pr2017069`, `sn_pr20180320/20180928/20190717_01e`.
 | Эмуляция чужого ISP-ядра, Unicorn-проверка геттеров | `flatpanda_om-emu`, `Meghnus_oly-truepic-harness`, `Aristyo2006` | как у нас (Unicorn/QEMU) | да |
 | Die shot / FCC photo | Kurnal (только EXPEED 7) | нет | нет |
 
-Прежние 20 приёмов (парсеры, крипто-методики, QEMU-приёмы, живая отладка, каналы) — `docs/37-RE-TOOLBOX-RU.md`.
+Прежние 20 приёмов (парсеры, крипто-методики, QEMU-приёмы, живая отладка, каналы) — [`docs/37-RE-TOOLBOX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/37-RE-TOOLBOX-RU.md).
 
 ---
 
 ## 6. Open gate и повышенные разрешения: что можно и чем ограничено
 
-Полный план: `a2b-opengate\notes\OPEN-GATE-PLAN-RU.md` (почти готовый документ). Выжимка.
+Полный план: [`a2b-opengate\notes\OPEN-GATE-PLAN-RU.md`](../a2b-opengate/notes/OPEN-GATE-PLAN-RU.md) (почти готовый документ). Выжимка.
 
 ### 6.1 Пределы, измеренные на камере [К]
 
@@ -312,7 +312,7 @@ python -I -X utf8 emurec.py --watch gui-latest.ppm --idle 20 --segment 10 --out 
 | Шаг | Что | Состояние |
 |---|---|---|
 | У1 | Хост-рекордер scanout → MP4 | **готов, проверен (в т. ч. на настоящем QEMU: 613 кадров)** |
-| У2 | «Транслируем картинку»: конвертер фото → сцена `Z50_FRAME_SCENE` (Bayer 5600×3728 LE16) | написан и проверен агентом A2a: `a2-emulator\src\mkscene.py`, selftest 13/13 (`out\mkscene\`) |
+| У2 | «Транслируем картинку»: конвертер фото → сцена `Z50_FRAME_SCENE` (Bayer 5600×3728 LE16) | написан и проверен агентом A2a: [`a2-emulator\src\mkscene.py`](../a2-emulator/src/mkscene.py), selftest 13/13 (`out\mkscene\`) |
 | У3 | «Виртуальный рекордер»: минимальная модель кодера (пуск/стоп, готовность входного буфера, IRQ «кадр готов», чтение `0x240704f0`), кадр забирается из гостевой RAM и кодируется на хосте libx264; файл MOV/MP4 кладётся на виртуальную карту. Так прошивка честно проходит цепочку «старт записи → кадры → стоп → moov», а файл соответствует плану. Аналог подхода RdWing (`z8-qemu\tools\virtual_recording_card.py`, модель VPU вместо исполнения кодека Nikon) | дизайн; ~200–300 строк в модели + скрипт |
 | У4 | Настоящий протокол кодера H.264 (регистры `0x24070E00/E04/C80` через `0x102AA8B2`, дескрипторы DMA, заголовок битстрима, IRQ) по прошивке | не начато; нужно только для бит-точной эмуляции |
 
@@ -340,11 +340,11 @@ python -I -X utf8 emurec.py --watch gui-latest.ppm --idle 20 --segment 10 --out 
 
 ## 9. Файлы
 
-- `isledovania\2026-11-24-socionext-lcd\a1-github\INTERIM-RU.md` — таблица находок, 67 папок, hypoxic/RdWing, даташиты.
+- [`isledovania\2026-11-24-socionext-lcd\a1-github\INTERIM-RU.md`](../a1-github/INTERIM-RU.md) — таблица находок, 67 папок, hypoxic/RdWing, даташиты.
 - `…\a2b-opengate\notes\OPEN-GATE-PLAN-RU.md`, `src\find_videotables.py`, `out\videotables-report.{txt,json}`.
 - `…\a2-emulator\notes\INTERIM-RU.md` — анализ конвейера эмулятора (разделы 1.1–1.5; конец файла оборван).
 - `…\a6-docs\web-hunt\DOC-HUNT-REPORT-RU.md` (черновик-разведка агента), `lists\cdx-socionextus-pdf.txt`,
-  `lists\gap-report-wayback.md`, `tools\*.py` (не проверены), `pdf\` — 6 PDF + `pdf\txt\`.
+  [`lists\gap-report-wayback.md`](../a6-docs/lists/gap-report-wayback.md), `tools\*.py` (не проверены), `pdf\` — 6 PDF + `pdf\txt\`.
 - `…\main\emu-video\emurec.py`, `out\TEST-LOG-RU.txt`, `out\*.mp4`.
 - `…\docx\socionext-history.txt`, `image1–3.png`.
-- ЖК — `mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`.
+- ЖК — [`mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md).

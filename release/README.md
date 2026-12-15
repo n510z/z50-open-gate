@@ -48,7 +48,7 @@ What is proven and what is not:
 
 ## Building the asset set
 
-`release/make_release.py` (standard library only) copies the module files **from the paths you give
+[`release/make_release.py`](make_release.py) (standard library only) copies the module files **from the paths you give
 it** into an output folder and writes `SHA256SUMS.txt` and `INSTALL.txt`; it refuses a file whose
 SHA-256 does not match the documented asset:
 

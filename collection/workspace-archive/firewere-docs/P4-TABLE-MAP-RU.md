@@ -1,7 +1,7 @@
 # П4: карта таблиц ресайзера и механика null-заглушки (статика, 2026-11-08)
 
 Источник: tools/p4_decode_null_records.py по z50-eg-stock.bin (57e834fa…).
-Дополнение к hardware-evidence/camera/s112-p4-register-analysis/ANALYSIS-RU.md [К].
+Дополнение к [hardware-evidence/camera/s112-p4-register-analysis/ANALYSIS-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/hardware-evidence/camera/s112-p4-register-analysis/ANALYSIS-RU.md) [К].
 
 ## 1. Таблицы выбора — это дескрипторы площадей {base, count}
 

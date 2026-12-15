@@ -98,7 +98,7 @@ eSOL eT-Kernel Multi-Core Edition — [Г]). Спецификация SMP T-Kern
 что **числовые коды функций — «実装定義» (определяются реализацией)** (§3.2.5), поэтому
 сдвиг на 6 — выбор поставщика, а не ошибка. Семантику каждого вызова брать из
 SMP-спеки (она полнее 2.0 в части имён/доменов/процессоров), структуры
-`T_Cxxx` — с полями `domid/assprc/oname[8]` (см. TKERNEL2-MANUAL-RU.md §3.3).
+`T_Cxxx` — с полями `domid/assprc/oname[8]` (см. [TKERNEL2-MANUAL-RU.md](TKERNEL2-MANUAL-RU.md) §3.3).
 
 Шесть вырезанных номеров спецификацией не объясняются (в SMP T-Kernel оба
 кандидатных блока — исключения задач и `get/set_tsp/rid/cpr` — присутствуют);
@@ -141,7 +141,7 @@ SMP-спеки (она полнее 2.0 в части имён/доменов/п
    (раньше Гидра не создавала `tk_set_flg 0x10036338`, `td_hok_int`, `console_out`,
    `_GetKernelCommonArea`, `seg_svc_010b`). Ре-экспорт Гидры run3d → дерево
    переимпортировано (см. RECONSTRUCTION-STATUS 2026-11-10).
-3. ✔ `docs/MESSAGES.md`: `tools/repair_callgraph.py` берёт отправителей/получателей
+3. ✔ [`docs/MESSAGES.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/messages.md): `tools/repair_callgraph.py` берёт отправителей/получателей
    из карты (`tk_set_flg/sig_sem/wup_tsk/snd_mbx/snd_mbf, nk_evf_set` против
    `tk_wai_flg/wai_sem/slp_tsk/rcv_mbx/rcv_mbf, nk_evf_*wait*`); раньше там были
    `0x10035fb8` (= `tk_cre_sem`), `0x10036230` (= `tk_ref_mbx`) и буферы сообщений
@@ -179,7 +179,7 @@ SMP-спеки (она полнее 2.0 в части имён/доменов/п
 
 Вызов из своего ARM-кода — через эти обёртки обычным `blx` (AAPCS, r0–r3 +
 стек). Обёртки — ARM-код (не Thumb). Напрямую: `ip = код`, для 5+ аргументов
-`r4 = адрес пятого аргумента`, `svc #6` — см. TKERNEL2-MANUAL-RU.md §4.
+`r4 = адрес пятого аргумента`, `svc #6` — см. [TKERNEL2-MANUAL-RU.md](TKERNEL2-MANUAL-RU.md) §4.
 
 ---
 
@@ -317,7 +317,7 @@ SMP-спеки (она полнее 2.0 в части имён/доменов/п
 - **Текст SYSCONF ядра** вшит в образ @ `0x10552080` (читается из `0x10038a7c`):
   `TSysPrNum 2, TKerPrNum 2, TMaxTskId 512, TMaxDomId 100, TTimPeriod 1,
   TSVCLimit 3, TInitTskPri 250, TSmpcallIpiIrq 1 …` — разбор в
-  TKERNEL2-MANUAL-RU.md §1.1.
+  [TKERNEL2-MANUAL-RU.md](TKERNEL2-MANUAL-RU.md) §1.1.
 - **DebugTool Nikon** (`services/settings`, `FUN_101ab474` Task Monitor) зовёт
   `td_ref_tsk 0x10035e18`, `td_inf_tsk 0x10035b8c`, `td_ref_dsname 0x10035d40` —
   ровно те функции, что даёт таблица 2 → нумерация DS подтверждена кодом Nikon;

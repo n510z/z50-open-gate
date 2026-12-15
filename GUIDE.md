@@ -124,7 +124,7 @@ All frames side by side — [contact-sheet.jpg](images/og-coverage-20261216/cont
 | "Recording cancelled" or 1080p in OG30 | menu defect up to and including XQ | XR/XS; REC only after the `2160 30P` badge; history — [32](docs/dec2026/32-Z50-OG30-HISTORY-RU.md) |
 | WIDE looks stretched horizontally | the whole 3:2 sensor squeezed into 16:9, no `pasp` in the file | PAR 27/32 (0.844) in the editor, section 5 |
 | band at the bottom when playing 3840×2560 on the LCD | camera player defect, the file is clean on a PC | view on a PC |
-| camera hangs | — | remove the battery; if it repeats — roll back the firmware ([../z50-sd-mods/FIRMWARE-BUILD.md](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md) `7) |
+| camera hangs | — | remove the battery; if it repeats — roll back the firmware ([../z50-sd-mods/FIRMWARE-BUILD.md, §7](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md#7-installation-and-rollback)) |
 
 ## 7. Documents
 

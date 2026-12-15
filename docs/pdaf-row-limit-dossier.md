@@ -4,10 +4,10 @@
 
 > Archival document. Original: Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md, 2026-11-20.
 
-Date: 2026-11-20 (early morning). Answers question No. 1 of doc 28 «28-ITOG-20-11-I-VOPROSY-RU.md»
+Date: 2026-11-20 (early morning). Answers question No. 1 of doc 28 «[28-ITOG-20-11-I-VOPROSY-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/28-ITOG-20-11-I-VOPROSY-RU.md)»
 (document not included in the repository).
-It brings together: doc 24 §3 «24-GITHUB-EMULATOR-OPENGATE-S161-RU.md», doc 25
-«25-OPEN-GATE-TALL-CLEAN-RU.md» (neither is included in the repository),
+It brings together: doc 24 §3 «[24-GITHUB-EMULATOR-OPENGATE-S161-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/24-GITHUB-EMULATOR-OPENGATE-S161-RU.md)», doc 25
+«[25-OPEN-GATE-TALL-CLEAN-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/25-OPEN-GATE-TALL-CLEAN-RU.md)» (neither is included in the repository),
 the Ghidra atlas of stock C2.60 (`emulator/reports/eg-atlas/57e834fac8f9.sqlite`), sedirk's Z6
 write-ups,
 the Socionext IQ SDK (`sources/m10v_ca7_rtos`), z6-qemu/z30-qemu/qemu-expeed, Nikon/Sony patents.
@@ -17,7 +17,7 @@ Tags: **[CAM]** confirmed on the camera, **[STATIC]** static analysis (atlas/dis
 
 ## 0. How to use this dossier
 
-**The current order: §10.5 first, and doc 34 «34-OPEN-GATE-PDAF-AUDIT-RU.md» (document not
+**The current order: §10.5 first, and doc 34 «[34-OPEN-GATE-PDAF-AUDIT-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/34-OPEN-GATE-PDAF-AUDIT-RU.md)» (document not
 included in the repository).**
 §1, §4.3, §6, §10 and §10.3 keep their historical hypotheses: the conclusion about the
 3780/88 scale, the confirmation of H2 and the mandatory binding of coverage to the setup moment are withdrawn.
@@ -418,13 +418,13 @@ they are not part of the collection:
 
 | Number in the text | Source file |
 |---|---|
-| doc 02 | `Z:\proshivka\mv10\docs\02-OPEN-GATE-RU.md` (§8 — recovery after a hang) |
-| doc 12 | `Z:\proshivka\mv10\docs\12-MEMORY-POOLS-RU.md` (pool 34; the stock-4K ↔ OG register diff) |
-| doc 24 | `Z:\proshivka\mv10\docs\24-GITHUB-EMULATOR-OPENGATE-S161-RU.md` |
-| doc 25 | `Z:\proshivka\mv10\docs\25-OPEN-GATE-TALL-CLEAN-RU.md` (§3 — coverage; §6 — the working workaround: window start 26) |
-| doc 28 | `Z:\proshivka\mv10\docs\28-ITOG-20-11-I-VOPROSY-RU.md` (questions No. 1 and No. 7) |
-| doc 29 | this document (`29-PDAF-ROW-LIMIT-DOSSIER-RU.md`) |
-| doc 34 | `Z:\proshivka\mv10\docs\34-OPEN-GATE-PDAF-AUDIT-RU.md` (the audit that withdrew part of the §1 hypotheses) |
+| doc 02 | [`Z:\proshivka\mv10\docs\02-OPEN-GATE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/02-OPEN-GATE-RU.md) (§8 — recovery after a hang) |
+| doc 12 | [`Z:\proshivka\mv10\docs\12-MEMORY-POOLS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/12-MEMORY-POOLS-RU.md) (pool 34; the stock-4K ↔ OG register diff) |
+| doc 24 | [`Z:\proshivka\mv10\docs\24-GITHUB-EMULATOR-OPENGATE-S161-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/24-GITHUB-EMULATOR-OPENGATE-S161-RU.md) |
+| doc 25 | [`Z:\proshivka\mv10\docs\25-OPEN-GATE-TALL-CLEAN-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/25-OPEN-GATE-TALL-CLEAN-RU.md) (§3 — coverage; §6 — the working workaround: window start 26) |
+| doc 28 | [`Z:\proshivka\mv10\docs\28-ITOG-20-11-I-VOPROSY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/28-ITOG-20-11-I-VOPROSY-RU.md) (questions No. 1 and No. 7) |
+| doc 29 | this document ([`29-PDAF-ROW-LIMIT-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/29-PDAF-ROW-LIMIT-DOSSIER-RU.md)) |
+| doc 34 | [`Z:\proshivka\mv10\docs\34-OPEN-GATE-PDAF-AUDIT-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/34-OPEN-GATE-PDAF-AUDIT-RU.md) (the audit that withdrew part of the §1 hypotheses) |
 
 Access to patents.google.com from the research machine — via SOCKS5; the recipe:
 `workspace: Z:\proshivka\mv10\tmp\patents-access-RU.md` (not part of the repository).

@@ -123,7 +123,7 @@
   + `nikon-he-runtime.cpp`). Wave5-модель кодера в дереве ЕСТЬ (`nikon-z9-wave5.h`, `nikon-wave5-codec.h`),
   но «Z9 VIDEO not qualified» [Док README + Код: модель Wave5 присутствует, запись фильма включается
   опциями]. 1/1000 bursts в shared441 [Док].
-- z8 (README.md «Movie mode»): «bounded native recording and saved-Movie video/audio playback now work
+- z8 ([README.md](../../../../../README.md) «Movie mode»): «bounded native recording and saved-Movie video/audio playback now work
   through explicit functional models» [Док]; в коде: `nikon-z8-liveview-jpeg.h`, `nikon-wave5-decode.h`
   (декодер!), `nikon-z8-audio-tx.h`, `nikon-z8-mcu-adc.h`, framebuffer-bank switching (README → lab.c:4679,
   15411). NEF lossless: `nikon-z8-lossless.h`. Проверить точно при необходимости — файлы присутствуют [Код

@@ -1,7 +1,7 @@
 # REPORT-RU — агент E1 «инвентаризация» (2026-12-04)
 
 Задание: сплошной учёт 247 папок `Z:\proshivka\mv10\sources\` по признаку «есть ли эмулятор или данные для
-тракта сенсор → ISP → кодер → MOV эмулятора Z50». Метод и результаты — в `INVENTORY-RU.md`, построчные данные —
+тракта сенсор → ISP → кодер → MOV эмулятора Z50». Метод и результаты — в [`INVENTORY-RU.md`](INVENTORY-RU.md), построчные данные —
 `inventory.csv`, сырьё — `lists\` (git ls-files / ls каждой папки).
 
 Ключевое (кратко):
@@ -15,11 +15,11 @@
    кодирование/запись — уровень D (не выполнено), видео — софт-H.264 640×424.
 4. Целостного нативного тракта в прошивке нет ни в одной папке; «MOV-спецификация Nikon» практически описана в
    `waiw18_video-to-camera-mov` (ISO-BMFF подмножество, GOP, выравнивание полей — 实测).
-5. Для E2a (abaeyens)/E2b (Nikon-QEMU)/E3 (Sony/GoPro/Pentax/Milbeaut) — приоритеты в §3–§5 INVENTORY-RU.md.
+5. Для E2a (abaeyens)/E2b (Nikon-QEMU)/E3 (Sony/GoPro/Pentax/Milbeaut) — приоритеты в §3–§5 [INVENTORY-RU.md](INVENTORY-RU.md).
 6. Состояние: полный чекаут 225, только дерево 6 (`scanfsec_--_hasselblad-x-unleashed`, `keowu_--_sjcam`,
    `PacoZhou1_--_Open-Hasselblad`, `gopro_OpenGoPro`, `i-am-shodan_PHDK`, `scanfsec_--_cim-diffs-public`),
    пустой git 1 (`Thresher1861_NikonAIControl`), не-git 11, файлы .md 4.
 
-Файлы: `inventory.csv` (247×10), `INVENTORY-RU.md`, `lists\` (249 списков), `table.tsv`, `analysis.json`,
+Файлы: `inventory.csv` (247×10), [`INVENTORY-RU.md`](INVENTORY-RU.md), `lists\` (249 списков), `table.tsv`, `analysis.json`,
 `readmes.txt`, `model-dirs.txt`, `checkout-state.txt` (локально в `C:\tmp\z50-r3\work\e1-inventory\`,
 копия результатов — в этой папке).

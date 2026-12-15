@@ -120,10 +120,10 @@ The thesis "Sony's processor is the same Fujitsu/Socionext" is confirmed at the 
 
 | Date | Artifact | What happened |
 |---|---|---|
-| 2026-11-15 | `snapshot-2026-11/GITHUB-NIKON-2026-11-15.ru.md` | first "nikon" summary |
-| 2026-11-20 | `snapshot-2026-11/GITHUB-NIKON-2026-11-20.ru.md` | second summary; ~120 folders in the mirror |
-| 2026-11-22 | `snapshot-2026-11/github-top100-2026-11-22.txt` | top-100 by updated; total_count=1898 |
-| 2026-12-03 | `docs/github-round-2026-12-03/` | top-200 + the ArcaneLantern org + the Sony ecosystem; total_count=1998; ~50 new clones + 12 pulls; the mirror holds **247 entries** |
+| 2026-11-15 | [`snapshot-2026-11/GITHUB-NIKON-2026-11-15.ru.md`](snapshot-2026-11/GITHUB-NIKON-2026-11-15.ru.md) | first "nikon" summary |
+| 2026-11-20 | [`snapshot-2026-11/GITHUB-NIKON-2026-11-20.ru.md`](snapshot-2026-11/GITHUB-NIKON-2026-11-20.ru.md) | second summary; ~120 folders in the mirror |
+| 2026-11-22 | [`snapshot-2026-11/github-top100-2026-11-22.txt`](snapshot-2026-11/github-top100-2026-11-22.txt) | top-100 by updated; total_count=1898 |
+| 2026-12-03 | [`docs/github-round-2026-12-03/`](github-round-2026-12-03/) | top-200 + the ArcaneLantern org + the Sony ecosystem; total_count=1998; ~50 new clones + 12 pulls; the mirror holds **247 entries** |
 
 Diffing against these snapshots is how "what's new" is found: `a3-new-and-updated.txt` (141 new, 57 updated in two weeks).
 

@@ -19,18 +19,18 @@ of the **older** material never reached `github`. These scripts cover the initia
 
 | Topic | New results (status) | Where |
 |---|---|---|
-| Emulator | S168–S239: interactive MENU, valid MOV recording by the real firmware (`[QEMU]`), MIPU LUT model, virtual lens/FTZ, Live View, virtual SD, 4K25/OG 3840×2560, 4176×2784 25p and UHD 40p in QEMU, 4096 IIP backlog | `z50-qemu-emulator/workspace-2026-12-16/`, `patches/qemu-overlay-2026-12-15/`, `patches/models-2026-12-15/` |
-| Windows emulator | ready `qemu-system-arm.exe` of Dec 15 + DLLs + `run-live-camera.ps1` | `releases/emulator-windows/` |
+| Emulator | S168–S239: interactive MENU, valid MOV recording by the real firmware (`[QEMU]`), MIPU LUT model, virtual lens/FTZ, Live View, virtual SD, 4K25/OG 3840×2560, 4176×2784 25p and UHD 40p in QEMU, 4096 IIP backlog | [`z50-qemu-emulator/workspace-2026-12-16/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16), `patches/qemu-overlay-2026-12-15/`, `patches/models-2026-12-15/` |
+| Windows emulator | ready `qemu-system-arm.exe` of Dec 15 + DLLs + `run-live-camera.ps1` | [`releases/emulator-windows/`](releases/emulator-windows/) |
 | Open Gate | `[CAM]` The WV USB test [decoded 663 frames](../docs/dec2026/30-Z50-S238-WV-4096-RU.md) at 4096×2304 25p before the guard stopped recording at 26.52 s. The [948 frames in 37.92 s](../docs/dec2026/32-Z50-OG30-HISTORY-RU.md) for DSC_0059 come from the MOV index without a full decode. XZ omits the 4096 options. | [XZ](https://github.com/n510z/z50-sd-mods/blob/main/docs/33-Z50-PLAY-OG.md) |
-| SD add-ons and LUTs | new platform; **LUT colour inside the recorded MOV** (WS `[CAM]`); WY/OG30/Play defects | new repo `z50-sd-mods/`, `releases/firmware/`, `releases/luts-and-sd-addons/` |
-| Linux | v3d/v4 C UIs, z50play4k, IIP playback, ~1 min boot; **sound** (WM8962 via SIO6, PLL3, HDMAC1 researched); EX-MCU power-off; 33A/33B/33B.2; SEGA/SEGA2/RETRO3 | `z50-linux/src-linux4-*`, `research-2026-12/`, `docs/dec2026/` |
+| SD add-ons and LUTs | new platform; **LUT colour inside the recorded MOV** (WS `[CAM]`); WY/OG30/Play defects | new repo [`z50-sd-mods/`](https://github.com/n510z/z50-sd-mods), [`releases/firmware/`](releases/firmware/), [`releases/luts-and-sd-addons/`](releases/luts-and-sd-addons/) |
+| Linux | v3d/v4 C UIs, z50play4k, IIP playback, ~1 min boot; **sound** (WM8962 via SIO6, PLL3, HDMAC1 researched); EX-MCU power-off; 33A/33B/33B.2; SEGA/SEGA2/RETRO3 | `z50-linux/src-linux4-*`, `research-2026-12/`, [`docs/dec2026/`](../docs/dec2026/) |
 | Linux | 33B.2 + RETRO3. The original ZIP has nine files. A clean card also needs DESK3D.SFS and MEDIA3D.SFS. From github2 run `py -3.12 -B z50-linux/build_retro3.py --restore`. | [SFS](releases/linux/desktop-layers-33B2) |
-| USB camera control | `z50_remote.py`, `livecore.py`, fwpatch, XL PTP monitor | `z50-firmware-re/mv10-workspace/` |
-| Project state | experiment memory, stages S1–S239, roadmap, owner summaries | `project-state-2026-12-16/` |
+| USB camera control | `z50_remote.py`, `livecore.py`, fwpatch, XL PTP monitor | [`z50-firmware-re/mv10-workspace/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) |
+| Project state | experiment memory, stages S1–S239, roadmap, owner summaries | [`project-state-2026-12-16/`](project-state-2026-12-16/) |
 
 ## 2. Old gaps (already present before Dec 07)
 
-- Series S113–S125 and S132–S153 "absent from logs": the stage index now gives rows for 35 of them with primary sources → `project-state-2026-12-16/11-Z50-STAGES-RU.md`.
+- Series S113–S125 and S132–S153 "absent from logs": the stage index now gives rows for 35 of them with primary sources → [`project-state-2026-12-16/11-Z50-STAGES-RU.md`](project-state-2026-12-16/11-Z50-STAGES-RU.md).
 - S157/S162/S164–S166 "raw logs only": analysed in `mv10/docs` and `emulator/reports` → `z50-firmware-re/mv10-workspace/docs/`, `z50-qemu-emulator/workspace-2026-12-16/reports/`.
 - Emulator chronicle stopped at S167; `S158…S230-STATUS-RU.md` → `z50-qemu-emulator/workspace-2026-12-16/`.
 - QEMU overlay in `patches/` was the November version (9 files) → Dec 15 overlay and 14 model headers.

@@ -70,7 +70,7 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 | https://github.com/ADCDS/gopro-root | RE | **да** | RE 5, AMP 4 — **root на HERO8 Black (GP1) через gpNet SC-команду**: shell на Linux-стороне Milbeaut M10V (справочно к USB) | `sources\ADCDS_gopro-root` |
 | https://github.com/KonradIT/gopro-firmware-archive | архив прошивок | **да** | 2 — ссылки на прошивки HERO6–13/MAX (образцы для сравнения) | `sources\KonradIT_gopro-firmware-archive` |
 | https://github.com/gopro/OpenGoPro | официальный SDK | **да** | 1–2 — спецификация API BLE/HTTP + демо; Linux-части камеры там, по-видимому, нет; **только дерево**, проверка — дальше | `sources\gopro_OpenGoPro` (tree) |
-| блоги hypoxic (GP1/GP2/GP3) | веб | **да (тексты)** | AMP 5 — кто стартует Linux, T-Kernel на 3 ядрах, IPCU, экран; тексты сохранены | `a1-github\web\hypoxic_gp1_sc2000a_study.md`, `hypoxic_gp2_research.md`, `hypoxic_gp3_mission1_pipeline.md` |
+| блоги hypoxic (GP1/GP2/GP3) | веб | **да (тексты)** | AMP 5 — кто стартует Linux, T-Kernel на 3 ядрах, IPCU, экран; тексты сохранены | [`a1-github\web\hypoxic_gp1_sc2000a_study.md`](web/hypoxic_gp1_sc2000a_study.md), [`hypoxic_gp2_research.md`](web/hypoxic_gp2_research.md), [`hypoxic_gp3_mission1_pipeline.md`](web/hypoxic_gp3_mission1_pipeline.md) |
 | https://github.com/hypoxic/m16c-interface | RE-инструмент | **да** | RE 3 — программатор Renesas M16C по UART-boot (fork q3k), дамп флеша M30626FHPFP, timing-атака на ID-PIN (на VER.4.04 не работает, ключ all-zero) — метод «дамп MCU через бутлоадер» | `sources\hypoxic_m16c-interface` |
 
 ### 1.5 Leica (MAESTRO = Milbeaut)
@@ -132,15 +132,15 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 
 ### 1.8 Веб-архив (уже сохранён, `a1-github\web\`)
 
-`hypoxic_gp1_sc2000a_study.md`, `hypoxic_gp2_research.md`, `hypoxic_gp3_mission1_pipeline.md`,
-`hypoxic_blog_index.md`, `hypoxic_hero13_teardown.md`, `hypoxic_max2_teardown.md`,
-`kurnal_expeed7_dieshot.md` (+ `img\kurnal_nikon-expeed7_11.58x10.80x0.75mm.jpg`, 4,5 МБ),
-`kurnal_index.md` (у Kurnal из камер только EXPEED 7 и Canon DIGIC X/Accelerator — **die shot EXPEED 6/Milbeaut нет**),
-`grokipedia_milbeaut.md` (чипы по поколениям: MB91683 (M-4), MB91696AM (M-6), MB86S22AA (M-7, 55 нм DDC), MB86S27 (M-8M), MBG967, SC2000 (M10V)),
+[`hypoxic_gp1_sc2000a_study.md`](web/hypoxic_gp1_sc2000a_study.md), [`hypoxic_gp2_research.md`](web/hypoxic_gp2_research.md), [`hypoxic_gp3_mission1_pipeline.md`](web/hypoxic_gp3_mission1_pipeline.md),
+[`hypoxic_blog_index.md`](web/hypoxic_blog_index.md), [`hypoxic_hero13_teardown.md`](web/hypoxic_hero13_teardown.md), [`hypoxic_max2_teardown.md`](web/hypoxic_max2_teardown.md),
+[`kurnal_expeed7_dieshot.md`](web/kurnal_expeed7_dieshot.md) (+ `img\kurnal_nikon-expeed7_11.58x10.80x0.75mm.jpg`, 4,5 МБ),
+[`kurnal_index.md`](web/kurnal_index.md) (у Kurnal из камер только EXPEED 7 и Canon DIGIC X/Accelerator — **die shot EXPEED 6/Milbeaut нет**),
+[`grokipedia_milbeaut.md`](web/grokipedia_milbeaut.md) (чипы по поколениям: MB91683 (M-4), MB91696AM (M-6), MB86S22AA (M-7, 55 нм DDC), MB86S27 (M-8M), MBG967, SC2000 (M10V)),
 `wikipedia_{milbeaut,expeed,image_processor,socionext,venus_engine}.md`,
-`fujitsu_2007_mb91680a_sigma.md`, `leica_pr_2014_maestro_ii.md`, `panasonic_leica_l2_collab.md`,
-`socionext_eu_customized_image_processors.md`, `socionext_emmy_73rd_prnewswire.md`,
-`techinsights_dfr-2202-803_gp2.md`, `kronometric_sigma_true_processors.md`, `dcrainmaker_gopro_gp3.md`, `deployant_leica_m11.md`.
+[`fujitsu_2007_mb91680a_sigma.md`](web/fujitsu_2007_mb91680a_sigma.md), [`leica_pr_2014_maestro_ii.md`](web/leica_pr_2014_maestro_ii.md), [`panasonic_leica_l2_collab.md`](web/panasonic_leica_l2_collab.md),
+[`socionext_eu_customized_image_processors.md`](web/socionext_eu_customized_image_processors.md), [`socionext_emmy_73rd_prnewswire.md`](web/socionext_emmy_73rd_prnewswire.md),
+[`techinsights_dfr-2202-803_gp2.md`](web/techinsights_dfr-2202-803_gp2.md), [`kronometric_sigma_true_processors.md`](web/kronometric_sigma_true_processors.md), [`dcrainmaker_gopro_gp3.md`](web/dcrainmaker_gopro_gp3.md), [`deployant_leica_m11.md`](web/deployant_leica_m11.md).
 Не отдалось (403): gopro.com GP3 press, panasonic history, 3 темы dpreview — добиваются через WebFetch.
 
 ---
@@ -258,7 +258,7 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 | Root-shell через сетевую сервисную команду | `ADCDS_gopro-root` (gpNet SC) | метод: искать factory-команду | аналог cmd65 Hasselblad |
 | Разбор контейнера + hash chain (rebuild) | `matnetik_m11-firmware-notes`, `He0xD4C0…` (Z5II, FirmwareChkLib.c) | кросс-проверка нашей крипто-модели | да |
 | Die shot | Kurnal Insights (EXPEED 7) | нет (EXPEED 6 в галерее отсутствует) | нет |
-| TechInsights DFR (GP2) | `web\techinsights_dfr-2202-803_gp2.md` (только анонс) | нет | нет |
+| TechInsights DFR (GP2) | [`web\techinsights_dfr-2202-803_gp2.md`](web/techinsights_dfr-2202-803_gp2.md) (только анонс) | нет | нет |
 | FCC internal photos | не искал ещё | справочно | нет |
 
 ---
@@ -266,7 +266,7 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 ## 5. Даташиты — статус
 
 - Полный список 202 PDF `socionextus.com` получен через Wayback CDX: `a6-docs\lists\cdx-socionextus-pdf.txt`;
-  автосравнение с `socionext-docs\{pdf,downloads}`: `a6-docs\lists\gap-report-wayback.md` (формально 196 «нет»,
+  автосравнение с `socionext-docs\{pdf,downloads}`: [`a6-docs\lists\gap-report-wayback.md`](../a6-docs/lists/gap-report-wayback.md) (формально 196 «нет»,
   но ~40 из них — те же файлы под другими именами; ручная курируемая выборка ниже).
 - **Кандидаты на скачивание (ещё не скачаны)**: `Socionext_Milbeaut_Final_12-01-15_web.pdf` (буклет Milbeaut 2015),
   `socionext_flyer_M6M2_v1.2.pdf`, `socionext_flyer_M7M_v1.2_-eng-2.pdf` (мобильные Milbeaut, у нас нет),
@@ -292,7 +292,7 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 
 
 ---
-**ВОЗОБНОВЛЁН** (после лимита Usage 5h) — 2026-11-24 13:36. Далее файл дополняется после каждого шага; финал пойдёт в `FINAL-RU.md` отдельным файлом.
+**ВОЗОБНОВЛЁН** (после лимита Usage 5h) — 2026-11-24 13:36. Далее файл дополняется после каждого шага; финал пойдёт в [`FINAL-RU.md`](FINAL-RU.md) отдельным файлом.
 
 ### Шаг A2 (13:5x). Nielk74_ricoh-gr3-doom — нативный код в RTOS GR III 2.10 (разобран tools/camera.c)
 
@@ -309,8 +309,8 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 | Папка в `mv10\sources\` | Состояние |
 |---|---|
 | `RdWing_Fenestra` | **новая**; ветки `z63-c201-port` (активна), `wip/z63-video-modules-fork-20261110`, `codex/zf-c301-link81` |
-| `ahonn_GRKit` | sparse-чекаут исходников (521 файл; без `web/` 257 и `effects/` 41 — ассеты) |
-| `gopro_OpenGoPro` | sparse: `protobuf/`, `tools/`, верхний уровень (без `demos/` 842 файла) |
+| `ahonn_GRKit` | sparse-чекаут исходников (521 файл; без [`web/`](web/) 257 и `effects/` 41 — ассеты) |
+| `gopro_OpenGoPro` | sparse: `protobuf/`, [`tools/`](../../../../../tools/), верхний уровень (без `demos/` 842 файла) |
 | `i-am-shodan_PHDK` | sparse: всё кроме встроенного тулчейна `gcc-arm-none-eabi` (4441 файл) |
 | `simeonpilgrim_nikon-firmware-tools` | полный shallow (184 МБ, 1091 файл) |
 | `He0xD4C0_Nikon_Z5_2-firmware-research` | sparse: `research/ audit/ labs/ notes/ refs/ tools/ samples/` (без `evidence/` 5516 файлов; на диске осталась и часть evidence/ от прерванного чекаута) |
@@ -342,7 +342,7 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 * **Польза для Z50**: (1) третье независимое подтверждение схемы AMP на SC2000A (RTOS на 0–2 ядрах, Linux на ядре 3 через Stubby) и того, что открытые исходники Stubby и ядра Ricoh публикуются; (2) метод «исполнять оригинальный код загрузчика в Unicorn по случаям успех/неудача» — применимо к нашему SAPP/загрузчику; (3) соответствие `milbeaut_usio.c` (mainline) ↔ прошивка — template проверки «какая периферия совпадает с mainline» для Z50.
 * Соседние: `yunhyok_pentax-k3ii-firmware-analysis` (K-3 II 1.12: ARM startup evidence), `yunhyok_pentax-q7-firmware-analysis` (Q7 1.01: MIPS ELF).
 
-### Шаг A5 (дисплей, главное). Карта регистров контроллера дисплея Milbeaut для Z50 — файл `a1-github\LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`
+### Шаг A5 (дисплей, главное). Карта регистров контроллера дисплея Milbeaut для Z50 — файл [`a1-github\LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md)
 
 Источник — уже имевшийся у нас код `m10v_mono\linux-bsp\linux-4.4.15` (копии нужных файлов выложены в `a1-github\extracts\`):
 * `include/video/disp8m-fb.h` + `drivers/video/fbdev/socionext/disp8m-fb.c` — драйвер **M-8M (MB86S27)**, compatible **`socionext,jdsdisp2b`** (то самое «jdsdisp»): полный список регистров и **готовая Linux-последовательность прямого программирования контроллера** (без RTOS).
@@ -387,12 +387,12 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 
 **Статус на этот момент**
 * Клоны: всё доведено (см. «Шаг B» выше): в `mv10\sources` 187 папок; `RdWing_Fenestra` (3 ветки) создан; `Fly-beep-256_z62_qemu` и `He0xD4C0_Nikon_Z5_2-firmware-research` доведены через Temp+robocopy (`notes\sparse-log.txt`, все rc=0). Пункт «незавершённые клоны» закрыт.
-* Разбор содержимого (готово): дисплеевая карта регистров `LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`; `Nielk74_ricoh-gr3-doom` (шаг A2); `radium-wang_ricoh-gr4-…` (A3); `yunhyok_pentax-k3iii-…` (A4); `ADCDS_gopro-root` (A6); `tylermcm_WonderLanternZ7` (A7); `youyli03_z5mod` (A8); `ahonn_GRKit` — наполовину (архитектура; ниже A9).
-* Осталось: даташиты (не начаты) → медиа (GR4-XPanUnlock, hlg-mod, nevtoraw, fp-codec-lab, z9-0532) → эмуляторы (z7-qemu, z7ii-qemu, z62-qemu, om-emu) → ветки RdWing_Fenestra → добить поиск (milbeaut in:readme, Ricoh GPL, SC2006A, FCC Leica, выжимка hypoxic) → `FINAL-RU.md`.
+* Разбор содержимого (готово): дисплеевая карта регистров [`LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md); `Nielk74_ricoh-gr3-doom` (шаг A2); `radium-wang_ricoh-gr4-…` (A3); `yunhyok_pentax-k3iii-…` (A4); `ADCDS_gopro-root` (A6); `tylermcm_WonderLanternZ7` (A7); `youyli03_z5mod` (A8); `ahonn_GRKit` — наполовину (архитектура; ниже A9).
+* Осталось: даташиты (не начаты) → медиа (GR4-XPanUnlock, hlg-mod, nevtoraw, fp-codec-lab, z9-0532) → эмуляторы (z7-qemu, z7ii-qemu, z62-qemu, om-emu) → ветки RdWing_Fenestra → добить поиск (milbeaut in:readme, Ricoh GPL, SC2006A, FCC Leica, выжимка hypoxic) → [`FINAL-RU.md`](FINAL-RU.md).
 
-### Шаг C (даташиты) — ГОТОВО. Итог в `a1-github\datasheets\DATASHEETS-RU.md`, файлы в `a1-github\datasheets\` (+ `txt\`)
+### Шаг C (даташиты) — ГОТОВО. Итог в [`a1-github\datasheets\DATASHEETS-RU.md`](datasheets/DATASHEETS-RU.md), файлы в `a1-github\datasheets\` (+ `txt\`)
 
-* Скачано **32 PDF (~46 МБ)**, 2 — побайтные дубликаты имеющегося, 3 — зашифрованы паролем, 1 — усечён в архиве. Логи `LIST.md`, `LIST-2.md`.
+* Скачано **32 PDF (~46 МБ)**, 2 — побайтные дубликаты имеющегося, 3 — зашифрованы паролем, 1 — усечён в архиве. Логи [`LIST.md`](datasheets/LIST.md), [`LIST-2.md`](datasheets/LIST-2.md).
 * Главное новое: **MB86S27 (M-8M) = 2× Cortex-A5 400 МГц «(Socionext RTOS/Linux)», H.264 FullHD120/4K30 до 6 потоков, 1,3 Вт, subLVDS 12 линий** (`sn_pr20151022_01e_Milbeaut_MB86S27.pdf`); **M6M2 = MB91696B**, **M7M = MB86S22A** (flyer’ы); SC2002 factsheet 2020; SC2M50 factsheet; M30 2020/2018; M31 + референс M300 (Cortex-A9 ×2 500 МГц); пресс-релизы GP1, 360°, NAB 2018, Photokina 2018 (Leica ↔ Socionext, с 2008), e8; Leica/Socionext 2016.
 * Неопознанные AD04 оказались телевизионными/медиа SoC UniPhier (MN2WS0270/0290/03201/03101AA) и автомобильной графикой. `360_OmniView_AppNote` — автомобильная сшивка Fujitsu 360WAV (Linux, MB86R13), не Milbeaut.
 * **Зашифрованы (AES-128, нужен пароль; не подбирался)**: `MB86M24_M25_M26_{datasheet,Product_Specifications,Low-delay_Encoding_Specifications}.pdf`.
@@ -401,7 +401,7 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 
 ### Шаг A9. ahonn/GRKit (Rust-тулчейн + C/asm runtime; GR III/IIIx/IV) — доведено. Sparse-чекаут удался (521 файл) — `mv10\sources\ahonn_GRKit`
 
-* Архитектура (`docs\architecture.md`): пакет на SD-карте **на каждом включении кладёт частный код в RAM и вешает хуки на работающий RTOS**; прошивку не меняет, вынул карту — камера стоковая. Три домена: Rust-инструменты на ПК/в браузере (WASM); **установщик исполняется в Linux камеры, его запускает SD-скрипт** («на официальной прошивке только Linux может писать в область кода RTOS»); хуки, ядро и модули работают в RTOS.
+* Архитектура ([`docs\architecture.md`](../a2-emulator/ext/RdWing_z8-qemu/docs/architecture.md)): пакет на SD-карте **на каждом включении кладёт частный код в RAM и вешает хуки на работающий RTOS**; прошивку не меняет, вынул карту — камера стоковая. Три домена: Rust-инструменты на ПК/в браузере (WASM); **установщик исполняется в Linux камеры, его запускает SD-скрипт** («на официальной прошивке только Linux может писать в область кода RTOS»); хуки, ядро и модули работают в RTOS.
 * Цепочка (найдена в `crates\grkit-core\src\runtime\loader.rs`, снапшоты `crates\grkit-build\src\tests\snapshots\*.TTL`): заводской `SCRIPT/STARTUP.TTL` → `include LOADER.TTL` → `sendln 'lcmd_resp on'` (перед этим обязательная пауза ≥1 с: обработчик `lcmd_resp` в RTOS пишет через нулевой указатель, пока не построены хост-таблицы команд) → `sendln 'lcmd sh /media/storage1/SCRIPT/GRKIT/SCAN.SH'` → `sendln 'lcmd sh …/INSTALL.SH'` → резидент `RESIDENT.TTL`. **Карта в Linux видна как `/media/storage1`**; `lcmd` синхронный (возвращается после завершения команды Linux). Это и есть тот мост «SD → RTOS shell → Linux shell», который у radium-wang остался недоказанным.
 * Установщик в Linux (`runtime\installer.c:1062`): статический ARM-бинарник на «голых» svc-вызовах, открывает **`/dev/mem` O_RDWR|O_SYNC** и `mmap2 MAP_SHARED` — пишет напрямую в физическую память RTOS: частный код кладётся в свободное исполняемое окно **после образа RTOS, ниже 0x55000000** (хвост выровнен на 4 КиБ), правятся только сайты хуков (каждый должен содержать штатную инструкцию). Адреса прошивки ищутся в работающем образе по окну оригинальных байт (перенос между сборками — «relocation»). `runtime\dump\dump.c` — чтение `/dev/mem` только PROT_READ (снятие дампа прошивки для портирования).
 * «Fast-boot firmware» (`docs\fastboot.md`, `runtime\fastboot\backend.c`) — официальная прошивка с 2–3 мелкими правками, чтобы SD-скрипты запускали код с карты сразу после включения (в RTOS, до монтирования карты Linux).
@@ -410,9 +410,9 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 
 ### Шаг D1 (эмуляторы, дисплей). WonderLantern_z7-qemu — QEMU-оверлей для Z7 C 3.80 (один EXPEED 6, 2× Cortex-A15), «функциональный конвейер Bayer → ISP → LCD»
 
-* `README.md`, `docs\architecture.md`: исходный оверлей для **QEMU 10.2.4**; машина `nikon-z7`: 2× Cortex-A15, GIC, MAIN @0x10020000 (33 052 088 Б, SHA-256 e6df1764…), загрузочный SRAM 0x04008000, RAM приложений с 0xA1800000; «assisted startup» (хост останавливает гостя на чекпоинтах и вызывает штатные функции памяти/питания/состояния). Конвейер: синтетический RAW (RGGB u16 2780×932, stride 5568, black 64 / white 4095) → DMA-дескрипторы → функциональный ISP (NV12) → буферы гостя → **GPU-команды (SMAPH-F/OpenVG-подмножество)** → LCD-сканаут с альфой → QMP-скриншот → браузерный пульт. Файлы: `qemu\nikon-z7-lab.c` (168 КБ), `nikon-z7-gpu.h` (28 КБ), `nikon-z7-isp.h`, `nikon-z7-isp-pixels.h`, `nikon-z7-shoulder.h`; тесты `tests\test_gpu.c`, `test_isp.c`, `test_shoulder_display.py`.
+* [`README.md`](../../../../../README.md), [`docs\architecture.md`](../a2-emulator/ext/RdWing_z8-qemu/docs/architecture.md): исходный оверлей для **QEMU 10.2.4**; машина `nikon-z7`: 2× Cortex-A15, GIC, MAIN @0x10020000 (33 052 088 Б, SHA-256 e6df1764…), загрузочный SRAM 0x04008000, RAM приложений с 0xA1800000; «assisted startup» (хост останавливает гостя на чекпоинтах и вызывает штатные функции памяти/питания/состояния). Конвейер: синтетический RAW (RGGB u16 2780×932, stride 5568, black 64 / white 4095) → DMA-дескрипторы → функциональный ISP (NV12) → буферы гостя → **GPU-команды (SMAPH-F/OpenVG-подмножество)** → LCD-сканаут с альфой → QMP-скриншот → браузерный пульт. Файлы: `qemu\nikon-z7-lab.c` (168 КБ), `nikon-z7-gpu.h` (28 КБ), `nikon-z7-isp.h`, `nikon-z7-isp-pixels.h`, `nikon-z7-shoulder.h`; тесты `tests\test_gpu.c`, `test_isp.c`, `test_shoulder_display.py`.
 * **GPU EXPEED 6 = Fujitsu SMAPH-F (OpenVG)**: `nikon-z7-gpu.h` реализует пути, трансформации, fill/stroke, сэмплирование растров, альфу, упакованные/планарные форматы (регистр цвета заливки 185 — LE RGBA). У нас модели GPU нет — готовый донор.
-* Прерывания (из `docs\architecture.md`): IRQ99 статус `0x20380024` — бит 1 = RAW-ввод завершён, бит 12 = обработка MIPU завершена; IRQ102 статус `0x20100020` — завершение банка команд; останов RAW: 4 drain-запроса → маска `0x014A0000`.
+* Прерывания (из [`docs\architecture.md`](../a2-emulator/ext/RdWing_z8-qemu/docs/architecture.md)): IRQ99 статус `0x20380024` — бит 1 = RAW-ввод завершён, бит 12 = обработка MIPU завершена; IRQ102 статус `0x20100020` — завершение банка команд; останов RAW: 4 drain-запроса → маска `0x014A0000`.
 * **Модель контроллера дисплея (`nikon-z7-lab.c` ≈ строки 2464–2680) — карта регистров EXPEED 6, совпадающая с ревизией M-10V** (смещение внутри экземпляра 0x4000; второй экземпляр = 0x20144000):
   - `0x100 / 0x1200 / 0x2100 / 0x3100` — триггеры MAIN/OUT/OSD0/OSD1, маска `0x13` (биты 1:0 + бит 4);
   - `0x1100` — **режим OUT (0…3)** = `IFS` (выбор интерфейса), функция прошивки `0x102410D4`, геттер `0x10241004`; читается 3 ⇒ **у блока 0x20145000 «+0x100 = старт/стоп» из докa 46 — это режим IFS, триггер — `+0x200`**;
@@ -454,20 +454,20 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 
 ### Шаг E2. Ricoh GPL-портал найден и скачан; карта регистров дополнена
 
-* **Ricoh OSS**: рабочая страница — `https://www.ricoh-imaging.co.jp/english/products/oss/` (со слэшем; без него 404). Сохранена: `a1-github\web\ricoh_oss.md`, список всех **65 архивов** — `web\ricoh_oss_links.txt`. Модели: GR IV/IV HDF (1.01…1.21), GR IV Monochrome (1.00…1.11), GR III/III HDF (1.00…2.21), GR IIIx/IIIx HDF (1.00…1.41), G900SE (1.00…1.06), G900SE II, **PENTAX K-3 Mark III (1.00…2.20)** и Monochrome (1.00…2.20).
+* **Ricoh OSS**: рабочая страница — `https://www.ricoh-imaging.co.jp/english/products/oss/` (со слэшем; без него 404). Сохранена: [`a1-github\web\ricoh_oss.md`](web/ricoh_oss.md), список всех **65 архивов** — `web\ricoh_oss_links.txt`. Модели: GR IV/IV HDF (1.01…1.21), GR IV Monochrome (1.00…1.11), GR III/III HDF (1.00…2.21), GR IIIx/IIIx HDF (1.00…1.41), G900SE (1.00…1.06), G900SE II, **PENTAX K-3 Mark III (1.00…2.20)** и Monochrome (1.00…2.20).
 * Скачаны (в `mv10\sources\ricoh-imaging_oss\_tarballs\`): **`GRIV_121.tar.gz`** (237 855 178 Б) и **`GRIII_221.tar.gz`** (195 922 137 Б). Внутри: ядро **Linux 5.15.182** (GR IV) и `linux-kernel-1.21.2` (GR III), **`stubby-1.00.1`** и **`stubby-1.21.2`** (исходники загрузчика с `RS_MILBCM0-ES3.bin`, конфигами `config-sc2000-{rtos,rtos-2core,linux}.h`, `src\crypto\` rsa/bigint/sha256, скриптами подписи), busybox, systemd/glibc (GR III), udev/dbus/mwifiex/util-linux (GR IV). `GRIIIx_141` и `K3mkIII_220` по пути `/resources/…` дали 404 — на странице они ведут на `/japan/products/oss/…` (не докачивал).
 * Что показал список файлов ядра GR IV 5.15.182 (32-бит ARM, SC2000A): defconfig **`milbeaut_ricoh_EG1_HM_defconfig`**, DTS **`sc2000-ricoh.dtsi`**, `fs\ipcufs.c`, `drivers\block\ipcu.c`, clk-milbeaut/clk-mlb01, usio, spi-sni, DMA milbeaut-*, reset-exstop, dwc3-sn, f_usb20hdc, sdhci-milbeaut, pinctrl-milbeaut — и **ни одного дисплеевoго драйвера**. У GR III (ядро 1.21.2) есть `drivers\video\fbdev\mlb_ipcu_fb.c`, `socionext\{disp8m-fb,disp8m-dpi,fdb,f_hdmi_tx14}.c`, `drivers\sniipcu\*`, `mailbox\{f_ipcu,snrtos_ipcu,ipcu_client}.c` — то же семейство, что `m10v_mono\linux-bsp\linux-4.4.15`.
 * Распаковка выбранных файлов в `mv10\sources\ricoh-imaging_oss\{GRIV_121,GRIII_221}\` — фоновая (`notes\ricoh-oss-log.txt`).
-* `LCD-JDS DISP-REGMAP-FOR-Z50-RU.md` дополнен разделом 8 (сверка с моделью z7-qemu): ревизия EXPEED 6 = M-10V; **+0x100 у блока 0x20145000 — режим `IFS`, не «старт/стоп»** (поправка к доке 46); OSD1 = 0x20147000; блоки `0x2014C0A0`, `0x2014D100`, `0x2014D200`, `0x2014E000` — управление выходом.
+* [`LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md) дополнен разделом 8 (сверка с моделью z7-qemu): ревизия EXPEED 6 = M-10V; **+0x100 у блока 0x20145000 — режим `IFS`, не «старт/стоп»** (поправка к доке 46); OSD1 = 0x20147000; блоки `0x2014C0A0`, `0x2014D100`, `0x2014D200`, `0x2014E000` — управление выходом.
 * FCC Leica: через поиск страница fccid.io не нашлась (только упоминание на Reddit о_internal photos M11-V) — лакунa. `WebFetch` для 403-страниц в этом сеансе не применял (тексты hypoxic-блогов уже лежат локально, выжимка ниже).
 
 ---
-**ВОЗОБНОВЛЁН 3-й раз** (лимит сброшен) — 2026-11-25. Остаток по §Ж координатора: докачка `Socionext_Milbeaut_Final_12-01-15_web.pdf`, ветки Fenestra (клон есть — дописать выжимку), выборочный чекаут GRKit (проверить), финальный отчёт `FINAL-RU.md`.
+**ВОЗОБНОВЛЁН 3-й раз** (лимит сброшен) — 2026-11-25. Остаток по §Ж координатора: докачка `Socionext_Milbeaut_Final_12-01-15_web.pdf`, ветки Fenestra (клон есть — дописать выжимку), выборочный чекаут GRKit (проверить), финальный отчёт [`FINAL-RU.md`](FINAL-RU.md).
 
 ### Шаг F1 (возобновление 3). Milbeaut_Final — закрыто
 
 * Снимок в Wayback сам обрезан ровно на 1 048 576 байтах (CDX-поле length=964 607 не соответствует факту; проверены id_ и обычный режим, два таймстемпа, curl и urllib). PDF невосстановим (0 страниц в pdftotext и PyMuPDF). Из префикса извлечены 4 JPEG-потока: обложка (3D-чип socionext) сохранена как `datasheets\Socionext_Milbeaut_Final_12-01-15_web.pdf.cover-recovered.jpg`, остальные пустые.
-* **Замена скачана**: `datasheets\KAGA_Milbeaut_Factsheet_6_12.pdf` (KAGA FEI Europe, 2020, 652 664 Б) — факты-лист Milbeaut-IP: 9-е поколение, «используется в high-end DSLR премиум-производителей», 300 Мпикс/с (референс 55 нм), MIPI 4/2/1×1,5 Гбит/с, 512 КиБ SRAM. `DATASHEETS-RU.md` дополнен.
+* **Замена скачана**: `datasheets\KAGA_Milbeaut_Factsheet_6_12.pdf` (KAGA FEI Europe, 2020, 652 664 Б) — факты-лист Milbeaut-IP: 9-е поколение, «используется в high-end DSLR премиум-производителей», 300 Мпикс/с (референс 55 нм), MIPI 4/2/1×1,5 Гбит/с, 512 КиБ SRAM. [`DATASHEETS-RU.md`](datasheets/DATASHEETS-RU.md) дополнен.
 
 ### Шаг F2. RdWing_Fenestra (3 ветки, уже в `mv10\sources\RdWing_Fenestra`) — выжимка по дисплею/AMP
 
@@ -485,4 +485,4 @@ readme_peek.py; baseline.py — список 908 уже известных ре�
 * Проверка: **sparse-чекаут на Z: подтверждён** — `runtime\` 89 файлов, `runtime\targets\` 14 (gr3-2.10/2.21, gr4-1.11/1.20/1.20-0528/1.21 + `-native`-варианты + `gr4-processing.S`).
 
 ---
-**ФИНАЛ ЗАПИСАН** (2026-11-25): `a1-github\FINAL-RU.md` — таблица находок с оценками по содержимому, даташиты (DATASHEETS-RU.md), RE-инструменты (сверка с docs/37), ТОП-10 для Z50 с разбивкой (а)дисплей/(б)AMP/(в)USB-справ./(г)медиа/(д)эмулятор, списки скачанного/не-скачанного, лакуны, полный список артефактов. Все задачи задания закрыты.
+**ФИНАЛ ЗАПИСАН** (2026-11-25): [`a1-github\FINAL-RU.md`](FINAL-RU.md) — таблица находок с оценками по содержимому, даташиты ([DATASHEETS-RU.md](datasheets/DATASHEETS-RU.md)), RE-инструменты (сверка с docs/37), ТОП-10 для Z50 с разбивкой (а)дисплей/(б)AMP/(в)USB-справ./(г)медиа/(д)эмулятор, списки скачанного/не-скачанного, лакуны, полный список артефактов. Все задачи задания закрыты.

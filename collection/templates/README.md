@@ -1,11 +1,11 @@
 # Templates · Шаблоны
 
 Templates for new documents and releases of the collection. Documents are written in Russian, so the templates are Russian.
-Do not fill them by hand when a script can: `tools/new_doc.py` makes a numbered document in the right folder, and
-`tools/new_release.py` lays out a release with checksums. The procedure is in [../AGENT-HANDOFF.md](../AGENT-HANDOFF.md).
+Do not fill them by hand when a script can: [`tools/new_doc.py`](../tools/new_doc.py) makes a numbered document in the right folder, and
+[`tools/new_release.py`](../tools/new_release.py) lays out a release with checksums. The procedure is in [../AGENT-HANDOFF.md](../AGENT-HANDOFF.md).
 
-Шаблоны новых документов и релизов. Заполнять вручную не обязательно: `tools/new_doc.py` создаёт документ с
-очередным номером в нужной папке, `tools/new_release.py` раскладывает релиз с контрольными суммами. Порядок работы —
+Шаблоны новых документов и релизов. Заполнять вручную не обязательно: [`tools/new_doc.py`](../tools/new_doc.py) создаёт документ с
+очередным номером в нужной папке, [`tools/new_release.py`](../tools/new_release.py) раскладывает релиз с контрольными суммами. Порядок работы —
 [../AGENT-HANDOFF.ru.md](../AGENT-HANDOFF.ru.md).
 
 | Template | Used for | Script |

@@ -307,4 +307,4 @@ DDR 2046 МБ [К r99:42]
 - `линукс\build_lcd_release.py:357-371` — DESK93/YT и нарезка media на 16 МиБ.
 - `линукс\out\linux-r102\release\kernel.config` — PREEMPT_NONE :100-101, `-Os` :167, PERF_EVENTS off :203, VMSPLIT_3G :378, HZ_100 :388, HIGHMEM :403, SWAP off :625, COMPACTION off :648, MMC_SDHCI_MILBEAUT :1564, SQUASHFS-блок (FILE_CACHE/DECOMP_SINGLE/zlib+xz).
 - `линукс\out\linux-r102\release\board.dts:14` — reserved-memory без 320-МБ пула; max-frequency 25 МГц в узле SD.
-- `isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md` — §0.2 (хронология :47-58), §0.3 (статусы :88-104), §0.8 (первоочередные :258-282), часть IV (L1-L8 :1386-1477, U1-U10 :1490-1501, замеры :1529-1538), состав комплекта r102 :34-44, «нет NEON/VFP в кремнии» :368, браузер 46,8 с :1485.
+- [`isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md`](../../2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md) — §0.2 (хронология :47-58), §0.3 (статусы :88-104), §0.8 (первоочередные :258-282), часть IV (L1-L8 :1386-1477, U1-U10 :1490-1501, замеры :1529-1538), состав комплекта r102 :34-44, «нет NEON/VFP в кремнии» :368, браузер 46,8 с :1485.

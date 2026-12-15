@@ -4,23 +4,23 @@
 
 ## Навигация по документам
 
-**19 · S229. Open Gate 4224×2816 (`19-Z50-S229-OPEN-GATE-RU.md`)** — проверка геометрии WI, журналов, MOV и результатов испытаний. Sony (`19a-S229-SONY-RU.md`) · Sigma и Nikon (`19b-S229-SIGMA-RU.md`) · M10V и RTOS (`19c-S229-M10V-RU.md`).
+**19 · S229. Open Gate 4224×2816 ([`19-Z50-S229-OPEN-GATE-RU.md`](../../docs/dec2026/19-Z50-S229-OPEN-GATE-RU.md))** — проверка геометрии WI, журналов, MOV и результатов испытаний. Sony ([`19a-S229-SONY-RU.md`](../../docs/dec2026/19a-S229-SONY-RU.md)) · Sigma и Nikon ([`19b-S229-SIGMA-RU.md`](../../docs/dec2026/19b-S229-SIGMA-RU.md)) · M10V и RTOS ([`19c-S229-M10V-RU.md`](../../docs/dec2026/19c-S229-M10V-RU.md)).
 
-**17 · Передача SD MOD 1.2 для Z50 (`17-Z50-SD-MOD-HANDOFF-RU.md`)** — продолжение по меню SD, программам, направляющим, Picture Control, 3D LUT и Log с раздельным экраном и записью. Срез 15.12.2026, ветка S144 для эмулятора.
+**17 · Передача SD MOD 1.2 для Z50 ([`17-Z50-SD-MOD-HANDOFF-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/docs/17-Z50-SD-MOD-HANDOFF-RU.md))** — продолжение по меню SD, программам, направляющим, Picture Control, 3D LUT и Log с раздельным экраном и записью. Срез 15.12.2026, ветка S144 для эмулятора.
 
 - [Z50 LIVE. Выбор 3D LUT из Picture Control](https://github.com/n510z/z50-sd-mods/blob/main/builds/sd-menu-live/README-RU.md) — 14.12.2026. Эксперимент для QEMU. Обновление предпросмотра при выборе куба, только LCD. [Маршрут клавиш и отчёт](https://github.com/n510z/z50-sd-mods/blob/main/builds/sd-menu-live/REPORT-RU.md).
 - [SD MENU 3D для Z50 C2.60](https://github.com/n510z/z50-sd-mods/blob/main/builds/sd-menu-3d/README-RU.md) — 14.12.2026. Полные 3D LUT с карты, сравнение кадра в Unicorn, обработка RGB16 в QEMU. Штатная запись REC без куба. [Протокол](https://github.com/n510z/z50-sd-mods/blob/main/builds/sd-menu-3d/REPORT-RU.md).
-- SD MENU для Z50 C2.60 (`sd-menu/README-RU.md`) — 14.12.2026. Модификация S144 для эмулятора. Меню с SD, битрейт, команды Open Gate, NKA, кривые NKC и экспериментальная проявка Log. Протокол (`sd-menu/REPORT-RU.md`).
+- SD MENU для Z50 C2.60 ([`sd-menu/README-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/builds/sd-menu/README-RU.md)) — 14.12.2026. Модификация S144 для эмулятора. Меню с SD, битрейт, команды Open Gate, NKA, кривые NKC и экспериментальная проявка Log. Протокол ([`sd-menu/REPORT-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/builds/sd-menu/REPORT-RU.md)).
 
 | Файл | Содержание |
 |---|---|
 | `00-INDEX-AND-SUMMARY-RU.md` | Этот файл: выжимка, главные прорывы сессии и сводная дорожная карта |
-| `01-OPEN-GATE-100PCT-4K-5K-PLAN-RU.md` | Улучшенный Open Gate (100 % матрицы): 4K 30p `K1`, честный разбор 5K/4K+, новые рычаги (`CLKSEL`/`MXIC`, `M=1`, `ddxbase`, PDAF, `Z50APP.BIN`) |
-| `02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md` | Видео-LUT до 8 бит (`ctx+0x964` 12-бит + 15-бит кривые + 3×3 CMAT + `Y2C_GAIN` + 36-секторный HSL `0x20381F90`), **точный адрес LUT ЖК** (`0x24052000` + `LTBLASET 0x201444C0`), снятие лимитов Picture Control (99 B-слотов с SD) |
-| `03-EMULATOR-UPGRADES-AND-GUIDE-RU.md` | Все внедрённые изменения в `Z:\proshivka\emulator` (H.264 кодер IRQ 110, видеопоток из файла `.z50vid`, фикс красной батареи, 3:2 ЖК + View-LUT, обновлённый GUI `live_camera.py`) |
-| `04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md` | Детальный разбор всех находок: ArcaneLantern (20 репо), GitHub Nikon (стр. 1–21+, свежие обновления 04–09.12), M10V SDK и `tron-forum-extra` |
-| `05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md` | **Глубокий инженерный журнал S168–S169:** всё, что доказано vs опровергнуто (тупики), карта памяти DRAM, протокол H.264 (`0x24070000` IRQ 110), `MOVS_RM`/`MOVFS_R`/DCF/XDMAC и таблица адресов для будущих агентов |
-| `09-Z50-LUT-LOG-VIEWASSIST-MASTER-MAP-RU.md` | **Полная актуальная карта LUT + Log + View Assist (13.12.2026):** точный аудит статуса Z50, 1:1 адреса Direct-ISP `.YF4` (Z30 PR #71 → Z50 `0x100E19F2` / `0x10112D70` / `0x10112EBE`), **исправление бага `GTAEN` в View-LUT** (`0x201444C0` маска `0x606`, `IGTBL+LCC+GTBL`, `LGMMD=1`, `DCORE.RPGEN`, хуки `1024b12a`/`1024b258`), 12-бит IIP и дорожная карта `v29 → Z50APP.BIN` |
+| [`01-OPEN-GATE-100PCT-4K-5K-PLAN-RU.md`](../../docs/dec2026/01-OPEN-GATE-100PCT-4K-5K-PLAN-RU.md) | Улучшенный Open Gate (100 % матрицы): 4K 30p `K1`, честный разбор 5K/4K+, новые рычаги (`CLKSEL`/`MXIC`, `M=1`, `ddxbase`, PDAF, `Z50APP.BIN`) |
+| [`02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/docs/02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md) | Видео-LUT до 8 бит (`ctx+0x964` 12-бит + 15-бит кривые + 3×3 CMAT + `Y2C_GAIN` + 36-секторный HSL `0x20381F90`), **точный адрес LUT ЖК** (`0x24052000` + `LTBLASET 0x201444C0`), снятие лимитов Picture Control (99 B-слотов с SD) |
+| [`03-EMULATOR-UPGRADES-AND-GUIDE-RU.md`](../../docs/dec2026/03-EMULATOR-UPGRADES-AND-GUIDE-RU.md) | Все внедрённые изменения в `Z:\proshivka\emulator` (H.264 кодер IRQ 110, видеопоток из файла `.z50vid`, фикс красной батареи, 3:2 ЖК + View-LUT, обновлённый GUI `live_camera.py`) |
+| [`04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md`](../../docs/dec2026/04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md) | Детальный разбор всех находок: ArcaneLantern (20 репо), GitHub Nikon (стр. 1–21+, свежие обновления 04–09.12), M10V SDK и `tron-forum-extra` |
+| [`05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`](../../docs/dec2026/05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md) | **Глубокий инженерный журнал S168–S169:** всё, что доказано vs опровергнуто (тупики), карта памяти DRAM, протокол H.264 (`0x24070000` IRQ 110), `MOVS_RM`/`MOVFS_R`/DCF/XDMAC и таблица адресов для будущих агентов |
+| [`09-Z50-LUT-LOG-VIEWASSIST-MASTER-MAP-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/docs/09-Z50-LUT-LOG-VIEWASSIST-MASTER-MAP-RU.md) | **Полная актуальная карта LUT + Log + View Assist (13.12.2026):** точный аудит статуса Z50, 1:1 адреса Direct-ISP `.YF4` (Z30 PR #71 → Z50 `0x100E19F2` / `0x10112D70` / `0x10112EBE`), **исправление бага `GTAEN` в View-LUT** (`0x201444C0` маска `0x606`, `IGTBL+LCC+GTBL`, `LGMMD=1`, `DCORE.RPGEN`, хуки `1024b12a`/`1024b258`), 12-бит IIP и дорожная карта `v29 → Z50APP.BIN` |
 
 ---
 

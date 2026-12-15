@@ -5,7 +5,7 @@
 > Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-github-round (отчёты A1/A2), 2026-12-03.
 
 Дата: 2026-12-03. Составил координатор по финальным отчётам агентов A1 и A2
-(`isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md` — 43 КБ, разбор всех 18 репо org ArcaneLantern;
+([`isledovania\2026-12-03-github-round\a1-arcanelantern\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md) — 43 КБ, разбор всех 18 репо org ArcaneLantern;
 `…\a2-sony\REPORT-RU.md` — 29 КБ, экосистема Sony/Sigma/Fujifilm + карта SoC Sony).
 Задача от владельца: понять, у кого процессор/камера ближе всего к нашему Z50, что у них реализовано
 (open gate больше/качественнее нашего 3840×2560@25p), и что можно перенести.
@@ -222,5 +222,5 @@ PTP/SDIO-опкоды Sony (у нас прямой Linux), PMCA-магазин, 
 5. Опционально докачать: приоритет-3 ArcaneLantern (a9iii 30p, zve10ii переименование меню, fx6, a7rv
    61MP binning) и опциональный список A2 — по мере надобности.
 
-Первичные источники: `a1-arcanelantern\REPORT-RU.md` (таблица 18 репо, техразбор, чек-лист 12 идей),
-`a2-sony\REPORT-RU.md` (карта SoC Sony, 30+ проектов, переносимость), INTERIM-файлы там же.
+Первичные источники: [`a1-arcanelantern\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md) (таблица 18 репо, техразбор, чек-лист 12 идей),
+[`a2-sony\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/REPORT-RU.md) (карта SoC Sony, 30+ проектов, переносимость), INTERIM-файлы там же.

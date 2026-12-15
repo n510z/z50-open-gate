@@ -25,7 +25,7 @@ LKML 2014, серия патчей Fujitsu/Socionext с полными DTS-фа�
 | Что | MB86S7X | EXPEED 6 (Z50) |
 |---|---|---|
 | Состав | **MB86S70: 2× Cortex-A7 + 2× Cortex-A15 (big.LITTLE, MCPM) + Cortex-M3; MB86S73: только 2 CPU-ноды, обе `arm,cortex-a7`** — проверено парсингом сохранённого HTML | 2× Cortex-A7 + ARM926EJ-S |
-| GIC | 0x2C001000 (т.е. CBAR = **0x2C000000**), полный расклад dist/CPU/vgic 0x2C001000/2000/4000/6000 | CBAR = **0x2C000000** — совпадает. Источники: `REPORT-EXPEED6-HARDWARE-RU.md` §8 [STATIC/CAM] и модель эмулятора (`emulator/emulator/qemu/nikon-z50-display.c:4098`, `reset-cbar 0x2c000000`, помечено как проверенное на камере) |
+| GIC | 0x2C001000 (т.е. CBAR = **0x2C000000**), полный расклад dist/CPU/vgic 0x2C001000/2000/4000/6000 | CBAR = **0x2C000000** — совпадает. Источники: [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §8 [STATIC/CAM] и модель эмулятора (`emulator/emulator/qemu/nikon-z50-display.c:4098`, `reset-cbar 0x2c000000`, помечено как проверенное на камере) |
 | Частота A7 | в DTS MB86S70: `clock-frequency = <800000000>` (A15 — 1 ГГц) | у Z50 не определена (нужен замер); ориентиры Socionext: A7 400–800 МГц |
 | Загрузка SMP | трамплин вторичных ядер во внутренней SRAM 0x2E000000+0x3C00 (16 КБ ISRAM), управление через MHU/CM3 | ящик вторичных ядер в boot-SRAM 0x04008FFC (0xBABEBABE), управление через ARM926/IPCU — тот же паттерн |
 | Управление питанием/клоками | `mcpm.c` (big.LITTLE), pm_domains, SCB/MHU mailbox 128 команд | per-CPU T-Kernel + IPCU — та же школа «CPU-домены через IPC» |
@@ -35,7 +35,7 @@ LKML 2014, серия патчей Fujitsu/Socionext с полными DTS-фа�
 | Управление клоками/питанием | через CM3 + MHU/SCB mailbox (SHM 0x2E000000) | у Z50 — ARM926 + IPCU (почтовые ящики в общей памяти) — **тот же паттерн «main SoC + управление через IPC»** [CALC] |
 
 Значение: у Socionext существовала **серийная платформа ровно на 2× Cortex-A7** (MB86S73) с той же
-самой базой GIC, что у Z50. Гипотеза из `REPORT-EXPEED6-HARDWARE-RU.md` §8
+самой базой GIC, что у Z50. Гипотеза из [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §8
 («EXPEED 6 = платформенные блоки линейки MB86S7x/M-8M + камерная часть») получает прямое
 подтверждение по GIC и по составу ядер. Двухъядерность EXPEED 6 — не урезание, а обычная
 конфигурация этой платформы.
@@ -54,7 +54,7 @@ LKML 2014, серия патчей Fujitsu/Socionext с полными DTS-фа�
 - JPEG 600 Мпикс/с; HDMI до FHD30; USB2.0; PCIe Gen2 ×2; DDR3 16-бит ×3 канала; 1.3 Вт
 
 Сравнение с Z50: H.264 4K30 + 1080p120 — **ровно тот же потолок кодека**, что доказан по прошивке Z50
-(`REPORT-EXPEED6-HARDWARE-RU.md` §3). Т.е. кодек/ISP EXPEED 6 — поколение M-8M, ядра заменены
+([`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §3). Т.е. кодек/ISP EXPEED 6 — поколение M-8M, ядра заменены
 A5→A7. Это же объясняет отсутствие HEVC: у M-8M его никогда не было.
 
 ## 3. Полная спека SC2000 + роадмап серии [DOC]

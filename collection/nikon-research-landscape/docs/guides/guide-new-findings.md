@@ -106,14 +106,14 @@ The Z50 address map is different [STATIC: report §10]: the GIC comes from CBAR 
 
 Conclusion: Linux on the Z50 is possible only **instead of** the camera (load the kernel from the hook
 `0x11D0D600` or our own loader and not start T-Kernel), with a console, SD and a picture on screen, without
-shooting. A big project with little benefit; the NKA platform (`emulator/docs/research/APPS-PLATFORM-RU.md`)
+shooting. A big project with little benefit; the NKA platform ([`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md))
 already works on the camera for games and programs. The first sensible step, if attempted anyway, is to run
 the bare hook code in our QEMU printing to UART `0x2C090000` and compare with the USIO registers.
 
 ### 1.6 How much CPU do apps get — [DOC]+[HYP]
 - The A7 clock in the Z50 is not established (not found in the project or the image). A lower bound from the
   fact that NES S140 runs on camera: 3.73M ARM instructions per frame × 60 = **≈224M instructions/s** of one
-  task at priority `0x26` next to the working camera (`APPS-PLATFORM-RU.md` §7).
+  task at priority `0x26` next to the working camera ([`APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md) §7).
 - GR III (zhaoo/m10v, a Cortex-A9 by their model): software "film" processing of a full frame 6000×4000 took
   **15–42 s** per shot (`gr3-device-capture-bottleneck-2026-10-18.md`) [DOC]. For the Z50 (20 MP, A7) this is
   the order of a software 3D LUT on photos: **seconds to tens of seconds** [HYP]. For video a **CPU** 3D LUT is
@@ -146,7 +146,7 @@ the bare hook code in our QEMU printing to UART `0x2C090000` and compare with th
 | A one-instruction forced decision in a bootloader (A6000: `r0=0` on "is there an updater?") | sony-a6000-re [DOC] | the same search for the Z50 |
 | Do not trust "the frame matched" until the frame buffer is checked for non-zero data; the UI waits for input events | zve10-qemu `QEMU_FRAME_VERDICT` [DOC] | a rule for our emulator (live view, OSD) |
 
-From the Pentax K-1 II and Ricoh Theta S (`notes/pentax-k1ii-and-theta.md`): their OS is **SOFTUNE
+From the Pentax K-1 II and Ricoh Theta S ([`notes/pentax-k1ii-and-theta.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/notes/pentax-k1ii-and-theta.md)): their OS is **SOFTUNE
 REALOS/ARM** (Fujitsu) — the same as in the Z50 ARM926 block. Useful for ARM926 work: task tables (`SYS_tskt`,
 `Task Name/ID/Priority`), the `Shell>`/`serial_rea_dat` console, the `DEBUG MODE <EN>` debug menu [DOC].
 
@@ -165,7 +165,7 @@ REALOS/ARM** (Fujitsu) — the same as in the Z50 ARM926 block. Useful for ARM92
   same numbering rule, verified in QEMU like `tk_sus_tsk`.
 - **TRON sources** for reference: `sources/tron-forum_tkernel_2`, `tron-forum_t2ex`,
   `tron-forum_mtkernel_3`, the SDK `sources/m10v_ca7_rtos` (the same SMP T-Kernel CA7MPCore port). The API
-  reference — in `notes/tkernel-api-from-sources.md`.
+  reference — in [`notes/tkernel-api-from-sources.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/notes/tkernel-api-from-sources.md).
 
 ## 4. Emulator: what to add per these results
 
@@ -187,7 +187,7 @@ REALOS/ARM** (Fujitsu) — the same as in the Z50 ARM926 block. Useful for ARM92
 | Custom programs and games | the NKA platform, NES on camera (S140) | file picker, GPU, the second core | an OpenVG probe in QEMU; an `assprc` probe |
 | 8BitDo Pro 2 gamepad | a BR/EDR radio, L2CAP, SSP in the ARM926; Blue SDK constants | an HID host, the ARM926→A7 bridge, ARM926/HCI models in the emulator | [gamepad-8bitdo-pro2.md](gamepad-8bitdo-pro2.md) steps 0–1 |
 | Custom video LUTs (live, recording) | the camera itself recomputes ISP tone tables/matrices on Picture Control and D-Lighting changes (§7); the tone table `0x2006b100..0x2006b200` | the writer and table format; whether a 3D LUT exists | §7.3: record in QEMU which registers a style change rewrites |
-| Custom LUTs without firmware edits | a custom Picture Control NP3: a 257×BE16 curve (`emulator-README-RU.md`) | — | build an NP3 from a 1D curve of our LUT |
+| Custom LUTs without firmware edits | a custom Picture Control NP3: a 257×BE16 curve ([`emulator-README-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/emulator-README-RU.md)) | — | build an NP3 from a 1D curve of our LUT |
 | A 3D LUT on photos after capture | a path via "Retouch" found on the Z30 (WonderLantern, 7 stages, `lut-postprocess-research.md`) | porting Z30 C1.20 addresses → Z50 C2.60; CPU speed (estimate — seconds and more) | match functions via the project's `tools/analyze_match.py` |
 | A hardware 1D-LUT/matrix on photos | `vgLookup`, `vgColorMatrix` in OpenVG | GPU access from an app | after the OpenVG probe |
 | H.265 | — | no HEVC in the firmware | do not attempt |
@@ -213,10 +213,10 @@ ISP; the ISP then applies them to every frame in hardware.**
   sliders (0x80 — the middle), flags, short value rows (`7e 7e 7e 7f 7f 7f 80 80 80 81 81 81 82 82 82` —
   looks like effect-level steps). So curves and matrices are computed in-camera.
 - The capture pipeline has a tone table **`0x2006b100..0x2006b200`** (and a "smooth tone table" at
-  `0x2006b1cc`, `emulator/docs/AGENTS.md`), with `0x2006b300..0x2006bdff` blocks written by functions
+  `0x2006b1cc`, [`emulator/docs/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/AGENTS.md)), with `0x2006b300..0x2006bdff` blocks written by functions
   `0x100e3cd2..0x100e3d48`, `0x100e42ce..0x100e430c`, `0x10114ea8` (per `mmio_flow.jsonl`).
 - The project map marks the `0x2404xxxx` block as "pixel-engine tone tables"
-  (`Z50-RECONSTRUCTION-BLUEPRINT-RU.md` §3.4).
+  ([`Z50-RECONSTRUCTION-BLUEPRINT-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/Z50-RECONSTRUCTION-BLUEPRINT-RU.md) §3.4).
 
 ### 7.2 What the ISP of this generation can do — [DOC] the Socionext SDK
 `sources/m10v_ca7_rtos/target/cpu_tkernel/basefw/MILB_API/include/im_iip.h` (the IIP block, SC2000):
@@ -234,7 +234,7 @@ curves + matrices + hue corrections — which would explain why they work in vid
 
 | Path | What it gives | Complexity |
 |---|---|---|
-| A custom Picture Control (NP3, a 257-point curve, `emulator-README-RU.md`) | our tone curve in photo and video, stock, no firmware edits | low; a luma curve + sliders |
+| A custom Picture Control (NP3, a 257-point curve, [`emulator-README-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/emulator-README-RU.md)) | our tone curve in photo and video, stock, no firmware edits | low; a luma curve + sliders |
 | Swapping the **computed** tables: intercept the function writing the tone table/LUTRAM and CSC after a setting change, substitute our arrays | per-channel curves (R, G, B separately) + a color matrix in real time, 4K30 with no CPU load | medium: find the writer and the format |
 | Approximating a .cube 3D LUT as "per-channel 1D curves + a 3×3 matrix + 1D curves" (tuned on PC) | most "film"/Log-to-Rec709 LUTs transfer well; strong cross-channel shifts — no | medium (PC tuning) |
 | A true 3D LUT in the ISP | exact .cube application | unknown if the block exists |

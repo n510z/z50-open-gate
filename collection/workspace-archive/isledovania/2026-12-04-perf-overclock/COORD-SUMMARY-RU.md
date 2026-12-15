@@ -228,16 +228,16 @@
 
 | Файл | Что внутри |
 |---|---|
-| `oc-clock\REPORT-RU.md` | Часть I: разгон — тактовое дерево школы M10V, разбор записи EG, таблица методов, планы R/T |
+| [`oc-clock\REPORT-RU.md`](oc-clock/REPORT-RU.md) | Часть I: разгон — тактовое дерево школы M10V, разбор записи EG, таблица методов, планы R/T |
 | `oc-clock\pll-rate-table.csv` | кодировки RATE 400…800 МГц (школа SC2000, на EXPEED 6 не проверены) |
-| `oc-clock\movt_scan.txt`, `scan_movt.py`, `disasm_pll.py`, `disasm_sites.py`, `deep_sites.py` | скрипты и логи статического поиска обращений к блоку 0x04264000 |
-| `oc-clock\oc_check_coord.py` | сверка координатором: дизасемблирование адресов из отчёта |
-| `hw-accel\REPORT-RU.md` | Часть II: дисплейный движок, GPU, DMA, XH2D, JPEG, H.264, ядро, вендорские схемы |
-| `ui-perf\REPORT-RU.md` | Часть III: бюджет загрузки, путь кадра, кто ест процессор, Google по секундам, 14 рычагов |
-| `ui-perf\candidates\` | 6 изменённых файлов + 2 новых теста + `r98-ui-candidates.diff` + `APPLY.txt` |
-| `probes-hdmi\REPORT-RU.md` | Часть IV: регламенты R1-R8 |
+| `oc-clock\movt_scan.txt`, [`scan_movt.py`](oc-clock/scan_movt.py), [`disasm_pll.py`](oc-clock/disasm_pll.py), [`disasm_sites.py`](oc-clock/disasm_sites.py), [`deep_sites.py`](oc-clock/deep_sites.py) | скрипты и логи статического поиска обращений к блоку 0x04264000 |
+| [`oc-clock\oc_check_coord.py`](oc-clock/oc_check_coord.py) | сверка координатором: дизасемблирование адресов из отчёта |
+| [`hw-accel\REPORT-RU.md`](hw-accel/REPORT-RU.md) | Часть II: дисплейный движок, GPU, DMA, XH2D, JPEG, H.264, ядро, вендорские схемы |
+| [`ui-perf\REPORT-RU.md`](ui-perf/REPORT-RU.md) | Часть III: бюджет загрузки, путь кадра, кто ест процессор, Google по секундам, 14 рычагов |
+| `ui-perf\candidates\` | 6 изменённых файлов + 2 новых теста + [`r98-ui-candidates.diff`](ui-perf/candidates/r98-ui-candidates.diff) + `APPLY.txt` |
+| [`probes-hdmi\REPORT-RU.md`](probes-hdmi/REPORT-RU.md) | Часть IV: регламенты R1-R8 |
 | `probes-hdmi\cmds\*.txt` | готовые файлы команд для консоли (замер загрузки, HDMI от 0 до 3, шаблон реплея, захват в Linux) |
-| `coord-pgdump\pgdump-r89-20261203-clock-pages.txt`, `extract_pgdump.py` | дамп тактовых окон с камеры, извлечённый из журнала r89, и скрипт извлечения |
+| `coord-pgdump\pgdump-r89-20261203-clock-pages.txt`, [`extract_pgdump.py`](coord-pgdump/extract_pgdump.py) | дамп тактовых окон с камеры, извлечённый из журнала r89, и скрипт извлечения |
 
 ---
 

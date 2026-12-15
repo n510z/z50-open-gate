@@ -116,8 +116,8 @@ EG-RECON никогда не прошивались.
 
 ## Первоисточники
 
-- workspace: `Z:\proshivka\emulator\AGENTS.md` — журнал сессий эмулятора (S-серии, даты).
-- workspace: `Z:\proshivka\линукс\README.md` и `Z:\proshivka\линукс\out\camera-runs\` — история r1–r102 и журналы декодера 06–07.12.
+- workspace: [`Z:\proshivka\emulator\AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) — журнал сессий эмулятора (S-серии, даты).
+- workspace: [`Z:\proshivka\линукс\README.md`](workspace-archive/linux-r1-r102/README.md) и `Z:\proshivka\линукс\out\camera-runs\` — история r1–r102 и журналы декодера 06–07.12.
 - workspace: `Z:\proshivka\linux2\` — исходники и документы комплекта r103-ui, стенд QEMU (06–07.12).
 - workspace: `Z:\proshivka\isledovania\` — итоговые документы серий 24–25.11, 03.12, 04.12.
 - workspace: `Z:\proshivka\firewere\` — проект реконструкции модуля EG (серия 2026-11-06…11-12).

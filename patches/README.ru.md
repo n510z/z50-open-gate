@@ -58,12 +58,12 @@ cmp r4,#3`; `0x103543A6`: разбор пары «частота → строк�
 
 ## 4. Сборка и проверка
 
-- `tools/make_og_rows_b4q.py` — параметризованный сборщик (собрал K1/K1b):
+- [`tools/make_og_rows_b4q.py`](tools/make_og_rows_b4q.py) — параметризованный сборщик (собрал K1/K1b):
   ```
   python -I make_og_rows_b4q.py --source z50-eg-stock.bin --out-dir DIR --name K1.bi \
       --w 3840 --h 2560 --fps-hi 30000/1001 --gop-hi 15 --fps-lo 25000/1000 --gop-lo 12 --size-code 3
   ```
-- `tools/make_og_rows.py` — оригинальный сборщик: **жёстко ставит N=12 в строках 20/21** — он
+- [`tools/make_og_rows.py`](tools/make_og_rows.py) — оригинальный сборщик: **жёстко ставит N=12 в строках 20/21** — он
   собрал зависающий `og-rows-c`; оставлен как документация ошибки, не использовать.
 - Требуется стоковый EG-модуль C2.60 (`z50-eg-stock.bin`, SHA-256 `57e834fa…`) — **не публикуется**,
   извлекается из своей прошивки (см. z50-firmware-re).

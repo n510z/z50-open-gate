@@ -294,10 +294,10 @@ I-кэш включены [К]. Честный вывод: **кроме L1PCTL, 
 - рабочая копия всего — `C:\tmp\z50-r3\work\g-clock-overclock\`.
 
 Использованные источники проекта:
-`Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md` (§7–8.6), `13-OC-LINUX-AUTOLOADER-RU.md` (§1),
-`16-LINUX-RU.md`, `19-BRICK-RECOVERY-RU.md`, `35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md`,
-`47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md` (§4), `48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`,
-`49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`; `mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`,
+[`Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) (§7–8.6), [`13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md) (§1),
+[`16-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/16-LINUX-RU.md), [`19-BRICK-RECOVERY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/19-BRICK-RECOVERY-RU.md), [`35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/35-Z50-LINUX-USB-LCD-FIX-DOSSIER-RU.md),
+[`47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md) (§4), [`48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md),
+[`49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md); `mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT`,
 `mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt`;
 `mv10\socionext-docs\README-RU.md`, `WEB-RESEARCH-RU.md`, `CORES-2-OR-4-RU.md`;
 `mv10\sources\m10v_mono\linux-bsp\linux-4.4.15\drivers\clk\clk-m8m.c`,

@@ -82,7 +82,7 @@
 | [tools/](tools/README.ru.md) | ПК-инструменты: конвертер LUT, живые правки по USB, сборщики экспериментальных модулей и анализ клипов. Исторические исследовательские скрипты (серия 2026-11…12-06); каждый сборщик правит собственный декодированный штатный модуль владельца, файлы прошивки в дерево не входят |
 | [tools/sessions/](tools/sessions/README.ru.md) | 231 сборщик/анализатор экспериментов S13…S144 (октябрь–ноябрь 2026): `build_open_gate_sNN*` (97), `build_diag_sNN*` (25), `verify_*`, лаборатории анализа |
 | [tools/z50_usb/](tools/z50_usb/README.ru.md) | 52 USB-хелпера живых инструментов: транспорт WPD/PTP, сеансы записи, read-only дампы регистров, анализ сетки/полос, карта кнопок |
-| [tools/live/](tools/live/README.ru.md) | 47 живых инструментов USB-канала: каскад `c2.py`, раскладка S149, PDAF-пробы, scout-скрипты, постобработка `analysis/` |
+| [tools/live/](tools/live/README.ru.md) | 47 живых инструментов USB-канала: каскад [`c2.py`](tools/live/c2.py), раскладка S149, PDAF-пробы, scout-скрипты, постобработка [`analysis/`](tools/live/analysis/) |
 | [tools/round2/](tools/round2/README.ru.md) | 64 скрипта серии 2026-12-03/04 (b1…b7): статика/Unicorn/QEMU геометрии open gate, подгонка LUT, отладка LUTLAB v28, «12 бит внутри» |
 | [lut/](lut/README.ru.md) | готовые NKC-файлы для камеры (14 штук, какие класть) |
 | [images/](images) | скриншоты и схемы (все встроены в документы) |
@@ -91,7 +91,7 @@
 
 **Open Gate (живой рецепт, проверен на камере).** Камере по USB задаётся: окно сенсора со строки 26
 (таблица правок сенсора, защёлка `OGT1` в `0xD0395EC0`), выбор видеорежима D0A0 7→1, затем правки
-раскладки памяти и тракта (`c2.py`): обрезка ISP 2640 строки, пирамида шумоподавления 660/330,
+раскладки памяти и тракта ([`c2.py`](tools/live/c2.py)): обрезка ISP 2640 строки, пирамида шумоподавления 660/330,
 выход IMP 3984×2656, кодер 3840×2560, опорный кадр в `0xF236B000`:
 
 ```
@@ -159,7 +159,7 @@ c2.py b --ref1 0xF236B000 --d0a0 2 --start 26 --ch 2640 --pyr 660    # 24p
 Репозиторий публикуется под свободной лицензией **GNU GPL v3.0 или новее**
 (`GPL-3.0-or-later`); текст лицензии — файл [LICENSE](LICENSE) в корне репозитория.
 Лицензия покрывает собственные материалы: документацию, досье и стенды, патчи и
-диффы, LUT-файлы в `lut/` (наша генерация: кривые из наших формул и открытых
+диффы, LUT-файлы в [`lut/`](lut/) (наша генерация: кривые из наших формул и открытых
 данных DNG), снимки экрана и кадры камеры. Файлы без собственного SPDX-заголовка
 покрыты лицензией репозитория.
 
@@ -171,9 +171,9 @@ c2.py b --ref1 0xF236B000 --d0a0 2 --start 26 --ch 2640 --pyr 660    # 24p
 
 | Файлы | Лицензия | Происхождение |
 | --- | --- | --- |
-| `tools/sessions/build_nor_partitions.py`, `tools/sessions/fps_timing_analysis.py`,
-`tools/sessions/fps_timing_cross_mode.py`, `tools/sessions/pack_s111_changes.py`,
-`tools/z50_usb/emu_camera.py` | GPL-2.0-or-later | собственные файлы этого репозитория, заголовки сохранены |
+| [`tools/sessions/build_nor_partitions.py`](tools/sessions/build_nor_partitions.py), [`tools/sessions/fps_timing_analysis.py`](tools/sessions/fps_timing_analysis.py),
+[`tools/sessions/fps_timing_cross_mode.py`](tools/sessions/fps_timing_cross_mode.py), [`tools/sessions/pack_s111_changes.py`](tools/sessions/pack_s111_changes.py),
+[`tools/z50_usb/emu_camera.py`](tools/z50_usb/emu_camera.py) | GPL-2.0-or-later | собственные файлы этого репозитория, заголовки сохранены |
 
 - **Бинарников штатной прошивки Nikon в дереве нет.** Загрузочные модули K1/K1b — штатный код Nikon
   (сток C2.60 + 28 изменённых байтов); в дерево они не включены, а распространяются активами

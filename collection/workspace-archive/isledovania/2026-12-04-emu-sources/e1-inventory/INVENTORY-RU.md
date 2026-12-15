@@ -43,12 +43,12 @@ Tree-only: `PacoZhou1_--_Open-Hasselblad`, `gopro_OpenGoPro`, `i-am-shodan_PHDK`
 | `new-Beginner_z62-qemu` | Z6II C1.70 | CaptureWork-бэкенд с реальным DMA (13 DMA/13 ACK), ISP-статистика, софт-видео H.264/MP4 640×424, объект-карта FAT; r110+Fenestra r19 | **5** |
 | `WonderLantern_zr-qemu` | ZR C1.11, EXPEED 7 | `nikon-z9-lab.c` 1.14M, `nikon-z9-wave5.h` 39K (кодер), `nikon-he-forward.inc`+`he-runtime.cpp` (HE/HE★ RAW), sensor-fifo/capture-pool, NV16, NVMe/exFAT; **проверена запись 2×30 s 4K HEVC Main10 и 6K R3D** [Док+U] | **5** |
 | `WonderLantern_z9-qemu` | Z9 C5.32 | тот же board-набор + `nikon-z9-video-raw.h` 36K, pcie/NVMe; полный Bayer→NV16→Wave5→файл | **5** |
-| `WonderLantern_z8-qemu` | Z8 C3.11 | `nikon-z8-lab.c` 1.14M, `nikon-z8-wave5.h` 58K, `z8-video-raw.h` 31.6K, lossless/HE, STM32-MCU 125K; bounded Movie-запись и воспроизведение | **5** |
+| `WonderLantern_z8-qemu` | Z8 C3.11 | [`nikon-z8-lab.c`](../../2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/qemu/nikon-z8-lab.c) 1.14M, [`nikon-z8-wave5.h`](../../2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/qemu/nikon-z8-wave5.h) 58K, `z8-video-raw.h` 31.6K, lossless/HE, STM32-MCU 125K; bounded Movie-запись и воспроизведение | **5** |
 | `Fly-beep-256_z62_qemu` | Z6II dual EXPEED 6 + STM32F412 | `hw/arm/nikon-z6ii.c` 127K, `nikon-z6ii-devices.h` 216K, `nikon-ex1850-reset.c` 190K, `nikon-z6ii-bayer-qemu.h` 25K, `functional-isp.h`, `ipu2402.c`, HDMI ~120K, slave-pipeline | **4** |
 | `WonderLantern_z63-qemu` | Z6III (3×A53 RTOS + Linux) | 61 патч: MCU 1.19M, capture-модели из zr (патч 0049, 733K), TENC/TDEC (0013), JPEG на карту (0039), синт. линза (0057); запись фильма не завершена | **4** |
 | `s3lemming_z9-qemu` | Z9 (P315) | `nikon-z9-lab.c` 1.07M, `wave5` 33.7K, `z9-cxx-isp/packet/ring` (транспорт Bayer, NR, owners), аудио-такты | **4** |
 | `YCX81_z8-qemu` | Z8 + Fenestra V71.7 | `nikon-z9-lab.c` 841K, Wave5 H264/HEVC + Live-audio оверлеи в `experiments/`, exFAT-карта, MOV Live-клипы | **4** |
-| `ephowe_nikon-z8-halfpress-raw-precapture` | Z8 | `nikon-z8-lab.c` 861K, capture-nv16, owned-raw; полублок → 27 NEF с аудитом | **3** |
+| `ephowe_nikon-z8-halfpress-raw-precapture` | Z8 | [`nikon-z8-lab.c`](../../2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/qemu/nikon-z8-lab.c) 861K, capture-nv16, owned-raw; полублок → 27 NEF с аудитом | **3** |
 | `new-Beginner_nikon-z62-qemu` | Z6II/Z7II | `nikon-z72.c` 135K, `z62-lcd.c`, `z62-sensor-config.c`, полный контроллер-комплект; меню+вирт. SD работают, тракта нет | **3** |
 | `xiaoqingfeng0526_z62-qemu-lab` | Z6II/Z7II | патч 525K: pflash NOR `0x10000000`/MAIN `0x10020000`, LCD 1024×682 YYUV422A, GPU FIFO `0x20180000`, CVP (без ответа) | **3** |
 | `z5-qemu` | Z5 C1.50 | `reference/z5-qemu/qemu/nikon-z5.c` 196K, `functional-isp.h`, `gpu.h`, `isp-pixels.h`; GUI работает, `firmware_pipeline=0` | **3** |

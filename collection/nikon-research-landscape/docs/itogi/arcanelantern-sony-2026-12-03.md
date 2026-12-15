@@ -5,7 +5,7 @@
 > Archival document. Original: Z:\proshivka\isledovania\2026-12-03-github-round (the A1/A2 reports), 2026-12-03.
 
 Date: 2026-12-03. Compiled by the coordinator from the final reports of agents A1 and A2
-(`isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md` — 43 KB, a dissection of all 18 repos of the
+([`isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md) — 43 KB, a dissection of all 18 repos of the
 ArcaneLantern org; `…/a2-sony/REPORT-RU.md` — 29 KB, the Sony/Sigma/Fujifilm ecosystem + the Sony SoC map).
 English copies: [../github-round-2026-12-03/](../github-round-2026-12-03/README.md).
 Task from the owner: figure out whose processor/camera is closest to our Z50, what they have implemented
@@ -228,6 +228,6 @@ the full window without a readout audit (Sony: 50p+ crashes the camera).
 5. Optionally fetch: ArcaneLantern priority 3 (a9iii 30p, zve10ii menu renaming, fx6, a7rv 61MP binning) and
    the optional A2 list — as needed.
 
-Primary sources: `a1-arcanelantern/REPORT-RU.md` (the 18-repo table, the technical dissection, the 12-idea
-checklist), `a2-sony/REPORT-RU.md` (the Sony SoC map, 30+ projects, portability), the INTERIM files next to
+Primary sources: [`a1-arcanelantern/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/REPORT-RU.md) (the 18-repo table, the technical dissection, the 12-idea
+checklist), [`a2-sony/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/REPORT-RU.md) (the Sony SoC map, 30+ projects, portability), the INTERIM files next to
 them. English copies: [../github-round-2026-12-03/](../github-round-2026-12-03/README.md).

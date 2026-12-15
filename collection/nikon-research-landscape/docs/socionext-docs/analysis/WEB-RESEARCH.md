@@ -25,7 +25,7 @@ Facts from the DTS:
 | What | MB86S7X | EXPEED 6 (Z50) |
 |---|---|---|
 | Composition | **MB86S70: 2× Cortex-A7 + 2× Cortex-A15 (big.LITTLE, MCPM) + Cortex-M3; MB86S73: only 2 CPU nodes, both `arm,cortex-a7`** — verified by parsing the saved HTML | 2× Cortex-A7 + ARM926EJ-S |
-| GIC | 0x2C001000 (i.e. CBAR = **0x2C000000**), full dist/CPU/vgic layout 0x2C001000/2000/4000/6000 | CBAR = **0x2C000000** — matches. Sources: `REPORT-EXPEED6-HARDWARE-RU.md` §8 [STATIC/CAM] and the emulator model (`emulator/emulator/qemu/nikon-z50-display.c:4098`, `reset-cbar 0x2c000000`, marked as camera-verified) |
+| GIC | 0x2C001000 (i.e. CBAR = **0x2C000000**), full dist/CPU/vgic layout 0x2C001000/2000/4000/6000 | CBAR = **0x2C000000** — matches. Sources: [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §8 [STATIC/CAM] and the emulator model (`emulator/emulator/qemu/nikon-z50-display.c:4098`, `reset-cbar 0x2c000000`, marked as camera-verified) |
 | A7 clock | in the MB86S70 DTS: `clock-frequency = <800000000>` (the A15 — 1 GHz) | not defined for the Z50 (needs a measurement); Socionext reference points: A7 400–800 MHz |
 | SMP boot | secondary-core trampoline in internal SRAM 0x2E000000+0x3C00 (16 KB ISRAM), controlled via MHU/CM3 | the secondary-core mailbox in boot-SRAM 0x04008FFC (0xBABEBABE), controlled via ARM926/IPCU — the same pattern |
 | Power/clock control | `mcpm.c` (big.LITTLE), pm_domains, the SCB/MHU mailbox of 128 commands | per-CPU T-Kernel + IPCU — the same "CPU domains over IPC" school |
@@ -35,7 +35,7 @@ Facts from the DTS:
 | Clock/power control | via the CM3 + MHU/SCB mailbox (SHM 0x2E000000) | on the Z50 — ARM926 + IPCU (mailboxes in shared memory) — **the same "main SoC + control over IPC" pattern** [CALC] |
 
 Meaning: Socionext did have a **production platform on exactly 2× Cortex-A7** (MB86S73) with the very same
-GIC base as the Z50. The hypothesis from `REPORT-EXPEED6-HARDWARE-RU.md` §8
+GIC base as the Z50. The hypothesis from [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §8
 ("EXPEED 6 = platform blocks of the MB86S7x/M-8M line + a camera part") gets a direct
 confirmation on the GIC and the core composition. The dual-core EXPEED 6 is not a cut-down but a normal
 configuration of this platform.
@@ -54,7 +54,7 @@ Additional platform material:
 - JPEG 600 Mpix/s; HDMI up to FHD30; USB2.0; PCIe Gen2 ×2; DDR3 16-bit ×3 channels; 1.3 W
 
 Comparison with the Z50: H.264 4K30 + 1080p120 — **exactly the same codec ceiling** as proven from the Z50
-firmware (`REPORT-EXPEED6-HARDWARE-RU.md` §3). I.e. the EXPEED 6 codec/ISP is of the M-8M generation with
+firmware ([`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §3). I.e. the EXPEED 6 codec/ISP is of the M-8M generation with
 the cores replaced A5→A7. This also explains the absence of HEVC: the M-8M never had it.
 
 ## 3. The full SC2000 spec + the series roadmap [DOC]

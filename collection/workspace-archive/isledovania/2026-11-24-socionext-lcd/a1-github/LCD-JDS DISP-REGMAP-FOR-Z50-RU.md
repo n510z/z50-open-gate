@@ -7,7 +7,7 @@
 |---|---|---|
 | `include/video/disp8m-fb.h` (extracts) | **M-8M** (MB86S27), Linaro 2015 | полный список регистров MAIN / OUT / OSD0 / OSD1 и таблиц AHB |
 | `drivers/video/fbdev/socionext/disp8m-fb.c` | M-8M | **готовая Linux-последовательность программирования контроллера напрямую** (без RTOS) |
-| `drivers/video/fbdev/mlb_ipcu_fb.c` + `mlb_fb.h`, `mlb_fb_disp.h` (extracts) | **M-10V** (SC2000A), Socionext 2017–2019 | те же блоки под именами DCORE/GR, ревизия регистров M-10V (альфа-плоскость), протокол «Linux просит RTOS через IPCU записать регистры» |
+| `drivers/video/fbdev/mlb_ipcu_fb.c` + [`mlb_fb.h`](extracts/mlb_fb.h), [`mlb_fb_disp.h`](extracts/mlb_fb_disp.h) (extracts) | **M-10V** (SC2000A), Socionext 2017–2019 | те же блоки под именами DCORE/GR, ревизия регистров M-10V (альфа-плоскость), протокол «Linux просит RTOS через IPCU записать регистры» |
 | `arch/arm/boot/dts/mb86s27.dtsi`, `sc2000.dtsi` | M-8M / M-10V | узлы Device Tree: адреса, клоки, прерывания |
 
 Это **не документация Nikon**; совпадение с Z50 показано ниже по адресам из `docs\46` и проверяется
@@ -184,7 +184,7 @@ videophy0: dpi@fb0 { compatible = "socionext,jdsdisp2b-dpi"; reg = <0x20000000 0
 
 ## 6. Отличия ревизий M-8M → M-10V (по `mlb_ipcu_fb.c`)
 
-| Блок | M-8M (`disp8m-fb.h`) | M-10V (`mlb_ipcu_fb.c`) |
+| Блок | M-8M ([`disp8m-fb.h`](extracts/disp8m-fb.h)) | M-10V (`mlb_ipcu_fb.c`) |
 |---|---|---|
 | OUT | `TOCTL` 0x204, `INTC` 0x208, `INTE` 0x210, `INTF` 0x214, `AXISTS` 0x218 | `TGKST` 0x204, `TOCTL` 0x208, `INTC` 0x20C, `INTE` 0x210, `INTF` 0x214 |
 | OUT | `HBLK`; `YCTL` 0x49C, `YCAL` 0x4A0 … `CRCLIP` 0x4B4, `DOCTL0-2` 0x4C0–0x4C8, `TRSCODE0/1` 0x4D0/0x4D4 | `HBLB` (то же 0x31C); + `HABLK` 0x340; `YCAL` 0x4B0 … `CRCLIP` 0x4C8, `DOCT0-2` 0x4D0–0x4D8, `TRSCODE` 0x4E0/0x4E4 |

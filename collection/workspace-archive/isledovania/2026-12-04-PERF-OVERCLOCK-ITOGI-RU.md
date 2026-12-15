@@ -228,16 +228,16 @@
 
 | Файл | Что внутри |
 |---|---|
-| `oc-clock\REPORT-RU.md` | Часть I: разгон — тактовое дерево школы M10V, разбор записи EG, таблица методов, планы R/T |
+| [`oc-clock\REPORT-RU.md`](2026-12-04-perf-overclock/oc-clock/REPORT-RU.md) | Часть I: разгон — тактовое дерево школы M10V, разбор записи EG, таблица методов, планы R/T |
 | `oc-clock\pll-rate-table.csv` | кодировки RATE 400…800 МГц (школа SC2000, на EXPEED 6 не проверены) |
-| `oc-clock\movt_scan.txt`, `scan_movt.py`, `disasm_pll.py`, `disasm_sites.py`, `deep_sites.py` | скрипты и логи статического поиска обращений к блоку 0x04264000 |
-| `oc-clock\oc_check_coord.py` | сверка координатором: дизасемблирование адресов из отчёта |
-| `hw-accel\REPORT-RU.md` | Часть II: дисплейный движок, GPU, DMA, XH2D, JPEG, H.264, ядро, вендорские схемы |
-| `ui-perf\REPORT-RU.md` | Часть III: бюджет загрузки, путь кадра, кто ест процессор, Google по секундам, 14 рычагов |
-| `ui-perf\candidates\` | 6 изменённых файлов + 2 новых теста + `r98-ui-candidates.diff` + `APPLY.txt` |
-| `probes-hdmi\REPORT-RU.md` | Часть IV: регламенты R1-R8 |
+| `oc-clock\movt_scan.txt`, [`scan_movt.py`](2026-12-04-perf-overclock/oc-clock/scan_movt.py), [`disasm_pll.py`](2026-12-04-perf-overclock/oc-clock/disasm_pll.py), [`disasm_sites.py`](2026-12-04-perf-overclock/oc-clock/disasm_sites.py), [`deep_sites.py`](2026-12-04-perf-overclock/oc-clock/deep_sites.py) | скрипты и логи статического поиска обращений к блоку 0x04264000 |
+| [`oc-clock\oc_check_coord.py`](2026-12-04-perf-overclock/oc-clock/oc_check_coord.py) | сверка координатором: дизасемблирование адресов из отчёта |
+| [`hw-accel\REPORT-RU.md`](2026-12-04-perf-overclock/hw-accel/REPORT-RU.md) | Часть II: дисплейный движок, GPU, DMA, XH2D, JPEG, H.264, ядро, вендорские схемы |
+| [`ui-perf\REPORT-RU.md`](2026-12-04-perf-overclock/ui-perf/REPORT-RU.md) | Часть III: бюджет загрузки, путь кадра, кто ест процессор, Google по секундам, 14 рычагов |
+| `ui-perf\candidates\` | 6 изменённых файлов + 2 новых теста + [`r98-ui-candidates.diff`](2026-12-04-perf-overclock/ui-perf/candidates/r98-ui-candidates.diff) + `APPLY.txt` |
+| [`probes-hdmi\REPORT-RU.md`](2026-12-04-perf-overclock/probes-hdmi/REPORT-RU.md) | Часть IV: регламенты R1-R8 |
 | `probes-hdmi\cmds\*.txt` | готовые файлы команд для консоли (замер загрузки, HDMI от 0 до 3, шаблон реплея, захват в Linux) |
-| `coord-pgdump\pgdump-r89-20261203-clock-pages.txt`, `extract_pgdump.py` | дамп тактовых окон с камеры, извлечённый из журнала r89, и скрипт извлечения |
+| `coord-pgdump\pgdump-r89-20261203-clock-pages.txt`, [`extract_pgdump.py`](2026-12-04-perf-overclock/coord-pgdump/extract_pgdump.py) | дамп тактовых окон с камеры, извлечённый из журнала r89, и скрипт извлечения |
 
 ---
 
@@ -683,7 +683,7 @@ cpufreq на будущее: своего драйвера у школы нет 
 - [S] `Z:\proshivka\линукс\out\linux-r98-responsive\release\kernel.config` (436 CPU_FREQ off, 442 CPU_IDLE off), `...\release\board.dts` (29-31, 53);
 - [К] `Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt` (115 слотов, группы 1/7/10/13/15/25/28 — только Bluetooth);
 - [К] `Z:\proshivka\mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT` (400 МГц, ACTLR, замеры);
-- Контекст предыдущих раундов: `Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\REPORT-RU.md`, `Z:\proshivka\isledovania\2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md`, `Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md`, `Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md` §8.
+- Контекст предыдущих раундов: [`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\REPORT-RU.md`](2026-12-04-cpu-fpu-clock/g-clock-overclock/REPORT-RU.md), [`Z:\proshivka\isledovania\2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md`](2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md), [`Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md), [`Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) §8.
 - [В] GP1/SC2000a: https://gethypoxic.com/blogs/technical/socionext-gp1-sc2000a-study ; пресс-релиз M10V: https://www.eu.socionext.com/assets/files/pr2017055-socionext-m10v.pdf
 
 
@@ -946,8 +946,8 @@ RTOS SDK: `MILB_API\include\im_xch.h` (драйвер "XH2D", заголовок
 
 | # | Ускоритель | Где доказательство | Что изменить в нашем Linux (файл/функция) | Ожидаемый выигрыш | Работа | Риск |
 |---|---|---|---|---|---|---|
-| 1 | **RGBA8888 скан-аут OSD0** (GRIDT.IFMT=0 + GRIPO BGRA + stride) | [SDK] im_disp.h:278, disp8m-fb.c:357-384, Ricoh GRIII disp8m-fb.c:92-107; наши регистры совпадают | `линукс\...\src\lcd_sequence.txt`: poke 0x20146200 = 0x00030000 (было 0x00030001), poke 0x20146210 = 0x03000102 (было 0x02000301), poke 0x20146500 = 0x00000B40 (было 0x5A0); нейтрализовать GRY2R 0x20146840-48 (identity или off); Go: `lcdEncode`/`copyLCDRect` в `lcd_pixels.go`/`xdesktop_linux.go` заменить на копирование строк | **−40–50% CPU** (конверсия+масштабирование исчезают); копирование 1.38 МБ/кадр = ~3.5 мс | 1 день | низкий: несовпадение байтового порядка IPO чинится 4 комбинациями; GRASA/альфа-плоскость оставить валидной |
-| 2 | **Xvfb прямо в скан-аут** (fbdir→mmap, копирование только dirty-строк) | [S] xdesktop_linux.go: openXFrame/render уже читает Xvfb_screen0 и трекает dirty-области | `xdesktop_linux.go`: render() — вместо lcdEncode писать memcpy строк в mmap 0xDFC00000 (уже открыт в lcd_linux.go:134); формат Xvfb 32bpp BGRA = IPO 0x03000102 | входит в #1; Xvfb-копирование ≤1-2% CPU | 1 день | низкий |
+| 1 | **RGBA8888 скан-аут OSD0** (GRIDT.IFMT=0 + GRIPO BGRA + stride) | [SDK] im_disp.h:278, disp8m-fb.c:357-384, Ricoh GRIII disp8m-fb.c:92-107; наши регистры совпадают | `линукс\...\src\lcd_sequence.txt`: poke 0x20146200 = 0x00030000 (было 0x00030001), poke 0x20146210 = 0x03000102 (было 0x02000301), poke 0x20146500 = 0x00000B40 (было 0x5A0); нейтрализовать GRY2R 0x20146840-48 (identity или off); Go: `lcdEncode`/`copyLCDRect` в [`lcd_pixels.go`](2026-12-04-perf-overclock/ui-perf/candidates/lcd_pixels.go)/[`xdesktop_linux.go`](2026-12-04-perf-overclock/ui-perf/candidates/xdesktop_linux.go) заменить на копирование строк | **−40–50% CPU** (конверсия+масштабирование исчезают); копирование 1.38 МБ/кадр = ~3.5 мс | 1 день | низкий: несовпадение байтового порядка IPO чинится 4 комбинациями; GRASA/альфа-плоскость оставить валидной |
+| 2 | **Xvfb прямо в скан-аут** (fbdir→mmap, копирование только dirty-строк) | [S] xdesktop_linux.go: openXFrame/render уже читает Xvfb_screen0 и трекает dirty-области | [`xdesktop_linux.go`](2026-12-04-perf-overclock/ui-perf/candidates/xdesktop_linux.go): render() — вместо lcdEncode писать memcpy строк в mmap 0xDFC00000 (уже открыт в lcd_linux.go:134); формат Xvfb 32bpp BGRA = IPO 0x03000102 | входит в #1; Xvfb-копирование ≤1-2% CPU | 1 день | низкий |
 | 3 | **Ядро: PREEMPT+HZ250+O2(+THUMB2)** | [SDK] все 3 вендорских defconfig (§5) | `release\kernel.config` 5 опций, пересборка r99 | плавность планирования; с THUMB2 — доп. I-cache | 0.5 дня (1 день с THUMB2) | низкий/средний (THUMB2 — ретест лоадера) |
 | 4 | **Аппаратные спрайты OSD (10 областей) + мигание** (GRISIZE[10]/GRSA[i]/GRDSTA[i]/GRAREN/GRBLINK) | [SDK] __jdsdisp_grch.h:365-402, im_disp.h:85-86, 2326-2337 | menu_render_linux.go: иконки/часы/батарея — отдельные спрайты; обновлять GRSA[i] только изменённых; позиция — GRDSTA[i] | перерисовка вместо полного кадра — единицы мс; мигание курсора бесплатно | 2-4 дня | средний (порядок блендинга областей уточнить) |
 | 5 | **OSD1 = второй GR-слой (0x20147000)** | [SDK] im_disp.c:2108-2113 GRCH[0..1], disp8m D8MFB_OSD1 | отдельный слой (напр., полупрозрачный оверлей через GRALP) поверх live-видео | блендинг слоёв железом | 1-2 дня | средний |
@@ -985,9 +985,9 @@ RTOS SDK: `MILB_API\include\im_xch.h` (драйвер "XH2D", заголовок
 
 Дата: 2026-12-04. Агент UI (плавность интерфейса и время загрузки). Замечания-параллели: OC — такты/разгон,
 HW — аппаратные ускорители SDK, PB — методики опытов и HDMI. Смежные материалы, на которые я опираюсь без повторения:
-`Z:\proshivka\isledovania\2026-12-04-linux-plan\L1-local-audit-RU.md` (§1-§2),
-`Z:\proshivka\isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md` (§0-§2),
-браузерные альтернативы — `Z:\proshivka\isledovania\2026-12-04-linux-plan\L2-research-RU.md` (§2-§3).
+[`Z:\proshivka\isledovania\2026-12-04-linux-plan\L1-local-audit-RU.md`](2026-12-04-linux-plan/L1-local-audit-RU.md) (§1-§2),
+[`Z:\proshivka\isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md) (§0-§2),
+браузерные альтернативы — [`Z:\proshivka\isledovania\2026-12-04-linux-plan\L2-research-RU.md`](2026-12-04-linux-plan/L2-research-RU.md) (§2-§3).
 
 Классы доказательств: **[К]** — журналы камеры (список ниже), **[S]** — наш код/конфиги r98
 (`Z:\proshivka\линукс\out\linux-r98-responsive\`), **[SDK]** — вендорские исходники, **[W]** — веб (URL), **[Г]** —
@@ -1234,7 +1234,7 @@ exmcu_linux.go:701, panel_touch_linux.go:145, lcd_linux.go:50], получают
 
 Что реально, а что нет: статические текстовые страницы после прогрева кэша WebKit — единицы-десятки секунд;
 тяжёлые JS-сайты — 1-3 мин, как google.com [К]. YouTube в браузере — нет (L2 §3; декодер — отдельный отчёт,
-`2026-12-04-Z50-H264-PLAYBACK-RU.md`). 48.9 % + 40.8 % + 11.5 % «поллеров» в момент сессии — прямая субсидия
+[`2026-12-04-Z50-H264-PLAYBACK-RU.md`](2026-12-04-Z50-H264-PLAYBACK-RU.md)). 48.9 % + 40.8 % + 11.5 % «поллеров» в момент сессии — прямая субсидия
 браузеру, которую можно отдать ему (§4 п.6-7).
 
 ---
@@ -1591,7 +1591,7 @@ REGGROUP 04280080
 
 | Наблюдение | Значение | Следствие |
 |---|---|---|
-| В `0x04280054…74` поле `0x064` (или пара, как `0x10A410A4`) | кодировка RATE 400 МГц школы M10V | сильное подтверждение: CPU-PLL найдена → следующий этап read-only: разметка 115 слотов IPCU ARM926 (`mv10\evidence\arm926-ipcu-handlers.txt`) |
+| В `0x04280054…74` поле `0x064` (или пара, как `0x10A410A4`) | кодировка RATE 400 МГц школы M10V | сильное подтверждение: CPU-PLL найдена → следующий этап read-only: разметка 115 слотов IPCU ARM926 ([`mv10\evidence\arm926-ipcu-handlers.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-handlers.txt)) |
 | Поле `0x190` («400 напрямую») или делитель 25/2,5 | альтернативные кодировки | то же, но семантику уточнять по дампу [Г] |
 | Всё `00000000` / NOT DEVICE в CGU-окне | окно не затактовано или база другая | **не** начинать записи; вернуться к статике (IPCU, MMIO-трасса эмулятора с `pc=`) |
 | Слова прохода B ≠ прохода A | прошивка перестраивает такты на ходу | найти писателей трассой MMIO в эмуляторе (инструмент не сделан) |
@@ -2254,8 +2254,8 @@ cat /proc/uptime
 Источники (все прочитаны и сверены в этом раунде): `f-fpu-neon\{hwprobe5.c, build_hwprobe5.py,
 test_hwprobe5.py, out\*.txt}`; `g-clock-overclock\{clkprobe.c, REPORT-RU.md}`; `2026-12-04-CPU-VFP-NEON-
 CLOCK-ITOGI-RU.md` §2/3/7; `mv10\docs\08-…-RU.md`; `mv10\docs\48-…-RU.md` §2/3/4/5/7/9;
-`a5-lcd-controller\INTERIM-RU.md` §19; `a1-github\LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`;
-`2026-11-25-LINUX-Z50-ITOGI-RU.md`; `2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`
+[`a5-lcd-controller\INTERIM-RU.md`](2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) §19; [`a1-github\LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](2026-11-24-socionext-lcd/a1-github/LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md);
+[`2026-11-25-LINUX-Z50-ITOGI-RU.md`](2026-11-25-LINUX-Z50-ITOGI-RU.md); [`2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md)
 (часть I §3, §6, §7); `firewere\firmware\include\hw\hw_map.h:72-92`;
 `линукс\{debugshell_linux.go, lcd_linux.go, lcd_sequence.txt, journal_linux.go, bt_console.py,
 verify_kit.py, README.md, build_lcd_release.py, kernel/z50-stage-led.patch,

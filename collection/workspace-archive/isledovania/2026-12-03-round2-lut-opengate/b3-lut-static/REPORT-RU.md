@@ -5,7 +5,7 @@
 собственные xref/трюк-сканеры в `src/`), [U] Unicorn (родной код образа), [P] расчёт, [Г] гипотеза,
 [К] камера — только из готовых доков mv10. Скрипты: `src/xref.py`, `dis.py`, `trick_scan.py`,
 `movw_scan.py`, `lit_around.py`, `emu_g.py`; фрагмент для приложения — `src/lutlab_v28_base.c`.
-Промежуточные шаги — `INTERIM-RU.md`.
+Промежуточные шаги — [`INTERIM-RU.md`](INTERIM-RU.md).
 
 ## Задача 1. Монохром: включатели
 
@@ -227,5 +227,5 @@ P[0x17] → наши кривые, P[0]+0x26…+0x2b → BASE (или нули),
 
 - `src/lutlab_v28_base.c` — фрагмент C для LUTLAB v28 (BASE + neutralize).
 - `src/xref.py`, `dis.py`, `trick_scan.py`, `movw_scan.py`, `lit_around.py`, `emu_g.py` — инструменты.
-- `out/` — пуста (результаты — в этом отчёте и логе INTERIM-RU.md).
+- `out/` — пуста (результаты — в этом отчёте и логе [INTERIM-RU.md](INTERIM-RU.md)).
 - Локальная рабочая копия образа и SDK-заголовки: `C:\tmp\z50-r2\work\b3\`.

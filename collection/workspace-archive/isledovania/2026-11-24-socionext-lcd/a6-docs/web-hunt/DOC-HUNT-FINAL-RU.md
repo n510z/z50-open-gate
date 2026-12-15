@@ -1,8 +1,8 @@
 # Охота за документами (дополнение к задаче 1): итоги и выводы
 
 Дата: 2026-11-24. Папка: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a6-docs\web-hunt\`.
-Сводная версия также в `Z:\proshivka\mv10\docs\47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md` §4.
-`DOC-HUNT-REPORT-RU.md` рядом — черновик-разведка агента (только достижимость хостов); этот файл — итог.
+Сводная версия также в [`Z:\proshivka\mv10\docs\47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md) §4.
+[`DOC-HUNT-REPORT-RU.md`](DOC-HUNT-REPORT-RU.md) рядом — черновик-разведка агента (только достижимость хостов); этот файл — итог.
 
 ## Вывод
 

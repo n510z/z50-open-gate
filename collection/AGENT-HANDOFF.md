@@ -31,7 +31,7 @@ Dec 16). Every `z50-*` folder is a future GitHub repository. `releases/` holds G
 | **Open Gate** | [CAM] XR · DSC_0078. XM · USB · DSC_0071 | [UNI] XZ · 3840×2560 / 3216×2160 |
 | **Linux** | 33B.2 + RETRO3. The original ZIP has nine files. A clean card also needs DESK3D.SFS and MEDIA3D.SFS. From github2 run `py -3.12 -B z50-linux/build_retro3.py --restore`. | `[CAM]` [SNES with sound](https://github.com/n510z/z50-linux/blob/main/research-2026-12/linux3/docs/31-HANDOFF-Z50-LINUX-AUDIO-CPU-RU.md) ran on v32 with the temporary pcm33 process in RAM. The first v32 audio run exited with `status=4`. The 33B.2 + RETRO3 card includes NES, SNES and Sega. The RETRO3 test in QEMU used a PCM sink and cannot verify the camera speaker. |
 | **Emulator** | QEMU 10.2.4 + Z50 models, Windows build | boot, menus, MOV recording, LUTs; see [z50-qemu-emulator/GUIDE.md](https://github.com/n510z/z50-qemu-emulator/blob/main/GUIDE.md) |
-| **z50fw build tool** | `z50-sd-mods/tools/z50fw/z50fw.py` | recovers the key from `Z_50_0260.bin` itself; rebuilds every build from stock byte for byte; own version in one command |
+| **z50fw build tool** | [`z50-sd-mods/tools/z50fw/z50fw.py`](https://github.com/n510z/z50-sd-mods/blob/main/tools/z50fw/z50fw.py) | recovers the key from `Z_50_0260.bin` itself; rebuilds every build from stock byte for byte; own version in one command |
 
 **Proven about firmware building** (Dec 16, [REBUILD-REPORT](https://github.com/n510z/z50-sd-mods/blob/main/tools/z50fw/REBUILD-REPORT.md)):
 - 27 builds made from stock by patches match the 37 `EG1630*.BIN` images on disk and the 49 images inside ZIPs;
@@ -39,7 +39,7 @@ Dec 16). Every `z50-*` folder is a future GitHub repository. `releases/` holds G
 - the key recovered from `Z_50_0260.bin` alone was confirmed with the independent nikon-fw-key-tool decryptor;
 - the card packed from the `builds/` folders matches the published `XM-card.zip`: 47 of 47 files.
 
-**Open questions** — [GAPS-AUDIT.md](GAPS-AUDIT.md) `4; roadmap —
+**Open questions** — [GAPS-AUDIT.md, §4](GAPS-AUDIT.md#4-open-as-of-dec-16); roadmap —
 [project-state-2026-12-16/14-Z50-ROADMAP-RU.md](project-state-2026-12-16/14-Z50-ROADMAP-RU.md).
 
 ---
@@ -69,27 +69,27 @@ Dec 16). Every `z50-*` folder is a future GitHub repository. `releases/` holds G
 
 | Folder | Contents | Where new material goes |
 |---|---|---|
-| `z50-sd-mods/` | SD add-on and LUT line: build sources, z50fw tool, documents | see `4 and `5 |
+| [`z50-sd-mods/`](https://github.com/n510z/z50-sd-mods) | SD add-on and LUT line: build sources, z50fw tool, documents | see `4 and `5 |
 | `z50-sd-mods/builds/sd-menu-<x>/` | sources of one build: `build*.py`, `*.c`, `*.inc`, tests, `README-RU.md`, `report/` | new build = new folder, **without** `*.BIN` / `*.zip` except inputs the builders read |
-| `z50-sd-mods/tools/z50fw/` | `z50fw.py`, `patches/chain.json` + `*.z50p.json`, `recipes/` | a new chain node via `z50fw.py add` (`4) |
-| `z50-sd-mods/docs/` | SD/LUT handoffs and camera results (`NN-Z50-…-RU.md`) | new SD menu / LUT / colour handoffs |
-| `z50-open-gate/docs/dec2026/` | Open Gate: camera, limits, OG30, handoffs | new Open Gate reports |
-| `z50-open-gate/tools/s<NNN>-tools/` | scripts of series S172…S174 (`s228_wide.py` etc.) | new series = new `s<NNN>-tools` folder with `README.ru.md` |
-| `z50-qemu-emulator/workspace-2026-12-16/` | emulator workspace snapshot: `S###-*.md` reports, `docs/`, `tools/`, `emulator/` | new stages: `S<number>-<topic>-RU.md`; after a big update — a new `workspace-<date>` snapshot |
-| `z50-qemu-emulator/patches/` | QEMU overlays and device models | model changes: new `models-<date>` folder |
-| `z50-linux/` | `src-linux4-stageB2` (current sources), `src-linux4-v32`, `docs/` + `docs/dec2026/`, `research-2026-12/` | sources into the matching `src-*`; handoffs into `docs/dec2026/`; run logs into `research-2026-12/` |
-| `z50-firmware-re/mv10-workspace/` | USB remote, live tools, fwpatch, mv10 documents (`docs/`) | hardware RE, USB/PTP, memory, encoder |
-| `z50-firmware-reconstruction/` | readable C reconstruction of EG, `include/`, `src/` (used by `build_nka.py`) | new reconstructed functions and headers |
+| [`z50-sd-mods/tools/z50fw/`](https://github.com/n510z/z50-sd-mods/tree/main/tools/z50fw) | `z50fw.py`, `patches/chain.json` + `*.z50p.json`, `recipes/` | a new chain node via `z50fw.py add` (`4) |
+| [`z50-sd-mods/docs/`](https://github.com/n510z/z50-sd-mods/tree/main/docs) | SD/LUT handoffs and camera results (`NN-Z50-…-RU.md`) | new SD menu / LUT / colour handoffs |
+| [`z50-open-gate/docs/dec2026/`](../docs/dec2026/) | Open Gate: camera, limits, OG30, handoffs | new Open Gate reports |
+| `z50-open-gate/tools/s<NNN>-tools/` | scripts of series S172…S174 (`s228_wide.py` etc.) | new series = new `s<NNN>-tools` folder with [`README.ru.md`](README.ru.md) |
+| [`z50-qemu-emulator/workspace-2026-12-16/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) | emulator workspace snapshot: `S###-*.md` reports, [`docs/`](../docs/), [`tools/`](tools/), `emulator/` | new stages: `S<number>-<topic>-RU.md`; after a big update — a new `workspace-<date>` snapshot |
+| [`z50-qemu-emulator/patches/`](https://github.com/n510z/z50-qemu-emulator/tree/main/patches) | QEMU overlays and device models | model changes: new `models-<date>` folder |
+| [`z50-linux/`](https://github.com/n510z/z50-linux) | `src-linux4-stageB2` (current sources), `src-linux4-v32`, [`docs/`](../docs/) + [`docs/dec2026/`](../docs/dec2026/), `research-2026-12/` | sources into the matching `src-*`; handoffs into [`docs/dec2026/`](../docs/dec2026/); run logs into `research-2026-12/` |
+| [`z50-firmware-re/mv10-workspace/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace) | USB remote, live tools, fwpatch, mv10 documents ([`docs/`](../docs/)) | hardware RE, USB/PTP, memory, encoder |
+| [`z50-firmware-reconstruction/`](https://github.com/n510z/z50-firmware-reconstruction) | readable C reconstruction of EG, `include/`, `src/` (used by `build_nka.py`) | new reconstructed functions and headers |
 | `z50-ghidra/` | decompilation pipeline, function index | new symbol maps |
-| `z50-sapp/docs/` | SAPP, rescue, forbidden operations | anything about recovery and dangerous operations |
-| `z50-apps-menu/`, `z50-h264-codec/`, `z50-cpu-perf/` | NKA apps, H.264 codec, CPU | by topic |
-| `nikon-research-landscape/` | overview of external projects | new external sources |
+| [`z50-sapp/docs/`](https://github.com/n510z/z50-sapp/tree/main/docs) | SAPP, rescue, forbidden operations | anything about recovery and dangerous operations |
+| [`z50-apps-menu/`](https://github.com/n510z/z50-apps-menu), [`z50-h264-codec/`](https://github.com/n510z/z50-h264-codec), [`z50-cpu-perf/`](https://github.com/n510z/z50-cpu-perf) | NKA apps, H.264 codec, CPU | by topic |
+| [`nikon-research-landscape/`](nikon-research-landscape/) | overview of external projects | new external sources |
 | `project-state-YYYY-MM-DD/` | whole-project snapshot (experiment memory, stages S1…, roadmap) | at a major milestone — a new dated snapshot; leave the old one |
-| `workspace-archive/` | old workspace layers | unsorted old material; nothing new |
+| [`workspace-archive/`](workspace-archive/) | old workspace layers | unsorted old material; nothing new |
 | `releases/firmware/EG1630<x>/` | image, manifest, `release.json`, `<x>-card.zip`, `<x>-update.zip`, `README-RU.md`, `report/` | every released build (`4.4) |
 | `releases/linux/updates/NN-<name>-from-<base>/` | Linux update packs with README and rollback | new pack = next number `NN` |
-| `releases/luts-and-sd-addons/`, `releases/emulator-windows/` | card add-on sets and the emulator build | new sets in a dated folder |
-| `tools/` | collection assembly and checks (`6) | — |
+| [`releases/luts-and-sd-addons/`](releases/luts-and-sd-addons/), [`releases/emulator-windows/`](releases/emulator-windows/) | card add-on sets and the emulator build | new sets in a dated folder |
+| [`tools/`](tools/) | collection assembly and checks (`6) | — |
 
 **Document numbering** `NN-Z50-<TOPIC>-RU.md` is shared by `z50-open-gate/docs/dec2026`, `z50-sd-mods/docs` and
 `z50-linux/docs/dec2026` (source: `Z:\proshivka\open+lut`). The last number on Dec 16 is **35**; the next is **36**.
@@ -149,13 +149,13 @@ the collection and to `cmd_workspace` in `z50fw.py`, then verify again. Add the 
 ### 4.5 Documents (RU + EN pairs where they exist)
 | File | What to add |
 |---|---|
-| `z50-sd-mods/README.ru.md` / `.md`, section "Builds" | a row: build, date, change, status with tag |
-| `releases/README.ru.md` / `.md`, `firmware/` section | a row with the release folder and status |
-| `z50-sd-mods/GUIDE.ru.md` / `.md` `1 "Which build" | only if the recommendation changes (camera-tested or a defect found) |
-| `z50-open-gate/GUIDE.ru.md` / `.md` mode table | only for new, tagged Open Gate facts |
-| `TIMELINE.ru.md` / `.md` | a row: date, event, result, area, tag, link |
-| `GAPS-AUDIT.ru.md` / `.md` `4 | closed and newly opened questions |
-| handoff `NN-Z50-…-RU.md` | in `z50-sd-mods/docs/` or `z50-open-gate/docs/dec2026/` (next number) |
+| [`z50-sd-mods/README.md`](https://github.com/n510z/z50-sd-mods/blob/main/README.md) · [RU](https://github.com/n510z/z50-sd-mods/blob/main/README.ru.md), section "Builds" | a row: build, date, change, status with tag |
+| [`releases/README.md`](releases/README.md) · [RU](releases/README.ru.md), [`firmware/`](releases/firmware/) section | a row with the release folder and status |
+| [`z50-sd-mods/GUIDE.md`](https://github.com/n510z/z50-sd-mods/blob/main/GUIDE.md) · [RU, §1](https://github.com/n510z/z50-sd-mods/blob/main/GUIDE.ru.md#1-какую-сборку-выбрать-на-16122026) "Which build" | only if the recommendation changes (camera-tested or a defect found) |
+| [`z50-open-gate/GUIDE.md`](../GUIDE.md) · [RU](../GUIDE.ru.md) mode table | only for new, tagged Open Gate facts |
+| [`TIMELINE.md`](TIMELINE.md) · [RU](TIMELINE.ru.md) | a row: date, event, result, area, tag, link |
+| [`GAPS-AUDIT.md`](GAPS-AUDIT.md) · [RU, §4](GAPS-AUDIT.ru.md#4-что-остаётся-открытым-на-16122026) | closed and newly opened questions |
+| handoff `NN-Z50-…-RU.md` | in [`z50-sd-mods/docs/`](https://github.com/n510z/z50-sd-mods/tree/main/docs) or [`z50-open-gate/docs/dec2026/`](../docs/dec2026/) (next number) |
 
 ### 4.6 When the owner has tested it on the camera
 Update the status in:
@@ -178,17 +178,17 @@ numbers: stages S231+ and documents No. 33+ land in the "new" sections without r
 | Step | How |
 |---|---|
 | model sources | `Z:\proshivka\emulator\emulator\qemu` and `models` → `z50-qemu-emulator/patches/qemu-overlay-<date>` and `models-<date>` (new date, never touch old folders) |
-| Python code, tools, logs | a new snapshot `z50-qemu-emulator/workspace-<date>` after a big update (change the date in `$em` of `tools/assemble-github2.ps1`); small updates go into the current snapshot |
-| build | `prepare_z50.py` → `rebuild_fast.py` (MSYS2 in `C:\msys64`), details in `z50-qemu-emulator/docs/build.md` |
+| Python code, tools, logs | a new snapshot `z50-qemu-emulator/workspace-<date>` after a big update (change the date in `$em` of [`tools/assemble-github2.ps1`](tools/assemble-github2.ps1)); small updates go into the current snapshot |
+| build | [`prepare_z50.py`](workspace-archive/from-c-desktop/emulator/emulator/prepare_z50.py) → `rebuild_fast.py` (MSYS2 in `C:\msys64`), details in [`z50-qemu-emulator/docs/build.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/docs/build.md) |
 | stage report | `py tools/new_doc.py stage "<topic>"` → `S240-…-RU.md`, `S241-…` |
 | check | stock (`z50fw.py extract`), WO and the latest build: boot to the shooting screen, MENU, MOV recording |
-| Windows release | copy the new build into `releases/emulator-windows/` (`emulator\.build\build\qemu-system-arm.exe` + DLLs, `*.py`, `qemu\`, `models\`, `run-live-camera.ps1`) → `py tools/new_release.py emulator --stages "S240–S24x"` → fill the `CHANGES-RU.md` entry and the README date; new switches go into the `z50-qemu-emulator/GUIDE` table |
+| Windows release | copy the new build into [`releases/emulator-windows/`](releases/emulator-windows/) (`emulator\.build\build\qemu-system-arm.exe` + DLLs, `*.py`, `qemu\`, `models\`, `run-live-camera.ps1`) → `py tools/new_release.py emulator --stages "S240–S24x"` → fill the `CHANGES-RU.md` entry and the README date; new switches go into the `z50-qemu-emulator/GUIDE` table |
 | rule | an emulator result is always `[QEMU]`; the "model limits" section of a report is mandatory |
 
 ### Linux
 | Step | How |
 |---|---|
-| sources | `Z:\proshivka\linux4-stageB2` → `z50-linux/src-linux4-stageB2` (without `kit`, `py`, `runs`, `output`, `updates`); a new major line → `z50-linux/src-<name>` |
+| sources | `Z:\proshivka\linux4-stageB2` → [`z50-linux/src-linux4-stageB2`](https://github.com/n510z/z50-linux/tree/main/src-linux4-stageB2) (without `kit`, `py`, `runs`, `output`, `updates`); a new major line → `z50-linux/src-<name>` |
 | build kit (`kit`, `py`) | `releases/linux/build-kit-<name>/` |
 | update pack | `py tools/new_release.py linux-update <NAME> --base <BASE> --zip <pack.zip> --sources <sources.zip> --log QEMU-*.log` → `releases/linux/updates/07-<NAME>-from-<BASE>/` (`SHA256.txt`, `archives.sha256`, `Verify.ps1`, README); fill "what's new" |
 | complete card | a new `releases/linux/Z50-Linux-<VERSION>-FULL/` like `Z50-Linux-33B2-RETRO3-FULL` (card ZIP, `SHA256.txt`, `ZIP-SHA256.txt`, README-RU, notes); update the file list and the check command in `z50-linux/GUIDE` `1–2 |
@@ -197,8 +197,8 @@ numbers: stages S231+ and documents No. 33+ land in the "new" sections without r
 
 ### Open Gate
 - A new mode or result: `new_doc.py camera-test … --area open-gate` (camera) or `handoff` (analysis). The single mode
-  status table is `z50-open-gate/GUIDE(.ru).md`; update it and TIMELINE.
-- A new script series → `z50-open-gate/tools/s<NNN>-tools/` with `README.ru.md` (the catalogue picks up any `s<digit>…` folder).
+  status table is [`z50-open-gate/GUIDE.md`](../GUIDE.md) · [RU](../GUIDE.ru.md); update it and TIMELINE.
+- A new script series → `z50-open-gate/tools/s<NNN>-tools/` with [`README.ru.md`](README.ru.md) (the catalogue picks up any `s<digit>…` folder).
 - Mode profiles and bitrate in the menu are `mode|…` / `rate|…` lines in `MOD01.Z50`; release them as an add-on set.
 - Never carry a USB-path result over to the menu without its own test (as happened with 3840×2560).
 
@@ -230,19 +230,19 @@ numbers: stages S231+ and documents No. 33+ land in the "new" sections without r
 
 | Material | Place | Name |
 |---|---|---|
-| emulator stage report | `z50-qemu-emulator/workspace-2026-12-16/` | `S<NNN>-<TOPIC>-RU.md` |
-| camera result, Open Gate | `z50-open-gate/docs/dec2026/` | `NN-Z50-<TOPIC>-RU.md` |
-| SD menu, LUT, colour, add-ons | `z50-sd-mods/docs/` (general) or `builds/sd-menu-<x>/README-RU.md` (one build) | `NN-Z50-…-RU.md` |
-| add-on format and API | `z50-sd-mods/builds/sd-menu-mod/` (`API-RU`, `LIBRARY-RU`) | — |
-| Linux handoff, audio, hardware | `z50-linux/docs/dec2026/` | `NN-Z50-…-RU.md` |
+| emulator stage report | [`z50-qemu-emulator/workspace-2026-12-16/`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) | `S<NNN>-<TOPIC>-RU.md` |
+| camera result, Open Gate | [`z50-open-gate/docs/dec2026/`](../docs/dec2026/) | `NN-Z50-<TOPIC>-RU.md` |
+| SD menu, LUT, colour, add-ons | [`z50-sd-mods/docs/`](https://github.com/n510z/z50-sd-mods/tree/main/docs) (general) or `builds/sd-menu-<x>/README-RU.md` (one build) | `NN-Z50-…-RU.md` |
+| add-on format and API | [`z50-sd-mods/builds/sd-menu-mod/`](https://github.com/n510z/z50-sd-mods/tree/main/builds/sd-menu-mod) (`API-RU`, `LIBRARY-RU`) | — |
+| Linux handoff, audio, hardware | [`z50-linux/docs/dec2026/`](https://github.com/n510z/z50-linux/tree/main/docs/dec2026) | `NN-Z50-…-RU.md` |
 | Linux run logs | `z50-linux/research-2026-12/<topic>/` | — |
 | Linux update pack | `releases/linux/updates/NN-<NAME>-from-<BASE>/` + `README-RU.md`, `SHA256.txt`, rollback | — |
-| hardware RE, memory, encoder, USB/PTP | `z50-firmware-re/mv10-workspace/docs/` | `NN-<TOPIC>.md` by mv10 numbering |
-| reconstructed EG code | `z50-firmware-reconstruction/` | — |
-| camera rescue, dangerous operations | `z50-sapp/docs/` | `.ru.md` + `.md` |
-| external projects and cameras | `nikon-research-landscape/` | — |
+| hardware RE, memory, encoder, USB/PTP | [`z50-firmware-re/mv10-workspace/docs/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) | `NN-<TOPIC>.md` by mv10 numbering |
+| reconstructed EG code | [`z50-firmware-reconstruction/`](https://github.com/n510z/z50-firmware-reconstruction) | — |
+| camera rescue, dangerous operations | [`z50-sapp/docs/`](https://github.com/n510z/z50-sapp/tree/main/docs) | `.ru.md` + `.md` |
+| external projects and cameras | [`nikon-research-landscape/`](nikon-research-landscape/) | — |
 | whole-project snapshot | `project-state-<date>/` (new folder) | `00-INDEX…`, `10-…MEMORY`, `11-…STAGES`, `14-…ROADMAP` |
-| scripts of an experiment series | `z50-open-gate/tools/s<NNN>-tools/` or `builds/sd-menu-<x>/` | with `README.ru.md` |
+| scripts of an experiment series | `z50-open-gate/tools/s<NNN>-tools/` or `builds/sd-menu-<x>/` | with [`README.ru.md`](README.ru.md) |
 
 After adding documents:
 ```powershell
@@ -254,7 +254,7 @@ py tools\check_links.py         # 0 broken links
 to S230 and builds up to XM. For S231+ or a new topic, add a rule to that repository's list; otherwise the file lands in the
 last section. Add a new source folder to the first argument of `build(...)`.
 
-**Pictures.** Put a frame or chart next to its report (the repository `images/` or an `*-evidence` folder), with no faces or personal data. Add the best ones to your repository's `GALLERY.ru.md` + `GALLERY.md`: an item with a tag (`[CAM]`/`[QEMU]`/`[STATIC]`), ``…` width="640">` and a caption — what is visible and what proves it. `py tools/check_links.py` also checks `<img src>`.
+**Pictures.** Put a frame or chart next to its report (the repository `images/` or an `*-evidence` folder), with no faces or personal data. Add the best ones to your repository's [`GALLERY.ru.md`](../GALLERY.ru.md) + [`GALLERY.md`](../GALLERY.md): an item with a tag (`[CAM]`/`[QEMU]`/`[STATIC]`), ``…` width="640">` and a caption — what is visible and what proves it. `py tools/check_links.py` also checks `<img src>`.
 
 ---
 
@@ -267,11 +267,11 @@ last section. Add a new source folder to the first argument of `build(...)`.
 | `… z50fw.py add NAME IMAGE --parent --note --workspace --builder` | register a new build (`4.2) |
 | `… z50fw.py workspace` + `verify --ws` | tree for the original builders and their check (`4.3) |
 | `… z50fw.py new NAME --base XM` | recipe template |
-| `tools/gen_docs_index.py` | `DOCS-INDEX(.ru).md` catalogues |
+| [`tools/gen_docs_index.py`](tools/gen_docs_index.py) | [`DOCS-INDEX.md`](../DOCS-INDEX.md) · [RU](../DOCS-INDEX.ru.md) catalogues |
 | `tools/check_links.py [files]` | relative link check |
 | `tools/release_sha.py [folder] [--check]` | `SHA256.txt` of a release folder |
-| `tools/assemble-github2.ps1` | re-assemble the collection from `Z:\proshivka` (adds and updates only); its Open Gate document list (`$ogDocs`) is fixed — add new numbers there |
-| `tools/assemble-releases.ps1` | release layout |
+| [`tools/assemble-github2.ps1`](tools/assemble-github2.ps1) | re-assemble the collection from `Z:\proshivka` (adds and updates only); its Open Gate document list (`$ogDocs`) is fixed — add new numbers there |
+| [`tools/assemble-releases.ps1`](tools/assemble-releases.ps1) | release layout |
 
 Environment: Windows, `py -3.12`.
 - The builders need `keystone-engine`, `capstone`, `unicorn`, `pyelftools`, `numpy` and `pillow`.
@@ -291,7 +291,7 @@ Environment: Windows, `py -3.12`.
 - XM: SHA-256 `9da748669619739b16141a605440eafe347a97f2c7fe10807ffc58f145cb6373`, 31,457,010 bytes.
 - Bitrate and Open Gate profiles change **without firmware**: `rate|…` and `mode|…` lines in `MOD01.Z50` (average
   60–150 Mbit/s, peak ≤ 180).
-- Build tree and parents — `z50fw.py` / [FIRMWARE-BUILD.md](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md) `3.
+- Build tree and parents — `z50fw.py` / [FIRMWARE-BUILD.md, §3](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md#3-step-1--stock-eg-and-any-published-build).
 - USB debugging: what each build can do, how to add your own PTP sub-command — [USB-DEBUG.md](https://github.com/n510z/z50-sd-mods/blob/main/USB-DEBUG.md); slot addresses and room for code — `z50fw.py info <BIN>`.
 
 ---

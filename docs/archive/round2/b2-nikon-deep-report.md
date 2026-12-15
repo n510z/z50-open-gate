@@ -433,7 +433,7 @@ not constants between functions) — exactly as PuzzleFF warns.
 - NP3 import from the card can discard the curve (a Z30 fact; check on the Z50 before the LUTLAB release). [EXT]
 
 ## Assistant files
-- `b2-nikon-deep/REPORT-RU.md` (this one), `b2-nikon-deep/INTERIM-RU.md`
+- [`b2-nikon-deep/REPORT-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b2-nikon-deep/REPORT-RU.md) (this one), [`b2-nikon-deep/INTERIM-RU.md`](../../../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b2-nikon-deep/INTERIM-RU.md)
 - `b2-nikon-deep/src/sig_scan.py`, `b2-nikon-deep/out/sig_scan_report.json`
 - Locally: `<tmp>\z50-r2\img\EG1630WO.BIN`, clones `<tmp>\z50-r2\dl\`
 

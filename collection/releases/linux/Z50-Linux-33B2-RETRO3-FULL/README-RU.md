@@ -14,9 +14,9 @@ py -3.12 -B z50-linux/build_retro3.py --restore
 
 | Файл на карте | Откуда | SHA-256 |
 |---|---|---|
-| `SAPP.BIN`, `LNXSTG.BIN`, `INITRD.GZ`, `Z50.DTB`, `RETRO/PLAYER.TGZ` | RETRO3 (`sega-builds/20261216-005907`) | совпали со `SHA256.txt` RETRO3 |
-| `ZIMAGE` | ядро 33B с DMA (`linux4-stageB/updates/20261215-224320`); 33B.2 и RETRO3 ядро не меняют | совпал со `SHA256.txt` 33B |
-| `WIFI4V.BIN`, `SURF4V.TGZ`, `APPS4Z.BIN` | v32 (`linux4/output/20261215-162602`); ни одно обновление их не меняло | совпали со `SHA256.txt` v32 |
+| `SAPP.BIN`, `LNXSTG.BIN`, `INITRD.GZ`, `Z50.DTB`, `RETRO/PLAYER.TGZ` | RETRO3 (`sega-builds/20261216-005907`) | совпали со [`SHA256.txt`](SHA256.txt) RETRO3 |
+| `ZIMAGE` | ядро 33B с DMA (`linux4-stageB/updates/20261215-224320`); 33B.2 и RETRO3 ядро не меняют | совпал со [`SHA256.txt`](SHA256.txt) 33B |
+| `WIFI4V.BIN`, `SURF4V.TGZ`, `APPS4Z.BIN` | v32 (`linux4/output/20261215-162602`); ни одно обновление их не меняло | совпали со [`SHA256.txt`](SHA256.txt) v32 |
 
 Полный список хешей — [SHA256.txt](SHA256.txt), хеш архива — [ZIP-SHA256.txt](ZIP-SHA256.txt), журнал сверки —
 ../../../tools/releases.log (`../../../tools/releases.log`). Пояснения авторов пакетов: [notes-RETRO3](notes-RETRO3/README-RU.md),

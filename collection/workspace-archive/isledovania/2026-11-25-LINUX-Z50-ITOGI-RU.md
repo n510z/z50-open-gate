@@ -2,7 +2,7 @@
 
 Дата: 2026-11-25 (раннее утро). Составил координатор по отчётам всех агентов раунда
 (`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\`) и собственным проверкам.
-Подробные первоисточники: `Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md` (ЖК),
+Подробные первоисточники: [`Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md) (ЖК),
 `docs\47` (экосистема/эмулятор), `docs\49` (похожие процессоры), `docs\45` (USB, решён ранее).
 
 Метки: **[К]** проверено на камере (чужие логи, прочитаны и сверены), **[S]** статика прошивки EG C2.60
@@ -65,9 +65,9 @@
 
 ## 4. Карта контроллера дисплея (IP «JDS DISP», стандартный Milbeaut)
 
-Полная карта с именами полей — `a1-github\LCD-JDS DISP-REGMAP-FOR-Z50-RU.md` (A1, 31 КБ;
+Полная карта с именами полей — [`a1-github\LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](2026-11-24-socionext-lcd/a1-github/LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md) (A1, 31 КБ;
 сверка по трём поколениям: M-8M `disp8m-fb.h`, M-10V `mlb_ipcu_fb.c`, Z50) и
-`a5-lcd-controller\INTERIM-RU.md` (A5). Кратко:
+[`a5-lcd-controller\INTERIM-RU.md`](2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) (A5). Кратко:
 
 - Топология стандартная: MAIN(видеослой) +0x0000 / DCORE(тайминг-генератор+выход) +0x1000 /
   OSD0(GR0) +0x2000 / OSD1(GR1) +0x3000; у Z50 два экземпляра по 0x4000 от 0x20140000.
@@ -152,7 +152,7 @@ GRALP не трогать (см. §4).
   согласуется с [К] «SAPP-Linux живёт > 20 мин без keep-alive». Рельсы выставляются при POWER-ON до загрузки
   SoC — в SAPP-Linux они те же, что в стоке.
 - Точки хука для трассы кадров к MCU (если понадобится): 0x1005bf9e / 0x1005bfd6 / 0x1005bfdc / вход
-  0x1005bf3a / 0x1005c015; буфер 0xC1D6C9A4 (256 Б) — см. `a3-lcd-power\INTERIM-RU.md` §9.
+  0x1005bf3a / 0x1005c015; буфер 0xC1D6C9A4 (256 Б) — см. [`a3-lcd-power\INTERIM-RU.md`](2026-11-24-socionext-lcd/a3-lcd-power/INTERIM-RU.md) §9.
 
 ## 8. LINUXAPP и AMP — запасной путь, если опыты A–D не оживят генератор
 
@@ -165,7 +165,7 @@ GRALP не трогать (см. §4).
   **Исполнением не проверен; на камере не запускался.** Следующий шаг — `test_linuxapp.py` на Unicorn
   (стенд `emulator\emulator\test_apps_s140.py`) и `notes\HANDOFF-STEPS-RU.md`.
 - Условия входа и состояние стока (MMU вкл, TTBR0 0x10030000, SCTLR M/C/I, VBAR 0x10034140, GICD 0x04301000,
-  GICC 0x04302000, MPIDR 0x80000F00/01, ACTLR 0x6040) — `a4-linuxapp\INTERIM-RU.md` §1.
+  GICC 0x04302000, MPIDR 0x80000F00/01, ACTLR 0x6040) — [`a4-linuxapp\INTERIM-RU.md`](2026-11-24-socionext-lcd/a4-linuxapp/INTERIM-RU.md) §1.
 - **ACTLR расшифрован по TRM Cortex-A7** (docs/49): 0x6040 = L1PCTL 11b (сброс) + SMP=1; бита включения L2
   в ACTLR у Cortex-A7 нет; «SMP = 1 до включения кэшей/MMU, снимается только при выключении ядра» — при
   парковке ядра-1 не трогать.
@@ -174,7 +174,7 @@ GRALP не трогать (см. §4).
   DCORE/GR сам — framebuffer «sni-gr» шлёт списки регистров через IPCU в T-Kernel, RTOS владеет тактами,
   сбросами и панелью (вариант прямого MMIO лежит там же под `#ifdef TEST_DISP` с полным порядком GR).
   У GoPro GP1 (тот же M10V) в DTB Linux-стороны узлов дисплея нет вовсе, дисплей ведёт RTOS. Дизайн AMP для
-  Z50 — `a4-linuxapp\INTERIM-RU.md` §1.6 (требует правки SYSCONF/маршрутизации IRQ стока — самое дорогое).
+  Z50 — [`a4-linuxapp\INTERIM-RU.md`](2026-11-24-socionext-lcd/a4-linuxapp/INTERIM-RU.md) §1.6 (требует правки SYSCONF/маршрутизации IRQ стока — самое дорогое).
 
 ## 9. Каркас драйвера для Linux (написан и проверен исполнением [A5])
 

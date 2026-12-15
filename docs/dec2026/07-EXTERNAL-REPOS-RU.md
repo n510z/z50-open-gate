@@ -41,7 +41,7 @@
 
 ### 3. Ricoh GR IV: SMP T-Kernel на Cortex-A9
 - Адреса `tk_*` перечислены в `tools\gr4v121\handnight\mfmod.c` (строки около 117–130).
-- Z50 тоже работает на T-Kernel (S26–S27: `tk_cre_tsk`, `tk_sta_tsk`, TA_ONAME). Это готовый образец набора системных вызовов для логгер-задач и диагностики. Сверить с `m10v_ca7_rtos\target\cpu_tkernel` и с `research/TKERNEL-S27-RU.md`.
+- Z50 тоже работает на T-Kernel (S26–S27: `tk_cre_tsk`, `tk_sta_tsk`, TA_ONAME). Это готовый образец набора системных вызовов для логгер-задач и диагностики. Сверить с `m10v_ca7_rtos\target\cpu_tkernel` и с [`research/TKERNEL-S27-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/TKERNEL-S27-RU.md).
 
 ### 4. USB-шелл поверх штатного PTP (fpSup)
 - `fpSup\fp_usb_shell\README.md`: патч из 7 слов прошивки, три endpoint'а (чтение, запись, вызов).

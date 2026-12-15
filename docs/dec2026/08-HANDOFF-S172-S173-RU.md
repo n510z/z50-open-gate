@@ -3,9 +3,9 @@
 Дата: 2026-12-12. Документ для следующего агента. Здесь собрано, что сделано в сессиях S172–S173, где лежат файлы и что осталось.
 
 Более ранняя история:
-- `Z:\proshivka\open+lut\06-FULL-STATE-AND-HANDOFF-RU.md` — главный handoff;
-- `05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md` — журнал;
-- `Z:\proshivka\emulator\AGENTS.md` — правила и история S5–S93+.
+- [`Z:\proshivka\open+lut\06-FULL-STATE-AND-HANDOFF-RU.md`](06-FULL-STATE-AND-HANDOFF-RU.md) — главный handoff;
+- [`05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`](05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md) — журнал;
+- [`Z:\proshivka\emulator\AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) — правила и история S5–S93+.
 
 ---
 
@@ -32,14 +32,14 @@
 Проект — **Nikon Z50 (прошивка C2.60, EG `eg1630_026000`, база `0x10020000`, SHA `57e834fa…`; SoC EXPEED 6 / Milbeaut M10V-класса, 2× Cortex-A7)**. Работа идёт по четырём направлениям. Эмулятор — инструмент, а не конечная цель: он нужен, чтобы проверять патчи без рискованных прошивок камеры. Пользователь прямо сказал, что ~70 слепых перепрошивок недопустимы.
 
 Первоисточники целей (прочитать обязательно):
-- `Z:\proshivka\open+lut\00-INDEX-AND-SUMMARY-RU.md` — сводка и дорожная карта;
-- `01-OPEN-GATE-100PCT-4K-5K-PLAN-RU.md` — Open Gate;
-- `02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md` — LUT и Picture Control;
-- `03-EMULATOR-UPGRADES-AND-GUIDE-RU.md` — эмулятор;
-- `04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md` — внешние проекты;
-- `06-FULL-STATE-AND-HANDOFF-RU.md` §1–4;
-- `Z:\proshivka\emulator\AGENTS.md` — полная история сборок S5…S93+ с аппаратными вердиктами;
-- `Z:\proshivka\emulator\docs\OPEN-GATE-STATUS-20261104-RU.md`, `OPEN-GATE-ROADMAP-RU.md`, `EXPERIMENTS-S1-S108-RU.md`.
+- [`Z:\proshivka\open+lut\00-INDEX-AND-SUMMARY-RU.md`](../../collection/project-state-2026-12-16/00-INDEX-AND-SUMMARY-RU.md) — сводка и дорожная карта;
+- [`01-OPEN-GATE-100PCT-4K-5K-PLAN-RU.md`](01-OPEN-GATE-100PCT-4K-5K-PLAN-RU.md) — Open Gate;
+- [`02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/docs/02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md) — LUT и Picture Control;
+- [`03-EMULATOR-UPGRADES-AND-GUIDE-RU.md`](03-EMULATOR-UPGRADES-AND-GUIDE-RU.md) — эмулятор;
+- [`04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md`](04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md) — внешние проекты;
+- [`06-FULL-STATE-AND-HANDOFF-RU.md`](06-FULL-STATE-AND-HANDOFF-RU.md) §1–4;
+- [`Z:\proshivka\emulator\AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) — полная история сборок S5…S93+ с аппаратными вердиктами;
+- [`Z:\proshivka\emulator\docs\OPEN-GATE-STATUS-20261104-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/OPEN-GATE-STATUS-20261104-RU.md), [`OPEN-GATE-ROADMAP-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/OPEN-GATE-ROADMAP-RU.md), [`EXPERIMENTS-S1-S108-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/EXPERIMENTS-S1-S108-RU.md).
 
 ### Цель 1. Open Gate — 100 % матрицы (3:2), 4K и выше, квадратный пиксель, в штатном меню
 
@@ -144,7 +144,7 @@
 - PLAY (нет кнопки, декодера H.264, IIP и JPEG);
 - честный конвейер FE → IIP → LCH (сейчас работает мост);
 - USB DWC3;
-- полный план — `Z:\proshivka\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md` §4: пп. 1 → 4 → 3 → 2 → 5, затем JPEG, CRG, IPCU, idle-wfi/spin-yield, клавиши кадрами EXMCU, HDMI, exFAT, DWC3.
+- полный план — [`Z:\proshivka\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md) §4: пп. 1 → 4 → 3 → 2 → 5, затем JPEG, CRG, IPCU, idle-wfi/spin-yield, клавиши кадрами EXMCU, HDMI, exFAT, DWC3.
 
 ### Сводный список «что осталось» по всем целям (в порядке пользы)
 
@@ -227,7 +227,7 @@
 ### S173 — покадровая модель ISP-прерываний `Z50_PPC_FRAME_MODEL`
 
 **Откуда взято:**
-- пункт 1 документа `Z:\proshivka\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md`;
+- пункт 1 документа [`Z:\proshivka\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md);
 - аппаратный замер S92 (AGENTS.md, примерно строка 1339): на каждом кадре банк 0 даёт 0x21 → 0x08 → 0x10 → 0x40;
 - образец для Z6II — `mv10\sources\abaeyens_qemu-expeed\qemu\expeed6_sif.c`. Там на кадр: группа 0 |= 0x101, группа 1 |= 0x40490, SDES `0x20065508` |= 3, PPC банк 0 |= 0x69 через 15 мс, банк 7 |= 1.
 
@@ -294,14 +294,14 @@
 
 | Путь | Что |
 |---|---|
-| `Z:\proshivka\open+lut\s172-tools\` | S172: `s172_trace49.py` (таблица прерываний и GICD), `s172_trace50.py` (реестр SDES и счётчики ISR), `z50_irqreg.py`, `z50_irqmap.py`, `z50_irqmap.json`, `s172j-section.md`, `traces\` |
-| `Z:\proshivka\open+lut\s173-tools\` | S173: `s173_trace51.py` (конфигурации base/ppc/sdes/bank7/ppcb7), `s173_show.py`, `s173_func.py`, `s173_splice.py`, `display-s173.diff`, `prepare_z50.py.bak-s173`, `s173-t51-*.json/.out`, JSON тестов до/после, `s173-section.md`, `show_lv.py` (если нет — в scratchpad) |
-| `C:\tmp\z50-sessions\s172-t49-irqtable.json`, `s172-t50-isr.json`, `s173-t51-{base,ppc,sdes,bank7}.json` | сырые трассы |
-| `Z:\proshivka\emulator\emulator\prepare_z50.py` | генератор с моделью S173 |
+| `Z:\proshivka\open+lut\s172-tools\` | S172: [`s172_trace49.py`](../../tools/s172-tools/s172_trace49.py) (таблица прерываний и GICD), [`s172_trace50.py`](../../tools/s172-tools/s172_trace50.py) (реестр SDES и счётчики ISR), [`z50_irqreg.py`](../../tools/s172-tools/z50_irqreg.py), [`z50_irqmap.py`](../../tools/s172-tools/z50_irqmap.py), [`z50_irqmap.json`](../../tools/s172-tools/z50_irqmap.json), [`s172j-section.md`](../../tools/s172-tools/s172j-section.md), `traces\` |
+| `Z:\proshivka\open+lut\s173-tools\` | S173: [`s173_trace51.py`](../../tools/s173-tools/s173_trace51.py) (конфигурации base/ppc/sdes/bank7/ppcb7), [`s173_show.py`](../../tools/s173-tools/s173_show.py), [`s173_func.py`](../../tools/s173-tools/s173_func.py), [`s173_splice.py`](../../tools/s173-tools/s173_splice.py), [`display-s173.diff`](../../tools/s173-tools/display-s173.diff), `prepare_z50.py.bak-s173`, `s173-t51-*.json/.out`, JSON тестов до/после, [`s173-section.md`](../../tools/s173-tools/s173-section.md), [`show_lv.py`](../../tools/s173-tools/show_lv.py) (если нет — в scratchpad) |
+| `C:\tmp\z50-sessions\s172-t49-irqtable.json`, [`s172-t50-isr.json`](../../tools/s172-tools/traces/s172-t50-isr.json), `s173-t51-{base,ppc,sdes,bank7}.json` | сырые трассы |
+| [`Z:\proshivka\emulator\emulator\prepare_z50.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/prepare_z50.py) | генератор с моделью S173 |
 | `Z:\proshivka\emulator\emulator\.build\build\qemu-system-arm.exe` | текущий QEMU (37f548a4…) |
-| `Z:\proshivka\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md` | покрытие периферии и план доработок (пп. 1–13) |
+| [`Z:\proshivka\emulator\docs\EMULATOR-COVERAGE-2026-12-11-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md) | покрытие периферии и план доработок (пп. 1–13) |
 | `Z:\proshivka\open+lut\05-…`, `06-…` | разделы S172j и S173 добавлены в конец |
-| `Z:\proshivka\open+lut\07-EXTERNAL-REPOS-RU.md` | внешние репозитории; полный zip fpSup не докачан (2.44 из ~15.4 ГБ), хватило `subset-raw` |
+| [`Z:\proshivka\open+lut\07-EXTERNAL-REPOS-RU.md`](07-EXTERNAL-REPOS-RU.md) | внешние репозитории; полный zip fpSup не докачан (2.44 из ~15.4 ГБ), хватило `subset-raw` |
 | `Z:\proshivka\mv10\sources\abaeyens_qemu-expeed\qemu\` | эталон Z6II: `expeed6_sif.c`, `iip_model.c`, `expeed6_h264.c`, `jpeg_model.c`, `gevg_model.c`, `z6ii_exmcu.c` и др. Только чтение |
 | Прошивка для трасс | `Z:\proshivka\mv10\apps\out\usbw\EG1630WO.BIN`; сток для статики — `Z:\proshivka\emulator\firmware\extracted\z50-eg-stock.bin` (BASE `0x10020000`) |
 | Память агента | `%USERPROFILE%\.claude\projects\Z--proshivka\memory\z50-irq-map.md` |

@@ -171,11 +171,11 @@ GUI-оверлей дисплея в модели — формат **0x107** (YU
 
 | Вопрос | Ответ | Основание |
 |---|---|---|
-| Собран в ядро? | **Нет** — `buildvm/h264-probe.sh` копирует и включает только `z50_h264_regs.o`, `z50_h264_platform.o` | [проверено] `линукс/kernel/buildvm/h264-probe.sh:20-23` |
-| Входит в kit (h264-linux-core)? | **Нет** — упоминаний gevg нет ни в board.dts, ни в manifest.json, ни в md/txt | [проверено] grep/ls по `линукс/out/h264-linux-core/` |
+| Собран в ядро? | **Нет** — [`buildvm/h264-probe.sh`](../../../linux-r1-r102/kernel/buildvm/h264-probe.sh) копирует и включает только `z50_h264_regs.o`, `z50_h264_platform.o` | [проверено] `линукс/kernel/buildvm/h264-probe.sh:20-23` |
+| Входит в kit (h264-linux-core)? | **Нет** — упоминаний gevg нет ни в board.dts, ни в manifest.json, ни в md/txt | [проверено] grep/ls по [`линукс/out/h264-linux-core/`](../../../linux-r1-r102/out/h264-linux-core/) |
 | Упоминается в Go? | **Нет** (grep -i gevg по `линукс/*.go` — пусто) | [проверено] |
-| На камере? | **Не запускался** — верификация только в эмуляции (Unicorn против байтов EG); следов камерных прогонов gevg в `линукс/out` (h264-*, lcd-*) нет | [проверено, grep по верхнему уровню out/h264-*; вывод] |
-| В `kernel/src`? | Нет (только arch/include без gevg) | [проверено] ls/grep |
+| На камере? | **Не запускался** — верификация только в эмуляции (Unicorn против байтов EG); следов камерных прогонов gevg в [`линукс/out`](../../../linux-r1-r102/out/) (h264-*, lcd-*) нет | [проверено, grep по верхнему уровню out/h264-*; вывод] |
+| В [`kernel/src`](../../../linux-r1-r102/kernel/src/)? | Нет (только arch/include без gevg) | [проверено] ls/grep |
 
 ---
 
@@ -193,7 +193,7 @@ GUI-оверлей дисплея в модели — формат **0x107** (YU
 | `mv10/sources/ricoh-imaging_oss` (GR IV 5.15.182) | ls drivers: block clk dma i2c mmc net pinctrl reset snihotplug spi tty usb — нет gpu; GR III 4.4.15 — drivers без gpu (04.12:231) | нет [проверено] |
 | `mv10/sources/zhaoo_m10v` | find по именам — только ложные совпадения «micrographic» в film-LUT | нет [проверено] |
 
-Лицензионных GPL-исходников GEVG не существует в принципе (драйвер был проприетарным мидлваром над SDK в EG; в GPL-выкладках камер его нет) [вывод по проверенным деревьям; 04.12:85-86,231]. Дополнительно: рекурсивный find по hypoxic/sony/ricoh деревьям и широкий grep по `firewere` шли фоном на медленном диске и на момент записи не завершились; по `firewere/docs` единственный файл с упоминанием GPU — `EMU-EXPERIMENTS-RU.md` (grep по 27 md-файлам) [проверено]; в `firewere/symbols` (Ghidra-экспорты: *.json/*.txt) строка «gevg» не встречается [проверено, grep -il].
+Лицензионных GPL-исходников GEVG не существует в принципе (драйвер был проприетарным мидлваром над SDK в EG; в GPL-выкладках камер его нет) [вывод по проверенным деревьям; 04.12:85-86,231]. Дополнительно: рекурсивный find по hypoxic/sony/ricoh деревьям и широкий grep по `firewere` шли фоном на медленном диске и на момент записи не завершились; по `firewere/docs` единственный файл с упоминанием GPU — [`EMU-EXPERIMENTS-RU.md`](../../../firewere-docs/EMU-EXPERIMENTS-RU.md) (grep по 27 md-файлам) [проверено]; в `firewere/symbols` (Ghidra-экспорты: *.json/*.txt) строка «gevg» не встречается [проверено, grep -il].
 
 ---
 
@@ -254,9 +254,9 @@ op6 от 0x1A6: [1]                  ; DRAW
 
 | Критерий | /dev/mem из Go | Ядерный драйвер |
 |---|---|---|
-| Скорость внедрения | сразу, консоль есть | 2–4 дня по образцу `z50_h264_platform.c` |
+| Скорость внедрения | сразу, консоль есть | 2–4 дня по образцу [`z50_h264_platform.c`](../../../linux-r1-r102/kernel/z50_h264_platform.c) |
 | Кэш-когерентность списков/текстур | нет переносимого flush; только трюки (self-evict, перезагрузка) [оценка] | `dma_alloc_coherent` для списков + `dma_map_single`/sync для текстур; есть готовый образец coherent-pool (`z50_h264_platform.c:70`) |
-| IRQ 97 | нет (нет узла в DTS: `out/h264-linux-core/board.dts` — пусто по gpu/gevg/97 [проверено]) | request_irq + completion; образец подсистемы — `z50_h264_platform.c:164-228` (sysfs-атрибуты) |
+| IRQ 97 | нет (нет узла в DTS: [`out/h264-linux-core/board.dts`](../../../linux-r1-r102/out/h264-linux-core/board.dts) — пусто по gpu/gevg/97 [проверено]) | request_irq + completion; образец подсистемы — `z50_h264_platform.c:164-228` (sysfs-атрибуты) |
 | Регистры | mmap 0x20180000 uncached (регион iomem) [проверено практикой debugshell] | request_mem_region + ioremap |
 | Риск повесить систему | abort изолируется child'ом (`debugshell_linux.go:8-9`) | пользовательская ошибка = обычный kernel bug |
 
@@ -295,7 +295,7 @@ op6 от 0x1A6: [1]                  ; DRAW
 | R5 | Не расшифрованы: семантика битов 0x1214 (mode 0/1), назначение 0x1298, 0x1248, 0x0034, 0x0C18/0x0C1C, 0x151C/0x155C; семантика GEVG_PPF/PSC; поведение при timeout/ошибке списка; очередь >2 задач | [из исходников: есть факты значений, нет смысла] | Действовать строго воспроизведёнными последовательностями стока; расширять по одному регистру за шаг |
 | R6 | Производительность GEVG неизвестна (нет замеров железа) | [оценка 4–10 мс/кадр] | Замер на шаге 1 (опрос 0x58), до выбора архитектуры |
 | R7 | Арбитраж шины: при активном H.264/IDMAC GEVG может голодать; есть MXIC QoS-регулятор приоритетов [04.12:185] | [гипотеза] | Не совмещать с пиковым кодированием; при необходимости поднять приоритет через MXIC |
-| R8 | IRQ 97 не заведён в DTS (`out/h264-linux-core/board.dts` — пусто по gpu/gevg/97) | [проверено] | Этап 1 — опрос 0x58; DTS+request_irq в драйвере |
+| R8 | IRQ 97 не заведён в DTS ([`out/h264-linux-core/board.dts`](../../../linux-r1-r102/out/h264-linux-core/board.dts) — пусто по gpu/gevg/97) | [проверено] | Этап 1 — опрос 0x58; DTS+request_irq в драйвере |
 | R9 | Формат списков op2/4/6 взят из софт-модели; упрощения модели возможны (модель предупреждает о функциональном CSC) | [из исходников] | Реплеи стоковых списков через Z50_GRAPHICS_DUMP_DIR + пошаговая верификация на камере |
 | R10 | Ограничение 64 КиБ на список (`z50_gevg_submit.c:22`) — наша консервативная граница «как у модели»; реальный лимит стока неизвестен | [оценка] | Бить кадр на подсписки; уточнить по стоковым спискам (дампы) |
 
@@ -320,10 +320,10 @@ op6 от 0x1A6: [1]                  ; DRAW
 - `grep -n -i gevg kernel/buildvm kernel/build_*.py kernel/Makefile ...` — пусто; `buildvm/h264-probe.sh:20-23` — только z50_h264.
 - `grep -rn -i gevg kernel/src` — пусто; `out/h264-linux-core` (board.dts, manifest.json, md/txt) — пусто; `out/h264-*.md|json|txt|py` верхнего уровня — пусто.
 - `mv10/sources`: git ls-files/find по m10v_ca7_rtos (только mptk в include), m10v_mono (drivers без gpu; `src/linux-kernel/drivers` у sony = udif,usb), zhaoo_m10v (ложные совпадения), linux-mainline-milbeaut (0 файлов), hypoxic_GP2 (только Samsung g2d), ricoh GRIV_121 (drivers без gpu).
-- `grep -ril gevg` по `mv10/evidence` (плоско) — только irq-name-table; `firewere/docs` (27 md) — только EMU-EXPERIMENTS-RU.md; `firewere/symbols` — пусто.
+- `grep -ril gevg` по `mv10/evidence` (плоско) — только irq-name-table; `firewere/docs` (27 md) — только [EMU-EXPERIMENTS-RU.md](../../../firewere-docs/EMU-EXPERIMENTS-RU.md); `firewere/symbols` — пусто.
 - `grep -n -i gevg emulator/emulator/qemu/*.h *.c` — пусто (блок называется graphics/GPU); модель изучена файлами `nikon-z50-display.c:3245-3278,3757-3795,3950-3958` и `nikon-z50-gpu.h`.
 - `test_z50_h264_regs.py` — прочитан целиком (460 строк); реплей стока против `z50_gevg_submit` подтверждён (строки 438-450).
-- Отчёты: `mv10/REPORT-EXPEED6-HARDWARE-RU.md` (grep -i -C3 gevg), `isledovania/2026-12-04-perf-overclock/hw-accel/REPORT-RU.md` (§1-§2 прочитаны; COORD-SUMMARY-RU.md в папке отсутствует — ls показывает только REPORT-RU.md).
+- Отчёты: [`mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (grep -i -C3 gevg), [`isledovania/2026-12-04-perf-overclock/hw-accel/REPORT-RU.md`](../../2026-12-04-perf-overclock/hw-accel/REPORT-RU.md) (§1-§2 прочитаны; COORD-SUMMARY-RU.md в папке отсутствует — ls показывает только REPORT-RU.md).
 
 **Не завершено на момент записи (медленный сетевой диск, запущено фоном):**
 - рекурсивный find по именам gevg/g2d/graphic в hypoxic_GP2, sony-zve10, ricoh (компенсировано точечными ls/git ls-files — раздел D закрыт);
@@ -345,15 +345,15 @@ op6 от 0x1A6: [1]                  ; DRAW
 **Эмулятор:**
 - `Z:/proshivka/emulator/emulator/qemu/nikon-z50-display.c` (3245-3278, 3757-3800, 3935-3960)
 - `Z:/proshivka/emulator/emulator/qemu/nikon-z50-gpu.h` (13-571, особенно 256-302, 482+)
-- `Z:/proshivka/firewere/docs/EMU-EXPERIMENTS-RU.md` (54-66)
+- [`Z:/proshivka/firewere/docs/EMU-EXPERIMENTS-RU.md`](../../../firewere-docs/EMU-EXPERIMENTS-RU.md) (54-66)
 
 **Evidence/документы mv10:**
 - `Z:/proshivka/mv10/evidence/irq-name-table-z50-z6-z30.txt` (276-278)
 - `Z:/proshivka/mv10/evidence/z50-openvg-egl-entry-table.txt`, `z50-egl-entry-table.txt`
-- `Z:/proshivka/mv10/REPORT-EXPEED6-HARDWARE-RU.md` (27-32, 54-58, 119-124)
+- [`Z:/proshivka/mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (27-32, 54-58, 119-124)
 
 **Прежние отчёты:**
-- `Z:/proshivka/isledovania/2026-12-04-perf-overclock/hw-accel/REPORT-RU.md` (§1: 6-8, 63-76; §2: 79-130; §4-§5: 181-234)
+- [`Z:/proshivka/isledovania/2026-12-04-perf-overclock/hw-accel/REPORT-RU.md`](../../2026-12-04-perf-overclock/hw-accel/REPORT-RU.md) (§1: 6-8, 63-76; §2: 79-130; §4-§5: 181-234)
 
 **SDK/ядра (проверка отсутствия):**
 - `Z:/proshivka/mv10/sources/{m10v_ca7_rtos,m10v_mono,zhaoo_m10v,linux-mainline-milbeaut,hypoxic_GP2-linux-4.19.124,sony-zve10-gpl-2.02,ricoh-imaging_oss}` — команды в §7.

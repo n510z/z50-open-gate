@@ -14,11 +14,11 @@ collection of official documents of **Socionext** — the very developer of the 
 Files of this analysis:
 - `CORES-2-OR-4-RU.md` — the main answer to the "2 or 4 cores" question (evidence from the Z50 bootloader).
 - `pdf/` — useful PDFs copied here (renamed for clarity).
-- `extracts/` — text extracts of all PDFs (made with PyMuPDF, script `mv10/tools/extract_pdfs.py`;
-  full identification of all 40 PDFs — `extracts/identification-e30.txt`).
+- [`extracts/`](../extracts/) — text extracts of all PDFs (made with PyMuPDF, script [`mv10/tools/extract_pdfs.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/extract_pdfs.py);
+  full identification of all 40 PDFs — [`extracts/identification-e30.txt`](../extracts/identification-e30.txt)).
 - `downloads/` — what could be downloaded from the Socionext sites directly (see `WEB-RESEARCH-RU.md`).
-- `mv10/tools/` — scripts: `identify_pdfs.py`, `extract_pdfs.py`, `find_secondary_core_start.py`,
-  `find_bl_xrefs.py`, `dump_ranges.py`.
+- [`mv10/tools/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/tools) — scripts: [`identify_pdfs.py`](../../re-toolbox/identify_pdfs.py), `extract_pdfs.py`, [`find_secondary_core_start.py`](../../re-toolbox/find_secondary_core_start.py),
+  [`find_bl_xrefs.py`](../../re-toolbox/find_bl_xrefs.py), [`dump_ranges.py`](../../re-toolbox/dump_ranges.py).
 
 ## 1. Verdict on the source folder of documents
 
@@ -105,7 +105,7 @@ SerDes papers and corporate profiles. No register material on camera chips there
 1. **SC2000 = 4× Cortex-A7 @ 650–660 MHz, 28 nm, H.264 4Kp30 + HEVC 4Kp60, 1.2 Gpix/s, LPDDR3.**
    Source: the 2017 press release + the SNA table. (The GoPro GP1 is an SC2000.)
 2. **MB86S27 (M-8M) = 4K/30p H.264, 360° distortion correction** — the ceiling matches the EXPEED 6 ceiling,
-   which strengthens the `REPORT-EXPEED6-HARDWARE-RU.md` §2 hypothesis: the EXPEED 6 ISP/codec is of the M-8M generation.
+   which strengthens the [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §2 hypothesis: the EXPEED 6 ISP/codec is of the M-8M generation.
 3. **The core count at Socionext is a custom-SoC parameter** (the PG06 catalogue: example 2×A15+2×A7; ARM9 in the IP line).
    A dual-core configuration is a normal order, not a "stub".
 4. **No full datasheet of the camera Milbeaut chips exists anywhere** — NDA/SDK only; the low-level M10V
@@ -116,7 +116,7 @@ SerDes papers and corporate profiles. No register material on camera chips there
 
 ## 5. Related project documents
 
-- `mv10/REPORT-EXPEED6-HARDWARE-RU.md` — the base EXPEED 6 chip analysis (the evidence core).
+- [`mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) — the base EXPEED 6 chip analysis (the evidence core).
 - `mv10/socionext-docs/CORES-2-OR-4-RU.md` — the new core-start analysis (this supplement).
 - `mv10/socionext-docs/WEB-RESEARCH-RU.md` — the internet research results (datasheets, GitHub, site API).
 - `mv10/sources/linux-mainline-milbeaut`, `mv10/sources/m10v_ca7_rtos`, `mv10/sources/m10v_mono`,

@@ -93,4 +93,4 @@ Init драйвера 0x10110dea пишет дефолты в RAM таблиц 0
 (0x20380b00..bbc). Матрица A воспроизведена **байт-в-байт** против снимка камеры (все 5 слов OK).
 
 ## Осталось
-REPORT-RU.md + src/lutlab_v28_base.c.
+[REPORT-RU.md](REPORT-RU.md) + src/lutlab_v28_base.c.

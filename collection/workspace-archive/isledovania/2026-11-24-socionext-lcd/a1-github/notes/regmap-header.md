@@ -7,7 +7,7 @@
 |---|---|---|
 | `include/video/disp8m-fb.h` (extracts) | **M-8M** (MB86S27), Linaro 2015 | полный список регистров MAIN / OUT / OSD0 / OSD1 и таблиц AHB |
 | `drivers/video/fbdev/socionext/disp8m-fb.c` | M-8M | **готовая Linux-последовательность программирования контроллера напрямую** (без RTOS) |
-| `drivers/video/fbdev/mlb_ipcu_fb.c` + `mlb_fb.h`, `mlb_fb_disp.h` (extracts) | **M-10V** (SC2000A), Socionext 2017–2019 | те же блоки под именами DCORE/GR, ревизия регистров M-10V (альфа-плоскость), протокол «Linux просит RTOS через IPCU записать регистры» |
+| `drivers/video/fbdev/mlb_ipcu_fb.c` + [`mlb_fb.h`](../extracts/mlb_fb.h), [`mlb_fb_disp.h`](../extracts/mlb_fb_disp.h) (extracts) | **M-10V** (SC2000A), Socionext 2017–2019 | те же блоки под именами DCORE/GR, ревизия регистров M-10V (альфа-плоскость), протокол «Linux просит RTOS через IPCU записать регистры» |
 | `arch/arm/boot/dts/mb86s27.dtsi`, `sc2000.dtsi` | M-8M / M-10V | узлы Device Tree: адреса, клоки, прерывания |
 
 Это **не документация Nikon**; совпадение с Z50 показано ниже по адресам из `docs\46` и проверяется

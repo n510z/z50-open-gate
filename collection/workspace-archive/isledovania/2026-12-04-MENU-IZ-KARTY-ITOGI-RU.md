@@ -469,9 +469,9 @@ A:\EXT\MENU.TXT    необязательный описатель: «метка
 
 ## 10. Файлы
 
-- Отчёты агентов: `2026-12-04-menu-ext\m1-menu-static\REPORT-RU.md` (+ `menu_pages.py`, `pages.json`,
-  `init_table.json`, `decomp\`), `m2-apps-row-glitch\REPORT-RU.md`, `m3-qemu-menus\REPORT-RU.md` (+ `frames\`),
-  `m4-ext-loader\REPORT-RU.md` (+ `ext_loader.c`, `ext_manifest.c`, `ext_mail.h`, `build_ext.py`,
+- Отчёты агентов: [`2026-12-04-menu-ext\m1-menu-static\REPORT-RU.md`](2026-12-04-menu-ext/m1-menu-static/REPORT-RU.md) (+ `menu_pages.py`, `pages.json`,
+  `init_table.json`, `decomp\`), [`m2-apps-row-glitch\REPORT-RU.md`](2026-12-04-menu-ext/m2-apps-row-glitch/REPORT-RU.md), [`m3-qemu-menus\REPORT-RU.md`](2026-12-04-menu-ext/m3-qemu-menus/REPORT-RU.md) (+ `frames\`),
+  [`m4-ext-loader\REPORT-RU.md`](2026-12-04-menu-ext/m4-ext-loader/REPORT-RU.md) (+ `ext_loader.c`, `ext_manifest.c`, `ext_mail.h`, `build_ext.py`,
   `test_ext_loader.py`, `MENU.TXT`, `out\`).
 - WO-A1: `2026-12-04-menu-ext\w1-apps-early-label\` — образ, JSON, сборщик, стенд, прогоны QEMU,
   заметки координатора `COORD-NOTES-RU.md`.

@@ -232,11 +232,11 @@ Socionext: IPCU/HDMAC/XDMAC поимённо (шины/мост — US11563985B2
 
 | Номер в тексте | Файл первоисточника |
 |---|---|
-| док 09 | 09-ENCODER-RU.md (кодер) |
-| док 12 | 12-MEMORY-POOLS-RU.md (память/пулы) |
-| док 15 / 21 | 15-EMULATOR-RU.md / 21-EMULATOR-BOOT-CHAIN-RU.md (эмулятор) |
-| доки 17–20 | 17-SAPP-BOOTLOADER-RU.md, 18-EXMCU-POWER-RU.md, 19-BRICK-RECOVERY-RU.md, 20-SAPP-AUDIT-RU.md (бут/SAPP) |
-| док 25 | 25-OPEN-GATE-TALL-CLEAN-RU.md (open gate) |
-| док 29 | 29-PDAF-ROW-LIMIT-DOSSIER-RU.md (PDAF) |
-| док 31 | 31-AF-NEURAL-RESEARCH-RU.md (AF) — [есть в этом репозитории](af-neural-research.ru.md) |
-| док 32 | 32-SAPP-FW-SIGNING-SERVICE-RU.md (SAPP/подпись fw) |
+| док 09 | [09-ENCODER-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/09-ENCODER-RU.md) (кодер) |
+| док 12 | [12-MEMORY-POOLS-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/12-MEMORY-POOLS-RU.md) (память/пулы) |
+| док 15 / 21 | [15-EMULATOR-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/15-EMULATOR-RU.md) / [21-EMULATOR-BOOT-CHAIN-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/21-EMULATOR-BOOT-CHAIN-RU.md) (эмулятор) |
+| доки 17–20 | [17-SAPP-BOOTLOADER-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/17-SAPP-BOOTLOADER-RU.md), [18-EXMCU-POWER-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/18-EXMCU-POWER-RU.md), [19-BRICK-RECOVERY-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/19-BRICK-RECOVERY-RU.md), [20-SAPP-AUDIT-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/20-SAPP-AUDIT-RU.md) (бут/SAPP) |
+| док 25 | [25-OPEN-GATE-TALL-CLEAN-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/25-OPEN-GATE-TALL-CLEAN-RU.md) (open gate) |
+| док 29 | [29-PDAF-ROW-LIMIT-DOSSIER-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/29-PDAF-ROW-LIMIT-DOSSIER-RU.md) (PDAF) |
+| док 31 | [31-AF-NEURAL-RESEARCH-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md) (AF) — [есть в этом репозитории](af-neural-research.ru.md) |
+| док 32 | [32-SAPP-FW-SIGNING-SERVICE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md) (SAPP/подпись fw) |

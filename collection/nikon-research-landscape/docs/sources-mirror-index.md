@@ -175,7 +175,7 @@ Evidence marker in the table: `[EXT-CAM]` — verified on hardware by the author
 | `cqkking_ricoh-gr4-4k-mod` | `pentax-ricoh` | a GR IV 4K mod (a relative of our ceiling problems) |
 | `cqkking_ricoh-gr4-ai-af-mod` | `pentax-ricoh` | a GR IV AI-AF mod* |
 | `cqkking_ricoh-gr4-hlg-mod` | `pentax-ricoh` | a GR IV HLG mod* |
-| `cskx097986_nikon-d5300-firmware-patch` | `nikon-re` | D5300: NEF compression choice + 'Bypass RAW corrections' (star-eater off, band 600→372); docs/pipeline.md dissects the RAW pipeline |
+| `cskx097986_nikon-d5300-firmware-patch` | `nikon-re` | D5300: NEF compression choice + 'Bypass RAW corrections' (star-eater off, band 600→372); [docs/pipeline.md](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/docs/pipeline.md) dissects the RAW pipeline |
 | `daqwankoenig_nikon-coolpix-research` | `coolpix` | the renamed/expanded p510-research: a 'goals per model' methodology |
 | `daqwankoenig_nikon-p510-research` | `coolpix` | COOLPIX P510 research (the predecessor of coolpix-research) |
 | `derrickyau9_--_Hasselblad-X2DII-ADB-Enable` | `hasselblad` | enabling ADB on the X2DII* |

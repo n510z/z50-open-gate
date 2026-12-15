@@ -5,7 +5,7 @@
 > Архивный документ. Первоисточник: Z:\proshivka\isledovania\2026-12-03-github-round (отчёт A3), 2026-12-03.
 
 Дата: 2026-12-03. Составил координатор по финальному отчёту агента A3
-(`isledovania\2026-12-03-github-round\a3-nikon-search\REPORT-RU.md`; артефакты: `data-top200-ru.md`
+([`isledovania\2026-12-03-github-round\a3-nikon-search\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md); артефакты: `data-top200-ru.md`
 — полная таблица топ-200, `new-and-updated.txt` — дифф, `raw/` — JSON и README, `scripts/` — воспроизводимость).
 Английская копия артефактов раунда: [../github-round-2026-12-03/](../github-round-2026-12-03/README.ru.md).
 
@@ -75,7 +75,7 @@
 - **nextz5-fw**: таблица битрейта Z5 = прямое указание, где искать таблицу битрейта Z50 (наши строки 20–23
   уже несут 180/150 — лестница 180→220→280 по Sony-рецептам из MD №1).
 - **`cskx097986/nikon-d5300-firmware-patch` [EXT-CAM]**: переключатель «Bypass RAW corrections» — star-eater off,
-  пол RAW 600→372, нейтрализация цвето-шейдинг-колец; `docs/pipeline.md` — **пошаговый разбор RAW-пайплайна
+  пол RAW 600→372, нейтрализация цвето-шейдинг-колец; [`docs/pipeline.md`](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/docs/pipeline.md) — **пошаговый разбор RAW-пайплайна
   с формулами** и как искать те же шаги в других камерах. Прямая методология для астро/качества EG1630
   (наш sedirk Z6 Modified22 — та же школа).
 - **`South-Bridge/z8-single-point-subject-detection`**: детекция субъекта в Single-point AF (движок в
@@ -140,7 +140,7 @@
   z5-qemu, abaeyens qemu-expeed, D780/D850-QEMU, zfc-patchkit, Z6ModKit, Fenestra-Z8-C311, YCX81 z8-qemu.
 - Параллельно по MD №1 качаются ArcaneLantern (9) и Sony/Sigma/Fuji (24) — итог в
   [arcanelantern-sony-2026-12-03.ru.md](arcanelantern-sony-2026-12-03.ru.md) §3 (оригинал
-  `2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md`).
+  [`2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md`](../../../workspace-archive/isledovania/2026-12-03-ARCANELANTERN-SONY-ITOGI-RU.md)).
 
 ## 8. Следующие шаги для Z50 (рекомендация координатора)
 
@@ -157,6 +157,6 @@
 6. Эмулятор: взять у z63-qemu TCG-плагины трассировки и правило «стоп VM при необслуживаемом доступе»;
    у zr-qemu — квалификацию записи для виртуального рекордера.
 
-Первичные источники: `a3-nikon-search\REPORT-RU.md` (полные таблицы, цитаты, ссылки), `data-top200-ru.md`,
+Первичные источники: [`a3-nikon-search\REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md) (полные таблицы, цитаты, ссылки), `data-top200-ru.md`,
 `new-and-updated.txt`, `raw/readmes/` — английские копии в
 [../github-round-2026-12-03/](../github-round-2026-12-03/README.ru.md).

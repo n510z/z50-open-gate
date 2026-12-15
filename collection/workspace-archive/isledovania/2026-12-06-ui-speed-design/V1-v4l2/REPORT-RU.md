@@ -590,9 +590,9 @@ static const struct v4l2_m2m_ops z50_m2m_ops = {
 - Драйвер (read-only): `Z:\proshivka\линукс\kernel\z50_h264_regs.c` (317), `z50_h264_regs.h` (81),
   `z50_h264_platform.c` (733), `Z:\proshivka\линукс\kernel\buildvm\h264-probe.sh`.
 - DT: `Z:\proshivka\линукс\out\h264-linux-sequence8\board.dts` (узел 63-70, пул 14-21).
-- Отчёты: `Z:\proshivka\isledovania\2026-12-06-dsp-status\ST1-h264-state\REPORT-RU.md` (ссылки на все
+- Отчёты: [`Z:\proshivka\isledovania\2026-12-06-dsp-status\ST1-h264-state\REPORT-RU.md`](../../2026-12-06-dsp-status/ST1-h264-state/REPORT-RU.md) (ссылки на все
   камерные логи `линукс\out\camera-runs\*`; успех 19:22 — first-picture-857fbbba.txt:48-77) и
-  `Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md` (протокол SDK/стока, L-слой, IRQ 78).
+  [`Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (протокол SDK/стока, L-слой, IRQ 78).
 - Userspace: `Z:\proshivka\линукс\out\linux-r102\src-desktop\lcd_video.py`.
 - Референс ядра (только Read): `Z:\proshivka\mv10\sources\hypoxic_GP2-linux-4.19.124\` —
   `drivers\media\Kconfig`, `drivers\media\v4l2-core\Kconfig`, `drivers\media\common\videobuf2\Kconfig`,

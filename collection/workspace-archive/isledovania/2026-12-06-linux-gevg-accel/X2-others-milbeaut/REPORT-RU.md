@@ -3,7 +3,7 @@
 Дата: 2026-12-06. Репозитории: `Z:\proshivka\mv10\sources\`. Метод: только локальные исходники, только чтение.
 Статусы: [из исходников] — прочитано в файлах; [из документации репо] — README/заметки самих репо; [оценка] — мой вывод из прочитанного; [гипотеза] — требует проверки.
 
-Наш контекст (для сравнения): Nikon Z50, EXPEED 6 = Socionext Milbeaut M-10V/SC2000A, 2×Cortex-A7 @400 МГц без FPU/NEON/L2; наш Linux 4.19, DTS bring-up содержит только память/GIC/timer (`Z:\proshivka\линукс\z50-bringup.dts:1-33`). GEVG, H.264-кодек (0x24070000), LCH (0x20144000), HDMI, звук, DMA не используются. Прежние итоги: `Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md` (разделы D1/D2/D4).
+Наш контекст (для сравнения): Nikon Z50, EXPEED 6 = Socionext Milbeaut M-10V/SC2000A, 2×Cortex-A7 @400 МГц без FPU/NEON/L2; наш Linux 4.19, DTS bring-up содержит только память/GIC/timer (`Z:\proshivka\линукс\z50-bringup.dts:1-33`). GEVG, H.264-кодек (0x24070000), LCH (0x20144000), HDMI, звук, DMA не используются. Прежние итоги: [`Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (разделы D1/D2/D4).
 
 ---
 
@@ -178,7 +178,7 @@
 | 4 | fbdev-каркас: 3 слоя, pan, vsync-completion, YYUV MAIN + ARGB OSD | `drivers/video/fbdev/socionext/disp8m-fb.c` (m10v_mono 4.4.15; строки 78-91 форматы) | GPL-2.0 | Высокая как шаблон API; регистры — M8M/mb86s27, сверять с нашими 0x20146xxx |
 | 5 | GR-канал: RGBA/area/expand/blend + IPCU-кадры | `drivers/video/fbdev/mlb_ipcu_fb.c` (m10v_mono/GR III) | GPL (Socionext/Linaro) | Высокая: тот же блок, что наш GR на SC2000A; вход — физадрес от RTOS = наш будущий видео-слой |
 | 6 | CMA-пул для кадров | `milbeaut_ricoh_GRIII_HM_defconfig:120-121` | GPL (конфиг) | Прямая: CONFIG_DMA_CMA=y, 16 МБ (или больше под 720×480×4 × N) |
-| 7 | Rootfs через RTOS (ipcublk) | `drivers/block/ipcu.c`, `drivers/sniipcu/`, `mailbox/f_ipcu.c`, uapi `ipcu_userland.h` (m10v_mono) | GPL | Средняя: нужно, если решим хранить данные у RTOS; иначе не трогать |
+| 7 | Rootfs через RTOS (ipcublk) | `drivers/block/ipcu.c`, `drivers/sniipcu/`, `mailbox/f_ipcu.c`, uapi [`ipcu_userland.h`](../../2026-11-24-socionext-lcd/a1-github/extracts/ipcu_userland.h) (m10v_mono) | GPL | Средняя: нужно, если решим хранить данные у RTOS; иначе не трогать |
 | 8 | Клок/питание: CLKSTOP(2=run)/RAM_PD/pm_domains | `drivers/clk/clk-m8m.c`, `drivers/reset/reset-exstop.c`, `arch/arm/mach-milbeaut/pm_domains.c` (m10v_mono) [GITHUB-M10V-...-RU.md:39-42,79-88] | GPL | Высокая методологически: то же трёхступенчатое оживление для LCH/HDMI/USB на Z50 (наши окна 0x0428xxxx) |
 | 9 | Runtime-фикс вендорского драйвера kprobe-модулем | scanfsec `hasselblad-x-unleashed` (uvc_ssp_guard/uvc_iso_recover) [GITHUB-HASSELBLAD-...-RU.md:67] | см. репо | Средняя: шаблон для нашего 4.19 без пересборки (проверить KPROBES) |
 | 10 | Splash до Linux (не критично) | `stubby-1.60.1` README.splash (`board_start_video`, BMPRLE8) | GPL | Низкая (у нас SAPP) |
@@ -223,7 +223,7 @@ Userspace/прошивочные хаки:
 - `stubby-1.60.1` — ls + README/README.crypto/README.splash;
 - `matnetik_m11-firmware-notes` — ls + README + ls docs;
 - `killsmm_m10v_multimedia_server` — ls include, grep phys/pitch в cif_stream.h/ipcu_stream.h;
-- обзорные заметки владельца: `GITHUB-M10V-ARMV7-2026-11-22-RU.md`, `GITHUB-HASSELBLAD-SJCAM-2026-11-22-RU.md` (прочитаны полностью); прежний отчёт `2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md` — по заголовкам и grep-цитатам (строки 17-194, 583-741).
+- обзорные заметки владельца: `GITHUB-M10V-ARMV7-2026-11-22-RU.md`, `GITHUB-HASSELBLAD-SJCAM-2026-11-22-RU.md` (прочитаны полностью); прежний отчёт [`2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) — по заголовкам и grep-цитатам (строки 17-194, 583-741).
 
 Шаблоны/паттерны, проверенные на отсутствие: GEVG в 5 деревьях (см. §2.1); XDMAC-узел в DTS M10V 4.19 (нет — только hdmac); fb/DRM в mainline-наборе (нет).
 

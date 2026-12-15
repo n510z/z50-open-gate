@@ -7,7 +7,7 @@
 ## Шаг 0. Подготовка [Исполнено]
 
 - Созданы `src/`, `out/`, этот журнал.
-- Прочитаны: FINAL-RU (G.4, A.1), S167-STATUS-RU.md, док 25-OPEN-GATE (0, 1, 6), `emu_watch.py`,
+- Прочитаны: FINAL-RU (G.4, A.1), [S167-STATUS-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/S167-STATUS-RU.md), док 25-OPEN-GATE (0, 1, 6), `emu_watch.py`,
   `emurec.py`, `z50_input.py`, `rec_ui_probe.py`, `boot_health.py`, `session_z50.py`, `boot_z50.py`,
   `recording_lab.load_image`, `make_og_rows.py`, `og_geometry.py`, `z50_addresses.py`.
 - Ключевые факты:

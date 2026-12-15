@@ -160,7 +160,7 @@ AFLENS/LENSSVC-задачах (адресного разбора Z50 ещё не
 - workspace: <workspace>\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md (этот документ), 2026-11-20.
 - workspace: <workspace>\mv10\sources\WonderLantern_wonder-lantern-z30\docs\af-tracking-research.md и `3d-tracking.md`.
 - workspace: <workspace>\mv10\sources\xtd1145_z6ii-fw-lab\AF_FINDINGS.md.
-- workspace: <workspace>\mv10\sources\cqkking_ricoh-gr4-ai-af-mod\{README.md,docs/FEAT_K3_AF_PORT.md}.
+- workspace: <workspace>\mv10\sources\cqkking_ricoh-gr4-ai-af-mod\{[README.md](README.md),docs/FEAT_K3_AF_PORT.md}.
 - workspace: <workspace>\mv10\sources\A2Sumie_NijiN.converters\docs\ez-reference\Z8_SONY_AF_ARCHITECTURE_STUDY.md.
 - workspace: <workspace>\mv10\sources\JKWTCN_z7ii-extensions.
 - workspace: <workspace>\emulator\reports\eg-atlas\57e834fac8f9.sqlite (атлас Z50 C2.60).

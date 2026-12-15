@@ -120,10 +120,10 @@ Nikon Z50 (C2.60): заказной чип Nikon «EXPEED 6» — 2×Cortex-A7 +
 
 | Дата | Артефакт | Что произошло |
 |---|---|---|
-| 2026-11-15 | `snapshot-2026-11/GITHUB-NIKON-2026-11-15.ru.md` | первый свод «nikon» |
-| 2026-11-20 | `snapshot-2026-11/GITHUB-NIKON-2026-11-20.ru.md` | свод; в зеркале ~120 папок |
-| 2026-11-22 | `snapshot-2026-11/github-top100-2026-11-22.txt` | топ-100 по updated; total_count=1898 |
-| 2026-12-03 | `docs/github-round-2026-12-03/` | топ-200 + org ArcaneLantern + Sony-экосистема; total_count=1998; скачано ~50 новых + 12 pull; в зеркале **247 позиций** |
+| 2026-11-15 | [`snapshot-2026-11/GITHUB-NIKON-2026-11-15.ru.md`](snapshot-2026-11/GITHUB-NIKON-2026-11-15.ru.md) | первый свод «nikon» |
+| 2026-11-20 | [`snapshot-2026-11/GITHUB-NIKON-2026-11-20.ru.md`](snapshot-2026-11/GITHUB-NIKON-2026-11-20.ru.md) | свод; в зеркале ~120 папок |
+| 2026-11-22 | [`snapshot-2026-11/github-top100-2026-11-22.txt`](snapshot-2026-11/github-top100-2026-11-22.txt) | топ-100 по updated; total_count=1898 |
+| 2026-12-03 | [`docs/github-round-2026-12-03/`](github-round-2026-12-03/) | топ-200 + org ArcaneLantern + Sony-экосистема; total_count=1998; скачано ~50 новых + 12 pull; в зеркале **247 позиций** |
 
 Диффы против этих снимков — способ находить «что нового»: `a3-new-and-updated.txt` (141 новое, 57 обновившихся за 2 недели).
 

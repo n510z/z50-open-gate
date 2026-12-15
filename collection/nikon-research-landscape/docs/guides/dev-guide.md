@@ -44,40 +44,40 @@ The `docs/` documents are summaries of already recorded project material. No new
 
 | Folder | What it is | Start reading |
 |---|---|---|
-| `emulator` | the QEMU Z50 emulator, S40–S144 firmware builders, the USB debugger, the NKA platform up to S145 | `AGENTS.md`, `docs/research/APPS-PLATFORM-RU.md`, `docs/research/S1xx-RU.md` |
+| `emulator` | the QEMU Z50 emulator, S40–S144 firmware builders, the USB debugger, the NKA platform up to S145 | `AGENTS.md`, [`docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md), `docs/research/S1xx-RU.md` |
 | `firewere` | firmware reconstruction into sources, kernel references | `docs/AI-NAVIGATION-RU.md`, `docs/TKERNEL2-MANUAL-RU.md`, `docs/ARM926-RU.md` |
 | `mv10` | the chip, external sources, Bluetooth, the NES-with-gamepad builds S146–S151 | this file |
-| `zf-research`, `z50-work` | early research | `zf-research/STAGE4-BUFFERS-HEVC-LIMITS-RU.md` |
+| `zf-research`, `z50-work` | early research | [`zf-research/STAGE4-BUFFERS-HEVC-LIMITS-RU.md`](../../../workspace-archive/zf-research/STAGE4-BUFFERS-HEVC-LIMITS-RU.md) |
 
 ### 3.2 `mv10`
 
 | Path | Contents |
 |---|---|
-| `docs/` | the topic reference (the table above) |
-| `REPORT-EXPEED6-HARDWARE-RU.md` | chip evidence, SYSCONF, boot code, cross-check against the M10V SDK ([EN](report-expeed6-hardware.md)) |
-| `GUIDE-NEW-FINDINGS-RU.md` | OpenVG, LUT, the encoder limit, Linux, tricks from other repos ([EN](guide-new-findings.md)) |
-| `ARM926-BT-LAB-RU.md` | the ARM926 bench, Bluetooth commands and events, stack bring-up ([EN](arm926-bt-lab.md)) |
-| `GAMEPAD-8BITDO-PRO2-RU.md` | the gamepad plan and stack dissection ([EN](gamepad-8bitdo-pro2.md)) |
-| `apps/README-RU.md` | the BTSCAN v2–v7 and NES S145–S151 experiment journal |
+| [`docs/`](../) | the topic reference (the table above) |
+| [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) | chip evidence, SYSCONF, boot code, cross-check against the M10V SDK ([EN](report-expeed6-hardware.md)) |
+| [`GUIDE-NEW-FINDINGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/GUIDE-NEW-FINDINGS-RU.md) | OpenVG, LUT, the encoder limit, Linux, tricks from other repos ([EN](guide-new-findings.md)) |
+| [`ARM926-BT-LAB-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/ARM926-BT-LAB-RU.md) | the ARM926 bench, Bluetooth commands and events, stack bring-up ([EN](arm926-bt-lab.md)) |
+| [`GAMEPAD-8BITDO-PRO2-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/GAMEPAD-8BITDO-PRO2-RU.md) | the gamepad plan and stack dissection ([EN](gamepad-8bitdo-pro2.md)) |
+| [`apps/README-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/README-RU.md) | the BTSCAN v2–v7 and NES S145–S151 experiment journal |
 | `apps/nes146/nes/` | NES sources; `bt/hidh926.c` — ARM926-side code, `bt/btpad.h` — the main-processor side |
 | `apps/build_*.py`, `apps/test_nes15x.py` | builders and benches |
 | `apps/out/nesNNN/SNAKE.NKA` | ready card files; the latest is `nes151` |
-| `evidence/` | IRQ tables, ARM926 command maps, boot listings; `camera/` — camera logs; `scripts/` — scripts |
+| [`evidence/`](../external-notes/evidence/) | IRQ tables, ARM926 command maps, boot listings; `camera/` — camera logs; [`scripts/`](../../scripts/) — scripts |
 | `notes/` | dissections of other projects: T-Kernel, zhaoo/m10v, Pentax and Theta |
-| `socionext-docs/` | Socionext PDFs and three surveys |
+| [`socionext-docs/`](../socionext-docs/) | Socionext PDFs and three surveys |
 | `sources/` | 33+ external repo clones (247 by 12-03 — see [../sources-mirror-index.md](../sources-mirror-index.md)) |
-| `tools/` | small scripts: SYSCONF, xref search, IRQ comparison |
+| [`tools/`](../../tools/) | small scripts: SYSCONF, xref search, IRQ comparison |
 
 ### 3.3 Where to go by task
 
 | Task | Document |
 |---|---|
-| Write an app | docs/07, then `emulator/docs/research/APPS-PLATFORM-RU.md` |
-| Call a kernel function | `firewere/docs/TKERNEL2-MANUAL-RU.md`, `TKERNEL-Z50-SVC-MAP-RU.md` |
-| Find a firmware function by purpose | `firewere/docs/AI-NAVIGATION-RU.md`, the `emulator/reports/eg-atlas` atlas |
-| Edit the video pipeline | docs/02, `emulator/docs/research/S125-RESEARCH-RU.md` |
-| Capture values from the live camera | docs/04, `emulator/tools/z50_usb/INSTRUCTION-RU.md` |
-| Bluetooth, Wi-Fi, networking | docs/05, `firewere/docs/ARM926-RU.md` |
+| Write an app | docs/07, then [`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md) |
+| Call a kernel function | [`firewere/docs/TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md), [`TKERNEL-Z50-SVC-MAP-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL-Z50-SVC-MAP-RU.md) |
+| Find a firmware function by purpose | [`firewere/docs/AI-NAVIGATION-RU.md`](../../../workspace-archive/firewere-docs/AI-NAVIGATION-RU.md), the [`emulator/reports/eg-atlas`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16/reports/eg-atlas) atlas |
+| Edit the video pipeline | docs/02, [`emulator/docs/research/S125-RESEARCH-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/S125-RESEARCH-RU.md) |
+| Capture values from the live camera | docs/04, [`emulator/tools/z50_usb/INSTRUCTION-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/z50_usb/INSTRUCTION-RU.md) |
+| Bluetooth, Wi-Fi, networking | docs/05, [`firewere/docs/ARM926-RU.md`](../../../workspace-archive/firewere-docs/ARM926-RU.md) |
 | Port a mod from the Z30 or Z5 | docs/06 §3, `sources/wonder-lantern-z30/docs/` |
 | Assess whether a feature is possible at all | docs/01 §8 |
 

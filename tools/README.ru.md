@@ -18,12 +18,12 @@
 | Папка | Файлов | Что | Результаты описаны в |
 |---|---|---|---|
 | [cube-fit/](cube-fit) | 6 | конвертер `.cube` → NKC2 (рабочая версия) | [docs/cube-fit.ru.md](../docs/cube-fit.ru.md) |
-| [live/](live/README.ru.md) | 47 | живые правки по USB: каскад `c2.py`, раскладка S149, PDAF-пробы, scout-скрипты, `analysis/` | [docs/open-gate-recipe.ru.md](../docs/open-gate-recipe.ru.md), [docs/pdaf-row-limit-dossier.ru.md](../docs/pdaf-row-limit-dossier.ru.md) |
+| [live/](live/README.ru.md) | 47 | живые правки по USB: каскад [`c2.py`](live/c2.py), раскладка S149, PDAF-пробы, scout-скрипты, [`analysis/`](live/analysis/) | [docs/open-gate-recipe.ru.md](../docs/open-gate-recipe.ru.md), [docs/pdaf-row-limit-dossier.ru.md](../docs/pdaf-row-limit-dossier.ru.md) |
 | [round2/](round2/README.ru.md) | 64 | серия 2026-12-03/04, под-исследования b1…b7: Unicorn/QEMU-геометрия open gate, подгонка LUT, отладка LUTLAB v28, «12 бит внутри» | [round2/README.ru.md](round2/README.ru.md) |
 | [sessions/](sessions/README.ru.md) | 231 | сборщики/анализаторы экспериментов S13…S144 (октябрь–ноябрь 2026): `build_open_gate_sNN*`, `build_diag_sNN*`, `verify_*` | [sessions/README.ru.md](sessions/README.ru.md) |
 | [z50_usb/](z50_usb/README.ru.md) | 52 | USB-хелперы живых инструментов: транспорт WPD/PTP, съёмки, анализ сетки/полос, карта кнопок | [z50_usb/README.ru.md](z50_usb/README.ru.md) |
 
-Оригинальные отчёты этой серии исследований собираются в `docs/archive/` (русский оригинал +
+Оригинальные отчёты этой серии исследований собираются в [`docs/archive/`](../docs/archive/) (русский оригинал +
 английский перевод); на момент публикации этого файла папка ещё наполняется — см. карту в корневом
 [README.ru.md](../README.ru.md).
 
@@ -44,10 +44,10 @@ python -I -B -X utf8 cube-fit/cube_fit_v2.py --all DIR --out OUTDIR --stock <LUT
 |---|---|
 | `cube_fit_v2.py` | **исправленный конвертер** — пользуйтесь только им |
 | `cube_fit.py` | исходная версия B5 (тесты проходят; для LUT < 33³ давал «пилу» — оставлен как документация и как библиотека, которую импортирует v2) |
-| `test_cube_fit.py` | 30 тестов подгонки |
-| `curves_14to8.py` | «14 бит внутри, 8 снаружи»: таблицы кодов/EV для STOCK/LOG10/LOG12/HASSEY, генератор `lut_builtin_hasselblad.h` |
+| [`test_cube_fit.py`](cube-fit/test_cube_fit.py) | 30 тестов подгонки |
+| `curves_14to8.py` | «14 бит внутри, 8 снаружи»: таблицы кодов/EV для STOCK/LOG10/LOG12/HASSEY, генератор [`lut_builtin_hasselblad.h`](../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b5-lut-fit/out/lut_builtin_hasselblad.h) |
 | `screen_log_lut.py` | обратные экран-таблицы LOG10/LOG12 (33 точки для `0x2014a000` + 256×u8 для софт-варианта) + симуляция |
-| `hasselblad.py` | кросс-матрица Nikon → Hasselblad X1D II/X2D из публичных DNG-данных |
+| [`hasselblad.py`](cube-fit/hasselblad.py) | кросс-матрица Nikon → Hasselblad X1D II/X2D из публичных DNG-данных |
 
 Зависимости: numpy (без scipy), Python 3.12. Требования `python -I -B`: не писать `__pycache__` и не
 читать его. Необязательный файл захвата `--stock` (`<LUTLAB.BIN>`) снимается со своей камеры
@@ -57,14 +57,14 @@ python -I -B -X utf8 cube-fit/cube_fit_v2.py --all DIR --out OUTDIR --stock <LUT
 
 | Файл | Что |
 |---|---|
-| `live_layout.py` | раскладка памяти S149 без прошивки (перенос пула `0x1B`, кольцо 40) — первый шаг рецепта OG |
-| `c2.py` | высокая геометрия: `c2.py b --ref1 0xF236B000 --d0a0 2 --start 26 --ch 2640 --pyr 660`; `restore` — откат |
-| `livecore.py` | транспорт USB (WPD-камера, чтение/запись слов, псевдонимы физических адресов) |
-| `profiles.py` | профили тракта для `c2.py` |
-| `og_geometry.py` | расчёт таблицы кандидатов геометрии (без камеры) |
-| `pdaf_start.py` | старт окна сенсора через таблицу S96 (старый способ; таблицу S96 не взводить вне старта записи — правило 9 из [docs/safety.ru.md](../docs/safety.ru.md)) |
-| `pdaf_range_probe.py` | пробник только для чтения (блок PdAf, списки PixelMappingServ; не запускался) |
-| `ring_test.py` | живой тест кольца 40 кадров вместо 60 |
+| [`live_layout.py`](live/live_layout.py) | раскладка памяти S149 без прошивки (перенос пула `0x1B`, кольцо 40) — первый шаг рецепта OG |
+| [`c2.py`](live/c2.py) | высокая геометрия: `c2.py b --ref1 0xF236B000 --d0a0 2 --start 26 --ch 2640 --pyr 660`; `restore` — откат |
+| [`livecore.py`](live/livecore.py) | транспорт USB (WPD-камера, чтение/запись слов, псевдонимы физических адресов) |
+| [`profiles.py`](live/profiles.py) | профили тракта для [`c2.py`](live/c2.py) |
+| [`og_geometry.py`](live/og_geometry.py) | расчёт таблицы кандидатов геометрии (без камеры) |
+| [`pdaf_start.py`](live/pdaf_start.py) | старт окна сенсора через таблицу S96 (старый способ; таблицу S96 не взводить вне старта записи — правило 9 из [docs/safety.ru.md](../docs/safety.ru.md)) |
+| [`pdaf_range_probe.py`](live/pdaf_range_probe.py) | пробник только для чтения (блок PdAf, списки PixelMappingServ; не запускался) |
+| [`ring_test.py`](live/ring_test.py) | живой тест кольца 40 кадров вместо 60 |
 
 Полная таблица всех 47 файлов (включая `analysis/` — расшивка швов, удаление PDAF-полосы, шум) —
 в [live/README.ru.md](live/README.ru.md).
@@ -92,7 +92,7 @@ python -I -B -X utf8 cube-fit/cube_fit_v2.py --all DIR --out OUTDIR --stock <LUT
 ## z50_usb/ — USB-хелперы живых инструментов
 
 52 файла: транспорт WPD/PTP (`z50_ptp.py`), сеансы съёмки и дампы регистров, анализ сетки/полос
-записанных клипов, скан карты кнопок. Используются скриптами `live/`; таблица —
+записанных клипов, скан карты кнопок. Используются скриптами [`live/`](live/); таблица —
 [z50_usb/README.ru.md](z50_usb/README.ru.md).
 
 ## round2/ — серия исследований 2026-12-03/04 (b1…b7)
@@ -126,7 +126,7 @@ b5 — подгонка `.cube` → NKC2; b6 — отладка LUTLAB v28 на 
   Из pip-пакетов встречаются: numpy, capstone, unicorn, keystone, Pillow, av, scipy, comtypes.
 - Честный статус: исторические исследовательские скрипты, сохранены как запись того, как был
   получен каждый результат; не сопровождаются. То, что проверено на камере / в QEMU / только на
-  стенде, зафиксировано в документах `docs/` (метки `[CAM]` / `[QEMU]` / `[UNI]` / `[STATIC]`).
+  стенде, зафиксировано в документах [`docs/`](../docs/) (метки `[CAM]` / `[QEMU]` / `[UNI]` / `[STATIC]`).
 
 ## Общее
 

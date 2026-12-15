@@ -20,7 +20,7 @@
    - в перспективе: чтение кастомных Picture Control / `.mipulut` / `.NCP`/`.NP3` прямо с SD-карты камерой и снятие ограничений на применение в видео/4K/Open Gate.
 
 > **Критическое ограничение безопасности:** НИКОГДА не трогать диск `E:\` (физическая SD-карта камеры пользователя). Все тесты SD делать только на одноразовых копиях `C:\tmp\sd-4gb.img` через `session_z50.sd_copy()`.  
-> **Инженерный стандарт (`Z:\proshivka\emulator\TZ-EMULATOR-RU.md`):** все новые аппаратные модели в QEMU — строго **opt-in** (`Z50_*`, с `hypothesis=1` в логах); никаких сфабрикованных `.MOV` и поддельных состояний RAM в «автономных» заявлениях; чётко различать автономный проход железа и диагностические вызовы.
+> **Инженерный стандарт ([`Z:\proshivka\emulator\TZ-EMULATOR-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/TZ-EMULATOR-RU.md)):** все новые аппаратные модели в QEMU — строго **opt-in** (`Z50_*`, с `hypothesis=1` в логах); никаких сфабрикованных `.MOV` и поддельных состояний RAM в «автономных» заявлениях; чётко различать автономный проход железа и диагностические вызовы.
 
 ---
 
@@ -120,7 +120,7 @@
 | **S172** | Автономная запись `.MOV` по физической кнопке `REC` | Следующий | Довести `0xc18c0609` (`movie_prep`) и каналы EXMCU 10/17 + H.264 IRQ 110 так, чтобы `z50_input.live_key(s, 'rec')` сам создавал `/DCIM/100NZ_50/DSC_0001.MOV` |
 | **S172b (бонус)** | Ускорение TCG в 2–3× из `abaeyens/qemu-expeed` | Исследовано | Портировать `idle-wfi.patch` / `spin-yield.patch` как opt-in (значительно ускорит загрузку, меню и `i-MENU` с ~12с до ~4с) |
 | **S173** | Улучшенный Open Gate (4K/5K с полной 100% матрицы) | Спроектировано (`01-OPEN-GATE-FULL-SENSOR-PLAN-RU.md`) | Снять ограничение ширины T2 (`0x20069e7c`) и режимов сенсора (на базе S144 `3216×2160` + таблиц readout IMX/EXPEED6 + M10V docs) и проверить в эмуляторе через `Z50_FINISH_CHAIN` и реальную запись `.MOV` |
-| **S174** | Real-LUT на камере + снятие ограничений Picture Control | Эмулятор готов (S170), патч прошивки в плане (`02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md`) | 1) Патч снятия лимита загрузки Picture Control с SD; 2) Загрузка `.mipulut` (3.5 КБ) прямо в регистры EXPEED 6 MIPU `0x20380b00..0x2038594c` перед 8-бит рендером/H.264 (проверить сначала в эмуляторе на live MMIO!) |
+| **S174** | Real-LUT на камере + снятие ограничений Picture Control | Эмулятор готов (S170), патч прошивки в плане ([`02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/docs/02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md)) | 1) Патч снятия лимита загрузки Picture Control с SD; 2) Загрузка `.mipulut` (3.5 КБ) прямо в регистры EXPEED 6 MIPU `0x20380b00..0x2038594c` перед 8-бит рендером/H.264 (проверить сначала в эмуляторе на live MMIO!) |
 
 ---
 
@@ -128,13 +128,13 @@
 
 ### 5.1. Документация и инженерные логи (`Z:\proshivka\open+lut\` и `Z:\proshivka\emulator\`)
 - **`Z:\proshivka\open+lut\06-FULL-STATE-AND-HANDOFF-RU.md`** — ЭТОТ файл (полная точка сохранения).
-- **`Z:\proshivka\open+lut\05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`** — подробнейший инженерный лог «что доказано ВЕРНО / что оказалось ЛОЖЬЮ / тупики» по S168–S170 (обязателен к чтению перед правками QEMU!).
+- **[`Z:\proshivka\open+lut\05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`](05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md)** — подробнейший инженерный лог «что доказано ВЕРНО / что оказалось ЛОЖЬЮ / тупики» по S168–S170 (обязателен к чтению перед правками QEMU!).
 - **`Z:\proshivka\open+lut\01-OPEN-GATE-FULL-SENSOR-PLAN-RU.md`** — план реализации улучшенного Open Gate (полная 100% матрица, 4K/5K, сравнение с Sony `ArcaneLantern` и M10V).
-- **`Z:\proshivka\open+lut\02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md`** — архитектура многобитных Real-LUT в EXPEED 6 MIPU (`0x20380000`), снятие ограничений Picture Control, результаты `LUT-Replica-Lab` (Hasselblad HNCS).
+- **[`Z:\proshivka\open+lut\02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/docs/02-REAL-LUTS-MULTIBIT-AND-PICCTRL-RU.md)** — архитектура многобитных Real-LUT в EXPEED 6 MIPU (`0x20380000`), снятие ограничений Picture Control, результаты `LUT-Replica-Lab` (Hasselblad HNCS).
 - **`Z:\proshivka\open+lut\03-EMULATOR-UPGRADE-REPORT-RU.md`** — отчёт по апгрейду эмулятора (S168).
-- **`Z:\proshivka\open+lut\04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md`** — выжимка по GitHub-репозиториям (Sony `ArcaneLantern`, Nikon, `mv10` sources/docs, §6 `abaeyens/qemu-expeed`, §7 `TIMESTICKING/LUT-Replica-Lab`).
-- **`Z:\proshivka\emulator\TZ-EMULATOR-RU.md`** — строгие правила и ТЗ эмулятора (opt-in, никакой фабрикации).
-- **`Z:\proshivka\emulator\S169-STATUS-RU.md`** и **`Z:\proshivka\emulator\S170-STATUS-RU.md`** — статусы и списки артефактов S169 и S170.
+- **[`Z:\proshivka\open+lut\04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md`](04-GITHUB-SONY-NIKON-AND-M10V-DIGEST-RU.md)** — выжимка по GitHub-репозиториям (Sony `ArcaneLantern`, Nikon, `mv10` sources/docs, §6 `abaeyens/qemu-expeed`, §7 `TIMESTICKING/LUT-Replica-Lab`).
+- **[`Z:\proshivka\emulator\TZ-EMULATOR-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/TZ-EMULATOR-RU.md)** — строгие правила и ТЗ эмулятора (opt-in, никакой фабрикации).
+- **[`Z:\proshivka\emulator\S169-STATUS-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/S169-STATUS-RU.md)** и **[`Z:\proshivka\emulator\S170-STATUS-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/S170-STATUS-RU.md)** — статусы и списки артефактов S169 и S170.
 - **`Z:\proshivka\emulator\reports\s169-evidence\`** — 4 PNG + 3 валидных `.MOV` (сток 1080p, сток 4K, Open Gate S144 3216×2160).
 - **`Z:\proshivka\emulator\reports\s170-evidence\`** — `01-liveview-hncs-15bit-mipu.png`, `02-imenu-real-after-12s.png`, `hncs_z50.mipulut`.
 
@@ -210,7 +210,7 @@
 3. Продолжить S171 с точного места остановки:
    - Дизассемблировать `0x1008cc00` (парсер теневого банка `0xc292c933` после `0xa0`, `rxmap=13..22,2a..2e`) и `0x100844b0..0x10084560` в `Z:\proshivka\emulator\firmware\extracted\z50-eg-stock.bin`, чтобы найти байт готовности `0xa0` для `0xb0`.
    - Добавить в `Z50_EXMCU_LV_START_ACK=1` (`prepare_z50.py` ~строка 1006): корректный статус `0xa0` + ответ на `ch10 cmd=11 (0x0b)` (`rx[8]=0x0c`, эхо `tx[24]` при `chk=2`) + `ch13 cmd=5 len=12` (`rx[8]=0x85`).
-   - Пересобрать `python Z:\proshivka\emulator\emulator\rebuild_fast.py` и запустить `python C:\tmp\s171_probe_startlv.py` → подтвердить автономные `pwr=4`, `osd=1`, `LV_RUNNING=4`, `lv_lock=0`, затем `i-MENU` и трассировку `REC` → прогнать все 15 наборов тестов → оформить `S171-STATUS-RU.md` и обновить `05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`.
+   - Пересобрать `python Z:\proshivka\emulator\emulator\rebuild_fast.py` и запустить `python C:\tmp\s171_probe_startlv.py` → подтвердить автономные `pwr=4`, `osd=1`, `LV_RUNNING=4`, `lv_lock=0`, затем `i-MENU` и трассировку `REC` → прогнать все 15 наборов тестов → оформить `S171-STATUS-RU.md` и обновить [`05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`](05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md).
 
 ---
 
@@ -600,7 +600,7 @@
 
 ## S173 — покадровые ISP-прерывания (Z50_PPC_FRAME_MODEL) и замер камеры (2026-12-12)
 
-- Источник: docs/EMULATOR-COVERAGE-2026-12-11-RU.md, п.1; камера S92 (цикл банка 0: 0x21, 0x08, 0x10, 0x40 за кадр); qemu-expeed expeed6_sif.c (Z6II).
+- Источник: [docs/EMULATOR-COVERAGE-2026-12-11-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/EMULATOR-COVERAGE-2026-12-11-RU.md), п.1; камера S92 (цикл банка 0: 0x21, 0x08, 0x10, 0x40 за кадр); qemu-expeed expeed6_sif.c (Z6II).
 - prepare_z50.py: opt-in `Z50_PPC_FRAME_MODEL=1` (4 фронта банка 0 за кадр, шаг period/4), `Z50_PPC_FRAME_BANK7=1` (bank7 бит0), `Z50_PPC_FRAME_SDES=1` (0x20065508|=3 → IRQ92, только при 0x20065504&0xc000). Все строки hypothesis=1. Бэкап prepare_z50.py.bak-s173, diff s173-tools/display-s173.diff. QEMU 37f548a4…; run_tests 837, без новых падений (4F/4E как до).
 - Камера (USB, S70R, видео-LV, reports/usb-captures/20261211-225535-139367): lv_lock 0xc182c8dc = 0; разрешения банков = эмулятор; реестр SDES тот же (IRQ92/93 → 0x10109303); SDES блок 1 работает: 0x20065504 = 0xc000, 0x2006550c = 0xf3, 0x20065428 = 0x00ffffff; блок 0 и IRQ89–91 не используются. GIC 0x2c001xxx через S70R не читается (убран из профиля lv-state).
 - Результат эмулятора: IRQ94 впервые идёт каждый кадр (ISR 0x10116b3e и декодер 0x101165e0 ≥200 за 20 с), но StartLV остаётся на шаге 0x12, lv_lock → 1 на ~22–26 с, режим 0xc18c05fb = 2 (фото-LV), event_flags[1] = 0. IRQ92 не срабатывает: прошивка в эмуляторе пишет в 0x20065504 режим 0 (на камере 0xc000).

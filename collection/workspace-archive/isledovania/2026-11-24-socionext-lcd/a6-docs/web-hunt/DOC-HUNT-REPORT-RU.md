@@ -1,8 +1,8 @@
 # Охотник за документами — ФИНАЛЬНЫЙ ОТЧЁТ (Nikon Z50 / Socionext Milbeaut M10V)
 
 Дата: 2026-11-24 … 2026-11-25. Папка: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a6-docs\web-hunt\`.
-Журнал выполнения (3 срыва по лимиту модели, пометки «возобновлён») сохранён: `notes\DOC-HUNT-REPORT-journal-appendix.md`.
-Сводка координатора по ранним результатам: `DOC-HUNT-FINAL-RU.md` (не менялся) и `Z:\proshivka\mv10\docs\47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md` §4 / §Г от 25.11.
+Журнал выполнения (3 срыва по лимиту модели, пометки «возобновлён») сохранён: [`notes\DOC-HUNT-REPORT-journal-appendix.md`](notes/DOC-HUNT-REPORT-journal-appendix.md).
+Сводка координатора по ранним результатам: [`DOC-HUNT-FINAL-RU.md`](DOC-HUNT-FINAL-RU.md) (не менялся) и [`Z:\proshivka\mv10\docs\47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md) §4 / §Г от 25.11.
 
 **Итог в одну строку:** список сайтов даташитов и регистров M10V не дал, но дал три вещи плотнее: (1) полный открытый
 архив журналов Fujitsu **FIND** (Wayback) и **FSTJ** — включая спецвыпуск FSTJ 49-1 (2013) с **двумя англоязычными
@@ -25,18 +25,18 @@ Milbeaut M-6**); (2) учебный стек Xilinx/AMD по ISP (Gamma LUT, Dem
 | 6 | Научные API: Crossref / OpenAlex / CORE / Unpaywall / Semantic Scholar | **[П] работают**, кроме S2 (429 оба дня) | `api\crossref_query_milbeaut.json` (0), `api\openalex_search_milbeaut.json` (6 fulltext), `api\core_search_milbeaut.json` (0), Unpaywall по DOI (closed), `api\openalex_title_search_milbeaut.json` | — | По «Milbeaut» в библиографиях почти пусто: 2 японские статьи Fujitsu-2012 (CiNii, закрытые; их английские двойники найдены в FSTJ 49-1 — п. 4) и ITEJ-2016 (была у координатора). Вывод: Milbeaut живёт в журналах производителей, а не в индексах |
 | 7 | `ovt.com` (OmniVision) | корень 200; **не изучался** | — | — | Лакуна (§6): сенсор Z50 — не OmniVision; app notes OVT отложены |
 | 8 | Infineon: **даташет CX3** (прямая ссылка из задания) | **[П] жив, без регистрации** | **`pdf\infineon-cx3-cyusb306x-mipi-csi2-to-usb3-bridge-datasheet.pdf`** (431 287 Б, 52 стр., текст есть) | **D 4, E 4** | CYUSB306X: MIPI CSI-2 Rx (v1.01) 4 полосы × 1 Гбит/с (3065) / 2 полосы (3064), CCI (I²C-конфигурация сенсора), RAW8/10/12/14, YUV422/444, RGB888/666/565; USB 3.0 PHY 5 Гбит/с (PIPE 3.0), 32 эндпоинта; **ARM926EJ-S 200 МГц**; I²C/SPI/UART/I²S; **разделы электрики MIPI D-PHY и тактирования** — готовый справочник приёма CSI-2. Запасной путь «сенсор→USB3 наружу» |
-| 9 | Infineon: **страница продукта CX3** | **[П] жив** | `pages\infineon-cx3-product-page.md` | **E 3** | Семейство CYUSB3064/65; заявлен SDK с примерами прошивок FX3 для CX3 — вход к п. 10 |
-| 10 | Infineon: **страница FX3 SDK** | **[П] жив**; загрузка — **за логином myInfineon** (`softwaretools.infineon.com/tools/com.ifx.tb.tool.ezusbfx3sdk`) — **не обходилась** | `pages\infineon-fx3-sdk-page.md` | **E 4** | Состав SDK задокументирован на странице: **FX3 Programmer's Manual, FX3 API Guide**, релиз-ноты, troubleshooting, **UVC-примеры с сенсорами Aptina и OmniVision для CX3**, **GPIF II Master example**, Arm GNU toolchain + Eclipse, CyUSB для Windows/Linux/macOS — ровно наш «запасной путь»: чужая прошивка UVC-моста MIPI→USB3 |
+| 9 | Infineon: **страница продукта CX3** | **[П] жив** | [`pages\infineon-cx3-product-page.md`](pages/infineon-cx3-product-page.md) | **E 3** | Семейство CYUSB3064/65; заявлен SDK с примерами прошивок FX3 для CX3 — вход к п. 10 |
+| 10 | Infineon: **страница FX3 SDK** | **[П] жив**; загрузка — **за логином myInfineon** (`softwaretools.infineon.com/tools/com.ifx.tb.tool.ezusbfx3sdk`) — **не обходилась** | [`pages\infineon-fx3-sdk-page.md`](pages/infineon-fx3-sdk-page.md) | **E 4** | Состав SDK задокументирован на странице: **FX3 Programmer's Manual, FX3 API Guide**, релиз-ноты, troubleshooting, **UVC-примеры с сенсорами Aptina и OmniVision для CX3**, **GPIF II Master example**, Arm GNU toolchain + Eclipse, CyUSB для Windows/Linux/macOS — ровно наш «запасной путь»: чужая прошивка UVC-моста MIPI→USB3 |
 | 11 | Infineon: `infineon.com/search#q=Socionext`, community.infineon.com | не доведено: `#q=` на сервер не передаётся; Khoros-форум — JS | — | — | Лакуна (§6). Кандидат на ручной запрос в браузере |
-| 12 | `e-consystems.com` | **[П] жив**, не WordPress (REST отдаёт главную) | `pages\econ-socionext-cameras.md`; sitemap-выжимка `api\sitemap_econsystems.*` (1 968 URL) | **E 2** | «Socionext is the ISP partner of e-con Systems»: их USB3-камеры (See3CAM) на ISP Socionext с его Bayer-алгоритмами, HDR, демозаикой, денойзом; актуальна фактически одна модель (See3CAM_CU27). Пресс-релиз про RDK «Cypress CX3 + Socionext ISP + 2× Sony» — 404 на живом сайте и **не архивирован** (`api\wayback_available_econ_cx3_socionext_pr.json`). Milbeaut/EdgeTuring на сайте нет (по sitemap) |
+| 12 | `e-consystems.com` | **[П] жив**, не WordPress (REST отдаёт главную) | [`pages\econ-socionext-cameras.md`](pages/econ-socionext-cameras.md); sitemap-выжимка `api\sitemap_econsystems.*` (1 968 URL) | **E 2** | «Socionext is the ISP partner of e-con Systems»: их USB3-камеры (See3CAM) на ISP Socionext с его Bayer-алгоритмами, HDR, демозаикой, денойзом; актуальна фактически одна модель (See3CAM_CU27). Пресс-релиз про RDK «Cypress CX3 + Socionext ISP + 2× Sony» — 404 на живом сайте и **не архивирован** (`api\wayback_available_econ_cx3_socionext_pr.json`). Milbeaut/EdgeTuring на сайте нет (по sitemap) |
 | 13 | Fujitsu: `global.fujitsu` / `fujitsu.com` | **[П] живой домен 429** с этой сети; всё взято из **Wayback** | — | — | Прямые запросы не велись, обход не пытался |
 | 14 | Fujitsu: **Wayback `fujitsu.com*`** (по заданию) | **[П] главный источник находок** | FIND: 17 PDF в `pdf\fujitsu-FIND-*.pdf` (5,3 МБ); индексы `api\fujitsu_FIND_19-24_index.*`, `api\fujitsu_FIND_jp_only_index.*`; FSTJ: 10 PDF в `pdf\fujitsu-FSTJ-vol49-1-2013-paper*.pdf`; карта `api\cdx_wwwfujitsu_fstj_archives.json` (931 PDF, тома 33–56) | **F 4, D 3, C 2, B 1** | Журнал **FIND** (`edevice.fujitsu.com/fj/MARCOM/find/…`, тома 18–24, до 2007): 268 англ. статей скачано во Temp, 17 отобрано — Millennia-2/2Mobile/3 (линия FR70→FR80, REALOS/µITRON), MB86V00/01 (ARM7TDMI), обзоры LVDS/subLVDS-макросов. Журнал **FSTJ** (`www.fujitsu.com/global/documents/about/resources/publications/fstj/archives/volNN-M/paperXX.pdf`): спецвыпуск 49-1 «Image Processing LSIs» — п. 4–5; Milbeaut в FSTJ после 49-1 больше не встречается |
-| 15 | Fujitsu FIND выпуски 20–30 | **[П]**: томов 25–30 не существует в архиве (обрыв на 24-2/24-3, 2006–2007) | аннотации: `notes\fujitsu-FIND-19-24-annotations-RU.md`; выжимка FSTJ: `notes\fujitsu-FSTJ-49-1-Milbeaut-RU.md` | F/C/D | FIND закончился до M-5/M-6; продолжение линейки — в FSTJ (найдено) и у Socionext (ранее выжато) |
+| 15 | Fujitsu FIND выпуски 20–30 | **[П]**: томов 25–30 не существует в архиве (обрыв на 24-2/24-3, 2006–2007) | аннотации: [`notes\fujitsu-FIND-19-24-annotations-RU.md`](notes/fujitsu-FIND-19-24-annotations-RU.md); выжимка FSTJ: [`notes\fujitsu-FSTJ-49-1-Milbeaut-RU.md`](notes/fujitsu-FSTJ-49-1-Milbeaut-RU.md) | F/C/D | FIND закончился до M-5/M-6; продолжение линейки — в FSTJ (найдено) и у Socionext (ранее выжато) |
 | 16 | `manuals.plus/deep-search?query=Milbeaut` | 403 (координатор); повторно не пробовал | — | — | Лакуна (§6) |
 | 17 | NXP: AUT-N1807 (FTF 2016) PDF | **скачан координатором** (дубль не делался) | `pdf\nxp-ftf2016-AUT-N1807-camera-processing-for-ADAS.pdf` (4 641 228 Б; текст есть) | **C 3** | Учебный материал «назначение→архитектура→программирование ISP» на чужом SoC (S32V234); корень community.nxp.com — 403 |
 | 18 | Stanford `cs231m/lecture-11-camera-isp.pdf` | **скачан координатором** | `pdf\stanford-cs231m-lecture-11-camera-isp.pdf` (15 730 787 Б; текст есть) | **C 3** | Классика: оптика → CDS → WB → демозаика → γ → сжатие; вводный учебник ISP |
 | 19 | `static.sched.com/…/ISP-presentation.pdf` (OSS NA 2020) | **скачан координатором** | `pdf\ossna2020-ISP-presentation.pdf` (1 340 949 Б; текст есть) | **C 4, B 2** | Helen Koike (Collabora): оформление драйвера ISP в Linux (media-controller/V4L2, rkisp1, libcamera) — методология для нашего Linux 6.1 |
-| 20 | `edn.com/author/socionext/` | **[П] с этой сети timeout**; получено удалёнными читалками | выжимка: `pages\edn-milbeaut-articles-notes.md` | **F 1** | Обе «статьи» о Milbeaut (23.12 и 15.12.2016) — пресс-релизы: MB86S27 + алгоритмы FotoNation, EIS 60 к/с. Автор — WP user 7522; REST сайта жив, но наша сеть режет (следы `pages\edn_wp_*.HTTP0.bin`) |
+| 20 | `edn.com/author/socionext/` | **[П] с этой сети timeout**; получено удалёнными читалками | выжимка: [`pages\edn-milbeaut-articles-notes.md`](pages/edn-milbeaut-articles-notes.md) | **F 1** | Обе «статьи» о Milbeaut (23.12 и 15.12.2016) — пресс-релизы: MB86S27 + алгоритмы FotoNation, EIS 60 к/с. Автор — WP user 7522; REST сайта жив, но наша сеть режет (следы `pages\edn_wp_*.HTTP0.bin`) |
 | 21 | `web.archive.org` (как инструмент) | **[П]** — центральный метод | `api\cdx_*.json` (21 запрос), `api\_cdx_batch_status.tsv` | — | См. §2 |
 
 Дубль-контроль: перед копированием проверялось наличие в `mv10\socionext-docs\downloads\`, `…\pdf\` и в своей папке; статья FIND 24-1 про MB91680 из Wayback оказалась **текстуально идентична** имеющейся (21 709 симв., совпадение 1.0) и не копировалась.
@@ -65,7 +65,7 @@ Milbeaut M-6**); (2) учебный стек Xilinx/AMD по ISP (Gamma LUT, Dem
 
 ## 3. ТОП-10 находок для Z50
 
-1. **`pdf\fujitsu-FSTJ-vol49-1-2013-paper02.pdf`** — Endo, «Milbeaut ISP for Digital Cameras» (= ResearchGate 290606607). Ближайший публичный предок блок-схемы M10V: два ARM «главный+подчинённый», OSD control, D-LCD/LCD/HDMI, PWM, AD, PWC, RTC, UDC, CSIO, DMAC; H.264 1080p30; DDR3. Правка к прежнему выводу: **MB91696AM — полноценный камерный SoC Milbeaut M-6**, а не «MCU-класс» (`notes\fujitsu-FSTJ-49-1-Milbeaut-RU.md`).
+1. **`pdf\fujitsu-FSTJ-vol49-1-2013-paper02.pdf`** — Endo, «Milbeaut ISP for Digital Cameras» (= ResearchGate 290606607). Ближайший публичный предок блок-схемы M10V: два ARM «главный+подчинённый», OSD control, D-LCD/LCD/HDMI, PWM, AD, PWC, RTC, UDC, CSIO, DMAC; H.264 1080p30; DDR3. Правка к прежнему выводу: **MB91696AM — полноценный камерный SoC Milbeaut M-6**, а не «MCU-класс» ([`notes\fujitsu-FSTJ-49-1-Milbeaut-RU.md`](notes/fujitsu-FSTJ-49-1-Milbeaut-RU.md)).
 2. **`pdf\fujitsu-FSTJ-vol49-1-2013-paper03.pdf`** — Komatsu и др., «Milbeaut … for Mobile Phones» (MBG046): MIPI CSI-2 на входе, YUV-выход на хост, JPEG, ARM-модуль; родословная мобильной линии 2003→2012.
 3. **`pdf\fujitsu-FSTJ-vol49-1-2013-paper08.pdf`** — платформа **MB86S62**: Cortex-A8 + Linux/Android BSP, HAL для ISP/дисплея, дисплей 24-бит RGB **и** MIPI DSI — архитектурный предок SC2000/M10V под Linux.
 4. **`pdf\fujitsu-FSTJ-vol49-1-2013-paper18.pdf`** — низкое потребление image-LSI: Multi-Vdd, всегда-включённые домены (прерывания/клоки) без SRAM на пониженном напряжении, power gating с двумя типами ключей — понятийный аппарат для CHIPTOP/EXSTOP-подобных регистров Z50.
@@ -73,7 +73,7 @@ Milbeaut M-6**); (2) учебный стек Xilinx/AMD по ISP (Gamma LUT, Dem
 6. **`pdf\stanford-2019-vasilyev-phd-thesis-spatially-programmable-ISP.pdf`** — открытая (CC BY-NC) диссертация = расширенная версия MICRO-2016: структура ISP-конвейера, таксономия ASIC/DSP/CGRA, метрики энергии/площади.
 7. **`pdf\infineon-cx3-cyusb306x-mipi-csi2-to-usb3-bridge-datasheet.pdf`** — электрика MIPI D-PHY, тайминги CSI-2, USB3 PIPE 3.0, ARM926EJ-S; мост «видео наружу» без нашего USB3-стека.
 8. **`api\amd_docs_selected_ids.tsv`** — верифицированные ID документов AMD/Xilinx: UG1085 (DWC3), PG285 Gamma LUT, PG286 Demosaic, PG231 VPS, PG278 Frame Buffer R/W, PG016 VTC, PG243 Video Mixer, PG232/260/202/435/436 MIPI, PG432 ISP — открытый «учебник» под задачи LUT/open-gate/дисплей.
-9. **`pages\fujitsu-milbeaut-product-page-2011-wayback.md`** — страница Fujitsu (2011): «MB91696AM represents the sixth generation of the Milbeaut» — второе независимое подтверждение нумерации поколений.
+9. **[`pages\fujitsu-milbeaut-product-page-2011-wayback.md`](pages/fujitsu-milbeaut-product-page-2011-wayback.md)** — страница Fujitsu (2011): «MB91696AM represents the sixth generation of the Milbeaut» — второе независимое подтверждение нумерации поколений.
 10. **`pdf\kagafei-europe_milbeaut-factsheet_6_12.pdf`** — состояние IP Milbeaut на 12.2016 (9-е поколение, 300 Мпикс/с@55 нм, MIPI ×1,5 Гбит/с) — привязка поколения к эпохе M10V.
 
 ## 4. Что недоступно / за стеной (куда запросить при желании)
@@ -92,15 +92,15 @@ Milbeaut M-6**); (2) учебный стек Xilinx/AMD по ISP (Gamma LUT, Dem
 
 | Скрипт | Запускался | Результат |
 |---|---|---|
-| `whcommon.py` | импортируется всеми | работает; лог `api\fetch-log.jsonl`; правки: вывод под cp866-консоль, пауза 1.1 с/хост, ≤2 попытки |
-| `fetch.py` | ~30 URL | работает (OpenAlex, Infineon, AMD, e-con, KAGA…); ответы об ошибках сохраняет как `pages\*.HTTP<код>` |
-| `wp_inventory.py` | 10+ прогонов | работает; баг пагинации (`page=1`→`per_page=100`) найден и исправлен по ходу |
-| `cdx_query.py` | 2 запроса | работает; вывод поправлен под CDX-массивы |
-| `cdx_batch.py` (новый) | 21 запрос (3 батча) | работает; журнал `api\_cdx_batch_status.tsv` |
-| `sitemap_grep.py` | 2 сайта | работает (robots.txt → sitemap → grep) |
-| `pdf2txt.py` | 30+ PDF | работает (PyMuPDF; fallback `pdftotext` задействован вручную) |
-| `wayback_batch.py` (новый) | ~700 скачиваний | работает; уроки: латентность Wayback 13–25 с; повтор отказавших URL запрещён в скрипте |
-| `find_index_jp.py` (новый) | 1 прогон | работает (индекс 182 яп. текстов) |
+| [`whcommon.py`](tools/whcommon.py) | импортируется всеми | работает; лог `api\fetch-log.jsonl`; правки: вывод под cp866-консоль, пауза 1.1 с/хост, ≤2 попытки |
+| [`fetch.py`](tools/fetch.py) | ~30 URL | работает (OpenAlex, Infineon, AMD, e-con, KAGA…); ответы об ошибках сохраняет как `pages\*.HTTP<код>` |
+| [`wp_inventory.py`](tools/wp_inventory.py) | 10+ прогонов | работает; баг пагинации (`page=1`→`per_page=100`) найден и исправлен по ходу |
+| [`cdx_query.py`](tools/cdx_query.py) | 2 запроса | работает; вывод поправлен под CDX-массивы |
+| [`cdx_batch.py`](tools/cdx_batch.py) (новый) | 21 запрос (3 батча) | работает; журнал `api\_cdx_batch_status.tsv` |
+| [`sitemap_grep.py`](tools/sitemap_grep.py) | 2 сайта | работает (robots.txt → sitemap → grep) |
+| [`pdf2txt.py`](tools/pdf2txt.py) | 30+ PDF | работает (PyMuPDF; fallback `pdftotext` задействован вручную) |
+| [`wayback_batch.py`](tools/wayback_batch.py) (новый) | ~700 скачиваний | работает; уроки: латентность Wayback 13–25 с; повтор отказавших URL запрещён в скрипте |
+| [`find_index_jp.py`](tools/find_index_jp.py) (новый) | 1 прогон | работает (индекс 182 яп. текстов) |
 
 Нарушение вежливости (зафиксировано честно): при перезапуске работников 10 отказавших URL японских FIND были повторены до 8 раз вместо ≤2 — скрипт тогда пропускал только скачанные файлы; после обнаружения правило «отказавшие не повторяются» внесено в `wayback_batch.py`.
 
@@ -119,5 +119,5 @@ Milbeaut M-6**); (2) учебный стек Xilinx/AMD по ISP (Gamma LUT, Dem
 - `pdf\` — 38 PDF (FIND 17, FSTJ 10, Vasilyev 1, CX3 1, KAGA FEI 2, координаторские 6, сопутствующие 1), тексты: `pdf\txt\` (38).
 - `pages\` — 18 файлов (выжимки страниц и следы ошибок HTTP).
 - `api\` — 89 файлов (CDX-выгрузки, WP-инвентари, ответы научных API, индексы FIND EN/JP, каталог спецвыпусков FSTJ, выборка AMD ID, журнал обращений `fetch-log.jsonl`).
-- `notes\` — `fujitsu-FIND-19-24-annotations-RU.md`, `fujitsu-FSTJ-49-1-Milbeaut-RU.md`, `DOC-HUNT-REPORT-journal-appendix.md` (журнал шагов с пометками «возобновлён»).
+- `notes\` — [`fujitsu-FIND-19-24-annotations-RU.md`](notes/fujitsu-FIND-19-24-annotations-RU.md), [`fujitsu-FSTJ-49-1-Milbeaut-RU.md`](notes/fujitsu-FSTJ-49-1-Milbeaut-RU.md), [`DOC-HUNT-REPORT-journal-appendix.md`](notes/DOC-HUNT-REPORT-journal-appendix.md) (журнал шагов с пометками «возобновлён»).
 - `tools\` — 9 скриптов (см. §5).

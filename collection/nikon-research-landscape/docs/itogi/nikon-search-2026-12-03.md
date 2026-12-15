@@ -5,7 +5,7 @@
 > Archival document. Original: Z:\proshivka\isledovania\2026-12-03-github-round (the A3 report), 2026-12-03.
 
 Date: 2026-12-03. Compiled by the coordinator from the final report of agent A3
-(`isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md`; artifacts: `data-top200-ru.md`
+([`isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md); artifacts: `data-top200-ru.md`
 — the full top-200 table, `new-and-updated.txt` — the diff, `raw/` — JSON and READMEs, `scripts/` — reproducibility).
 English copy of the round artifacts: [../github-round-2026-12-03/](../github-round-2026-12-03/README.md).
 
@@ -75,7 +75,7 @@ Markers: **[EXT-CAM]** verified by the authors on hardware (their words), **[STA
 - **nextz5-fw**: the Z5 bitrate table directly points at where to look for the Z50 bitrate table (our rows
   20–23 already carry 180/150 — a 180→220→280 ladder by the Sony recipes of MD #1).
 - **`cskx097986/nikon-d5300-firmware-patch` [EXT-CAM]**: a "Bypass RAW corrections" switch — star-eater off,
-  the RAW band 600→372, neutralized color-shading rings; `docs/pipeline.md` — **a step-by-step dissection of
+  the RAW band 600→372, neutralized color-shading rings; [`docs/pipeline.md`](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/docs/pipeline.md) — **a step-by-step dissection of
   the RAW pipeline with formulas** and how to find the same steps in other cameras. Direct methodology for
   EG1630 astro/quality work (our sedirk Z6 Modified22 is the same school).
 - **`South-Bridge/z8-single-point-subject-detection`**: subject detection in Single-point AF (the engine is
@@ -158,5 +158,5 @@ Markers: **[EXT-CAM]** verified by the authors on hardware (their words), **[STA
 6. Emulator: take the TCG tracing plugins and the "stop the VM on unhandled access" rule from z63-qemu;
    take the recording qualification from zr-qemu.
 
-Primary sources: `a3-nikon-search/REPORT-RU.md` (full tables, quotes, links), `data-top200-ru.md`,
+Primary sources: [`a3-nikon-search/REPORT-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/REPORT-RU.md) (full tables, quotes, links), `data-top200-ru.md`,
 `new-and-updated.txt`, `raw/readmes/` — English copies under [../github-round-2026-12-03/](../github-round-2026-12-03/README.md).

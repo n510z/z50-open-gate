@@ -6,14 +6,14 @@
 
 Date: 2026-11-25 (early morning). Compiled by the coordinator from the round agents' reports
 (the workspace folder `isledovania/2026-11-24-socionext-lcd`). Linux-LCD is split out separately:
-`2026-11-25-LINUX-Z50-ITOGI-RU.md`. Full primary sources: `mv10/docs/47` (ecosystem/open
+[`2026-11-25-LINUX-Z50-ITOGI-RU.md`](../../../workspace-archive/isledovania/2026-11-25-LINUX-Z50-ITOGI-RU.md). Full primary sources: `mv10/docs/47` (ecosystem/open
 gate/emulator), `docs\49` (similar processors), the agent reports in their folders.
 
 ---
 
 ## A. Open gate and video resolutions (agent A2b, completed)
 
-The full plan: `a2b-opengate/notes/OPEN-GATE-PLAN-RU.md` (85 KB, final). The verified extract:
+The full plan: [`a2b-opengate/notes/OPEN-GATE-PLAN-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a2b-opengate/notes/OPEN-GATE-PLAN-RU.md) (85 KB, final). The verified extract:
 
 ### What is proven
 - **The Z50 video ceiling has already been reached on camera [CAM]: 3840×2560 (3:2) at 23.98/25 fps** (live RAM
@@ -48,7 +48,7 @@ The full plan: `a2b-opengate/notes/OPEN-GATE-PLAN-RU.md` (85 KB, final). The ver
 - **Nothing was flashed to the camera.** Deployment: the patch is a stub for a future EG module; the full
   path — ideas 1+2+3 of the plan §6 (pipeline geometry + bitrates ≥170/140 + the menu by the S136 recipe).
 
-## А-add. The A1 finale (ecosystem, 11-25): `a1-github/FINAL-RU.md` (27 KB)
+## А-add. The A1 finale (ecosystem, 11-25): [`a1-github/FINAL-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a1-github/FINAL-RU.md) (27 KB)
 
 - **Downloaded in total: 70 folders into sources (191 total), 36 Socionext PDFs (~47 MB), 25 web articles,
   an EXPEED 7 die shot.**
@@ -70,7 +70,7 @@ The full plan: `a2b-opengate/notes/OPEN-GATE-PLAN-RU.md` (85 KB, final). The ver
 
 ## Б. The emulator and the "video recorder" (agent A2a, completed)
 
-The final report: `a2-emulator/notes/FINAL-RU.md` (v4).
+The final report: [`a2-emulator/notes/FINAL-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a2-emulator/notes/FINAL-RU.md) (v4).
 
 ### Works (verified, including by the coordinator)
 - **Capturing the real QEMU screen to MP4**: `a2-emulator/src/emu_watch.py` + `main/emu-video/emurec.py`;
@@ -114,7 +114,7 @@ the full level 3.
 
 ## В. The Socionext/Milbeaut ecosystem on GitHub (agent A1; interim data — see the finale in А-add above)
 
-Interim report: `a1-github/INTERIM-RU.md` (91 KB, as of 18:37).
+Interim report: [`a1-github/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a1-github/INTERIM-RU.md) (91 KB, as of 18:37).
 
 ### Downloaded (186 folders in `mv10/sources` at that point, +69 in the round)
 - **Nikon EXPEED 6**: `WonderLantern_z7-qemu` (a 0x20140000–0x2014C000 model with the same block layout as
@@ -128,11 +128,11 @@ Interim report: `a1-github/INTERIM-RU.md` (91 KB, as of 18:37).
   preview/overlays — a sample of drawing on screen; a tree without checkout), `Nielk74_ricoh-gr3-doom`,
   `radium-wang_ricoh-gr4-firmware-analysis…`, `yunhyok_pentax-k3iii…` ("verified Socionext UART source"),
   GR IV mods: XPanUnlock (a readout-window change — a relative of open gate), hlg-mod, GRKit-LUTSmith.
-- **Content dissection (after the resumption)**: notes `notes/snip-D1/D2D3/E1.md`, `web/ricoh_oss.md`
+- **Content dissection (after the resumption)**: notes `notes/snip-D1/D2D3/E1.md`, [`web/ricoh_oss.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a1-github/web/ricoh_oss.md)
   (the Ricoh GPL portal — GR IIIx/GR IV/K-3 III kernel versions), **the full display register map**
-  `LCD-JDS DISP-REGMAP-FOR-Z50-RU.md` (see the Linux results §4), `notes/regmap-sec8.md` (a revision per
+  [`LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a1-github/LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md) (see the Linux results §4), [`notes/regmap-sec8.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a1-github/notes/regmap-sec8.md) (a revision per
   z7-qemu: EXPEED 6 = M-10V; +0x100 on OUT = the IFS mode).
-- **Datasheets (35 PDFs in `a1-github/datasheets/`, with a `DATASHEETS-RU.md`)**: Socionext_Milbeaut_Final_2015,
+- **Datasheets (35 PDFs in `a1-github/datasheets/`, with a [`DATASHEETS-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a1-github/datasheets/DATASHEETS-RU.md))**: Socionext_Milbeaut_Final_2015,
   M6M2/M7M flyers, 360_OmniView(+AppNote), MB86M24/25/26 (+Product/Low-delay Spec), FS_SC2M50_AD04-00117,
   SC2002-M11S-Factsheet, MB86M30 factsheet ×2, MB86M31 flyer, LSI-Line-up 2020, PlatformSoC_Catalog,
   a 2017 booklet, AD04-00078/85/86/87/129, SC1501A/SC1502A (8K demodulators), GP1/MB86S27/SC2M50
@@ -143,13 +143,13 @@ Interim report: `a1-github/INTERIM-RU.md` (91 KB, as of 18:37).
   GRKit, OpenGoPro, PHDK, nikon-firmware-tools; the RdWing/Fenestra branches not cloned.
 
 ## Г. Documents and articles (agent A6, COMPLETED; the final report
-`a6-docs/web-hunt/DOC-HUNT-REPORT-RU.md`, 26.6 KB, the step journal
-`notes/DOC-HUNT-REPORT-journal-appendix.md`; 38 PDFs + 38 texts total, 18 extracts, 89 API dumps)
+[`a6-docs/web-hunt/DOC-HUNT-REPORT-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a6-docs/web-hunt/DOC-HUNT-REPORT-RU.md), 26.6 KB, the step journal
+[`notes/DOC-HUNT-REPORT-journal-appendix.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a6-docs/web-hunt/notes/DOC-HUNT-REPORT-journal-appendix.md); 38 PDFs + 38 texts total, 18 extracts, 89 API dumps)
 
 ### Found and downloaded (36 PDFs in `a6-docs/web-hunt/pdf/`, texts in `pdf/txt/`)
 - **THE MAIN THING: Fujitsu FSTJ vol.49-1 (Jan. 2013), the special issue "Image Processing LSIs"** — 12
   articles from the Wayback cache (the live fujitsu.com = 429). Russian digest:
-  `notes/fujitsu-FSTJ-49-1-Milbeaut-RU.md`. Paper02 "Milbeaut ISP for Digital Cameras" (Kentaro Endo) —
+  [`notes/fujitsu-FSTJ-49-1-Milbeaut-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a6-docs/web-hunt/notes/fujitsu-FSTJ-49-1-Milbeaut-RU.md). Paper02 "Milbeaut ISP for Digital Cameras" (Kentaro Endo) —
   **the very "ResearchGate 290606607"**: the MB91696AM (M-6): 65 nm, **two ARMs** (a main CPU + a
   coprocessor — a direct explanation of our AMP scheme), 288 MHz, 216 Mpix/s, the first Milbeaut with
   H.264 1080p30, DDR2/DDR3, USB2.0+HDMI+SD, FBGA-385. The block diagram is the nearest public ancestor of
@@ -160,7 +160,7 @@ Interim report: `a1-github/INTERIM-RU.md` (91 KB, as of 18:37).
 - Earlier by the coordinator: the SC2000 (M10V) PR and product brief, ITEJ 70(1) 2016 (the Socionext BU,
   Japanese), OSS NA 2020 (ISP drivers), Stanford cs231m, an NXP FTF ADAS talk, the Milbeaut Facebook page
   from KAGA FEI Europe.
-- e-con Systems: pages saved (`pages/econ-socionext-cameras.md`), the RDK with CX3+Milbeaut is absent from
+- e-con Systems: pages saved ([`pages/econ-socionext-cameras.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a6-docs/web-hunt/pages/econ-socionext-cameras.md)), the RDK with CX3+Milbeaut is absent from
   the archive — low value. docs.amd.com: runs on Fluid Topics (`api/amd_khub_maps.json`, 17 MB — a
   documentation map; searching "m10v" gives nothing specific). KAGA FEI Europe: no Socionext techniques
   ("No products found"). ResearchGate/IEEE/manuals.plus — 403; BCM2835 — 404/503; linux-sunxi (A20/V3s) — 521.
@@ -172,7 +172,7 @@ Interim report: `a1-github/INTERIM-RU.md` (91 KB, as of 18:37).
   (CGRA vs SIMD).
 - **The FIND journal (volumes 18–24) is entirely in the Wayback** (4202 PDFs in the domain): 17 selected
   articles + annotations downloaded
-  (`notes/fujitsu-FIND-19-24-annotations-RU.md`) — the FR70/FR80/Millennia lineage and two LVDS/subLVDS
+  ([`notes/fujitsu-FIND-19-24-annotations-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a6-docs/web-hunt/notes/fujitsu-FIND-19-24-annotations-RU.md)) — the FR70/FR80/Millennia lineage and two LVDS/subLVDS
   textbooks (24-1e-1, 23-2e-1) — a dictionary of M10V sensor inputs.
 - From FSTJ 49-1 additionally: paper03 = **Milbeaut Mobile MBG046** (MIPI CSI-2 → YUV to the host); paper08 =
   the **MB86S62** platform (Cortex-A8, a Linux/Android BSP, an ISP/display HAL, RGB + MIPI DSI — a direct
@@ -199,7 +199,7 @@ No public register specification of M10V/SC2000A exists. The working substitute 
 
 ## Д. Similar processors as a "block dictionary" (the coordinator, on the owner's idea)
 
-The full report: `mv10/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`. The essence:
+The full report: [`mv10/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md). The essence:
 
 - **Official Socionext drivers are already on disk** (`sources/hypoxic_GP2-linux-4.19.124`):
   GPIO = PDR (+ a mask in the upper 16 bits)/DDR +0x100/EPCR +0x200/PUDER +0x300/PUDCR +0x400 — exactly Z50;
@@ -233,7 +233,7 @@ The full report: `mv10/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`. The essence
 
 - **Completed with final reports:** A2b (open gate), A2a (emulator), A3 (LCD power).
 - **A6 (documents) finished 11-25 with a final report** (see §Г).
-- **Also finished 11-25 with final reports:** A5 (display: `a5-lcd-controller/INTERIM-RU.md` §0–19 — a PWM
+- **Also finished 11-25 with final reports:** A5 (display: [`a5-lcd-controller/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) §0–19 — a PWM
   driver of channels per the stock code (a ROM table at 0x11D133D4), a 22-pin pixel-bus table, an HDMI
   enabling plan (domains 0x04281038 b17 / 0x04281040 b13 parked — hence the hanging reads), a "frames over
   USB" plan (F_ECM+CONFIGFS to r48), the QEMU test closed statically: the model does not read INTF/the strobe

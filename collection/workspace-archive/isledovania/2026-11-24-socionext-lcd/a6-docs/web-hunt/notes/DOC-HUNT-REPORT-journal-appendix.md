@@ -105,12 +105,12 @@
 
 | Инструмент | Чем проверен | Итог |
 |---|---|---|
-| `tools\pdf2txt.py` | `pdf\socionext-pr2017055-m10v.pdf` → Temp | работает: PyMuPDF, 2 стр., 3 762 симв. (у `pdftotext` координатора — 4 260 байт с `-layout`, расхождение только в пробелах) |
-| `tools\fetch.py` | `api.openalex.org/works?search=Milbeaut` | работает: HTTP 200, 83 248 байт → `api\openalex_search_milbeaut.json` |
-| `tools\cdx_query.py` | CDX `fujitsu.com` + `milbeaut` | работает: HTTP 200, 0 строк (результат подлинный, см. шаг 2) |
-| `tools\sitemap_grep.py` | `e-consystems.com/robots.txt` → sitemap.xml | работает: 1 968 URL, 177 по маске milbeaut/socionext/edgeturing/mipi/isp |
-| `tools\wp_inventory.py` | `e-consystems.com` (`/wp-json`, `?rest_route=`) | работает как детектор: сайт **не WordPress** (REST отдаёт главную HTML, `X-WP-Total` нет) |
-| `tools\whcommon.py` | импортируется всеми | работает |
+| [`tools\pdf2txt.py`](../tools/pdf2txt.py) | `pdf\socionext-pr2017055-m10v.pdf` → Temp | работает: PyMuPDF, 2 стр., 3 762 симв. (у `pdftotext` координатора — 4 260 байт с `-layout`, расхождение только в пробелах) |
+| [`tools\fetch.py`](../tools/fetch.py) | `api.openalex.org/works?search=Milbeaut` | работает: HTTP 200, 83 248 байт → `api\openalex_search_milbeaut.json` |
+| [`tools\cdx_query.py`](../tools/cdx_query.py) | CDX `fujitsu.com` + `milbeaut` | работает: HTTP 200, 0 строк (результат подлинный, см. шаг 2) |
+| [`tools\sitemap_grep.py`](../tools/sitemap_grep.py) | `e-consystems.com/robots.txt` → sitemap.xml | работает: 1 968 URL, 177 по маске milbeaut/socionext/edgeturing/mipi/isp |
+| [`tools\wp_inventory.py`](../tools/wp_inventory.py) | `e-consystems.com` (`/wp-json`, `?rest_route=`) | работает как детектор: сайт **не WordPress** (REST отдаёт главную HTML, `X-WP-Total` нет) |
+| [`tools\whcommon.py`](../tools/whcommon.py) | импортируется всеми | работает |
 
 Правки по ходу: (1) docstring → сырые строки (был SyntaxWarning); (2) консоль здесь декодирует вывод как **cp866**, а не UTF-8 — `setup_stdout()` переключён на OEM, сообщения инструментов сделаны ASCII; (3) строки CDX приходят **массивами**, а не словарями — исправлен вывод сводок.
 Добавлены: `tools\cdx_batch.py` (последовательная серия CDX-запросов), `tools\wayback_batch.py` (пакетное скачивание из Wayback).
@@ -160,19 +160,19 @@ FIND в архиве: тома **18–24** (2001–2007), англ. выпуск
    Millennia-2Mobile»**, 20-2 (MB91301 ×9), 20-3 (DSC-процессор), 22-3 (MB86V00/01), статьи про FR-V
    (MB93093, MB93461, FR-V Media Solution), статья 24-1 с 24 упоминаниями LVDS. Разбор и отбор — следующий шаг.
 5. **EDN**: с этой машины недостижим (timeout), получено через удалённую читалку; обе «статьы» —
-   пресс-релизы; выжимка: `pages\edn-milbeaut-articles-notes.md`.
+   пресс-релизы; выжимка: [`pages\edn-milbeaut-articles-notes.md`](../pages/edn-milbeaut-articles-notes.md).
 6. Инструменты: все 6 проверены исполнением и работают; добавлены `tools\cdx_batch.py`, `tools\wayback_batch.py`.
 
 ### Шаг 4 — Fujitsu FIND: отбор и аннотации готовы [П]
 - Аннотации 17 отобранных статей (о чём / что даёт для линейки Milbeaut / класс A–G):
-  **`notes\fujitsu-FIND-19-24-annotations-RU.md`**. Файлы: `pdf\fujitsu-FIND-*.pdf` (17 шт., 5,3 МБ), тексты `pdf\txt\`.
+  **[`notes\fujitsu-FIND-19-24-annotations-RU.md`](fujitsu-FIND-19-24-annotations-RU.md)**. Файлы: `pdf\fujitsu-FIND-*.pdf` (17 шт., 5,3 МБ), тексты `pdf\txt\`.
 - Статья 24-1 про MB91680 из Wayback **текстуально идентична** имеющейся (8 стр., 21 709 симв., совпадение 1.0) — не дублировалась.
 - Новое для lineage: параллельная DSC-линейка **Millennia** (MB9118x → MB9138x, FR 66–96 МГц, REALOS/µITRON3.0),
   мобильная MB86V00/01 (ARM7TDMI), ядро **FR70** у Millennia-2Mobile против **FR80** у Milbeaut M-4;
   ОС Fujitsu: REALOS (µITRON), axLinux и «стандартный Linux» на FR450 (MMU).
 - Проверено grep по всем 268 англ. текстам: **нет** MIPI / C-PHY / D-PHY / SLVS / T-Kernel / IPCU, номеров MB91683, MB91585/86, MB91696;
   регистровых карт Milbeaut/Millennia нет.
-- Только-японские выпуски: скачано 182 из 192 (индекс `api\fujitsu_FIND_jp_only_index.md`); **Milbeaut там тоже нет**
+- Только-японские выпуски: скачано 182 из 192 (индекс [`api\fujitsu_FIND_jp_only_index.md`](../api/fujitsu_FIND_jp_only_index.md)); **Milbeaut там тоже нет**
   (зацепки — автомобильные чипы с FR80, FR60-микроконтроллер MB91302A-010 с μITRON в ПЗУ, японские оригиналы про MB86S01/MB86571).
 - Томов FIND 25–30 в Wayback по этому пути нет (архив обрывается на 24-2/24-3, 2006–2007).
 - **Нарушение моего же правила вежливости:** 10 отказавших URL японских выпусков были повторены перезапущенными
@@ -202,11 +202,11 @@ FIND в архиве: тома **18–24** (2001–2007), англ. выпуск
 - Файлы: `pdf\fujitsu-FSTJ-vol49-1-2013-paper{00,01,02,03,08,09,15,16,17,18}.pdf` (+ `pdf\txt\`).
 
 ### Шаг 6 — FSTJ дочитан, прочие источники [П]
-- Выжимка спецвыпуска: **`notes\fujitsu-FSTJ-49-1-Milbeaut-RU.md`** (M-6: два ARM «главный+подчинённый», OSD control, D-LCD/HDMI/PWM/AD/PWC;
+- Выжимка спецвыпуска: **[`notes\fujitsu-FSTJ-49-1-Milbeaut-RU.md`](fujitsu-FSTJ-49-1-Milbeaut-RU.md)** (M-6: два ARM «главный+подчинённый», OSD control, D-LCD/HDMI/PWM/AD/PWC;
   Milbeaut Mobile MBG046 с MIPI CSI-2 → YUV; платформа MB86S62: Cortex-A8 + Linux/Android BSP; низкопотребляющая методология Multi-Vdd/power gating).
 - FSTJ: 931 PDF томов 33–56 в Wayback; единственный image-спецвыпуск — 49-1. Каталог тем: `api\fujitsu_FSTJ_special_issues_toc.txt`.
 - Страница продукта Fujitsu (Wayback, 26.09.2011): «MB91696AM represents the sixth generation of the Milbeaut» —
-  `pages\fujitsu-milbeaut-product-page-2011-wayback.md`. Даташитов там нет.
+  [`pages\fujitsu-milbeaut-product-page-2011-wayback.md`](../pages/fujitsu-milbeaut-product-page-2011-wayback.md). Даташитов там нет.
 - **MICRO-2016** (Vasilyev и др.): сама статья за paywall (IEEE/ACM); открытая расширенная версия — **диссертация**
   `pdf\stanford-2019-vasilyev-phd-thesis-spatially-programmable-ISP.pdf` (Stanford, 2019, CC BY-NC 3.0, 132 стр.) — учебная (CGRA против SIMD для ISP), к Milbeaut отношения не имеет (упоминает его 1 раз как пример ASIC).
 - **KAGA FEI Europe**: REST API открыт, но поиск для неавторизованных отключён (0 даже на существующее слово), список медиа неполный
@@ -216,7 +216,7 @@ FIND в архиве: тома **18–24** (2001–2007), англ. выпуск
 
 ### Шаг 7 — **возобновлён 3-й раз** (лимит использования модели). Статус [П]
 - e-con Systems закрыт: «Socionext is the ISP partner of e-con Systems», на странице одна модель (See3CAM_CU27);
-  пресс-релиз про RDK «CX3 + Socionext ISP» на живом сайте 404, в Wayback не архивирован (`api\wayback_available_econ_cx3_socionext_pr.json`). Страница: `pages\econ-socionext-cameras.md`.
+  пресс-релиз про RDK «CX3 + Socionext ISP» на живом сайте 404, в Wayback не архивирован (`api\wayback_available_econ_cx3_socionext_pr.json`). Страница: [`pages\econ-socionext-cameras.md`](../pages/econ-socionext-cameras.md).
 - docs.amd.com: эндпоинт поиска Fluid Topics `/api/khub/spot-search` даёт 404, но **карта каталога
   `/api/khub/maps` открыта** — выгрузка 17 МБ сохранена: `api\amd_khub_maps.json` (разбор — следующий шаг).
 - Infineon: даташет CX3 по прямой ссылке из задания **доступен без регистрации** (HEAD: HTTP 200, application/pdf, 431 287 Б) — скачивание следующим шагом.

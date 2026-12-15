@@ -6,7 +6,7 @@ SHA-256 `57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1`.
 `src/scan_lit.py`, `src/tools.py`, `src/blscan.py`), [U] Unicorn родного кода
 (`src/emu_builder.py`, `src/diff_runs.py`; логи в `out/`), [Г] гипотеза, [Ч] чужое заявление.
 Источник сравнения — RESEARCH.md Z6ModKit (Z6 II C1.62/C1.70). Скрипты Z6ModKit не
-запускались. Промежуточные шаги — `INTERIM-RU.md`.
+запускались. Промежуточные шаги — [`INTERIM-RU.md`](INTERIM-RU.md).
 
 ## 1. Ориентиры Z6 II → Z50
 
@@ -130,6 +130,6 @@ ctx+0x964 в ОЗУ** (аналог `job+7CC` Z6 II): вся обвязка — 
 - `src/scan_lit.py`, `src/tools.py`, `src/blscan.py` — статические сканеры.
 - `src/emu_builder.py`, `src/diff_runs.py` — Unicorn-прогоны.
 - `out/emu_builder_runs.txt`, `out/diff_flag_0_1.txt` — логи [U].
-- `INTERIM-RU.md` — пошаговый лог.
+- [`INTERIM-RU.md`](INTERIM-RU.md) — пошаговый лог.
 - Локальные копии: `C:\tmp\z50-r2\work\b7\` (образ + `sdk/`: im_iip*.h, im_r2y.h,
   im_disp.h, f_hdmi_tx14.c).

@@ -4,8 +4,8 @@
 
 > Archival document. Original: Z:\proshivka\mv10\docs\11-LUT-LOG-PLUGINS-RU.md, 2026-11-15.
 
-Tags (the tags of the original are given in Latin form): Evidence classes — as in ../DEV-GUIDE-RU.md (the document itself carries no legend): [CAM] — verified on the camera; [STATIC] — static analysis of the stock image and the atlas; [CODE] — findings from the disassembled firmware code; [UNI] — executed in Unicorn on the stock image code; [HYP] — hypothesis; [EMU] — executed in an emulator (Unicorn with stubs); [CALC] — calculation; [CAM, per operator] — verified on the camera, as reported by the operator.
-Date: 2026-11-15. Evidence classes — as in `../DEV-GUIDE-RU.md`. Everything new here is a static analysis of the stock C2.60 image (`emulator/firmware/extracted/z50-eg-stock.bin`) and of the atlas; **nothing was executed on the camera or in the emulator**.
+Tags (the tags of the original are given in Latin form): Evidence classes — as in [../DEV-GUIDE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (the document itself carries no legend): [CAM] — verified on the camera; [STATIC] — static analysis of the stock image and the atlas; [CODE] — findings from the disassembled firmware code; [UNI] — executed in Unicorn on the stock image code; [HYP] — hypothesis; [EMU] — executed in an emulator (Unicorn with stubs); [CALC] — calculation; [CAM, per operator] — verified on the camera, as reported by the operator.
+Date: 2026-11-15. Evidence classes — as in [`../DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md). Everything new here is a static analysis of the stock C2.60 image (`emulator/firmware/extracted/z50-eg-stock.bin`) and of the atlas; **nothing was executed on the camera or in the emulator**.
 
 ## 1. Short answers
 

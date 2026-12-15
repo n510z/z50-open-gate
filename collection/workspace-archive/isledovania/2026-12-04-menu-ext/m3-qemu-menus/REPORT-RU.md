@@ -32,8 +32,8 @@
 папки main, `TEST-LOG-*.txt`, `_doc47/48`, сводные 25.11). Ближайшие первоисточники:
 - `emulator\emulator\z50_input.py` (шапка, опыт 16.11 [S]): «whether a UI reacts depends on the UI
   running (it does not yet)»;
-- `mv10\docs\15-EMULATOR-RU.md` §7.3 [S]: «Реакцию интерфейса проверить нельзя, пока он не запущен»;
-- сводка 25.11 `2026-11-25-OSTALNYE-OTKRYTIYA-ITOGI-RU.md` §Б [S]: «REC экран не меняет».
+- [`mv10\docs\15-EMULATOR-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/15-EMULATOR-RU.md) §7.3 [S]: «Реакцию интерфейса проверить нельзя, пока он не запущен»;
+- сводка 25.11 [`2026-11-25-OSTALNYE-OTKRYTIYA-ITOGI-RU.md`](../../2026-11-25-OSTALNYE-OTKRYTIYA-ITOGI-RU.md) §Б [S]: «REC экран не меняет».
 
 **Проверка сейчас [Q]: по сути заметка верна** — кнопка MENU (и стрелки, OK, диски, касание) меню
 не открывает: кадр после `key menu` побайтно совпадает с кадром до (sha256 `e6d69245d3c08364`,
@@ -128,14 +128,14 @@
 
 | прогон | файл | что видно |
 |---|---|---|
-| 2 | `frames\r2-s01-baseline-blink.png` | экран видеорежима: диалог «Error. Turn camera off and then on again.» (180°), перечёркнутый REC, «M», [s--m--], 0.0, мигающий «Err», «без объектива», батарея |
-| 2 | `frames\r2-s02-after-menu-key.png` | побайтно тот же кадр (sha256 совпадает) — меню не открылось |
-| 2 | `frames\r2-s04-after-tap.png`, `r2-s05-after-dial.png` | касание и диск: изменений нет (только мерцание «Err») |
-| 4 | `frames\r4-d01-after-direct-open.png` | после прямого `OPEN_MENU(0xc1833138,1)`: меню НЕ нарисовано (482 px мерцания «Err»), объект APPMENU инициализирован |
-| 5 | `frames\r5-c01-after-mode-switch.png` | обход mode:=2 (APPPLAY): кадр без изменений |
-| 5 | `frames\r5-c02-after-menu-key.png` | MENU в режиме APPPLAY: кадр без изменений |
-| 6 | `frames\r6-c01-after-mode-switch.png` | обход mode:=1 (APPMENU): кадр без изменений |
-| 6 | `frames\r6-c02-after-menu-key.png` | MENU при текущем APPMENU: кадр без изменений (читал глазами: тот же диалог ошибки) |
+| 2 | [`frames\r2-s01-baseline-blink.png`](frames/r2-s01-baseline-blink.png) | экран видеорежима: диалог «Error. Turn camera off and then on again.» (180°), перечёркнутый REC, «M», [s--m--], 0.0, мигающий «Err», «без объектива», батарея |
+| 2 | [`frames\r2-s02-after-menu-key.png`](frames/r2-s02-after-menu-key.png) | побайтно тот же кадр (sha256 совпадает) — меню не открылось |
+| 2 | [`frames\r2-s04-after-tap.png`](frames/r2-s04-after-tap.png), [`r2-s05-after-dial.png`](frames/r2-s05-after-dial.png) | касание и диск: изменений нет (только мерцание «Err») |
+| 4 | [`frames\r4-d01-after-direct-open.png`](frames/r4-d01-after-direct-open.png) | после прямого `OPEN_MENU(0xc1833138,1)`: меню НЕ нарисовано (482 px мерцания «Err»), объект APPMENU инициализирован |
+| 5 | [`frames\r5-c01-after-mode-switch.png`](frames/r5-c01-after-mode-switch.png) | обход mode:=2 (APPPLAY): кадр без изменений |
+| 5 | [`frames\r5-c02-after-menu-key.png`](frames/r5-c02-after-menu-key.png) | MENU в режиме APPPLAY: кадр без изменений |
+| 6 | [`frames\r6-c01-after-mode-switch.png`](frames/r6-c01-after-mode-switch.png) | обход mode:=1 (APPMENU): кадр без изменений |
+| 6 | [`frames\r6-c02-after-menu-key.png`](frames/r6-c02-after-menu-key.png) | MENU при текущем APPMENU: кадр без изменений (читал глазами: тот же диалог ошибки) |
 
 ## 10. Расхождения эмулятор ↔ камера (меню)
 

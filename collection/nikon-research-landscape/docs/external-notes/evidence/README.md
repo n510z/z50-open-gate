@@ -30,7 +30,7 @@ Contents:
 | [z50-openvg-egl-entry-table.txt](https://github.com/n510z/z50-firmware-re/blob/main/evidence/z50-openvg-egl-entry-table.txt) | the OpenVG/VGU name→function table (111 entries) | [STATIC] |
 
 The scripts of this repository that were previously used to produce the tables here are in
-the `evidence-scripts/` folder; the discussion of "what follows from them" is in
+the [`evidence-scripts/`](../evidence-scripts/) folder; the discussion of "what follows from them" is in
 [z50-firmware-re/docs/evidence-tables](https://github.com/n510z/z50-firmware-re/blob/main/docs/evidence-tables.md).
 
 ## Provenance

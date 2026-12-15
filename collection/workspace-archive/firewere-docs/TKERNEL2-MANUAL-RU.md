@@ -3,7 +3,7 @@
 Дата: 2026-11-10. Это главный документ по ОС камеры. Он сводит в одно место:
 официальные исходники T-Kernel 2.02.00 (`third_party/tkernel_2`), спецификации
 TRON Forum (скачаны в `third_party/tron_forum`, см. §15), T2EX и факты,
-снятые с образа Z50 (`TKERNEL-Z50-SVC-MAP-RU.md`).
+снятые с образа Z50 ([`TKERNEL-Z50-SVC-MAP-RU.md`](TKERNEL-Z50-SVC-MAP-RU.md)).
 
 Дополнен 2026-11-13: разобрана вся библиотека `third_party/tron_forum` (300
 текстов PDF, список — `third_party/tron_forum/COVERAGE-2026-11-12.md`). Добавлены
@@ -19,7 +19,7 @@ TRON Forum (скачаны в `third_party/tron_forum`, см. §15), T2EX и ф�
 
 > **Правило №1.** Семантику вызовов берите из спецификаций. **Номера**
 > системных вызовов, раскладку структур и адреса берите только из
-> `TKERNEL-Z50-SVC-MAP-RU.md`. Ядро Z50 нумерует вызовы не так, как T-Kernel 2.0.
+> [`TKERNEL-Z50-SVC-MAP-RU.md`](TKERNEL-Z50-SVC-MAP-RU.md). Ядро Z50 нумерует вызовы не так, как T-Kernel 2.0.
 
 ---
 
@@ -356,7 +356,7 @@ tm_xxx: stmfd sp!, {lr};  ldr ip, =fno;       svc #4;  ldmfd sp!, {lr};  bx lr
 
 1. Проще всего — через обёртку стока: `blx 0x10036094` (`tk_dly_tsk`). Обёртки —
    ARM-код (адрес с битом0 = 0), из Thumb вызываются `blx`.
-2. Свой `svc`: взять код **из таблицы Z50** (`TKERNEL-Z50-SVC-MAP-RU.md`), а не
+2. Свой `svc`: взять код **из таблицы Z50** ([`TKERNEL-Z50-SVC-MAP-RU.md`](TKERNEL-Z50-SVC-MAP-RU.md)), а не
    из `tkfncd.h`. Пример: `tk_wai_flg` в Z50 = `0x80300500`, в T-Kernel 2.0 —
    `0x80360500`. Под стоковым ядром последний код означает `tk_ref_mbx`.
 
@@ -387,7 +387,7 @@ tm_xxx: stmfd sp!, {lr};  ldr ip, =fno;       svc #4;  ldmfd sp!, {lr};  bx lr
 | `ER tk_ref_tsk(ID tskid, T_RTSK *pk_rtsk)` | `0x100362c0` [Г: A] | `tskid`=0 — себя; `T_RTSK` 0x30 байт |
 | `ER tk_inf_tsk(ID, T_ITSK*, BOOL clr)` | — | время CPU задачи (есть DS-вариант `td_inf_tsk`) |
 | `ER tk_get_reg/tk_set_reg(ID, T_REGS*, T_EIT*, T_CREGS*)` | — | регистры задачи (есть `td_get_reg`) |
-| `ER tk_sus_tsk/tk_rsm_tsk/tk_frsm_tsk(ID)` | обёрток нет; коды `0x80180100` / `0x80190100` [Q] | приостановка (SUSPEND). Коды выведены из нумерации ядра и проверены в QEMU (`reports/s139/sus-probe-r2.json`); свои обёртки — `emulator/tools/nka/exclusive.h`. На камере ими пользуются «Змейка без камеры» и эмулятор NES [К, со слов владельца 2026-11-12]. Ограничения — §17.5, §18.1 |
+| `ER tk_sus_tsk/tk_rsm_tsk/tk_frsm_tsk(ID)` | обёрток нет; коды `0x80180100` / `0x80190100` [Q] | приостановка (SUSPEND). Коды выведены из нумерации ядра и проверены в QEMU (`reports/s139/sus-probe-r2.json`); свои обёртки — [`emulator/tools/nka/exclusive.h`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/nka/exclusive.h). На камере ими пользуются «Змейка без камеры» и эмулятор NES [К, со слов владельца 2026-11-12]. Ограничения — §17.5, §18.1 |
 | `ER tk_slp_tsk(TMO tmout)` | `0x100363a8` | заснуть до `tk_wup_tsk` |
 | `ER tk_wup_tsk(ID tskid)` | `0x10036550` | разбудить (запросы копятся) |
 | `INT tk_can_wup(ID tskid)` | — | сбросить накопленные пробуждения |
@@ -1189,9 +1189,9 @@ Archive по реальным снимкам (`tools/tron_fetch_wayback.py`: CDX
 ## 17. Как писать приложения для Z50: что работает, что нет
 
 Это сводка для того, кто пишет программу (человек или ИИ). Полный справочник —
-`emulator/docs/research/APPS-PLATFORM-RU.md`; история сборок —
-`emulator/docs/research/S138-RU.md`, `S139-RU.md`; звук —
-`emulator/docs/research/AUDIO-STACK-RU.md`. Формат и ABI —
+[`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md); история сборок —
+[`emulator/docs/research/S138-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/S138-RU.md), `S139-RU.md`; звук —
+[`emulator/docs/research/AUDIO-STACK-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/AUDIO-STACK-RU.md). Формат и ABI —
 `firmware/include/fw/app_api.h`. Состояние на 2026-11-13.
 
 ### 17.1 Схема
@@ -1309,7 +1309,7 @@ Archive по реальным снимкам (`tools/tron_fetch_wayback.py`: CDX
 5. Не очищать чужие флаги событий (`TWF_CLR`), не занимать чужие мьютексы.
 6. Не определять обработчик прерывания на занятый INTID (§12.5).
 7. Не брать номера системных вызовов из `tkfncd.h` — только из
-   `TKERNEL-Z50-SVC-MAP-RU.md` (§13 п.1).
+   [`TKERNEL-Z50-SVC-MAP-RU.md`](TKERNEL-Z50-SVC-MAP-RU.md) (§13 п.1).
 8. Не делить 64-битные числа и не звать функции libc/libgcc: линковка
    `-nostdlib`, только словные релокации.
 9. Не полагаться на `tk_dis_dsp` и запрет прерываний как на защиту данных (§16).
@@ -1357,7 +1357,7 @@ ui_resume(ids)             ← tk_rsm_tsk в обратном порядке
   `0x42040105` открыть → `0x42040109` буфер → `0x42040107` старт; параметры
   буфера по адресу `0xc1d497dc`). В режиме съёмки поток занят индикатором уровня
   микрофона. Не известно: протокол дозаправки буфера (событие `0x4314001b`) и
-  как остановить и вернуть поток микрофона. Подробности — AUDIO-STACK-RU.md.
+  как остановить и вернуть поток микрофона. Подробности — [AUDIO-STACK-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/AUDIO-STACK-RU.md).
 - **Перезапуск при выходе.** Цепочка ядра `0x1003ac2c` → `0x10038a14`
   (`<< SYSTEM RESTART >>`) → `tm_exit(-1)` найдена статически. Что `tm_exit`
   делает на этой камере, не известно; сторожевой таймер в выпускной прошивке

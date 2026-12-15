@@ -10,17 +10,17 @@
 
 | файл | что | метка |
 |---|---|---|
-| `src\linuxapp.c` | NKA-приложение LINUXAPP (чтение 3 образов, проверки, парковка ядра-1, вход в Linux) | **собрано исполнением** настоящим arm-none-eabi-gcc (`-Wall -Wextra -Werror` чисто); логика НЕ исполнена — стенд `test_linuxapp.py` пишется |
-| `src\build_linuxapp.py` | сборка NKA + DTB (bootargs, memory) + CRC в приложение | **исполнением**: собрал `out\kit-r1\` (SNAKE.NKA 6328 Б, Z50.DTB 2365 Б, LNXCRC.TXT, manifest.json), dtc 1.8.1 без предупреждений |
-| `src\park_stub.py` | цикл парковки ядра-1 (keystone, 64 Б для 0x04008C00) | **исполнением**: слова совпадают с массивом в linuxapp.c (проверяется тестом) |
-| `src\l1table_probe.py` → `out\l1table_stock.txt` | L1-таблица стока: identity, DDR 0xA2/0xA8/0xA81 отображены | **исполнением** (чтение образа стока) |
-| `src\disasm_probe.py`, `src\gic_scan.py` | дизассемблер-зонд ядра/ПЗУ | **исполнением** (результаты в журнале R2, R4) |
+| [`src\linuxapp.c`](src/linuxapp.c) | NKA-приложение LINUXAPP (чтение 3 образов, проверки, парковка ядра-1, вход в Linux) | **собрано исполнением** настоящим arm-none-eabi-gcc (`-Wall -Wextra -Werror` чисто); логика НЕ исполнена — стенд [`test_linuxapp.py`](src/test_linuxapp.py) пишется |
+| [`src\build_linuxapp.py`](src/build_linuxapp.py) | сборка NKA + DTB (bootargs, memory) + CRC в приложение | **исполнением**: собрал `out\kit-r1\` (SNAKE.NKA 6328 Б, Z50.DTB 2365 Б, LNXCRC.TXT, manifest.json), dtc 1.8.1 без предупреждений |
+| [`src\park_stub.py`](src/park_stub.py) | цикл парковки ядра-1 (keystone, 64 Б для 0x04008C00) | **исполнением**: слова совпадают с массивом в linuxapp.c (проверяется тестом) |
+| [`src\l1table_probe.py`](src/l1table_probe.py) → `out\l1table_stock.txt` | L1-таблица стока: identity, DDR 0xA2/0xA8/0xA81 отображены | **исполнением** (чтение образа стока) |
+| [`src\disasm_probe.py`](src/disasm_probe.py), [`src\gic_scan.py`](src/gic_scan.py) | дизассемблер-зонд ядра/ПЗУ | **исполнением** (результаты в журнале R2, R4) |
 | `src\patch1.py` | одноразовая правка черновика (не сработала, оставлена для истории) | — |
-| `notes\HANDOFF-STEPS-RU.md`, `notes\AMP-OPTION-RU.md`, `notes\ANALYSIS-RU.md`, `src\test_linuxapp.py` | нет | пишутся |
+| `notes\HANDOFF-STEPS-RU.md`, `notes\AMP-OPTION-RU.md`, `notes\ANALYSIS-RU.md`, [`src\test_linuxapp.py`](src/test_linuxapp.py) | нет | пишутся |
 | «камера» | ничего из этого на камере не запускалось | **гипотеза** |
 
 Журнал возобновления (каждый шаг — одна строка; обновляется по ходу работы):
-- [R0] прочитана поправка координатора `_CORRECTION-FROM-COORDINATOR-RU.md`; раздел 0 ниже исправлен.
+- [R0] прочитана поправка координатора [`_CORRECTION-FROM-COORDINATOR-RU.md`](_CORRECTION-FROM-COORDINATOR-RU.md); раздел 0 ниже исправлен.
 - [R1]–[R3] — в конце файла (таблица страниц, реверс ядра, HWPROBE-4).
 - [R4] linuxapp.c доведён и собран (5 итераций с ассемблером: `cps #0xd3` → `msr cpsr_c`, `bic #0x1005` → два bic,
   смещения `#0x2000/#0x1000` → через регистр, инициализатор массива → memset при `-nostdlib`).
@@ -35,8 +35,8 @@
 - **ИСПРАВЛЕНО [R0].** Первая версия этого раздела называла кандидатом №1 «CLKSTOP3 DISPAH/DISPAX
   остановлены в Linux (сток 0x00F0C1C0 против Linux 0x01FFC1FF)». Это сравнение было с дампом **режима ПК**.
   В снимке стока с живой картинкой (LCDSNAP) CLKSTOP3 = `0x01FFC1FF` = Linux, т.е. CLKSTOP **исключён**
-  (`_CORRECTION-FROM-COORDINATOR-RU.md`). На это не опираться.
-- Действующий симптом (со слов координатора, док `mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`,
+  ([`_CORRECTION-FROM-COORDINATOR-RU.md`](_CORRECTION-FROM-COORDINATOR-RU.md)). На это не опираться.
+- Действующий симптом (со слов координатора, док [`mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md),
   разделы 1–4): в Linux **тайминг-генератор дисплея не считает** — флаг кадра `0x20145214` всегда 0.
   Готовятся опыты со стробом `0x04281030`, импульсом сброса и группой `0x04287000`.
 - Что из этого следует для LINUXAPP: он наследует от стока **строб клок-домена, импульсы сброса и группу
@@ -187,7 +187,7 @@
    ACTLR bit 0 L2EN? нет: у Cortex-A7 L2 — `ACTLR.L2EN` не существует; у A7 L2 отключается через
    `SCTLR`? — уточнить по ARM ARM).
 3a. Отображена ли в таблице страниц стока область DDR `0xA2000000…0xA81DD000` (куда кладём образы);
-   и не занята ли она пулами стока (`docs\12-MEMORY-PLACES`→`12-MEMORY-POOLS-RU.md`).
+   и не занята ли она пулами стока (`docs\12-MEMORY-PLACES`→[`12-MEMORY-POOLS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/12-MEMORY-POOLS-RU.md)).
 3a. Какое ядро выполняет обработчик SGI: целевое (GIC маршрутизирует) или произвольное (T-Kernel
    отправляет «smpcall»)? Уточняется по ядру T-Kernel `0x1003xxxx-0x1005xxxx`.
 3b. Таблица страниц стока: identity или нет (нужно для перехода MMU выкл).

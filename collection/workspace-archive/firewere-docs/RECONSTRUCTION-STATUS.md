@@ -70,7 +70,7 @@
 - `repair_callgraph.py`: отправители/получатели сообщений и IRQ-регистрации — по
   карте svc (было: `0x10035fb8` = tk_cre_sem, `0x10036230` = tk_ref_mbx, буферы
   сообщений, `tk_def_int` = `0x10036278` = tk_ref_mpl). Регистраций IRQ найдено 35
-  (было 0). MESSAGES.md, BOOT-SEQUENCE.md, WRITERS-MAP.md пересобраны.
+  (было 0). [MESSAGES.md](MESSAGES.md), [BOOT-SEQUENCE.md](BOOT-SEQUENCE.md), [WRITERS-MAP.md](WRITERS-MAP.md) пересобраны.
 - `include/tk/tkernel.h`: прототипы клея `nk_evf_*`, `NK_EVF`, `TWF_*`,
   `tk_get_cfn`; `src/kernel/tk_syscalls.c`: полная таблица (132 записи).
 - Проверки: cc-check strict main — 100 % (после `gen_data_protos.py`; без него
@@ -113,12 +113,12 @@
   по строкам драйверов** (`symbols/modules-arm926.json`), 36 имён
   (`symbols/symbols-arm926.json`), strict **89,6 %**, арность 0. Протокол **IPCU**
   главный CPU ↔ ARM926 описан с обеих сторон, карта вызовов — `tools/arm926/ipcu_map.py`
-  (ARM926-RU.md §8). Главное дерево после общих правок деклараций — strict **94,8 %**.
+  ([ARM926-RU.md](ARM926-RU.md) §8). Главное дерево после общих правок деклараций — strict **94,8 %**.
 - **Открытые исходники ARM926 скачаны:** `third_party/iperf-2.0.2` (ровно версия камеры)
   и `third_party/wifi-test-suite-linux-dut`; `tools/arm926/name_from_sources.py` дал
   65 имён по совпадению строк, `tools/arm926/name_by_callgraph.py` — ещё 12 по графу
   вызовов (всего в ARM926 — 113).
-- **Команды IPCU разобраны (ARM926-RU.md §8.1):** 8 сервисов; сервис 2 — 115 команд
+- **Команды IPCU разобраны ([ARM926-RU.md](ARM926-RU.md) §8.1):** 8 сервисов; сервис 2 — 115 команд
   API камеры `CAM_*`, сервис 6 — сокеты BSD (socket…select, FD_*), 5 — mDNS и
   завершение блокирующих сокетов, 4 — передача данных по TCP, 7 — аренды DHCP.
   Вывод [H]: своей сети у главного CPU нет — всё через сокеты ARM926. Имена с обеих
@@ -126,14 +126,14 @@
   пересобрано, strict 94,8 %, арность 0). Прогон Гидры ARM926 v8 с входами из таблиц
   добавил 97 обработчиков: ARM926 — 6 359 функций, 309 имён, strict 89,8 % по всем файлам. Все 6 262 файла ARM926:
   strict 89,6 % (имена ничего не ломают — тот же счёт без них).
-- **Все 115 команд `CAM_*` сервиса 2 названы (ARM926-RU.md §8.2, `build/cam-api.md`):**
+- **Все 115 команд `CAM_*` сервиса 2 названы ([ARM926-RU.md](ARM926-RU.md) §8.2, `build/cam-api.md`):**
   BT 0x00–0x1e, SPP, FTP, BLE, GATT-клиент/сервер, iAP, Wi-Fi 0x5b–0x69, WPS 0x6a–0x72.
   `tools/arm926/name_cam_api.py` сверяет каждое имя с таблицей событий (Unicorn),
   логами и ожиданиями тестов Nikon и классом/подкодом сообщения стеку — конфликтов 0,
   без признаков 3 (0x1f, 0x20, 0x40 — [H]). ARM926 — 528 имён (`CAM_*`, `CamCore_*`,
   `Ipcu2_Cmd*_CAM_*`), главный CPU — 115 обёрток `Arm926Cam_*` (`symbols.json` 2 939).
   Оба дерева пересобраны: strict 89,8 % / 94,8 %, арность 0.
-- **Главный CPU над `Arm926Cam_*` назван (ARM926-RU.md §8.3):** 62 запроса
+- **Главный CPU над `Arm926Cam_*` назван ([ARM926-RU.md](ARM926-RU.md) §8.3):** 62 запроса
   `Arm926CamReq_*` (каждый ждёт своё `CAM_*_ACCEPT` — сверено, конфликтов 0),
   `Arm926CamReq_Begin/End`, `Arm926Cam_SubscribeEvent`, 25 функций управления связью
   `Wdc*` (исходники WdcBleCtrl.c/WdcBtcCtrl.c/WdcCtrl.c; LifeShare*.c — по-видимому,
@@ -145,7 +145,7 @@
   `symbols/main-extra-entries.txt`): ещё 39 запросов `Arm926CamReq_*` (всего 101) и 15
   функций `Wdc*`; переходники именуются по цели (`thunk_102fa5ec_Arm926Cam_GetDDBPtr`);
   модули `services/wdc` (314) и `services/lifeshare` (+LifeShare*.c); граф вызовов
-  перестроен по export3c (ARM926-RU.md §8.3).
+  перестроен по export3c ([ARM926-RU.md](ARM926-RU.md) §8.3).
 - **2026-11-10: этапы 2–3 плана сделаны** ([COMPILE-100-PLAN-RU.md](COMPILE-100-PLAN-RU.md)):
   cc-check strict — главный CPU **96,89 → 100 %** (37 594 из 37 594), ARM926
   **96,15 → 99,67 %** (остаток 21 — ошибки типов Гидры, этап 4); арность 0.
@@ -185,13 +185,13 @@
     пауза/детерминизм — все PASS, демо-кадр `build/snake-frame.ppm`).
   - `src/apps/snake/snake_app.c` — обвязка под камеру [ГИПОТЕЗА]; **оба файла
     чисто собираются под ARM Cortex-A15 Thumb** и под хост (src_check 19/19).
-  - Теория и ярусы D1–D5: `docs/LOADER-AND-APPS-RU.md`.
+  - Теория и ярусы D1–D5: [`docs/LOADER-AND-APPS-RU.md`](LOADER-AND-APPS-RU.md).
 - **Документы для будущего ИИ/сессий:**
-  - `docs/AI-NAVIGATION-RU.md` — как ориентироваться в 47k дереве (INDEX.csv,
+  - [`docs/AI-NAVIGATION-RU.md`](AI-NAVIGATION-RU.md) — как ориентироваться в 47k дереве (INDEX.csv,
     verified.json, _MODULE.md, callgraph, классы доказательности, карта доков).
-  - `docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md` — пробелы (G1–G7) + максимальный план
+  - [`docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md`](GAPS-AND-IMPROVEMENT-PLAN-RU.md) — пробелы (G1–G7) + максимальный план
     (ярусы A–D с критериями приёмки).
-  - `docs/EMU-EXPERIMENTS-RU.md` — прогоны эмулятора и адреса для дальнейшей
+  - [`docs/EMU-EXPERIMENTS-RU.md`](EMU-EXPERIMENTS-RU.md) — прогоны эмулятора и адреса для дальнейшей
     реконструкции (загрузчик, кнопки, экран, open gate), опыты E-01…E-03, C-next.
 
 ## Обновление 2026-11-08 (ночь 2): Этапы 1/3/4 плана «Воссоздание и улучшение»
@@ -206,7 +206,7 @@
   — пост-инкремент уводил ip на слот+4 → inthdr_startup получал dintno+1
   → hll_inthdr[N+1]=NULL → blx в никуда. У стока writeback НА слоте.
   Таймер не ловил баг (raw-хендлер не читает ip-арг).
-- **docs/TASK-ATLAS.md**: все 34 задачи стока (19 с именами из реестра
+- **[docs/TASK-ATLAS.md](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/task-atlas.md)**: все 34 задачи стока (19 с именами из реестра
   FUN_101730f4: PTPIP/DisSvD00/GuiAfEv1/WDC*/IPUDREV1/AM926EF/FILSVEV3...)
   + 35 IRQ-регистраций. Гипотезы-семантики по модулям.
 - **Этап 3.5 — дифф-реестр 2692 кейса PASS**: t1/t2_select (90+90)
@@ -244,7 +244,7 @@
      дамми) СОВСЕМ не применялись — stub инклудил исходник с диска вместо
      записи подготовленного текста. Работало чисто случайно (data_decls
      инъекция была отдельно). Теперь — прямо текст.
-- **MESSAGES.md**: 429 строк размечены ([С] 427 + [К] якоря), 59 честно
+- **[MESSAGES.md](MESSAGES.md)**: 429 строк размечены ([С] 427 + [К] якоря), 59 честно
   помечены «тёмная зона: FUN_… вне декомпилята» (все — функции из
   недекомпилированных областей, 0 callers).
 - **П4-инструменты готовы к камерной сессии**: tools/patch_p4_playback.py
@@ -296,7 +296,7 @@
   заглушкой, валидная конфигурация не применяется (mode≥count → t1/t2_select
   → 0 → гейт закрыт). Патч-кандидаты A (правка записи 1920) / B (правка
   селектора) — выбор по runtime-трассе msg->pad0[] с камеры (финальный этап).
-- **Фаза 3**: docs/MESSAGES.md — 427/489 сообщений размечены [С]
+- **Фаза 3**: [docs/MESSAGES.md](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/messages.md) — 427/489 сообщений размечены [С]
   (домен по модулям callgraph; якоря [К] сохранены; 59 без модуля) —
   tools/msg_autoname.py. tools/proto_consensus.py — карта 6 676 арностных
   расхождений гидры; ВЫВОД: голосование вызовами НЕ применимо к strict
@@ -357,7 +357,7 @@
   «запись + превью» по сценариям. **КОРРЕЛЯЦИЯ [К+С]: imp0+0x4c8 при
   4K→3280-записи = 3984 = dst W full-шаблона.** Сырых xref на записи 0 —
   доступ базой+индексом (базу пинить — кандидаты 0x11dc0042-семья,
-  топ-читатель 0x101806xx). В WRITERS-MAP.md.
+  топ-читатель 0x101806xx). В [WRITERS-MAP.md](WRITERS-MAP.md).
 - **Этап 5: svc#6-журнал работает** (`tools/qemu_svc_journal.py`): все
   обёртки tk_* — ARM с раскладом push/add/push, `ldr ip,[pc,#0xc]`,
   `svc #6` на +0x10; GDB-RSP брейки на svc-сайты, лог кода+аргументов.
@@ -441,7 +441,7 @@
   (INTID, dispatcher)** — 35 регистраций прерываний (IRQ 49–64, 101, 110, 114,
   132/133, 186–191, 227/228, 230/233/236, 247/248); **task_create_helper
   0x10172c6a** — 34 задачи с резолвом входа (&LAB_xxx). Документы:
-  `docs/BOOT-SEQUENCE.md` (задачи+IRQ), `docs/MESSAGES.md` (489 id 0x41xxxxxx
+  [`docs/BOOT-SEQUENCE.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/boot-sequence.md) (задачи+IRQ), [`docs/MESSAGES.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/messages.md) (489 id 0x41xxxxxx
   с кандидатами отправителей/ждущих). tk-имена: **57/61** обёрток
   (family-matching по code>>16 — у Nikon младшее поле расходится с офспекой).
 - **ИНТЕГРАЦИЯ В ДЕРЕВО**: 99 `_MODULE.md` получили секцию «Вызовы (callgraph)»
@@ -511,9 +511,9 @@
 - **selftest образа: 19/19** (добавлены тайловые примеры 4000/3446/1866 [К S88]);
 - **resizer_gen**: законы T2 подтверждены на 39/39 извлечённых записях (0 нарушений,
   15 gap экстракции); генератор каркасов новых шагов [СИНТЕТИКА];
-- **дорожная карта полноты**: docs/ROADMAP-FULL-FIRMWARE.md (ярусы Я1–Я4);
+- **дорожная карта полноты**: [docs/ROADMAP-FULL-FIRMWARE.md](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/roadmap-full-firmware.md) (ярусы Я1–Я4);
 - **камерные сценарии и спеки сборок**: docs/CAMERA-PLAYBOOK-RU.md,
-  docs/CAMERA-BUILD-SPECS.md (FEE7 NOR-дамп, П1, П7, П4, SVC);
+  [docs/CAMERA-BUILD-SPECS.md](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/camera-build-specs.md) (FEE7 NOR-дамп, П1, П7, П4, SVC);
 - **инфраструктура типизации**: tools/gen_type_seed.py + E:/new/tools/ghidra-server/
   Z50TypeSeed.java + tools/reexport_typed.py (Ghidra 12.2 + JDK 25 в
   E:/new/.toolchain/reverse) — переэкспорт с типами/именами до анализа.
@@ -529,7 +529,7 @@
    нативной QEMU-моделью проекта Nikon: checkpoint_reached=true, самотесты
    **16/16 PASS** (GDB-RSP чтение recon_results); дифференциальная
    эквивалентность memcpy/bzero с оригинальным EG — **62/62 PASS** (Unicorn).
-   Подробности: docs/PROOF-OF-WORKING.md; разбор упущений: docs/GAPS-AND-ANSWERS.md.
+   Подробности: [docs/PROOF-OF-WORKING.md](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/proof-of-working.md); разбор упущений: [docs/GAPS-AND-ANSWERS.md](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/gaps-and-answers.md).
 
 1. **Карта символов** (`symbols/symbols.json`, 2 647 записей):
    - 225 верифицированных адресов (блюпринт: ядро, libc, кэш, сенсор, TG/RAW,

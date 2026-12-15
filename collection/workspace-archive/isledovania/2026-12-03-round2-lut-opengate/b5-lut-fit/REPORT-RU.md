@@ -53,7 +53,7 @@ numpy и сверен с 34 опорными парами Sharma 2005 (Rochester
 | Круговой пуск NKC2 | упаковка `nkc_pack2` ↔ парсер-порт `nkc_valid/nkc_unpack/nkc_colour`: размер 1272, таблицы, матрица, флаг, усечённый файл отвергнут |
 | Камерные таблицы | `f(stock(x))·TOP` совпадают с независимым расчётом, 0..29271 |
 | Парсер .cube | порядок 3D (r бежит быстрее всех), DOMAIN_MIN/MAX, 1D |
-| `C = K·M·K⁻¹` | K·BACK ≈ I (3.2e-5, целые коэффициенты из `lut_core.h`), применение C в YCbCr = матрица в RGB (1.3e-5) |
+| `C = K·M·K⁻¹` | K·BACK ≈ I (3.2e-5, целые коэффициенты из [`lut_core.h`](../b6-lutlab-v28/probe/lut_core.h)), применение C в YCbCr = матрица в RGB (1.3e-5) |
 | sRGB→Lab | L(0)=0, L(белый)=100 (матрица округлена, < 1e-4), a=b=0 на сером, L монотонна |
 
 ## 3. Реальные LUT (13 штук)
@@ -186,7 +186,7 @@ max 0.40 (LOG10) / 0.64 (LOG12) — оператор видит ровно шт�
 ## 7. Пути
 
 Всё в `Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\b5-lut-fit\`:
-- `INTERIM-RU.md` — журнал по шагам; `REPORT-RU.md` — этот отчёт;
+- [`INTERIM-RU.md`](INTERIM-RU.md) — журнал по шагам; `REPORT-RU.md` — этот отчёт;
 - `src\` — `cube_fit.py`, `test_cube_fit.py`, `grey_baseline.py`, `hasselblad.py`, `curves_14to8.py`, `screen_log_lut.py`;
 - `out\` — `test-log.txt`, `grey-baseline-table.txt`, `cameras.xml`, `LUTLAB.BIN`,
   `hasselblad-matrix.json`, `lut_builtin_hasselblad.h`, `hasselblad_addon_make_luts.py`, `HASSEY.NKC`,
@@ -217,6 +217,6 @@ HNCS-кривая (не публикуется), вторая матрица и�
 
 Сделано (файлы B5 не менялись): `src\cube_fit_v2.py` — узлы по размеру LUT, оценка по узлам и на
 плотной выборке, немонотонный результат не выдаётся; `src\exp_points_eval.py`, `src\exp_dense_eval.py` —
-эксперименты; `out_v2\` — выход по всем 13 LUT + `v2-run-log.txt`; `out\README-NKC-RU.md` — какие
+эксперименты; `out_v2\` — выход по всем 13 LUT + `v2-run-log.txt`; [`out\README-NKC-RU.md`](out/README-NKC-RU.md) — какие
 файлы годны для камеры. Для LUT 33³ и 1D выход `out_v2` побайтово равен `out` (кроме SUNSET — выдан
 монотонный вариант). Четыре файла 17³ из `out\` на камеру не класть.

@@ -13,11 +13,11 @@
 Файлы этого разбора:
 - `CORES-2-OR-4-RU.md` — главный ответ на вопрос «2 или 4 ядра» (доказательства из загрузчика Z50).
 - `pdf/` — полезные PDF, скопированные сюда (переименованы понятно).
-- `extracts/` — текстовые выжимки всех PDF (сделано PyMuPDF, скрипт `mv10/tools/extract_pdfs.py`,
-  полная идентификация всех 40 PDF — `extracts/identification-e30.txt`).
+- [`extracts/`](../extracts/) — текстовые выжимки всех PDF (сделано PyMuPDF, скрипт [`mv10/tools/extract_pdfs.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/tools/extract_pdfs.py),
+  полная идентификация всех 40 PDF — [`extracts/identification-e30.txt`](../extracts/identification-e30.txt)).
 - `downloads/` — то, что удалось скачать с сайтов Socionext напрямую (см. `WEB-RESEARCH-RU.md`).
-- `mv10/tools/` — скрипты: `identify_pdfs.py`, `extract_pdfs.py`, `find_secondary_core_start.py`,
-  `find_bl_xrefs.py`, `dump_ranges.py`.
+- [`mv10/tools/`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/tools) — скрипты: [`identify_pdfs.py`](../../re-toolbox/identify_pdfs.py), `extract_pdfs.py`, [`find_secondary_core_start.py`](../../re-toolbox/find_secondary_core_start.py),
+  [`find_bl_xrefs.py`](../../re-toolbox/find_bl_xrefs.py), [`dump_ranges.py`](../../re-toolbox/dump_ranges.py).
 
 ## 1. Вердикт по исходной папке документов
 
@@ -104,7 +104,7 @@
 1. **SC2000 = 4× Cortex-A7 @ 650–660 МГц, 28 нм, H.264 4Kp30 + HEVC 4Kp60, 1.2 Гпикс/с, LPDDR3.**
    Источник: пресс-релиз 2017 + SNA-таблица. (GoPro GP1 — это SC2000.)
 2. **MB86S27 (M-8M) = 4K/30p H.264, 360° distortion correction** — потолок совпадает с потолком EXPEED 6,
-   что усиливает гипотезу `REPORT-EXPEED6-HARDWARE-RU.md` §2: ISP/кодек EXPEED 6 — поколение M-8M.
+   что усиливает гипотезу [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §2: ISP/кодек EXPEED 6 — поколение M-8M.
 3. **Число ядер у Socionext — параметр заказного SoC** (каталог PG06: пример 2×A15+2×A7; ARM9 в IP-линейке).
    Двухъядерная конфигурация — нормальный заказ, а не «обрубок».
 4. **Полного даташита на камерные Milbeaut в природе нет** — только NDA/SDK; низкоуровневая спецификация
@@ -115,7 +115,7 @@
 
 ## 5. Связанные документы проекта
 
-- `mv10/REPORT-EXPEED6-HARDWARE-RU.md` — базовый разбор чипа EXPEED 6 (ядро доказательств).
+- [`mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) — базовый разбор чипа EXPEED 6 (ядро доказательств).
 - `mv10/socionext-docs/CORES-2-OR-4-RU.md` — новый анализ старта ядер (это дополнение).
 - `mv10/socionext-docs/WEB-RESEARCH-RU.md` — результаты поиска в интернете (даташиты, GitHub, API сайта).
 - `mv10/sources/linux-mainline-milbeaut`, `mv10/sources/m10v_ca7_rtos`, `mv10/sources/m10v_mono`,

@@ -433,7 +433,7 @@ cpufreq на будущее: своего драйвера у школы нет 
 - [S] `Z:\proshivka\линукс\out\linux-r98-responsive\release\kernel.config` (436 CPU_FREQ off, 442 CPU_IDLE off), `...\release\board.dts` (29-31, 53);
 - [К] `Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt` (115 слотов, группы 1/7/10/13/15/25/28 — только Bluetooth);
 - [К] `Z:\proshivka\mv10\evidence\camera\HWPROBE-4-2026-11-14.TXT` (400 МГц, ACTLR, замеры);
-- Контекст предыдущих раундов: `Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\REPORT-RU.md`, `Z:\proshivka\isledovania\2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md`, `Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md`, `Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md` §8.
+- Контекст предыдущих раундов: [`Z:\proshivka\isledovania\2026-12-04-cpu-fpu-clock\g-clock-overclock\REPORT-RU.md`](../../2026-12-04-cpu-fpu-clock/g-clock-overclock/REPORT-RU.md), [`Z:\proshivka\isledovania\2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md`](../../2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md), [`Z:\proshivka\mv10\docs\13-OC-LINUX-AUTOLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/13-OC-LINUX-AUTOLOADER-RU.md), [`Z:\proshivka\mv10\docs\08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) §8.
 - [В] GP1/SC2000a: https://gethypoxic.com/blogs/technical/socionext-gp1-sc2000a-study ; пресс-релиз M10V: https://www.eu.socionext.com/assets/files/pr2017055-socionext-m10v.pdf
 
 

@@ -91,4 +91,4 @@ internal 10-bit support»). Скрипты Z6ModKit прочитаны как о
 - Таблица видеорежимов 0x106459CC — только ≤1080p-строки [S]+[К].
 - SDK (f_hdmi_tx14.c, im_hdmi) умеет YCC422-10/RGB444-10 [S]; прецедент Z6 II [Ч].
 
-Дальше — REPORT-RU.md.
+Дальше — [REPORT-RU.md](REPORT-RU.md).

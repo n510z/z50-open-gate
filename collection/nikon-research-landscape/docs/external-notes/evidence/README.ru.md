@@ -30,7 +30,7 @@
 | [z50-openvg-egl-entry-table.txt](https://github.com/n510z/z50-firmware-re/blob/main/evidence/z50-openvg-egl-entry-table.txt) | таблица «имя → функция» OpenVG/VGU (111 входов) | [STATIC] |
 
 Скрипты этого репозитория, которыми таблицы здесь получались раньше, — в папке
-`evidence-scripts/`; разбор «что из этого следует» — в
+[`evidence-scripts/`](../evidence-scripts/); разбор «что из этого следует» — в
 [z50-firmware-re/docs/evidence-tables](https://github.com/n510z/z50-firmware-re/blob/main/docs/evidence-tables.ru.md).
 
 ## Первоисточники

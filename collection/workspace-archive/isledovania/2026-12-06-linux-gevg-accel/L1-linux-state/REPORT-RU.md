@@ -7,7 +7,7 @@
 - `[дерево]` = `Z:/proshivka/линукс`
 - `[r102]` = `Z:/proshivka/линукс/out/linux-r102`
 - `[runs]` = `Z:/proshivka/линукс/out/camera-runs`
-- `[coord]` = `Z:/proshivka/isledovania/2026-12-04-perf-overclock/COORD-SUMMARY-RU.md`
+- `[coord]` = [`Z:/proshivka/isledovania/2026-12-04-perf-overclock/COORD-SUMMARY-RU.md`](../../2026-12-04-perf-overclock/COORD-SUMMARY-RU.md)
 
 **Пометки:** [проверено] — прочитано в логах/дампов камеры; [из исходников] — прочитано в коде/конфигах дерева; [оценка] — арифметика поверх прочитанного; [гипотеза] — предположение, требует проверки. «Не найдено» всегда означает «в том, что я проверил» (список проверенного — в конце).
 
@@ -23,7 +23,7 @@
 |---|---|---|---|
 | SAPP.BIN | 448 | загрузчик SAPP (читает FAT, запускает стадию) | `[r102]/manifest.json:108-114`, листинг `[r102]` |
 | LNXSTG.BIN | 8408 | ARM-стадия: читает Z50LINUX/{zImage,board.dtb,initramfs.cpio.gz}, CRC32 каждого, затем вход в ядро | [дерево]/linux_stage.py:22-90; CRC-цикл 61-68 |
-| BOOTLOG.BIN / KERNLOG.BIN | 512 / 262144 | журнал загрузчика / текстовый журнал ядра на карте (кольцо секторов) | `[r102]/manifest.json:116-123`; README.md:76 |
+| BOOTLOG.BIN / KERNLOG.BIN | 512 / 262144 | журнал загрузчика / текстовый журнал ядра на карте (кольцо секторов) | `[r102]/manifest.json:116-123`; [README.md](../../../../../README.md):76 |
 | ZIMAGE | 6 618 036 | несжатый Image ядра 6.1.176 (прямой вход ARM, `card_kernel_format: Image`) | `[r102]/manifest.json:91-92,124-127` |
 | Z50.DTB | 3145 | дерево устройств (bootargs, резервации, h264-pool) | `[r102]/release/board.dts:9` |
 | INITRD.GZ | 11 089 460 | initramfs cpio.gz: Go-`/init`, busybox, wpa_supplicant, прошивки brcm, метаданные слоёв | [дерево]/build_lcd_release.py:134-237 |
@@ -39,11 +39,11 @@
 
 | Шаг | Что происходит | Тайминг/цитата | Ссылка |
 |---|---|---|---|
-| 1 | Boot ROM камеры читает FAT, запускает SAPP.BIN | SAPP 448 байт; чтение карты — сам ROM (дамп-адреса 0x9a1c/0xdf48) | README.md:76 [из исходников] |
+| 1 | Boot ROM камеры читает FAT, запускает SAPP.BIN | SAPP 448 байт; чтение карты — сам ROM (дамп-адреса 0x9a1c/0xdf48) | [README.md](../../../../../README.md):76 [из исходников] |
 | 2 | SAPP грузит LNXSTG.BIN и оставляет в DDR «службу меток»: почтовый ящик 0xA0001000 (magic 0x5A00005A), вход 0xA0002040; код/данные стадии — по адресам манифеста | — | z50-stage-led.patch:73-87; linux_stage.py:1-9 [из исходников] |
 | 3 | LNXSTG: `read_exact` zImage → 0x80008000, board.dtb → 0xa8000000, initramfs → 0xa8100000, CRC32 каждого файла, `finish_io`, `cpsid if`, `bx` в zImage | адреса и проверки в ассемблерной генерации | linux_stage.py:61-68 [из исходников] |
 | 4 | Распаковщик zImage пишет метки 0x11/0x12/0x13/0x14 на карту через службу (или мигает диодом 0x04282020, если MMU/кэши ещё выключены); оба маркера активны только при CBAR=0x04300000 | метки в head.S | z50-stage-led.patch:13-43, 64-120 [из исходников] |
-| 5 | Ядро: `stage=kernel.enter` → `arch-ready` → `irq-init-returned` → `time-init-returned` (патч kernel-stages) | на камере все четыре в KERNLOG.BIN | kernel-stages.patch:7,10,18,26; README.md:72 [из исходников] |
+| 5 | Ядро: `stage=kernel.enter` → `arch-ready` → `irq-init-returned` → `time-init-returned` (патч kernel-stages) | на камере все четыре в KERNLOG.BIN | kernel-stages.patch:7,10,18,26; [README.md](../../../../../README.md):72 [из исходников] |
 | 6 | `/init` (Go): монтирует devtmpfs/proc/sysfs, запускает LCD-реплей, LED, журнал на карту, рабочий стол, модули, BT-ядро, acceptance, USB-консоль | `stage=filesystems.ready` | main_linux.go:545-586 [из исходников] |
 | 7 | LCD-реплей: отключается legacy `lcd_mode=0`, затем `/init lcd-init` повторяет 1082 poke из lcd_sequence.txt (2 мс пауза между записями), инициализирует зарезервированный фреймбуфер 0xdfc00000 (YYUV + A8) | `z50-init: stage=lcd.scanout-ready format=YYUV size=720x480` — сразу после `filesystems.ready` (до 7-й секунды от init) | lcd_linux.go:30-64,118-222; [runs]/r99-live-timing:5-8 [проверено+из исходников] |
 | 8 | Рабочий стол: `startXDesktop` ждёт слои на карте (опрос раз в 1 с), читает DESK93.SFS | `stage=desktop.base-open elapsed=1.021120374s` (после появления слоя) | xdesktop_linux.go:356-400; [runs]/r99-live-timing:16 [проверено] |
@@ -65,7 +65,7 @@
 ## 2. Ядро
 
 - **Версия:** Linux 6.1.176, SMP, собрано arm-none-eabi-gcc 16.1.0 (Alpine); ревизия фиксируется в манифесте по sha256 тарбола (`[r102]/manifest.json:9`; `[runs]/r102-home.log:2`). [проверено]
-- **Конфиг** — `make allnoconfig KCONFIG_ALLCONFIG=z50-sapp.config` (README.md:76; z50-sapp.config:1). Ключевые опции ([дерево]/kernel/z50-sapp.config; фактическая сборка r102 — `[r102]/release/kernel.config`):
+- **Конфиг** — `make allnoconfig KCONFIG_ALLCONFIG=z50-sapp.config` ([README.md](../../../../../README.md):76; z50-sapp.config:1). Ключевые опции ([дерево]/kernel/z50-sapp.config; фактическая сборка r102 — `[r102]/release/kernel.config`):
 
 | Опция | Значение | Строка | Комментарий |
 |---|---|---|---|
@@ -83,9 +83,9 @@
 | loglevel | bootargs r102: `loglevel=3 printk.devkmsg=on …` (`[r102]/release/board.dts:9`); базовый bringup-dts по-прежнему loglevel=7 (z50-bringup.dts:9) | — | понижен по рекомендации от 4.12 [проверено] |
 
 - **Патчи ядра (все применяются при сборке, копируются в `[r102]/release/` — листинг):**
-  - `milbeaut-smp-bounds.patch` — границы SMP-инициализации M10V (README.md:32; манифест `[r102]/manifest.json:10`). [из исходников]
+  - `milbeaut-smp-bounds.patch` — границы SMP-инициализации M10V ([README.md](../../../../../README.md):32; манифест `[r102]/manifest.json:10`). [из исходников]
   - `kernel-stages.patch` — метки `kernel.enter / arch-ready / irq-init-returned / time-init-returned` в init/main.c (kernel-stages.patch:1-29). [из исходников]
-  - `z50-stage-led.patch` (854 строки) — метки распаковщика 0x11–0x14 (`z50_card_mark` через службу SAPP, `z50_mark_phys` миганием диода 0x04282020, защита по CBAR=0x04300000), фиксмапы FIX_Z50_SD/FIX_Z50_GATE, PIO-консоль ядра на карту, `z50_sd_handover`, регистрация фиксированных клоков, pgdump (z50-stage-led.patch:13-120; README.md:76; [coord]:81 — pgdump печатает 23 страницы системных окон через 100 с). [из исходников]
+  - `z50-stage-led.patch` (854 строки) — метки распаковщика 0x11–0x14 (`z50_card_mark` через службу SAPP, `z50_mark_phys` миганием диода 0x04282020, защита по CBAR=0x04300000), фиксмапы FIX_Z50_SD/FIX_Z50_GATE, PIO-консоль ядра на карту, `z50_sd_handover`, регистрация фиксированных клоков, pgdump (z50-stage-led.patch:13-120; [README.md](../../../../../README.md):76; [coord]:81 — pgdump печатает 23 страницы системных окон через 100 с). [из исходников]
   - `z50-sd-handover-time.patch` — `msleep(20000)` заменён на параметр `sd_handover_ms` (module_param, clamp 1000…60000 мс, по умолчанию 20000): z50-sd-handover-time.patch:9-17. DT r102 задаёт 3000 (`[r102]/release/board.dts:9`). [из исходников]
   - `z50-wifi-sdhci.patch` — для `nikon,z50-wifi-sdio`: пропуск настройки тюнинга, пересчёт BCLK (МГц вместо MLB_CAL_BCLKFREQ), сохранение CD/WP-override по каналу C2.60, фиксированная сигнализация 1,8 В (z50-wifi-sdhci.patch:8-64). [из исходников]
 
@@ -187,9 +187,9 @@ CLI-подкоманды того же бинарника: `desktop-session`, `u
 | Клавиши камеры (EX MCU) | Работают (приёмник событий, опрос 250 мкс) [из исходников] | exmcu_linux.go:701 (`cameraButtonEvents`), 453 (`Sleep(250 * time.Microsecond)`); main_linux.go:218-220 |
 | Тач-панель | Воркер `panel-touch` есть; подтверждения в прочитанных логах нет [из исходников/пробел] | main_linux.go:507-513; panel_touch_linux.go:136 |
 | USB device (ttyGS0-консоль, recovery, install) | Работает [проверено] | [runs]/r102-usb-install.txt:29-30; [runs]/h264-usb-20261206-101513.txt:70,191; main_linux.go:573-582 |
-| Bluetooth (BCM43455, HCI UART, gamepad HID) | Работает [проверено] | README.md:92-131 (r77–r83); ui.go:154-228; манифест r84 ([r102]/manifest.json:93) |
+| Bluetooth (BCM43455, HCI UART, gamepad HID) | Работает [проверено] | [README.md](../../../../../README.md):92-131 (r77–r83); ui.go:154-228; манифест r84 ([r102]/manifest.json:93) |
 | Wi-Fi (BCM43455 SDIO) | Код и DT есть; подтверждения перечисления/ассоца в прочитанных логах r99–r102 нет [из исходников/пробел] | wifi_linux.go:41-195; z50-wifi-sdhci.patch; примечания r86/r87 «pending hardware test» — [r102]/manifest.json:94-96 |
-| Журнал ядра на карту (PIO SDHCI) + диод | Работает [проверено] | [runs]/r99-live-timing:4-27 (файл boot-*.log с камеры); README.md:76; z50-stage-led.patch |
+| Журнал ядра на карту (PIO SDHCI) + диод | Работает [проверено] | [runs]/r99-live-timing:4-27 (файл boot-*.log с камеры); [README.md](../../../../../README.md):76; z50-stage-led.patch |
 | Сенсор-захват (съёмка) | Не реализовано в Linux; в out есть только исследование `input-capture-r1` [оценка] | листинг `[дерево]/out` (input-capture-r1); в дереве нет драйвера сенсора |
 | HDMI | Не реализовано; план R5→R6 из [coord] не выполнялся [оценка] | нет hdmi_linux.go в корне дерева (листинг); [coord]:41,195-197 |
 | Звук | Не установлен по прочитанному (в медиа-слое есть vlc_smoke.py, но подтверждения звука в логах нет) [пробел] | листинг `[r102]/src-desktop` (vlc_smoke.py) |
@@ -203,7 +203,7 @@ CLI-подкоманды того же бинарника: `desktop-session`, `u
 - **Сборка комплекта:** `python build_lcd_release.py --ddr2g --kernel-dir <каталог ядра> --wifi-report … --wifi-tools … --desktop-image … --bluetoothd … --media-image … --youtube-library … out/<имя>` (build_lcd_release.py:395-408). Внутри: Go-кросс-сборка `GOOS=linux GOARCH=arm GOARM=7,softfloat CGO_ENABLED=0` (134), генерация lcd_sequence (122), initramfs cpio.gz (dev/, init, BCM4345C0.hcd из штатного образа, прошивки brcm из WLANID.BIN, soft-float Wi-Fi tools с проверкой ELF, метаданные слоёв image.blocks/image.sha256/media.blocks/…, bluetoothd armel с фиксированным sha256) (137-236, 141-165, 215-223); правка board.dts: initrd-end, `z50_stages.lcd_mode=0`, `z50.logdev`, при «раннем SD»-ядре — `loglevel=3` + `z50_stages.sd_handover_ms=3000` (241-247), удаление ложного simple-framebuffer RGB565 (248-250), 2-ГиБ память 0x80000000+0x80000000 (251-254), UART BT и Wi-Fi SDIO узлы (33-58, 257-259), резервации radio/bt-config/boot-service (262); проверка конфига ядра на все обязательные опции (271-282, 342-350); манифест с регионами и sha256 (266-336); `write_kit` из sapp/build_sapp_linux.py кладёт SAPP.BIN/LNXSTG.BIN/BOOTLOG/KERNLOG (354-355); DESK93.SFS, YT101.ZIP, части M*.000, prepare-card.ps1, копии `src/` и `src-desktop/` (356-390). [из исходников]
 - **Загрузочная стадия LNXSTG.BIN:** генерируется linux_stage.py из манифеста (адреса регионов, CRC32 файлов, проверка `zImage`-магии 0x18286f01 и DTB `d00dfeed`, вход `cpsid if` + `bx` в zImage) — linux_stage.py:22-90. Профиль sapp2 = 2 CPU, окно 0xa0000000/0x40000000 (release.py:12-19). [из исходников]
 - **Родственная сборка «по измерениям»:** release.py пакует ядро с measurements.json (профили single/smp/full/sapp1/sapp2) на базе z50-bringup.dts — это путь стендовых/приёмочных комплектов (release.py:12-160); z50-bringup.dts — минимальное дерево (chosen, память, GIC 0x04301000, таймер 48 МГц) (z50-bringup.dts:1-33). [из исходников]
-- **Установка на карту:** (а) `prepare-card.ps1` — первоначальная заливка FAT-карты из ПК ([r102]/prepare-card.ps1); (б) без извлечения карты — `python bt_console.py install out/<комплект>` (README.md:105) либо вручную `upload begin/data/end` + `activate`; факт: [runs]/r102-usb-install.txt:1-30. [проверено]
+- **Установка на карту:** (а) `prepare-card.ps1` — первоначальная заливка FAT-карты из ПК ([r102]/prepare-card.ps1); (б) без извлечения карты — `python bt_console.py install out/<комплект>` ([README.md](../../../../../README.md):105) либо вручную `upload begin/data/end` + `activate`; факт: [runs]/r102-usb-install.txt:1-30. [проверено]
 - **Размеры r102:** zImage (Image) 6 618 036 Б, INITRD.GZ 11 089 460 Б, DTB 3 145 Б, DESK93.SFS 215 404 544 Б, медиа 83 763 200 Б, YT101.ZIP 9 268 563 Б ([r102]/manifest.json:107-164). [проверено]
 
 ---
@@ -243,6 +243,6 @@ CLI-подкоманды того же бинарника: `desktop-session`, `u
 7. **GEVG doorbell:** `z50_gevg_submit.c` реализует подачу в порты 0x10d0+16i и слово режима 0x1214 со ссылкой на C2.60 (z50_gevg_submit.c:28-38) — но реальной GEVG-команды на камере в прочитанных логах нет; вопрос «жив ли блок» остаётся открытым.
 8. **Прерывание декодера** ни разу не стреляло в прочитанных логах (`/proc/interrupts` без строки кодека, [runs]/h264-platform-r102.txt:9-16) — либо декодер ещё не запускали, либо IRQ-номер/маскирование требуют проверки.
 9. **`h264-linux-memory-live.txt` показывает MemTotal 1 718 588 КиБ** при 2-ГиБ профиле (строка 35) — согласуется с резервацией 320 МиБ пула + radio/bt-config, но точную арифметику резерваций из DT этого boot я не читал (Z50.DTB комплекта memory-probe не открывался).
-10. **EX MCU:** обработчик семейства 0x11 в прошивке MCU по-прежнему не найден (README.md:120); диалог идёт через ответы `{6,0}/{5,0}/{8,0}`.
+10. **EX MCU:** обработчик семейства 0x11 в прошивке MCU по-прежнему не найден ([README.md](../../../../../README.md):120); диалог идёт через ответы `{6,0}/{5,0}/{8,0}`.
 
-**Что именно проверено (для честных «не найдено»):** корень дерева (листинг), README.md, main/xdesktop/lcd/lcd_pixels/lcd_diagnostic/menu_render/ui/debugshell/wifi/video_plane .go, release.py, linux_stage.py, build_lcd_release.py, z50-bringup.dts, kernel/{z50-sapp.config, z50-wifi.config, все 4 патча, z50_gevg_submit.*, z50_h264_regs.h, z50_h264_platform.c (первые 120 строк), шапки 6 py-скриптов}, out/linux-r102 (листинг, manifest.json, release/board.dts, release/kernel.config — grep по 30+ опциям, src-desktop/session.sh), out/camera-runs (листинг -t, r102-home.log, r102-usb-install.txt, r99-live-timing (первые 150 строк), h264-core-60908bd3-confirmed.txt, h264-usb-20261206-101513.txt, h264-linux-memory-live.txt, h264-platform-r102.txt, gevg-baseline-60908bd3.txt), out/h264-* (листинги + stock-run10/report.json), lcd_sequence.txt (счётчик poke), desktop/input.py (первые 80 строк), grep по *.go на Sleep. Не читались: kernel/src (по регламенту), http/vlc/youtube/bt-скрипты рабочего стола, часть логов camera-runs до r98, версии v2-v9 stock-trace.
+**Что именно проверено (для честных «не найдено»):** корень дерева (листинг), [README.md](../../../../../README.md), main/xdesktop/lcd/lcd_pixels/lcd_diagnostic/menu_render/ui/debugshell/wifi/video_plane .go, release.py, linux_stage.py, build_lcd_release.py, z50-bringup.dts, kernel/{z50-sapp.config, z50-wifi.config, все 4 патча, z50_gevg_submit.*, z50_h264_regs.h, z50_h264_platform.c (первые 120 строк), шапки 6 py-скриптов}, out/linux-r102 (листинг, manifest.json, release/board.dts, release/kernel.config — grep по 30+ опциям, src-desktop/session.sh), out/camera-runs (листинг -t, r102-home.log, r102-usb-install.txt, r99-live-timing (первые 150 строк), h264-core-60908bd3-confirmed.txt, h264-usb-20261206-101513.txt, h264-linux-memory-live.txt, h264-platform-r102.txt, gevg-baseline-60908bd3.txt), out/h264-* (листинги + stock-run10/report.json), lcd_sequence.txt (счётчик poke), desktop/input.py (первые 80 строк), grep по *.go на Sleep. Не читались: kernel/src (по регламенту), http/vlc/youtube/bt-скрипты рабочего стола, часть логов camera-runs до r98, версии v2-v9 stock-trace.

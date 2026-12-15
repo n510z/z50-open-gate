@@ -76,12 +76,12 @@
 | Задача | Куда |
 |---|---|
 | «Что вообще происходит в мире open gate?» | [landscape-map](docs/landscape-map.ru.md) `1–2 |
-| «Чем прошить/пересобрать модуль Z50?» | [landscape-map](docs/landscape-map.ru.md) `3 + [z50-firmware-re](https://github.com/n510z/z50-firmware-re) |
-| «Камера не включается — что делать?» | [landscape-map](docs/landscape-map.ru.md) `4 + [z50-sapp](https://github.com/n510z/z50-sapp) |
-| «Хочу эмулировать камеру» | [landscape-map](docs/landscape-map.ru.md) `5 + [z50-qemu-emulator](https://github.com/n510z/z50-qemu-emulator) |
+| «Чем прошить/пересобрать модуль Z50?» | [landscape-map, §3](docs/landscape-map.ru.md#3-контейнер-прошивки-и-криптография) + [z50-firmware-re](https://github.com/n510z/z50-firmware-re) |
+| «Камера не включается — что делать?» | [landscape-map, §4](docs/landscape-map.ru.md#4-sapp-путь-с-карты-и-спасение-кирпича) + [z50-sapp](https://github.com/n510z/z50-sapp) |
+| «Хочу эмулировать камеру» | [landscape-map, §5](docs/landscape-map.ru.md#5-qemu-эмуляторы) + [z50-qemu-emulator](https://github.com/n510z/z50-qemu-emulator) |
 | «Найти репо X в зеркале» | [sources-mirror-index](docs/sources-mirror-index.ru.md) |
-| «Как проверить, что репо не фейк» | [methodology](docs/methodology.ru.md) `3 |
-| «Докачать новые репо» | [methodology](docs/methodology.ru.md) `2 + `docs/github-round-2026-12-03/download_*.sh` |
+| «Как проверить, что репо не фейк» | [methodology, §3](docs/methodology.ru.md#3-фильтр-seo-фейков-и-шума-обязательное-правило-доверия) |
+| «Докачать новые репо» | [methodology, §2](docs/methodology.ru.md#2-как-докачивать-зеркало) + `docs/github-round-2026-12-03/download_*.sh` |
 
 ## Благодарности
 

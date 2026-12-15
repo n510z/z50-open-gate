@@ -2,7 +2,7 @@
 
 Папка: `Z:\proshivka\isledovania\2026-11-24-socionext-lcd\a1-github\datasheets\` (PDF) и `datasheets\txt\` (текст через pdftotext).
 Источники: Wayback Machine по `socionextus.com` (снимки без панели, `id_`) и живые пресс-релизы `socionext.com`.
-Сырые логи: `LIST.md` (1-й проход), `LIST-2.md` (2-й проход, curl). Сравнение с имеющимся — по SHA-256 с
+Сырые логи: [`LIST.md`](LIST.md) (1-й проход), [`LIST-2.md`](LIST-2.md) (2-й проход, curl). Сравнение с имеющимся — по SHA-256 с
 `mv10\socionext-docs\{pdf,downloads}`. Скрипты: `scripts\datasheets_fetch.py`, `scripts\datasheets_fetch2b.sh`.
 
 Итог: **32 PDF скачано (≈46 МБ), 2 — побайтные дубликаты имеющегося, 3 — зашифрованы паролем, 1 — усечён в архиве.**
@@ -72,7 +72,7 @@
 ## 4. Чего в открытой сети по-прежнему нет
 
 Полного регистрарового даташита на SC2000/SC2000A/M10V, M-8M, EXPEED 6; спецификаций на «SC2006A»; даташитов Fujitsu на Milbeaut M-1…M-5 (MB9xxxx серии 2000–2006 годов, кроме пресс-релиза MB91680A-T 2007 г.); die shot EXPEED 6 / GP1 / MAESTRO; TechInsights DFR GP2 — только анонс.
-Низкоуровневая спецификация M10V остаётся в открытом коде: mainline-ядро, GP2 4.19, BSP 4.4.15 (см. `LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`).
+Низкоуровневая спецификация M10V остаётся в открытом коде: mainline-ядро, GP2 4.19, BSP 4.4.15 (см. [`LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](../LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md)).
 
 
 ## Дополнение (2026-11-25)

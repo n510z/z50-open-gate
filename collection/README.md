@@ -22,7 +22,7 @@ All build inputs except your official Nikon Z 50 C2.60 package are in `z50-sd-mo
 
 ## Building SAPP, Linux and firmware
 
-Run paths starting with `z50-linux/` or `z50-sd-mods/` from `github2`. Open `z50-sd-mods` itself for YA. Use separate output directories.
+Run paths starting with [`z50-linux/`](https://github.com/n510z/z50-linux) or [`z50-sd-mods/`](https://github.com/n510z/z50-sd-mods) from `github2`. Open `z50-sd-mods` itself for YA. Use separate output directories.
 
 | Goal | Command or instructions | Scope |
 |---|---|---|

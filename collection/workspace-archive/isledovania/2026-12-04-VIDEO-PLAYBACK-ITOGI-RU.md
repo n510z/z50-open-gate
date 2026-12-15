@@ -121,7 +121,7 @@
 | **Socionext BSP** (M-10V EVB) | Linux 4.4.15 | RTOS; Linux получает готовые кадры по IPCU или раздаёт H.264 по RTSP (`m10v_multimedia_server`) | Пример «RTOS-кодек как сервер» — не наш случай |
 | **Sony** ZV-E10 (BIONZ X) | Linux 3.0.27 + PREEMPT_RT; ни фреймбуфера, ни V4L2 | RTOS | Идея сервисной ОС; UDIF-каркас драйверов |
 | **Sony** A7M4 (BIONZ XR) | Linux 4.9.337 arm64, 4 x Cortex-A35; медиа включены только ради USB-вебкамеры | RTOS-процесс камеры | Схема «Linux = сервис + UVC-гаджет» |
-| **Nikon** Z8 и новее (EXPEED 7) | Nikon публикует GPL-архив `Z8_v1.00-GPL_sources.tar.xz` — состав не проверен (не скачивали) | RTOS; в эмуляторах WonderLantern кодек Wave5 смоделирован на хосте | Модель автомата декодера `nikon-wave5-decode.h` (GPL-2.0-or-later) — скелет для нашей QEMU-модели; сами регистры Wave5 к нам не относятся |
+| **Nikon** Z8 и новее (EXPEED 7) | Nikon публикует GPL-архив `Z8_v1.00-GPL_sources.tar.xz` — состав не проверен (не скачивали) | RTOS; в эмуляторах WonderLantern кодек Wave5 смоделирован на хосте | Модель автомата декодера [`nikon-wave5-decode.h`](2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/qemu/nikon-wave5-decode.h) (GPL-2.0-or-later) — скелет для нашей QEMU-модели; сами регистры Wave5 к нам не относятся |
 | **Leica M11** (Milbeaut SC2000-класса) | В прошивке лежат и RTOS, и ядро Linux, и загрузчик Stubby | RTOS | Подтверждает, что Linux-ядро в образах EXPEED-класса бывает — больше ничего |
 | **Hasselblad X2D II** | Android + ADB | Фирменный сервис камеры | Не переносится |
 | Olympus, Fujifilm, Pentax K, Sigma, DJI | RTOS или Linux-сопроцессор только для Wi-Fi и математики | image engine / RTOS | Ничего готового |
@@ -205,14 +205,14 @@
 
 | Файл | Что внутри |
 |---|---|
-| `d1-dec-sdk\REPORT-RU.md` | Часть I: конвейер декодера, форматы, регистры видео-слоя, такты и питание, обработчики прошивки, проект драйвера, спецификация CODECSNAP, план проверок |
-| `d1-dec-sdk\dis.py`, `lit.py`, `scanlit.py`, `scanstr.py`, `dis_log_thumb.txt` | скрипты агента D1 и лог дизасемблирования |
-| `d2-vendor-linux\REPORT-RU.md` | Часть II: инвентарь медиа-драйверов Milbeaut-Linux, карта периферии из чужих деревьев устройств, схемы воспроизведения, что переносимо |
-| `d2-vendor-linux\EXTRACT-m10v-dts-map.md`, `EXTRACT-defconfigs-media.md` | выжимки: узлы деревьев устройств, медиа-опции конфигов |
-| `d3-sony-others\REPORT-RU.md` | Часть III: Sony, Nikon новее и эмуляторы WonderLantern, Hasselblad, Leica, Pentax, Sigma, Fujifilm, Olympus, синтез |
-| `d4-userspace\REPORT-RU.md` | Часть IV: стек воспроизведения, YouTube с числами, звук, три варианта «видеокарты», медиа-набор |
-| `d4-userspace\PACKAGES-armel-bookworm.md`, `LINKS.md` | пакеты armel и веб-источники |
-| `coord-check\xref_codec3.py`, `xref_codec3.txt`, `xref_indirect.py` | моя проверка: полный перечень функций прошивки, обращающихся к кодеку, со смещениями регистров |
+| [`d1-dec-sdk\REPORT-RU.md`](2026-12-04-video-playback/d1-dec-sdk/REPORT-RU.md) | Часть I: конвейер декодера, форматы, регистры видео-слоя, такты и питание, обработчики прошивки, проект драйвера, спецификация CODECSNAP, план проверок |
+| [`d1-dec-sdk\dis.py`](2026-12-04-video-playback/d1-dec-sdk/dis.py), [`lit.py`](2026-12-04-video-playback/d1-dec-sdk/lit.py), [`scanlit.py`](2026-12-04-video-playback/d1-dec-sdk/scanlit.py), [`scanstr.py`](2026-12-04-video-playback/d1-dec-sdk/scanstr.py), `dis_log_thumb.txt` | скрипты агента D1 и лог дизасемблирования |
+| [`d2-vendor-linux\REPORT-RU.md`](2026-12-04-video-playback/d2-vendor-linux/REPORT-RU.md) | Часть II: инвентарь медиа-драйверов Milbeaut-Linux, карта периферии из чужих деревьев устройств, схемы воспроизведения, что переносимо |
+| [`d2-vendor-linux\EXTRACT-m10v-dts-map.md`](2026-12-04-video-playback/d2-vendor-linux/EXTRACT-m10v-dts-map.md), [`EXTRACT-defconfigs-media.md`](2026-12-04-video-playback/d2-vendor-linux/EXTRACT-defconfigs-media.md) | выжимки: узлы деревьев устройств, медиа-опции конфигов |
+| [`d3-sony-others\REPORT-RU.md`](2026-12-04-video-playback/d3-sony-others/REPORT-RU.md) | Часть III: Sony, Nikon новее и эмуляторы WonderLantern, Hasselblad, Leica, Pentax, Sigma, Fujifilm, Olympus, синтез |
+| [`d4-userspace\REPORT-RU.md`](2026-12-04-video-playback/d4-userspace/REPORT-RU.md) | Часть IV: стек воспроизведения, YouTube с числами, звук, три варианта «видеокарты», медиа-набор |
+| [`d4-userspace\PACKAGES-armel-bookworm.md`](2026-12-04-video-playback/d4-userspace/PACKAGES-armel-bookworm.md), [`LINKS.md`](2026-12-04-video-playback/d4-userspace/LINKS.md) | пакеты armel и веб-источники |
+| [`coord-check\xref_codec3.py`](2026-12-04-video-playback/coord-check/xref_codec3.py), `xref_codec3.txt`, [`xref_indirect.py`](2026-12-04-video-playback/coord-check/xref_indirect.py) | моя проверка: полный перечень функций прошивки, обращающихся к кодеку, со смещениями регистров |
 
 ---
 
@@ -229,7 +229,7 @@
 
 Пометки: [S] статика нашей прошивки/конфигов, [SDK] вендорские исходники (путь+строка), [К] камера/журналы (здесь — только чужие проверенные данные из прошлых отчётов), [Г] гипотеза/оценка. Образ EG: `Z:\proshivka\emulator\firmware\extracted\z50-eg-stock.bin`, база 0x10020000 (локальная копия `C:\tmp\z50-video\d1\eg.bin`).
 
-База: отчёт `Z:\proshivka\isledovania\2026-12-04-Z50-H264-PLAYBACK-RU.md` не повторяется; здесь его выводы углублены и по большей части независимо подтверждены дизассемблированием.
+База: отчёт [`Z:\proshivka\isledovania\2026-12-04-Z50-H264-PLAYBACK-RU.md`](2026-12-04-Z50-H264-PLAYBACK-RU.md) не повторяется; здесь его выводы углублены и по большей части независимо подтверждены дизассемблированием.
 
 ---
 
@@ -560,7 +560,7 @@ EG-декодер = тонкий слой над блоком: подать ка
 
 ## Файлы
 
-- Отчёт: `Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md` (этот файл)
+- Отчёт: [`Z:\proshivka\isledovania\2026-12-04-video-playback\d1-dec-sdk\REPORT-RU.md`](2026-12-04-video-playback/d1-dec-sdk/REPORT-RU.md) (этот файл)
 - Скрипты: `dis.py` (дизасемблирование диапазона), `lit.py` (дамп слов), `scanlit.py` (поиск 32-бит слова), `scanstr.py` (поиск строк) — python `-I -B -X utf8`, аргументы.
 - Лог: `dis_log_thumb.txt` (дизасемблирование 0x102BED0A-0x102BED64, 0x102BECA4-0x102BECDE, FUN_10053884 + литералы).
 - Локальные рабочие копии (не переносятся): `C:\tmp\z50-video\d1\{eg.bin, h264_decode.c, h264_movie.c, h264_if_play.c, h264_if.h, h264_user.h, RB.h.copy, RB_nonSlice.h.copy, im_disp.h, disp.c, _jdsdisp_lch.h, fj_top.h, dd_top.h, _chiptop.h, dd_pmu.h, sdram_map_movie_play_define.h, irq-name-table.txt, INDEX.csv, nka_lcdref.c}`.
@@ -623,8 +623,8 @@ EG-декодер = тонкий слой над блоком: подать ка
 | **fs/ipcufs.c** | IPCU FS | CONFIG_IPCU_FS | «remote filesystem proxy» — файлы отдаёт RTOS |
 | drivers/snidsp/ (sni_dsp_ipcu_*) | DSP поверх IPCU | | CV-DSP (не аудио) |
 
-DTS: `arch/arm/boot/dts/milbeaut-m10v.dtsi` (compatible "socionext,sc2000a" — строка 11; IPCU-узлы строки 238-246), evb/evb-vbd/bsp_evb; arm64: `milbeaut-karine.dtsi`/m20v (Cortex-A53, GIC-v3) — HERO10; карта узлов — в `EXTRACT-m10v-dts-map.md`.
-defconfig: `arch/arm/configs/milbeaut_m10v_defconfig` строки 194-209 (MEDIA = UVC+vivid), 347 IPCU_FS, 374 SNI_IPCU; **FB=y без драйвера, SOUND нет** (полный разбор в `EXTRACT-defconfigs-media.md`).
+DTS: `arch/arm/boot/dts/milbeaut-m10v.dtsi` (compatible "socionext,sc2000a" — строка 11; IPCU-узлы строки 238-246), evb/evb-vbd/bsp_evb; arm64: `milbeaut-karine.dtsi`/m20v (Cortex-A53, GIC-v3) — HERO10; карта узлов — в [`EXTRACT-m10v-dts-map.md`](2026-12-04-video-playback/d2-vendor-linux/EXTRACT-m10v-dts-map.md).
+defconfig: `arch/arm/configs/milbeaut_m10v_defconfig` строки 194-209 (MEDIA = UVC+vivid), 347 IPCU_FS, 374 SNI_IPCU; **FB=y без драйвера, SOUND нет** (полный разбор в [`EXTRACT-defconfigs-media.md`](2026-12-04-video-playback/d2-vendor-linux/EXTRACT-defconfigs-media.md)).
 Bindings: `Documentation/devicetree/bindings/sniipcu/socionext,ipcu-device.txt` — протокол mailbox (dst-unit/dst-mb/src-int-ch/dst-int-ch/direction=send|recv).
 
 ### 1.2 `hypoxic_gopro-HERO7` (дампы, не ядро; 39 файлов)
@@ -649,7 +649,7 @@ Bindings: `Documentation/devicetree/bindings/sniipcu/socionext,ipcu-device.txt` 
 | drivers/video/fbdev/socionext/fdb.c | 479 | fdb «framebuffer display bridge» helper |
 | drivers/sniipcu/* + drivers/block/ipcu.c | ~1700 | IPCU (как в GP2) |
 
-DTS `arch/arm/boot/dts/sc2000.dtsi` (compatible "milbeaut,sc2000a"): fb_gr00/gr01 (LCD dcore 0x28905000, строки 1006-1097), fb_gr10/gr11 (HDMI dcore 0x28901000, строки 1091-1121); xdmac 0x1c250000 IRQ17-20 (строки 671-680); IPCU 0x1c251000/0x1c252000 + shmem 0x4fe90000 (строки 716-723). Полная карта — `EXTRACT-m10v-dts-map.md`.
+DTS `arch/arm/boot/dts/sc2000.dtsi` (compatible "milbeaut,sc2000a"): fb_gr00/gr01 (LCD dcore 0x28905000, строки 1006-1097), fb_gr10/gr11 (HDMI dcore 0x28901000, строки 1091-1121); xdmac 0x1c250000 IRQ17-20 (строки 671-680); IPCU 0x1c251000/0x1c252000 + shmem 0x4fe90000 (строки 716-723). Полная карта — [`EXTRACT-m10v-dts-map.md`](2026-12-04-video-playback/d2-vendor-linux/EXTRACT-m10v-dts-map.md).
 
 Приложения (`app/`):
 - `m10v_HDMI_UI` — Qt/Embedded (QWSServer, `main.cpp:17` прозрачный фон), **статичный UI из PNG-ресурсов** (камера/видео-иконки, SD-статус, GPS, подписи разрешений), сообщения приходят по ZeroMQ (`-lzmq -lsodium`, файл `qte-fthdmi.pro`); **видео оно не рисует**.
@@ -703,7 +703,7 @@ GR IV (5.15.182): ещё аскетичнее — drivers: `block clk dma i2c mm
 
 ## §2. Карта периферии M10V из вендорских DTS и сверка с Z50
 
-Полная таблица узлов — `EXTRACT-m10v-dts-map.md` (рядом с отчётом). Ключевое:
+Полная таблица узлов — [`EXTRACT-m10v-dts-map.md`](2026-12-04-video-playback/d2-vendor-linux/EXTRACT-m10v-dts-map.md) (рядом с отчётом). Ключевое:
 
 1. Все вендорские DTS: `compatible = "milbeaut,sc2000a"/"socionext,sc2000a"` — GoPro HERO6/7 Black, BSP, GR III, GR IV. Это подтверждает, что Z50-класс (EXPEED 6 = SC2000A) — тот же кристалл-семейство.
 2. **Абсолютные базы НЕ совпадают с нашей картой Z50**: GIC 0x1d001000 (у нас 0x04301000), UART 0x1e700010 (наш 0x2C090020), SD 0x1b000000-0x1b020000 (наши 0x2A100000/0x2A200000), USB 0x19c00000 (наш 0x2AA00000), DISP DCORE 0x28905000/0x28901000 (наши 0x20144000/0x20140000). => Вендорские DTS использовать как **структурную** карту (какие блоки, layout, свойства драйверов), а не как адресную. Возможные причины: другая ревизия интерконнекта/SKU M10V [Г].
@@ -770,9 +770,9 @@ GR IV (5.15.182): ещё аскетичнее — drivers: `block clk dma i2c mm
 7. Деревья `tkernel`, `tron-forum_*`, `m10v_ca7_rtos` (RTOS-сторека) — сознательно не дублировал: это зона агента D1.
 
 ## Файлы
-- `Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\REPORT-RU.md` — этот отчёт
-- `Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\EXTRACT-m10v-dts-map.md` — полная карта периферии M10V по DTS + сверка с Z50
-- `Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\EXTRACT-defconfigs-media.md` — медиа-опции defconfig всех вендоров
+- [`Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\REPORT-RU.md`](2026-12-04-video-playback/d2-vendor-linux/REPORT-RU.md) — этот отчёт
+- [`Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\EXTRACT-m10v-dts-map.md`](2026-12-04-video-playback/d2-vendor-linux/EXTRACT-m10v-dts-map.md) — полная карта периферии M10V по DTS + сверка с Z50
+- [`Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\EXTRACT-defconfigs-media.md`](2026-12-04-video-playback/d2-vendor-linux/EXTRACT-defconfigs-media.md) — медиа-опции defconfig всех вендоров
 
 ## Веб-источники [W]
 - https://lkml.rescloud.iu.edu/hypermail/linux/kernel/1903.0/01378.html — [PATCH v4 00/10] Add basic support for Socionext Milbeaut M10V (только базовый SoC)
@@ -797,8 +797,8 @@ GR IV (5.15.182): ещё аскетичнее — drivers: `block clk dma i2c mm
 исходники, **[Q]** эмулятор, **[W]** веб (все URL открыты 2026-12-04), **[Г]** гипотеза.
 Ничего не запускалось и не скачивалось; только чтение локальных деревьев и веб.
 
-Контекст предыдущих отчётов: `..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md` (драйвер H.264 Z50 в EG),
-`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` (модель кодера abaeyens, WonderLantern EXPEED 7).
+Контекст предыдущих отчётов: [`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](2026-12-04-Z50-H264-PLAYBACK-RU.md) (драйвер H.264 Z50 в EG),
+[`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) (модель кодера abaeyens, WonderLantern EXPEED 7).
 
 ---
 
@@ -877,7 +877,7 @@ GR IV (5.15.182): ещё аскетичнее — drivers: `block clk dma i2c mm
   и блок gadget) — UVC-gadget транслирует живой кадр наружу.
 - Defconfig-семейство: `cxd90057_{set,ice,ipv4,nfs}_{fpu,set}_defconfig` — 8 вариантов;
   FPGA/FVP/QEMU-варианты DTS (`fvp.dts`, `qemu.dts`) — Sony сама эмулирует своё ядро в QEMU/FVP [К].
-- Память (по `README.md` ILCE-7M4-RE, из `/proc/iomem` живой камеры): System RAM `0x4_00000000`,
+- Память (по [`README.md`](../../../README.md) ILCE-7M4-RE, из `/proc/iomem` живой камеры): System RAM `0x4_00000000`,
   ctrlreg `f7000000`, eSRAM `fe000000` (16M), BootROM `ffff0000` (таблица скремблирования ключей
   на `ffff_b800`); eMMC зашифрован **AES-XTS** без подписи; секретный UART-бутлоадер в BootROM.
 - Формат разделов eMMC — SDM2: `block/partitions/sdm2_partition_table.h`
@@ -904,7 +904,7 @@ CMA/reserved-memory).
   нативным меню» — то есть у новых BIONZ XR расширяемость идёт **через инъекцию в главный
   RTOS-процесс**, не через Linux [К].
 - Sony-эмуляторы (`bionz-x-research`, `cokeenet_zve10-qemu`, `Lincan19540_--_fx30-*`) разобраны в
-  прошлом раунде (`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §4.1): до кодека/записи никто
+  прошлом раунде ([`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §4.1): до кодека/записи никто
   не дошёл; полезен только шаблон `bionz_jpeg.c` «регистры + память гостя + кодек на хосте + IRQ».
 
 ---
@@ -923,7 +923,7 @@ CMA/reserved-memory).
 ### 2.2. Fenestra Z8 (PIPA12344_Fenestra-Z8-C311-source) — RTOS-платформа расширений
 
 - Ядро: платформа модулей для Z8 C3.11: модули из папки `FENESTRA/` на карте, WLM-SDK,
-  `docs/architecture.md`: слои Core/Common-native/Platform-profile/Modules/Host-tools;
+  [`docs/architecture.md`](2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/docs/architecture.md): слои Core/Common-native/Platform-profile/Modules/Host-tools;
   **реестр привязок** (`bindings`) с ABI/версией/адресом/эталонными байтами прошивки; именованные
   сервисы (`camera.display.scene`, `camera.video.h265`); UI-объекты PAGE/ACTION/SWITCH/… через
   нативный композитор; паника/отладка по USB. Лицензия ядра **CC BY-NC-SA 4.0** (код брать
@@ -955,10 +955,10 @@ CMA/reserved-memory).
   (комментарий про муксер: «Omitting it lets the mux overwrite VCL bytes at +7») [Q].
 - Значение для нас: (а) образец конечного автомата драйвера декодера с двумя банками кадров —
   **ровно та же схема «два входных буфера», что видна в драйвере Z50** (`DECEVENT_H264BUFFER0/1_EMPTY`,
-  отчёт `..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`); (б) приём «реальный битстрим гостя → декодер
+  отчёт [`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](2026-12-04-Z50-H264-PLAYBACK-RU.md)); (б) приём «реальный битстрим гостя → декодер
   на хосте → готовые плоскости в ОЗУ гостя → IRQ» для проверки нашего playback-тракта в QEMU;
   (в) сами регистры Wave5 к нашему блоку `0x24070000` отношения не имеют (другое поколение).
-- Сравнение с EXPEED 6-моделью abaeyens (`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §3):
+- Сравнение с EXPEED 6-моделью abaeyens ([`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §3):
   протоколы различны (у Wave5 — FIO-рукопожатие и command-queue, у EXPEED 6 — статус/ACK `0xC28/0xC30`
   и NAL-кольца), но общий скелет «кадры по адресам из регистров + IRQ + счётчик готовых» общий.
 
@@ -1144,7 +1144,7 @@ Ricoh видеотракт (сенсор→ISP→кодек→LCD) в RTOS — �
 
 Ограничения нашего тракта: 2 x A7 без NEON, soft-float, CONFIG_MEDIA_SUPPORT/DRM выключены,
 UI = Go+Xvfb→YYUV в OSD0 (GR-слой), VLC — программно, декодер в EG (RTOS-сторона,
-`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`).
+[`..\..\2026-12-04-Z50-H264-PLAYBACK-RU.md`](2026-12-04-Z50-H264-PLAYBACK-RU.md)).
 
 **Топ-3 переносимых куска:**
 
@@ -1284,7 +1284,7 @@ UI = Go+Xvfb→YYUV в OSD0 (GR-слой), VLC — программно, дек�
   утверждается, прямыми уликами не подтверждено — [Г])
 - Phase One IQ4 Linux (обсуждение GPL-исходников): https://www.getdpi.com/forum/index.php?threads/phase-one-iq4-linux-source-code.73315/page-2
 - Samsung NX (первоисточники из локального README): https://www.dpreview.com/forums/thread/3964253
-- (Контекст из прошлого раунда: модели кодера EXPEED 6/7 — см. `..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md` §9.)
+- (Контекст из прошлого раунда: модели кодера EXPEED 6/7 — см. [`..\..\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`](2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md) §9.)
 
 
 ---
@@ -1300,7 +1300,7 @@ UI = Go+Xvfb→YYUV в OSD0 (GR-слой), VLC — программно, дек�
 
 **Ничего не выполнялось на камере, ничего не прошивалось и не скачивалось; только чтение локальных файлов и веб.**
 
-Пометки: **[К]** камера/замеры, **[S]** наши код/конфиги, **[SDK]** вендорские исходники (путь+строка), **[W]** веб (URL, полный список в LINKS.md (`LINKS.md`)), **[Г]** гипотеза/оценка (с арифметикой). Пакеты и объёмы — PACKAGES-armel-bookworm.md (`PACKAGES-armel-bookworm.md`).
+Пометки: **[К]** камера/замеры, **[S]** наши код/конфиги, **[SDK]** вендорские исходники (путь+строка), **[W]** веб (URL, полный список в [LINKS.md](2026-12-04-video-playback/d4-userspace/LINKS.md) ([`LINKS.md`](2026-12-04-video-playback/d4-userspace/LINKS.md))), **[Г]** гипотеза/оценка (с арифметикой). Пакеты и объёмы — [PACKAGES-armel-bookworm.md](2026-12-04-video-playback/d4-userspace/PACKAGES-armel-bookworm.md) ([`PACKAGES-armel-bookworm.md`](2026-12-04-video-playback/d4-userspace/PACKAGES-armel-bookworm.md)).
 
 База принята из прошлых раундов (не пересматривается): 2xA7 r0p5 @400 МГц, нет FPU/NEON, нет L2, memcpy 398 МБ/с [К]; google.com в WebKitGTK: старт браузера 47 с, сеть+TLS 11 с, HTML/JS 119 с [К]; в простое занято ~205 % из 200 % CPU [К]; SD 3-5,5 МБ/с [К]; YouTube-embed в WebKit → `Z50-WEB-FAIL playback timeout` [К]; дисплей: L-слой YCbCr422 RP 8bit (YYUV) / YCbCr420 RP 8bit (IFMT 0/4, `im_disp.h:116-125`), GR-слои RGBA/RGB565 (IFMT 0/3, `im_disp.h:278-284`), аппаратный скейл, альфа, спрайты, RPGEN-тень регистров на VSYNC [SDK/К]; экземпляр ЖК 0x20144000 (DCORE 0x20145xxx, OSD0 0x20146xxx), скан-аут 0xDFC00000 [К].
 
@@ -1504,7 +1504,7 @@ GPU-стека (OpenGL/EGL/GLSL) у нас не будет и не может б
 
 ## §5. Медиа-набор: пакеты, ядро, недоступное
 
-### 5.1 Пакеты Debian bookworm armel (полная таблица — PACKAGES-armel-bookworm.md (`PACKAGES-armel-bookworm.md`))
+### 5.1 Пакеты Debian bookworm armel (полная таблица — PACKAGES-armel-bookworm.md ([`PACKAGES-armel-bookworm.md`](2026-12-04-video-playback/d4-userspace/PACKAGES-armel-bookworm.md)))
 
 Все проверены на packages.debian.org/bookworm/armel (2026-12-04): mpv 0.35.1-4 (1,05/2,9 МБ), ffmpeg 5.1.9 (1,8/2,3 МБ), gstreamer1.0-plugins-{base,good,bad} 1.22.0 (2,3/7,3; 2,0/7,3; 2,5/9,1 МБ), gstreamer1.0-libav (0,1/0,3 МБ), libdrm2 2.4.114 (0,03/0,1 МБ), weston 10.0.1 (0,7/5,0 МБ), libwebkit2gtk-4.1-0 2.50.6 (~20/84 МБ, депендит gstreamer base+good).
 Итог «полного набора» ~60-80 МБ установленных [Г] → при 3-5,5 МБ/с = 15-30 с чтения; запекать в squashfs, не ставить по месту.
@@ -1545,7 +1545,7 @@ CONFIG_DRM=y / CONFIG_DRM_KMS_HELPER=y / CONFIG_DRM_GEM_CMA_HELPER=y (+ наш �
 
 ## §6. Веб-источники
 
-Полный список с датами доступа (2026-12-04) — в LINKS.md (`LINKS.md`). Ключевые:
+Полный список с датами доступа (2026-12-04) — в [LINKS.md](2026-12-04-video-playback/d4-userspace/LINKS.md) ([`LINKS.md`](2026-12-04-video-playback/d4-userspace/LINKS.md)). Ключевые:
 
 - Stateful V4L2 decoder API: https://docs.kernel.org/userspace-api/media/v4l/dev-decoder.html
 - GStreamer v4l2h264dec (плагин video4linux2, gst-plugins-good): https://gstreamer.freedesktop.org/documentation/video4linux2/v4l2h264dec.html
@@ -1556,7 +1556,7 @@ CONFIG_DRM=y / CONFIG_DRM_KMS_HELPER=y / CONFIG_DRM_GEM_CMA_HELPER=y (+ наш �
 - yt-dlp EJS (JS-рантайм): https://github.com/yt-dlp/yt-dlp/wiki/EJS ; релиз 2026.11.23: https://github.com/yt-dlp/yt-dlp/releases
 - Invidious instances (осталось ~3): https://docs.invidious.io/instances ; Piped «dead»: https://github.com/TeamPiped/Piped/issues/4257
 - Pi 4 YouTube-перфоманс: https://forums.raspberrypi.com/viewtopic.php?t=380965
-- Debian bookworm armel: https://packages.debian.org/bookworm/armel/ (по пакетам — PACKAGES (`PACKAGES-armel-bookworm.md`))
+- Debian bookworm armel: https://packages.debian.org/bookworm/armel/ (по пакетам — PACKAGES ([`PACKAGES-armel-bookworm.md`](2026-12-04-video-playback/d4-userspace/PACKAGES-armel-bookworm.md)))
 
 ### Что проверено и «не найдено» (правило негативных результатов)
 

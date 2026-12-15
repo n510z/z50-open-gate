@@ -4,7 +4,7 @@
 (Fujitsu Semiconductor technical magazine FIND; подсказка — поле `subject: edevice.fujitsu.com` в PDF журнала,
 уже имевшемся у проекта).
 
-- Полный индекс всех 268 уникальных английских статей по ключевым словам: `api\fujitsu_FIND_19-24_index.md` (+ `.json`).
+- Полный индекс всех 268 уникальных английских статей по ключевым словам: [`api\fujitsu_FIND_19-24_index.md`](../api/fujitsu_FIND_19-24_index.md) (+ `.json`).
 - Сырьё (все 268 PDF, 82 МБ) — `%USERPROFILE%\AppData\Local\Temp\wh-find\en\` (временная папка, на Z: не копировалось).
 - Здесь отобрано 17 статей: `pdf\fujitsu-FIND-*.pdf`, тексты `pdf\txt\fujitsu-FIND-*.txt`.
 - Статья `24-1e` про **MB91680 Milbeaut M-4** не копировалась: версия из Wayback текстуально идентична имеющейся

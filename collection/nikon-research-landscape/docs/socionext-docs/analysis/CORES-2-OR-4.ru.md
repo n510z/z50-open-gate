@@ -4,7 +4,7 @@
 
 > Архивный документ. Первоисточник: Z:\proshivka\mv10\socionext-docs\analysis\CORES-2-OR-4-RU.md, 2026-11-13.
 
-Дата: 13.11.2026. Дополняет `mv10/REPORT-EXPEED6-HARDWARE-RU.md` (разделы 1–3).
+Дата: 13.11.2026. Дополняет [`mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (разделы 1–3).
 Метод: только статический анализ расшифрованного образа Z50
 (`emulator/firmware/extracted/z50-eg-stock.bin`, база 0x10020000) и официальная документация Socionext
 из `mv10/socionext-docs/`. Камера не трогалась.
@@ -58,10 +58,10 @@
 
 | Ограничитель | Значение | Источник |
 |---|---|---|
-| SYSCONF T-Kernel | `TSysPrNum = 2`, `TKerPrNum = 2` | таблица SYSCONF на `0x10552080`, см. `REPORT-EXPEED6-HARDWARE-RU.md` §10.1; для сравнения: SDK SC2000 (`sources/m10v_ca7_rtos/config/kernel_cfg.cfg`) — `TSysPrNum 4` |
+| SYSCONF T-Kernel | `TSysPrNum = 2`, `TKerPrNum = 2` | таблица SYSCONF на `0x10552080`, см. [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §10.1; для сравнения: SDK SC2000 (`sources/m10v_ca7_rtos/config/kernel_cfg.cfg`) — `TSysPrNum 4` |
 | Таблица имён прерываний | только `CA7_CPU0_*`, `CA7_CPU1_*` — нет `CA7_CPU2/3` | [`evidence/irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/evidence/irq-name-table-z50-z6-z30.txt) |
-| Состав ядер | `2× Cortex-A7 + ARM926EJ-S` | [`evidence/z50-cp15-boot-disasm.txt`](https://github.com/n510z/z50-firmware-re/blob/main/evidence/z50-cp15-boot-disasm.txt) (GIC-раскладка A7/A15, Generic Timer), `firewere/docs/ARM926-RU.md` |
-| Эмулятор проекта | моделирует 2 ядра (SMP T-Kernel, общее состояние на 2 CPU) | `emulator/AGENTS.md` |
+| Состав ядер | `2× Cortex-A7 + ARM926EJ-S` | [`evidence/z50-cp15-boot-disasm.txt`](https://github.com/n510z/z50-firmware-re/blob/main/evidence/z50-cp15-boot-disasm.txt) (GIC-раскладка A7/A15, Generic Timer), [`firewere/docs/ARM926-RU.md`](../../../../workspace-archive/firewere-docs/ARM926-RU.md) |
+| Эмулятор проекта | моделирует 2 ядра (SMP T-Kernel, общее состояние на 2 CPU) | [`emulator/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) |
 
 T-Kernel с TSysPrNum=2 заводит per-CPU структуры только на 2 ядра. Если бы из сброса вышло 3–4 ядра,
 ядро 2/3 прошло бы `0x100200ac` и легло бы в per-CPU данные, которых не существует — на такой конфигурации
@@ -84,7 +84,7 @@ T-Kernel с TSysPrNum=2 заводит per-CPU структуры только �
 Итого: у Socionext есть и 4-ядерный камерный чип (SC2000), и **серийная 2-ядерная платформа
 (MB86S7x) с той же базой GIC, что у Z50**. Двухъядерность EXPEED 6 — нормальная конфигурация
 платформы, а не «обрубок SC2000». EXPEED 6 по адресам/прерываниям/кодеку не совпадает ни с одним
-публичным чипом (доказано в `REPORT-EXPEED6-HARDWARE-RU.md` §2) — заказной вариант: платформа
+публичным чипом (доказано в [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §2) — заказной вариант: платформа
 MB86S7x + камерный ISP/кодек поколения M-8M + ARM926 для связи.
 
 ## 5. Оценка гипотезы «4 ядра, 2 отрублены» [CALC/HYP]

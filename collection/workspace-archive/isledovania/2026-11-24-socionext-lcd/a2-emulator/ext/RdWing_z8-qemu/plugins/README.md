@@ -39,7 +39,7 @@ not configured. Restart creates a new trace in the new session folder; Stop
 flushes its summary and retains the log. Input-file access checks cover the
 configured plugin just like other explicit local inputs.
 
-The equivalent CLI options work in `tools/run.py` and `tools/run_native.py`:
+The equivalent CLI options work in [`tools/run.py`](../tools/run.py) and [`tools/run_native.py`](../tools/run_native.py):
 
 ```sh
 --trace-plugin /absolute/path/to/libz8trace.dylib \

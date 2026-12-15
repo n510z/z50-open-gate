@@ -1,7 +1,7 @@
 # H1. Полный инвентарь аппаратных блоков SoC Milbeaut M-10V (Nikon Z50 / EXPEED 6): что использует сток, что используем мы, что можем взять ещё
 
 Дата: 2026-12-06. Проект: Linux на Nikon Z50 (EG C2.60 → наш Linux 4.19 + Go + Xvfb).
-SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, без FPU/NEON, без L2 [камера: `isledovania\2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md` §1; `mv10\REPORT-EXPEED6-HARDWARE-RU.md` §2].
+SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, без FPU/NEON, без L2 [камера: [`isledovania\2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md`](../../2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md) §1; [`mv10\REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §2].
 
 ## 0. Метод и обозначения
 
@@ -16,16 +16,16 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 
 Основные источники:
 
-1. Таблица прерываний из трёх образов прошивки (Z50/Z6/Z30, идентичны): `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt` (файлы `eg1630_026000.bi.payload` — Z50, `eg1620_038000.bi.payload` — Z6, `z30-eg-stock.bin`). Номера в таблице = SPI; INTID Linux = SPI+32 (проверка: USB SPI 204 → INTID 236, `линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c:592`; LCD SPI 79 → INTID 111, `isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md` §3.1; H264 SPI 78 → INTID 110, `isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md` Ч.2 D1).
+1. Таблица прерываний из трёх образов прошивки (Z50/Z6/Z30, идентичны): `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt` (файлы `eg1630_026000.bi.payload` — Z50, `eg1620_038000.bi.payload` — Z6, `z30-eg-stock.bin`). Номера в таблице = SPI; INTID Linux = SPI+32 (проверка: USB SPI 204 → INTID 236, `линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c:592`; LCD SPI 79 → INTID 111, [`isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](../../2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md) §3.1; H264 SPI 78 → INTID 110, [`isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) Ч.2 D1).
 2. Карта адресов Z50: `Z:\proshivka\firewere\firmware\include\hw\hw_map.h` и `hw_map_ext.h` [S/К/М].
 3. SDK: `Z:\proshivka\mv10\sources\m10v_ca7_rtos` (MILB_Header, fj), `m10v_mono` (linux-bsp 4.4.15, приложения).
 4. Mainline-кусочки M-10V: `Z:\proshivka\mv10\sources\linux-mainline-milbeaut\milbeaut-m10v.dtsi`.
 5. EVB-дерево BSP: `Z:\proshivka\mv10\sources\m10v_mono\linux-bsp\linux-4.4.15\arch\arm\boot\dts\sc2000.dtsi`.
 6. Наш Linux: `линукс\z50-bringup.dts`, `линукс\kernel\z50-sapp.config`, `линукс\kernel\z50_h264_*.c/h`, `линукс\kernel\z50_gevg_submit.c`, `линукс\kernel\src\arch\arm\mach-milbeaut\z50-stages.c`, `линукс\lcd_linux.go`, `линукс\video_plane_linux.go`, `линукс\lcd_sequence.txt`.
-7. Прежние итоги: `isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md` (§3 HDMI, §4 медиаблоки), `isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md` (декодер H.264), `isledovania\2026-12-04-perf-overclock\hw-accel\REPORT-RU.md` (ускорители: дисплей/GEVG/DMA/XH2D/JPEG/MXIC), `isledovania\2026-11-24-socionext-lcd\a5-lcd-controller\INTERIM-RU.md` (карта JDSDISP), `mv10\REPORT-EXPEED6-HARDWARE-RU.md`.
+7. Прежние итоги: [`isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](../../2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md) (§3 HDMI, §4 медиаблоки), [`isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (декодер H.264), [`isledovania\2026-12-04-perf-overclock\hw-accel\REPORT-RU.md`](../../2026-12-04-perf-overclock/hw-accel/REPORT-RU.md) (ускорители: дисплей/GEVG/DMA/XH2D/JPEG/MXIC), [`isledovania\2026-11-24-socionext-lcd\a5-lcd-controller\INTERIM-RU.md`](../../2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) (карта JDSDISP), [`mv10\REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md).
 8. Спецификация семейства: `mv10\socionext-docs\extracts\AD04-00113-3E_Milbeaut_SC2000.txt`.
 
-Важно про адресные пространства. Один и тот же блок в SDK/EVB и на Z50 виден по разным базам: SDK/EVB кладёт периферию в 0x1B…–0x1E…, медиа-IP в «EXS»-пространство 0x28800000–0x298C0000; на Z50 медиа-IP видно в окне 0x2000_0000–0x2Cxx_xxxx, PMC — в окне 0x042xxxxx (`mv10\REPORT-EXPEED6-HARDWARE-RU.md` §1, §9.3). Смещения регистров внутри блока при этом совпадают (проверено для дисплея: IFS +0x100, GRIDT +0x200, GRSA0 +0x440 и т.д. — `hw-accel\REPORT-RU.md` §1.2).
+Важно про адресные пространства. Один и тот же блок в SDK/EVB и на Z50 виден по разным базам: SDK/EVB кладёт периферию в 0x1B…–0x1E…, медиа-IP в «EXS»-пространство 0x28800000–0x298C0000; на Z50 медиа-IP видно в окне 0x2000_0000–0x2Cxx_xxxx, PMC — в окне 0x042xxxxx ([`mv10\REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §1, §9.3). Смещения регистров внутри блока при этом совпадают (проверено для дисплея: IFS +0x100, GRIDT +0x200, GRSA0 +0x440 и т.д. — [`hw-accel\REPORT-RU.md`](../../2026-12-04-perf-overclock/hw-accel/REPORT-RU.md) §1.2).
 
 ## 1. Короткие выводы
 
@@ -33,7 +33,7 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 2. Сток использует почти всё для фото/видео: ISP-тракт, IMP, H.264-кодек (запись), GEVG (рендер UI через OpenVG), дисплей (L-слой YYUV + GR-слои RGBA + блендер), JPEG (просмотр), SD, USB, аудио.
 3. Наш Linux сейчас реально использует: GIC/таймеры/SMP, SDHCI+SDIO(Wi-Fi), DWC3-гаджет, USIO-UART (консоль/BT), GPIO-LED, PMC-стробы (при старте ЖК), дисплей в режиме «L-слой YYUV» с записью через CPU-конверсию, H.264-декодер (код драйвера готов, до конца не доведён), GEVG (функция подачи команд написана, база/doorbell не подтверждены).
 4. Главные неиспользуемые резервы, по убыванию эффекта: (а) OSD-слой GRCH0 в RGBA8888 — скан-аут без CPU-конверсии, −40–50 % CPU; (б) видео-слой LCH + скейлер + блендер — вывод декодированного кадра без копирования; (в) HDMI-выход (домены известны, план есть); (г) HDMAC/XDMAC (fill/memcpy вне CPU); (д) GEVG/OpenVG (текст и вектор на железе); (е) JPEG-кодек (превью/просмотр фото); (ж) XH2D (блит/филл/даунсэмпл/гистограмма).
-5. Чего в чипе нет и не будет: FPU/NEON, L2, OpenGL-класса 3D GPU, драйвера GEVG в любом GPL-дереве (проверено у Socionext/Ricoh/GoPro/Sony — `hw-accel\REPORT-RU.md` §2.1, §6).
+5. Чего в чипе нет и не будет: FPU/NEON, L2, OpenGL-класса 3D GPU, драйвера GEVG в любом GPL-дереве (проверено у Socionext/Ricoh/GoPro/Sony — [`hw-accel\REPORT-RU.md`](../../2026-12-04-perf-overclock/hw-accel/REPORT-RU.md) §2.1, §6).
 
 ## 2. Сводная таблица блоков SoC (полный инвентарь)
 
@@ -48,9 +48,9 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 | Generic Timer | внутри CA7 (CNTFRQ=48 МГц) | 40 МГц в SDK | PPI 10/11/13/14 | архитектурный таймер, работает у нас [К] | `z50-bringup.dts:28-32`; `REPORT-EXPEED6-HARDWARE` §10.3 п.7 |
 | TMR32 (Reload Timers) | не размечен у нас | 0x1E000050/60, 0x1E0000D0 | 91 (EVB dtsi), SDK-тик = 131 | системный таймер периферийного домена | `sc2000.dtsi:459-464`; `REPORT-EXPEED6-HARDWARE` §10.3 п.7 |
 | Watchdog | не размечен | — | 12 (WATCH_DOG_TIMER) | существует [S]; у нас не трогали | irq-таблица:16 |
-| IPCU (mailbox) ×16 | 0x1C251000+ (SDK); EXMCU-группа на Z50 через 0x0426xxxx/0x0428xxxx | 0x1C251000, 0x1C252000 | 17–32 (IPCU_0–15) | связь CA7↔A926/ExMCU; карта команд BT у нас разобрана [К] | `sc2000.dtsi:716-724`; `mv10\evidence\arm926-ipcu-command-map.txt` |
+| IPCU (mailbox) ×16 | 0x1C251000+ (SDK); EXMCU-группа на Z50 через 0x0426xxxx/0x0428xxxx | 0x1C251000, 0x1C252000 | 17–32 (IPCU_0–15) | связь CA7↔A926/ExMCU; карта команд BT у нас разобрана [К] | `sc2000.dtsi:716-724`; [`mv10\evidence\arm926-ipcu-command-map.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/arm926-ipcu-command-map.txt) |
 | ARM926EJ-S + RealOS | внутри EG, адреса кода 0x119EC030–0x11C32EF0 | — | 8/9 COM, 10/11 его таймеры | сопроцессор (SD-драйвер, ExMCU, BT-команды); под нашим Linux продолжает выполнять роль загрузчика SD-стейджа [К] | `REPORT-EXPEED6-HARDWARE` §2 п.4, §9.2 |
-| EXMCU GPIO/USART | 0x0426F000 (GPIO), 0x04282014/18 (статус USART) | — | 65 (capture-sync, модель) | внешний микроконтроллер (кнопки/крышка); у нас exmcu_linux.go читает клавиши [К] | `hw_map_ext.h:43-47`; `линукс\exmcu_linux.go` |
+| EXMCU GPIO/USART | 0x0426F000 (GPIO), 0x04282014/18 (статус USART) | — | 65 (capture-sync, модель) | внешний микроконтроллер (кнопки/крышка); у нас exmcu_linux.go читает клавиши [К] | `hw_map_ext.h:43-47`; [`линукс\exmcu_linux.go`](../../../linux-r1-r102/exmcu_linux.go) |
 | PMC/домены (CLKSTOP, PD, RAM_PD) | 0x04280000 (CLKSTOP 0x04280080), 0x04281000 (ресурсы/алиасы), 0x04287000 (домен/мейлбокс бута), 0x0425xxxx/0x0426axxx | школа: CLKSEL/CLKSTOP/CRRRS/PD_x | 218 PMU — отдельно | сток включает всё через это окно; наш загрузчик повторяет стробы ЖК (0x04281030, 0x04287000) и USB [К] | `z50_h264_regs.h:63-71`; `z50-stages.c:672-675,923-932`; `lcd_sequence.txt` |
 | PMU (счётчик тактов CA7) | внутри CA7 | — | 218 (PMU) | считает на камере (BY_PMU=4000); в нашем ядре CONFIG_PERF_EVENTS выключен | `mv10\docs\08-HWPROBE-AND-LINUX-RU.md:47,134` |
 | Pinctrl/EXIU | не размечен у нас (окна 0x042820xx GPIO) | 0x1D022000, EXIU 0x1C26F000 | EXT_INT 33–48 | мультиплексор выводов; наш LED — порт 0x04282020 бит 9/маска 25 [К] | `sc2000.dtsi:499-533`; `z50-stages.c:405` |
@@ -61,13 +61,13 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 | Блок | База Z50 | База SDK/EVB | IRQ (SPI) | Назначение / статус | Источник |
 |---|---|---|---|---|---|
 | DDR (LPDDR3) 2 ГБ | 0x80000000 (физ.) | SDRAMC 0x28820000 (EXS) | — | инициализирует сток; наш Linux живёт в окне 0xE0000000+0x17000000 [К] | `z50-bringup.dts:12-15`; `AD04-00113-3E`: SDRAM type LPDDR-3 |
-| MXIC (арбитраж/QoS шины) | не размечен; кандидат «блок обнуления .bss» 0x20070000 [Г] | 0x28000000 (EXS MXIC0) | 96 (MXIC) | API QoS-приоритетов портов (im_mxic.h:1056-1175) — рычаг против джиттера UI [S] | `REPORT-EXPEED6-HARDWARE` §9.3; `hw-accel\REPORT-RU.md` §4.4 |
+| MXIC (арбитраж/QoS шины) | не размечен; кандидат «блок обнуления .bss» 0x20070000 [Г] | 0x28000000 (EXS MXIC0) | 96 (MXIC) | API QoS-приоритетов портов (im_mxic.h:1056-1175) — рычаг против джиттера UI [S] | `REPORT-EXPEED6-HARDWARE` §9.3; [`hw-accel\REPORT-RU.md`](../../2026-12-04-perf-overclock/hw-accel/REPORT-RU.md) §4.4 |
 | Boot SRAM («CA7 RAM») | 0x04008000 (стек бута, 0x04008FFC — почтовый ящик CPU1, 0x04008ff0/ff8 — наш park-переход) | sram@0 = 0x0..0x10000, smp-sram 0xF100 | — | наш загрузчик передаёт управление через 0x04008ff8=0xBABEBABE [К]; питание слов 0x04281058/5C [К] | `REPORT-EXPEED6-HARDWARE` §10.3 п.1-3; `z50-stages.c:436-439,1037`; `milbeaut-m10v.dtsi:93-103` |
 | RELC (HPROT-контроль) | — | 0x1B110030 (RELC) | — | QoS/защита AXI [S] | `MILB_Header\include\Exs\_relc.h:156-162` |
 
 ### 2.3 Дисплейный тракт (JDSDISP3A «disp3a», DSI, HDMI)
 
-Два экземпляра MAIN по 0x4000 от 0x20140000; каждый: LCH (видео-слой) +0x0000, DCORE (композитор/ТГ/выход) +0x1000, GRCH0/GRCH1 (OSD-слои) +0x2000/+0x3000, сверху +0xB000 DBG, +0xC000 MIPI DSI TX, +0xD000 MDSCTL, +0xE000 HDMI-control. Экземпляр 1 (0x20144000) — ЖК, работает у нас; экземпляр 0 (0x20140000) — кандидат HDMI/EVF [S+К]. Полная карта регистров: `a5-lcd-controller\INTERIM-RU.md` §1; SDK-заголовки `__jdsdisp_{lch,dcore,grch,dsi,hdmi}.h`.
+Два экземпляра MAIN по 0x4000 от 0x20140000; каждый: LCH (видео-слой) +0x0000, DCORE (композитор/ТГ/выход) +0x1000, GRCH0/GRCH1 (OSD-слои) +0x2000/+0x3000, сверху +0xB000 DBG, +0xC000 MIPI DSI TX, +0xD000 MDSCTL, +0xE000 HDMI-control. Экземпляр 1 (0x20144000) — ЖК, работает у нас; экземпляр 0 (0x20140000) — кандидат HDMI/EVF [S+К]. Полная карта регистров: [`a5-lcd-controller\INTERIM-RU.md`](../../2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) §1; SDK-заголовки `__jdsdisp_{lch,dcore,grch,dsi,hdmi}.h`.
 
 | Субблок | База Z50 | IRQ (SPI) | Назначение / статус | Источник |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 | Блок | База Z50 | База SDK | IRQ (SPI) | Назначение / статус | Источник |
 |---|---|---|---|---|---|
 | H.264 кодер (Ribery-класс) | 0x24070000 | fj/movie/h264 | 78 (H264), 106 (encoder done EG) | запись видео в стоке (1.28-1.31 млн MB/с — предел измерен); у нас не используем | `hw_map.h:59-67`; `2026-12-04-LINUX-BOOT...` §4 |
-| H.264 декодер (тот же блок, «второй порт» 0x464) | 0x24070000 (регистры 0xC28/C30/0xD08/0xFC0/0x490/0x498/0xFC0-кольцо) | boot ROM внутри блока (0xC00=0x800), микропрограмму никто не грузит | 78 + 84 (MVD), 85 (BDEC) | воспроизведение MOV в стоке; у нас интерфейс расшифрован, драйвер `z50_h264_*.c` написан (stateful, NV12-банки, PD1/ресурсные линии), на камере не доведён до конца | `2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md` Ч.1, D1 §5; `z50_h264_regs.h`; `z50_h264_platform.c` |
+| H.264 декодер (тот же блок, «второй порт» 0x464) | 0x24070000 (регистры 0xC28/C30/0xD08/0xFC0/0x490/0x498/0xFC0-кольцо) | boot ROM внутри блока (0xC00=0x800), микропрограмму никто не грузит | 78 + 84 (MVD), 85 (BDEC) | воспроизведение MOV в стоке; у нас интерфейс расшифрован, драйвер `z50_h264_*.c` написан (stateful, NV12-банки, PD1/ресурсные линии), на камере не доведён до конца | [`2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) Ч.1, D1 §5; [`z50_h264_regs.h`](../../../linux-r1-r102/kernel/z50_h264_regs.h); [`z50_h264_platform.c`](../../../linux-r1-r102/kernel/z50_h264_platform.c) |
 | HEVC (WAVE-класс) | внутри медиа-домена; регистры H264 0xE00/0xE04 не совпадают с WAVE | fj/movie/h265/WAVE | — | в стоке Z50 HEVC-запись не заявлена [О]; не исследован | `REPORT-EXPEED6-HARDWARE` §9.3 |
 | JPEG кодек JP7 (кодер+декодер, Set_Down_Sampling_Rate — декод с уменьшением) | не найден (кандидат EXS 0x298C0000 → окно Z50 неизвестно) | 0x298C0000 (EXS, `_f_jpg7c_wrap1a.h`) | 73 (JPEG_CODEC), 74 (JPEG_ENC) | фото (съёмка/просмотр) в стоке; у нас не используется; готовый API im_jpeg.h:618-829 | `hw-accel` §4.2; `REPORT-EXPEED6-HARDWARE` §9.3 |
 | ME (Motion Estimation) | не размечен | jdsme.h | — | ускоритель кодера; сток (запись видео) [О] | `hw-accel` §4.4 |
@@ -100,7 +100,7 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 | Capture-домен: SDES 0x20065000 (режим 0x20065504), TG 0x20061230 (строки 0x2006123C), RAW 0x20068500 (размер 0x2006850C), статусы 0x20068210/0x20068140 | 0x20060000–0x2006FFFF | 87 (SDES ack), 92 (SDES seq) | приём кадров сенсора; у нас не включаем (план захвата — 4 стратегии в итогах) | `hw_map.h:19-35`; `2026-12-04-LINUX-BOOT...` §4, §6 |
 | Ресайзер T1/T2 (RSZ 0x20069000, вход 0x20069D00, OUTCH 0x20069A00, CH2 0x20069300, слоты DDR 0x82800000 шаг 0x11A8000 в 4K) | 0x20069000–0x20069EFC | 89 (RAW), 90 (RAWRS) | горизонтальный ресайз потока сенсора, DMA-слоты в память; сток; у нас не тронуто | `hw_map.h:38-55`; `hw_map_ext.h:14-25` |
 | IMP0/IMP1 (тайловый сопроцессор, шаг 0x40000; IMP_SIZE +0x048, тайлы +0x0BC-CC, страйд +0x30C, done-маска 0x014A0000) | 0x20380000, 0x203C0000 | 69 (IPU) | масштабирование/тайловая доставка в 4K-записи стока; у нас не тронуто | `hw_map.h:58-59`; `hw_map_ext.h:27-41` |
-| IIP (ISP-конвейер: 6 банков 1D-LUT ×1024, 4 матрицы 3×3; LTM jdsltm1a; хуки кривых — загрузчик 0x10112a10) | 0x28880000 (EXS) → окно Z50 не размечено | 70 (IIP) | обработка RAW: LUT/матрицы/LTM; наша LUT-лаборатория работает через хуки прошивки, не через прямые регистры [К] | `2026-12-04-LINUX-BOOT...` §4; `mv10\docs\03-LUT-RU.md` |
+| IIP (ISP-конвейер: 6 банков 1D-LUT ×1024, 4 матрицы 3×3; LTM jdsltm1a; хуки кривых — загрузчик 0x10112a10) | 0x28880000 (EXS) → окно Z50 не размечено | 70 (IIP) | обработка RAW: LUT/матрицы/LTM; наша LUT-лаборатория работает через хуки прошивки, не через прямые регистры [К] | `2026-12-04-LINUX-BOOT...` §4; [`mv10\docs\03-LUT-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/03-LUT-RU.md) |
 | B2R/R2Y/ELA/BMH/Defect/ChromaNR/BayerNR/LDC/HDR/EIS | окна Z50 не размечены | 91 (DAFI), 92 (SFLT?) | прочие стадии ISP; железо по спецификации (`AD04-00113-3E:51-87`) | `AD04-00113-3E`; `hw-accel` §4.4 |
 | Порт сенсора (serial ch8 USIO) | 0x2C0A0800 | — | команды сенсору (кадр 0x81,addr,addr,data); управление ExMCU/сенсором; у нас не трогаем [К-наблюдение] | `hw_map.h:16` |
 
@@ -121,8 +121,8 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 
 | Блок | База Z50 | База SDK/EVB | IRQ (SPI) | Назначение / статус | Источник |
 |---|---|---|---|---|---|
-| SDHCI UHS-I (SD-карта) | 0x2A100000 (+i×0x100000, i=0,1) | 0x1B000000/0x1B010000 | 93/94 (SDI_0/1), 198–200 (SD_0/IOCARD/WAKEUP) | наш Linux читает/пишет карту через SDHCI-драйвер (handover от стока) [К] | `z50-stages.c:72`; `hw_map_ext.h:49-52`; `z50-sapp.config:69-73`; `линукс\kernel\z50-sd-handover-time.patch` |
-| SDIO Wi-Fi | тот же хост 0x2A100000 | — | — | Wi-Fi поднят (патчи z50-wifi-*) [К] | `линукс\kernel\z50-wifi-sdhci.patch`, `z50-wifi.config` |
+| SDHCI UHS-I (SD-карта) | 0x2A100000 (+i×0x100000, i=0,1) | 0x1B000000/0x1B010000 | 93/94 (SDI_0/1), 198–200 (SD_0/IOCARD/WAKEUP) | наш Linux читает/пишет карту через SDHCI-драйвер (handover от стока) [К] | `z50-stages.c:72`; `hw_map_ext.h:49-52`; `z50-sapp.config:69-73`; [`линукс\kernel\z50-sd-handover-time.patch`](../../../linux-r1-r102/kernel/z50-sd-handover-time.patch) |
+| SDIO Wi-Fi | тот же хост 0x2A100000 | — | — | Wi-Fi поднят (патчи z50-wifi-*) [К] | [`линукс\kernel\z50-wifi-sdhci.patch`](../../../linux-r1-r102/kernel/z50-wifi-sdhci.patch), `z50-wifi.config` |
 | eMMC 5.0 | не размечен | 0x19120000 | 201–203 (SD_11…) | в Z50, судя по IRQ-именам, канал SD_11 существует [S]; назначение (встроенный носитель?) не проверено | irq-таблица:201-203; `sc2000.dtsi:653-669` |
 | NAND (Cadence HPNFC) | не размечен | 0x19100000 | 242 (EVB) | в Z50 не подтверждён [S: только EVB] | `sc2000.dtsi:799-812` |
 | MXIC NOR? (MXIC0 0x28000000 EXS) | — | 0x28000000 | 96 | в SDK MXIC = арбитраж шины; «NOR-флэш»-трактовка — не подтверждена [Г] | `REPORT-EXPEED6-HARDWARE` §9.3 |
@@ -143,7 +143,7 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 |---|---|---|---|---|---|
 | AUDIO_IF_0/1 (I2S/PCM-класс) | не размечен | `_audio_if.h`, `audio_if.h`, dd_audio | 135/136 | существует [S]; сток проигрывает звуки/видео-звук [О]; у нас не поднят; база — искать по декомпиляции аудио-сервиса | irq-таблица:115-116; `hw-accel` §4 |
 | Slimbus / DMIC | не размечен | `_slimbus.h` | — | альтернативный аудио-интерфейс [S] | `MILB_Header\include\Peri\` |
-| AAC/Opus-декодер | программный (fj/audio/src/audio_aac_dec.c в SDK) | — | — | железного аудиодекодера в классе нет [О] | `2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md` §3.3 |
+| AAC/Opus-декодер | программный (fj/audio/src/audio_aac_dec.c в SDK) | — | — | железного аудиодекодера в классе нет [О] | [`2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](../../2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) §3.3 |
 
 ### 2.10 Коммуникации: UART / SPI / I2C
 
@@ -159,7 +159,7 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 | Блок | База Z50 | База SDK/EVB | IRQ (SPI) | Назначение / статус | Источник |
 |---|---|---|---|---|---|
 | TIMER ×12 + UPDN_COUNTER ×3 + A926 DIT ×2 | не размечен (у нас тик — Generic Timer) | 0x1E000050… | 10/11, 137–151 | системные таймеры/счётчики; PWM-драйвер mlb01-pwm использует их базы 0x1E001000/1400/1800/1C00 | irq-таблица:10-11,117-131; `sc2000.dtsi:765-798` |
-| PWM (4 группы; для подсветки/вибро) | не размечен; у нас подсветка идёт PMC-покетами 0x042822xx [К] | 0x1E120000+i×0x10000 | 110–117 (EVB) | ШИМ-каналы; таймер/ШИМ 0x2C011000 — Z50-специфика панели разобрана в INTERIM §6, §13 | `sc2000.dtsi:765-798`; `a5-lcd-controller\INTERIM-RU.md` §6,§13 |
+| PWM (4 группы; для подсветки/вибро) | не размечен; у нас подсветка идёт PMC-покетами 0x042822xx [К] | 0x1E120000+i×0x10000 | 110–117 (EVB) | ШИМ-каналы; таймер/ШИМ 0x2C011000 — Z50-специфика панели разобрана в INTERIM §6, §13 | `sc2000.dtsi:765-798`; [`a5-lcd-controller\INTERIM-RU.md`](../../2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) §6,§13 |
 | ADC | не размечен | — | 126 | аналоговые входы (батарея?) [О] | irq-таблица:114 |
 | TM | не размечен | — | 83 | не идентифицирован (термальный монитор/таймер?) [Г] | irq-таблица:83; `hw-accel` §4.4 |
 
@@ -172,7 +172,7 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 | MPO (86), PSPR (88), LLI (95) | в SDK-заголовках не найдены (проверены im_*.h, MILB_Header, fj/) [S]; идентификация — по декомпиляции | `hw-accel` §4.4, §7.3 |
 | DAFI (91) | детекция-AF интерфейс IIP-конвейера (лица/глаза) [S] | `hw-accel` §4.4 |
 | SFLT (92) | вероятный sharpen-фильтр IIP [Г] | `hw-accel` §4.4 |
-| GEVG_GP/PPF/PSC (97–99) | 2D-векторный GPU SMAPH-F/OpenVG 1.1; полный API стока: 111 vg\* + 9 vgu\* + DMP-расширения + 49 egl\* (`mv10\evidence\z50-openvg-egl-entry-table.txt`, `z50-egl-entry-table.txt`); в RTOS-SDK и во всех GPL-деревьях драйвера нет; формат команд полностью восстановлен (2 канала, op2/4/6, регистры 0x1A4 цель / 0x155 текстура / 0x10C-114 матрица 3×3 / 0x184 режим / 0x1A6 DRAW); MMIO-база и doorbell НЕ найдены; у нас написан податель командных списков `z50_gevg_submit.c` (порты +0x10D0/+0x10E0, строб +0x1214/+0x1298, режимы 0xFFFF/0x0100FFFF) | irq-таблица:97-99; `hw-accel` §2; `z50_gevg_submit.c:11-40`; `hw_map_ext.h:91-96` |
+| GEVG_GP/PPF/PSC (97–99) | 2D-векторный GPU SMAPH-F/OpenVG 1.1; полный API стока: 111 vg\* + 9 vgu\* + DMP-расширения + 49 egl\* ([`mv10\evidence\z50-openvg-egl-entry-table.txt`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/evidence/z50-openvg-egl-entry-table.txt), `z50-egl-entry-table.txt`); в RTOS-SDK и во всех GPL-деревьях драйвера нет; формат команд полностью восстановлен (2 канала, op2/4/6, регистры 0x1A4 цель / 0x155 текстура / 0x10C-114 матрица 3×3 / 0x184 режим / 0x1A6 DRAW); MMIO-база и doorbell НЕ найдены; у нас написан податель командных списков [`z50_gevg_submit.c`](../../../linux-r1-r102/kernel/z50_gevg_submit.c) (порты +0x10D0/+0x10E0, строб +0x1214/+0x1298, режимы 0xFFFF/0x0100FFFF) | irq-таблица:97-99; `hw-accel` §2; `z50_gevg_submit.c:11-40`; `hw_map_ext.h:91-96` |
 | GRAPE/PPF/PSC-фазы | PPF/PSC — фазы конвейера GEVG (точная семантика неизвестна) [Г] | `hw-accel` §2.1 |
 
 ## 3. Сопоставление: сток → наш Linux → ценность → сложность
@@ -190,7 +190,7 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 | H.264 декодер | воспроизведение MOV | код драйвера готов (sysfs-пробы, банк-менеджер 13×4K-NV12, PD1), до конца не доведён [S] | 720p/1080p30 ≈ 0.1–0.15 ядра против ~1 ядра программно; YouTube-клиент | средняя: недостающее — живой прогон на камере (CODECSNAP → первый кадр) |
 | H.264 кодер | запись видео | не используем | не приоритет (мы не пишем видео с сенсора) | высокая |
 | JPEG JP7 | фото: съёмка/просмотр | не используем | просмотр JPG/превью WebKit мгновенно | средняя: база на Z50 не найдена |
-| GEVG/OpenVG | рендер всего UI стока | `z50_gevg_submit.c` (командные списки), база/doorbell не найдены [S/Г] | −30–60 % CPU на UI-рендер (текст/вектор/блит) | высокая до doorbell, потом низкая |
+| GEVG/OpenVG | рендер всего UI стока | [`z50_gevg_submit.c`](../../../linux-r1-r102/kernel/z50_gevg_submit.c) (командные списки), база/doorbell не найдены [S/Г] | −30–60 % CPU на UI-рендер (текст/вектор/блит) | высокая до doorbell, потом низкая |
 | Захват сенсора+RSZ+IMP | съёмка/live | не тронут (сенсор остановлен на старте Linux [К]) | «живая картинка» в нашем UI, свои режимы | высокая (4 стратегии расписаны, все дорогие) |
 | IIP/LUT | цвет/кривые | косвенно через LUT-хуки прошивки [К] | свои профили цвета | высокая (прямые регистры не размечены) |
 | XDMAC/HDMAC ×3 | потоки кодеков/USIO/внутренние | нет драйверов DMA [S] | fill фона, копирование окон, подкачка банков L-слоя без CPU | средняя: адреса на Z50 не зафиксированы, драйверы GPL готовы |
@@ -274,7 +274,7 @@ SoC: Socionext Milbeaut M-10V / SC2000A (EXPEED 6): 2×Cortex-A7 @400 МГц, б
 
 Из исходников/документации [S]: полный список SPI-прерываний (Z50/Z6/Z30 идентичны), карта JDSDISP (LCH/DCORE/GRCH/DSI/HDMI-control), форматы слоёв, карта EVB-периферии (SD/eMMC/NAND/USB2/PCIe/Eth/PWM/I2C/USIO/DMA), EXS-карта SDK (IMG/IIP/RAW/DISP/JPG7/MXIC/SDRAMC), API XH2D/JPEG/MXIC/аудио, Full-OpenVG API стока, регистры декодера H.264, IP-спецификация SC2000 (H264/HEVC 4K30, ISP 1.2Gpx/s, HDMI 2.0, S-LVDS/SLVS-EC, PCIe/USB3/Ethernet).
 
-Не найдено/не проверено (перечень проверенного): база GEVG и его doorbell (проверено: отсутствуют в RTOS-SDK `m10v_ca7_rtos` и `m10v_mono`, включая заголовки и списки клоков top.c; отсутствуют в `hw_map.h/hw_map_ext.h` и evidence); база JPEG/XH2D/аудио/DMA-контроллеров на Z50 (проверено: нет в `hw_map.h`, `hw_map_ext.h`, INDEX-файлах по известным выборкам); аппаратное вращение в JDSDISP (проверено: нет rot-полей в `__jdsdisp_dcore.h`, `__jdsdisp_grch.h`, `im_disp.h`, disp8m-fb.c); драйверы MPO/PSPR/SFLT/LLI/TM в SDK (проверено: не найдены); DTS-узлы HDMI/дисплея в нашем DTB (проверено: отсутствуют). CGU-констант разгона в EG-образе не найдено (сканы 0x1D021000-семейства, 0x10A410A4; TOP 0x2B200000 — `2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md` §3.1).
+Не найдено/не проверено (перечень проверенного): база GEVG и его doorbell (проверено: отсутствуют в RTOS-SDK `m10v_ca7_rtos` и `m10v_mono`, включая заголовки и списки клоков top.c; отсутствуют в `hw_map.h/hw_map_ext.h` и evidence); база JPEG/XH2D/аудио/DMA-контроллеров на Z50 (проверено: нет в `hw_map.h`, `hw_map_ext.h`, INDEX-файлах по известным выборкам); аппаратное вращение в JDSDISP (проверено: нет rot-полей в `__jdsdisp_dcore.h`, `__jdsdisp_grch.h`, `im_disp.h`, disp8m-fb.c); драйверы MPO/PSPR/SFLT/LLI/TM в SDK (проверено: не найдены); DTS-узлы HDMI/дисплея в нашем DTB (проверено: отсутствуют). CGU-констант разгона в EG-образе не найдено (сканы 0x1D021000-семейства, 0x10A410A4; TOP 0x2B200000 — [`2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md`](../../2026-12-04-CPU-VFP-NEON-CLOCK-ITOGI-RU.md) §3.1).
 
 Декорация к таблицам: расшифровка SPI-номеров EVB и Z50 расходится для DMA-групп (EVB: HDMAC0=124–131, HDMAC1=132–139; Z50-прошивка: HDMAC1=110–117, HDMAC=118–125) — для Z50 авторитетна таблица прошивки; при портировании вендорских драйверов номера прерываний брать из нашей таблицы.
 

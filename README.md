@@ -82,7 +82,7 @@ Status legend (evidence tags used in the documents):
 | [tools/](tools/README.md) | PC tools: the LUT converter, live USB edits, experimental module builders and clip analysis. Historical research scripts (the series of 2026-11…12-06); every builder patches the owner's own decoded stock module, no firmware files are in the tree |
 | [tools/sessions/](tools/sessions/README.md) | 231 builders/analysers of the S13…S144 experiments (October–November 2026): `build_open_gate_sNN*` (97), `build_diag_sNN*` (25), `verify_*`, analysis labs |
 | [tools/z50_usb/](tools/z50_usb/README.md) | 52 USB helpers of the live tools: the WPD/PTP transport, recording sessions, read-only register dumps, grid/band analysis, the key map |
-| [tools/live/](tools/live/README.md) | 47 live tools of the USB channel: the `c2.py` cascade, the S149 layout, PDAF probes, scout scripts, `analysis/` post-processing |
+| [tools/live/](tools/live/README.md) | 47 live tools of the USB channel: the [`c2.py`](tools/live/c2.py) cascade, the S149 layout, PDAF probes, scout scripts, [`analysis/`](tools/live/analysis/) post-processing |
 | [tools/round2/](tools/round2/README.md) | 64 scripts of the 2026-12-03/04 series (b1…b7): static/Unicorn/QEMU open-gate geometry, LUT fitting, LUTLAB v28 debugging, "12-bit inside" |
 | [lut/](lut/README.md) | ready NKC files for the camera (14 files, which ones to use) |
 | [images/](images) | screenshots and diagrams (all embedded in the docs) |
@@ -91,7 +91,7 @@ Status legend (evidence tags used in the documents):
 
 **Open Gate (live recipe, camera-proven).** Over USB the camera is given: a sensor window starting
 at row 26 (sensor edit table, the `OGT1` latch at `0xD0395EC0`), a video mode switch D0A0 7→1, then
-memory-layout and pipeline edits (`c2.py`): ISP crop 2640 rows, noise-reduction pyramid 660/330,
+memory-layout and pipeline edits ([`c2.py`](tools/live/c2.py)): ISP crop 2640 rows, noise-reduction pyramid 660/330,
 IMP output 3984×2656, encoder 3840×2560, reference frame at `0xF236B000`:
 
 ```
@@ -159,7 +159,7 @@ and the Sharma reference pairs for the CIEDE2000 check.
 This repository is published under a free license, **GNU GPL v3.0 or later**
 (`GPL-3.0-or-later`); the license text is the [LICENSE](LICENSE) file in the
 repository root. The license covers the own materials: the documentation, the
-dossiers and stands, the patches and diffs, the LUT files in `lut/` (our own
+dossiers and stands, the patches and diffs, the LUT files in [`lut/`](lut/) (our own
 generation: curves from our formulas and public DNG data), the screenshots and
 camera frames. Files without their own SPDX header are covered by the repository
 license.
@@ -172,9 +172,9 @@ Files that carry another license keep it and are not relicensed:
 
 | Files | License | Origin |
 | --- | --- | --- |
-| `tools/sessions/build_nor_partitions.py`, `tools/sessions/fps_timing_analysis.py`,
-`tools/sessions/fps_timing_cross_mode.py`, `tools/sessions/pack_s111_changes.py`,
-`tools/z50_usb/emu_camera.py` | GPL-2.0-or-later | own files of this repository, headers kept |
+| [`tools/sessions/build_nor_partitions.py`](tools/sessions/build_nor_partitions.py), [`tools/sessions/fps_timing_analysis.py`](tools/sessions/fps_timing_analysis.py),
+[`tools/sessions/fps_timing_cross_mode.py`](tools/sessions/fps_timing_cross_mode.py), [`tools/sessions/pack_s111_changes.py`](tools/sessions/pack_s111_changes.py),
+[`tools/z50_usb/emu_camera.py`](tools/z50_usb/emu_camera.py) | GPL-2.0-or-later | own files of this repository, headers kept |
 
 - **No stock Nikon firmware binaries are in the tree.** The boot-tested K1/K1b modules are stock
   Nikon code (stock C2.60 + 28 changed bytes); they are not committed — they ship as GitHub Release

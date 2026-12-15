@@ -121,7 +121,7 @@
 | **Socionext BSP** (M-10V EVB) | Linux 4.4.15 | RTOS; Linux получает готовые кадры по IPCU или раздаёт H.264 по RTSP (`m10v_multimedia_server`) | Пример «RTOS-кодек как сервер» — не наш случай |
 | **Sony** ZV-E10 (BIONZ X) | Linux 3.0.27 + PREEMPT_RT; ни фреймбуфера, ни V4L2 | RTOS | Идея сервисной ОС; UDIF-каркас драйверов |
 | **Sony** A7M4 (BIONZ XR) | Linux 4.9.337 arm64, 4 x Cortex-A35; медиа включены только ради USB-вебкамеры | RTOS-процесс камеры | Схема «Linux = сервис + UVC-гаджет» |
-| **Nikon** Z8 и новее (EXPEED 7) | Nikon публикует GPL-архив `Z8_v1.00-GPL_sources.tar.xz` — состав не проверен (не скачивали) | RTOS; в эмуляторах WonderLantern кодек Wave5 смоделирован на хосте | Модель автомата декодера `nikon-wave5-decode.h` (GPL-2.0-or-later) — скелет для нашей QEMU-модели; сами регистры Wave5 к нам не относятся |
+| **Nikon** Z8 и новее (EXPEED 7) | Nikon публикует GPL-архив `Z8_v1.00-GPL_sources.tar.xz` — состав не проверен (не скачивали) | RTOS; в эмуляторах WonderLantern кодек Wave5 смоделирован на хосте | Модель автомата декодера [`nikon-wave5-decode.h`](../2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/qemu/nikon-wave5-decode.h) (GPL-2.0-or-later) — скелет для нашей QEMU-модели; сами регистры Wave5 к нам не относятся |
 | **Leica M11** (Milbeaut SC2000-класса) | В прошивке лежат и RTOS, и ядро Linux, и загрузчик Stubby | RTOS | Подтверждает, что Linux-ядро в образах EXPEED-класса бывает — больше ничего |
 | **Hasselblad X2D II** | Android + ADB | Фирменный сервис камеры | Не переносится |
 | Olympus, Fujifilm, Pentax K, Sigma, DJI | RTOS или Linux-сопроцессор только для Wi-Fi и математики | image engine / RTOS | Ничего готового |
@@ -205,14 +205,14 @@
 
 | Файл | Что внутри |
 |---|---|
-| `d1-dec-sdk\REPORT-RU.md` | Часть I: конвейер декодера, форматы, регистры видео-слоя, такты и питание, обработчики прошивки, проект драйвера, спецификация CODECSNAP, план проверок |
-| `d1-dec-sdk\dis.py`, `lit.py`, `scanlit.py`, `scanstr.py`, `dis_log_thumb.txt` | скрипты агента D1 и лог дизасемблирования |
-| `d2-vendor-linux\REPORT-RU.md` | Часть II: инвентарь медиа-драйверов Milbeaut-Linux, карта периферии из чужих деревьев устройств, схемы воспроизведения, что переносимо |
-| `d2-vendor-linux\EXTRACT-m10v-dts-map.md`, `EXTRACT-defconfigs-media.md` | выжимки: узлы деревьев устройств, медиа-опции конфигов |
-| `d3-sony-others\REPORT-RU.md` | Часть III: Sony, Nikon новее и эмуляторы WonderLantern, Hasselblad, Leica, Pentax, Sigma, Fujifilm, Olympus, синтез |
-| `d4-userspace\REPORT-RU.md` | Часть IV: стек воспроизведения, YouTube с числами, звук, три варианта «видеокарты», медиа-набор |
-| `d4-userspace\PACKAGES-armel-bookworm.md`, `LINKS.md` | пакеты armel и веб-источники |
-| `coord-check\xref_codec3.py`, `xref_codec3.txt`, `xref_indirect.py` | моя проверка: полный перечень функций прошивки, обращающихся к кодеку, со смещениями регистров |
+| [`d1-dec-sdk\REPORT-RU.md`](d1-dec-sdk/REPORT-RU.md) | Часть I: конвейер декодера, форматы, регистры видео-слоя, такты и питание, обработчики прошивки, проект драйвера, спецификация CODECSNAP, план проверок |
+| [`d1-dec-sdk\dis.py`](d1-dec-sdk/dis.py), [`lit.py`](d1-dec-sdk/lit.py), [`scanlit.py`](d1-dec-sdk/scanlit.py), [`scanstr.py`](d1-dec-sdk/scanstr.py), `dis_log_thumb.txt` | скрипты агента D1 и лог дизасемблирования |
+| [`d2-vendor-linux\REPORT-RU.md`](d2-vendor-linux/REPORT-RU.md) | Часть II: инвентарь медиа-драйверов Milbeaut-Linux, карта периферии из чужих деревьев устройств, схемы воспроизведения, что переносимо |
+| [`d2-vendor-linux\EXTRACT-m10v-dts-map.md`](d2-vendor-linux/EXTRACT-m10v-dts-map.md), [`EXTRACT-defconfigs-media.md`](d2-vendor-linux/EXTRACT-defconfigs-media.md) | выжимки: узлы деревьев устройств, медиа-опции конфигов |
+| [`d3-sony-others\REPORT-RU.md`](d3-sony-others/REPORT-RU.md) | Часть III: Sony, Nikon новее и эмуляторы WonderLantern, Hasselblad, Leica, Pentax, Sigma, Fujifilm, Olympus, синтез |
+| [`d4-userspace\REPORT-RU.md`](d4-userspace/REPORT-RU.md) | Часть IV: стек воспроизведения, YouTube с числами, звук, три варианта «видеокарты», медиа-набор |
+| [`d4-userspace\PACKAGES-armel-bookworm.md`](d4-userspace/PACKAGES-armel-bookworm.md), [`LINKS.md`](d4-userspace/LINKS.md) | пакеты armel и веб-источники |
+| [`coord-check\xref_codec3.py`](coord-check/xref_codec3.py), `xref_codec3.txt`, [`xref_indirect.py`](coord-check/xref_indirect.py) | моя проверка: полный перечень функций прошивки, обращающихся к кодеку, со смещениями регистров |
 
 ---
 

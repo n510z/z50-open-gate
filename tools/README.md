@@ -18,12 +18,12 @@ of a script before running).
 | Folder | Files | Contents | Results described in |
 |---|---|---|---|
 | [cube-fit/](cube-fit) | 6 | the `.cube` → NKC2 converter (working version) | [docs/cube-fit.md](../docs/cube-fit.md) |
-| [live/](live/README.md) | 47 | live USB edits: the `c2.py` cascade, the S149 layout, PDAF probes, scout scripts, `analysis/` | [docs/open-gate-recipe.md](../docs/open-gate-recipe.md), [docs/pdaf-row-limit-dossier.md](../docs/pdaf-row-limit-dossier.md) |
+| [live/](live/README.md) | 47 | live USB edits: the [`c2.py`](live/c2.py) cascade, the S149 layout, PDAF probes, scout scripts, [`analysis/`](live/analysis/) | [docs/open-gate-recipe.md](../docs/open-gate-recipe.md), [docs/pdaf-row-limit-dossier.md](../docs/pdaf-row-limit-dossier.md) |
 | [round2/](round2/README.md) | 64 | the series of 2026-12-03/04, sub-investigations b1…b7: Unicorn/QEMU open-gate geometry, LUT fitting, LUTLAB v28 debugging, "12-bit inside" | [round2/README.md](round2/README.md) |
 | [sessions/](sessions/README.md) | 231 | builders/analysers of the S13…S144 experiments (October–November 2026): `build_open_gate_sNN*`, `build_diag_sNN*`, `verify_*` | [sessions/README.md](sessions/README.md) |
 | [z50_usb/](z50_usb/README.md) | 52 | USB helpers of the live tools: WPD/PTP transport, recording sessions, grid/band analysis, key map scans | [z50_usb/README.md](z50_usb/README.md) |
 
-The original reports of this research series are collected in `docs/archive/` (Russian original +
+The original reports of this research series are collected in [`docs/archive/`](../docs/archive/) (Russian original +
 English translation); at the time of publishing this file the folder is still being filled — see the
 map in the root [README.md](../README.md).
 
@@ -45,10 +45,10 @@ stock curve bytes.
 |---|---|
 | `cube_fit_v2.py` | **the fixed converter** — use only this one |
 | `cube_fit.py` | the original B5 version (its tests pass; for LUTs < 33³ it produced sawtooth curves — kept as documentation and as the library v2 imports) |
-| `test_cube_fit.py` | 30 fitting tests |
-| `curves_14to8.py` | "14 bit inside, 8 outside": codes-per-EV tables for STOCK/LOG10/LOG12/HASSEY, generates `lut_builtin_hasselblad.h` |
+| [`test_cube_fit.py`](cube-fit/test_cube_fit.py) | 30 fitting tests |
+| `curves_14to8.py` | "14 bit inside, 8 outside": codes-per-EV tables for STOCK/LOG10/LOG12/HASSEY, generates [`lut_builtin_hasselblad.h`](../collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b5-lut-fit/out/lut_builtin_hasselblad.h) |
 | `screen_log_lut.py` | the inverse screen tables for LOG10/LOG12 (33 nodes for `0x2014a000` + a 256×u8 software variant) + simulation |
-| `hasselblad.py` | the Nikon → Hasselblad X1D II/X2D cross matrix from public DNG data |
+| [`hasselblad.py`](cube-fit/hasselblad.py) | the Nikon → Hasselblad X1D II/X2D cross matrix from public DNG data |
 
 Dependencies: numpy (no scipy), Python 3.12. The `python -I -B` requirements: no `__pycache__`
 written or read. The optional `--stock` capture file `<LUTLAB.BIN>` is made on your own camera
@@ -58,14 +58,14 @@ written or read. The optional `--stock` capture file `<LUTLAB.BIN>` is made on y
 
 | File | Contents |
 |---|---|
-| `live_layout.py` | the S149 memory layout without flashing (moves pool `0x1B`, ring 40) — the first step of the OG recipe |
-| `c2.py` | the tall geometry: `c2.py b --ref1 0xF236B000 --d0a0 2 --start 26 --ch 2640 --pyr 660`; `restore` — rollback |
-| `livecore.py` | the USB transport (WPD camera, word read/write, physical address aliases) |
-| `profiles.py` | pipeline profiles for `c2.py` |
-| `og_geometry.py` | the geometry candidate table computation (no camera needed) |
-| `pdaf_start.py` | the sensor window start via the S96 table (the old way; never arm the S96 table outside a record start — rule 9 of [docs/safety.md](../docs/safety.md)) |
-| `pdaf_range_probe.py` | a read-only probe (the PdAf block, PixelMappingServ lists; never ran) |
-| `ring_test.py` | the live 40-frames-instead-of-60 ring test |
+| [`live_layout.py`](live/live_layout.py) | the S149 memory layout without flashing (moves pool `0x1B`, ring 40) — the first step of the OG recipe |
+| [`c2.py`](live/c2.py) | the tall geometry: `c2.py b --ref1 0xF236B000 --d0a0 2 --start 26 --ch 2640 --pyr 660`; `restore` — rollback |
+| [`livecore.py`](live/livecore.py) | the USB transport (WPD camera, word read/write, physical address aliases) |
+| [`profiles.py`](live/profiles.py) | pipeline profiles for [`c2.py`](live/c2.py) |
+| [`og_geometry.py`](live/og_geometry.py) | the geometry candidate table computation (no camera needed) |
+| [`pdaf_start.py`](live/pdaf_start.py) | the sensor window start via the S96 table (the old way; never arm the S96 table outside a record start — rule 9 of [docs/safety.md](../docs/safety.md)) |
+| [`pdaf_range_probe.py`](live/pdaf_range_probe.py) | a read-only probe (the PdAf block, PixelMappingServ lists; never ran) |
+| [`ring_test.py`](live/ring_test.py) | the live 40-frames-instead-of-60 ring test |
 
 The full table of all 47 files (including `analysis/` — seam mapping, PDAF-stripe removal, noise)
 is in [live/README.md](live/README.md).
@@ -93,7 +93,7 @@ EG module on top of the decoded stock module; the series results are in
 ## z50_usb/ — USB helpers of the live tools
 
 52 files: the WPD/PTP transport (`z50_ptp.py`), recording sessions and register dumps, grid/band
-analysis of recorded clips, key map scans. Used by the `live/` scripts; the table is in
+analysis of recorded clips, key map scans. Used by the [`live/`](live/) scripts; the table is in
 [z50_usb/README.md](z50_usb/README.md).
 
 ## round2/ — the research series of 2026-12-03/04 (b1…b7)
@@ -128,7 +128,7 @@ and other documents; the sub-investigation map is [round2/README.md](round2/READ
   scipy, comtypes.
 - Honest status: historical research scripts, kept as the record of how each result was obtained;
   not maintained. What was proven on the camera / in QEMU / on the stand only is fixed in the
-  `docs/` documents (the `[CAM]` / `[QEMU]` / `[UNI]` / `[STATIC]` tags).
+  [`docs/`](../docs/) documents (the `[CAM]` / `[QEMU]` / `[UNI]` / `[STATIC]` tags).
 
 ## Misc
 

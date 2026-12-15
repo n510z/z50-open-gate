@@ -1,6 +1,6 @@
 # Nikon Z50. Передача работы по 4176×2784 и UHD 40p после S225
 
-15 декабря 2026 · C2.60 WI, USBW 148 · рабочая область Z:\proshivka · память опытов (`10-Z50-EXPERIMENTS-MEMORY-RU.md`) · указатель (`11-Z50-STAGES-RU.md`) · план (`14-Z50-ROADMAP-RU.md`)
+15 декабря 2026 · C2.60 WI, USBW 148 · рабочая область Z:\proshivka · память опытов ([`10-Z50-EXPERIMENTS-MEMORY-RU.md`](../../collection/project-state-2026-12-16/10-Z50-EXPERIMENTS-MEMORY-RU.md)) · указатель ([`11-Z50-STAGES-RU.md`](../../collection/project-state-2026-12-16/11-Z50-STAGES-RU.md)) · план ([`14-Z50-ROADMAP-RU.md`](../../collection/project-state-2026-12-16/14-Z50-ROADMAP-RU.md))
 
 ## Задача для следующего инженера
 
@@ -121,7 +121,7 @@
 
 ## Где продолжать
 
-* Для начала читать память (`10-Z50-EXPERIMENTS-MEMORY-RU.md`), указатель (`11-Z50-STAGES-RU.md`), последний номер S и исходные отчёты. В папке emulator/reports/sNNN-evidence лежат первичные данные соответствующего этапа. Прошлые архивы сохранять без изменений.
+* Для начала читать память ([`10-Z50-EXPERIMENTS-MEMORY-RU.md`](../../collection/project-state-2026-12-16/10-Z50-EXPERIMENTS-MEMORY-RU.md)), указатель ([`11-Z50-STAGES-RU.md`](../../collection/project-state-2026-12-16/11-Z50-STAGES-RU.md)), последний номер S и исходные отчёты. В папке emulator/reports/sNNN-evidence лежат первичные данные соответствующего этапа. Прошлые архивы сохранять без изменений.
 * Основные сценарии ПК — [сборка и запуск записи](../../tools/s174-tools/s185_record.py), [трасса](../../tools/s174-tools/s174_trace.py), [пара MOV](../../tools/s174-tools/s207_repeat.py), [STOP](../../tools/s174-tools/s206_stop.py), [сопоставление камеры](../../tools/s174-tools/s222_hardware.py), [ёмкость](../../tools/s174-tools/s225_capacity.py), [возвраты](../../tools/s174-tools/s225_returns.py), [сводная проверка S225](../../tools/s174-tools/s225_verify.py). Последняя предназначена для пар с короткими высотами и полной трассировкой. Пишет JSON в переданный каталог, использовать рабочую копию. [Пример параметров](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/reports/s225-evidence/fixed2176/command.json) содержит временные абсолютные пути, нужны отдельная копия виртуальной карты и новый каталог.
 * Модели [IIP](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/models/nikon-z50-iip-video.h) и [H.264](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/models/nikon-z50-h264.h), [тест C](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/test_s189_x264.py), [регрессии S225](../../tools/s174-tools/test_s225.py). Сборка через [rebuild_fast.py](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/emulator/rebuild_fast.py) с MSYS2 MinGW64 и зависимостями из одного комплекта. Следить за совпадением манифеста и SHA-256 с конкретным запуском.
 * Исходники для проверки гипотез — mv10/sources/m10v_ca7_rtos, m10v_mono, tuyaliang_aiost_project и полный вариант. Материалы в mv10/socionext-docs, mv10/tron-forum-extra, isledovania и firewere. По неясным функциям применять github-code-research по публичным идентификаторам, проверять версию кристалла и соответствие трассам Z50. Не публиковать закрытые дампы и ключи.

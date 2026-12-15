@@ -1,6 +1,6 @@
 # 48. ЖК Nikon Z50 под Linux — что доказано, что опровергнуто, где настоящая дыра и что запускать (2026-11-24)
 
-Продолжение `docs/46-LCD-LINUX-HANDOFF-RU.md`. Прошлый документ остановился на «все регистры совпадают со
+Продолжение [`docs/46-LCD-LINUX-HANDOFF-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/46-LCD-LINUX-HANDOFF-RU.md). Прошлый документ остановился на «все регистры совпадают со
 стоком, картинка не идёт, главный кандидат — питание панели от EX MCU». Этот документ — результат раунда
 24.11 (7 агентов + координатор): итог меняется.
 
@@ -233,7 +233,7 @@ SDK RTOS (`basefw\fj\disp\src\disp.c`, `fj_disp_lcd_config`): `CLKSTOP3_LCDCK(с
 | 5 | `q3-restart-only.txt` | перезапуск блоков дисплея без слов панели (после любого из опытов) | — | низкий |
 | 6 | `t3-evf-xga.txt` | **XGA-тайминг на выводах ЖК**, селектор 4: сначала стоп, затем конфиг EVF из трассы, SPI ch9 под EVF, строб, старт | INTF ≠ 0 — генератор жив на другом клоке; это не вывод на видоискатель (IFS остаётся 1, DSI не настраивается) | низкий; после теста вернуть ЖК (селектор `09032c00` тем же стробом + конфигурация replay-10) |
 
-Все файлы — вторая версия по рецензии A5 (`a5-lcd-controller\REVIEW-OF-COORDINATOR-FILES-RU.md`); первые версии
+Все файлы — вторая версия по рецензии A5 ([`a5-lcd-controller\REVIEW-OF-COORDINATOR-FILES-RU.md`](../a5-lcd-controller/REVIEW-OF-COORDINATOR-FILES-RU.md)); первые версии
 сохранены в `main\lcd\_v1-superseded-24-11\`. Каждая строка проверена синтаксисом консоли (peek/poke/cat/write).
 
 Не запускать: `..\clkstop\p1-clkstop-probe.txt`, `replay-11a/11b` (гипотеза опровержена), `replay-13-spi8.txt`
@@ -349,10 +349,10 @@ CS p4 b8, сброс p1 b6, 169 слов); подсветка — PWM `0x2C01100
 
 ## 10. Файлы раунда
 
-- Отчёты агентов: `a5-lcd-controller\REVIEW-OF-COORDINATOR-FILES-RU.md` (рецензия команд, полярность power
-  bits, PWM, IRQ), `a5-lcd-controller\INTERIM-RU.md` (карта регистров, динамические последовательности,
-  MIPI DSI, PWM), `a3-lcd-power\INTERIM-RU.md` (цепочка включения, power bits, блок 0x04287000),
-  `a4-linuxapp\INTERIM-RU.md` (условия входа, T-Kernel, stubby, AMP).
+- Отчёты агентов: [`a5-lcd-controller\REVIEW-OF-COORDINATOR-FILES-RU.md`](../a5-lcd-controller/REVIEW-OF-COORDINATOR-FILES-RU.md) (рецензия команд, полярность power
+  bits, PWM, IRQ), [`a5-lcd-controller\INTERIM-RU.md`](../a5-lcd-controller/INTERIM-RU.md) (карта регистров, динамические последовательности,
+  MIPI DSI, PWM), [`a3-lcd-power\INTERIM-RU.md`](../a3-lcd-power/INTERIM-RU.md) (цепочка включения, power bits, блок 0x04287000),
+  [`a4-linuxapp\INTERIM-RU.md`](../a4-linuxapp/INTERIM-RU.md) (условия входа, T-Kernel, stubby, AMP).
 - Команды: `main\lcd\` (`make_replay14.py`, `make_lcd_tests.py`, `u0`, `u1`, `t1`–`t4`, `q1`, `q3`,
   `replay-12-exstop.txt`, `replay-13-spi8.txt`), `main\clkstop\` (декодер CLKSTOP + `_SUPERSEDED-RU.txt`),
   `main\spi8\` (сканер USIO-устройств).

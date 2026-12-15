@@ -6,7 +6,7 @@
 
 - Папки созданы; прочитан код тракта: `lutlab2.c` (`lut_stub` 137–182, `colour_apply` 217–253,
   `nkc_load` 610, `cube_convert` 626–687), `lut_core.h` (полностью), `make_luts.py`, `lut_builtin.h`,
-  `docs/11-LUT-LOG-PLUGINS-RU.md` разделы 12, 14, 20, 21.
+  [`docs/11-LUT-LOG-PLUGINS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/11-LUT-LOG-PLUGINS-RU.md) разделы 12, 14, 20, 21.
 - Модель зафиксирована: 205-узловые кривые на линейном 15-битном входе, выход 0..29271 (TOP = код 255
   файла, захват `LUTLAB.BIN` скопирован локально); NKC2 = 1272 байта; матрица в железо идёт как
   `C = K·M·K⁻¹` (BT.709, K из `colour_yc`), 1024 = 1.0, предел ±2047.
@@ -65,5 +65,5 @@ PNG `out/tones-curves.png`, `out/tones-gradient.png`. Серые: STOCK 143, LOG
 
 ## Итог
 
-`REPORT-RU.md` написан, все артефакты (67 файлов out/, 6 скриптов src/) скопированы на Z:.
+[`REPORT-RU.md`](REPORT-RU.md) написан, все артефакты (67 файлов out/, 6 скриптов src/) скопированы на Z:.
 Существующие файлы проекта не перезаписывались.

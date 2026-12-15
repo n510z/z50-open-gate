@@ -696,9 +696,9 @@ static const struct v4l2_m2m_ops z50_m2m_ops = {
 - Драйвер (read-only): `Z:\proshivka\линукс\kernel\z50_h264_regs.c` (317), `z50_h264_regs.h` (81),
   `z50_h264_platform.c` (733), `Z:\proshivka\линукс\kernel\buildvm\h264-probe.sh`.
 - DT: `Z:\proshivka\линукс\out\h264-linux-sequence8\board.dts` (узел 63-70, пул 14-21).
-- Отчёты: `Z:\proshivka\isledovania\2026-12-06-dsp-status\ST1-h264-state\REPORT-RU.md` (ссылки на все
+- Отчёты: [`Z:\proshivka\isledovania\2026-12-06-dsp-status\ST1-h264-state\REPORT-RU.md`](2026-12-06-dsp-status/ST1-h264-state/REPORT-RU.md) (ссылки на все
   камерные логи `линукс\out\camera-runs\*`; успех 19:22 — first-picture-857fbbba.txt:48-77) и
-  `Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md` (протокол SDK/стока, L-слой, IRQ 78).
+  [`Z:\proshivka\isledovania\2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md`](2026-12-04-VIDEO-PLAYBACK-ITOGI-RU.md) (протокол SDK/стока, L-слой, IRQ 78).
 - Userspace: `Z:\proshivka\линукс\out\linux-r102\src-desktop\lcd_video.py`.
 - Референс ядра (только Read): `Z:\proshivka\mv10\sources\hypoxic_GP2-linux-4.19.124\` —
   `drivers\media\Kconfig`, `drivers\media\v4l2-core\Kconfig`, `drivers\media\common\videobuf2\Kconfig`,
@@ -1023,7 +1023,7 @@ DDR 2046 МБ [К r99:42]
 - `линукс\build_lcd_release.py:357-371` — DESK93/YT и нарезка media на 16 МиБ.
 - `линукс\out\linux-r102\release\kernel.config` — PREEMPT_NONE :100-101, `-Os` :167, PERF_EVENTS off :203, VMSPLIT_3G :378, HZ_100 :388, HIGHMEM :403, SWAP off :625, COMPACTION off :648, MMC_SDHCI_MILBEAUT :1564, SQUASHFS-блок (FILE_CACHE/DECOMP_SINGLE/zlib+xz).
 - `линукс\out\linux-r102\release\board.dts:14` — reserved-memory без 320-МБ пула; max-frequency 25 МГц в узле SD.
-- `isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md` — §0.2 (хронология :47-58), §0.3 (статусы :88-104), §0.8 (первоочередные :258-282), часть IV (L1-L8 :1386-1477, U1-U10 :1490-1501, замеры :1529-1538), состав комплекта r102 :34-44, «нет NEON/VFP в кремнии» :368, браузер 46,8 с :1485.
+- [`isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md`](2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md) — §0.2 (хронология :47-58), §0.3 (статусы :88-104), §0.8 (первоочередные :258-282), часть IV (L1-L8 :1386-1477, U1-U10 :1490-1501, замеры :1529-1538), состав комплекта r102 :34-44, «нет NEON/VFP в кремнии» :368, браузер 46,8 с :1485.
 
 
 
@@ -1532,28 +1532,28 @@ case "user": // одна строка внутри desktop-root как uid 1000,
 
 | Файл | Строки | Что доказывает |
 |---|---|---|
-| `линукс\linux_stage.py` | 35-90 | stage читает zImage/dtb/initramfs через read_exact, побитовый crc32, вход `bx r3` |
-| `линукс\sapp\build_sapp_linux.py` | 14, 147, 161-171, 1710-1752, 1803-1862, 1866-1991, 1993-2013, 2104-2111 | 128-Б ROM-чтения, KERNLOG 512 секторов+watch, побитовый CRC, checkpoint 48 МГц, прямой Image |
+| [`линукс\linux_stage.py`](../linux-r1-r102/linux_stage.py) | 35-90 | stage читает zImage/dtb/initramfs через read_exact, побитовый crc32, вход `bx r3` |
+| [`линукс\sapp\build_sapp_linux.py`](../linux-r1-r102/sapp/build_sapp_linux.py) | 14, 147, 161-171, 1710-1752, 1803-1862, 1866-1991, 1993-2013, 2104-2111 | 128-Б ROM-чтения, KERNLOG 512 секторов+watch, побитовый CRC, checkpoint 48 МГц, прямой Image |
 | `линукс\out\linux-r102\release\kernel.config` | grep | PREEMPT_NONE, -Os, HZ_100, NEON=y, нет RD_XZ/GPIOLIB/FTRACE/KPROBES/PERF_EVENTS |
 | `линукс\out\linux-r102\release\board.dts` | 9, 14 | bootargs (testcpus, handover 3000, loglevel=3), mmc 25 МГц, fb-region no-map |
 | `линукс\out\linux-r102\release\z50-sd-handover-time.patch` | 9-17 | handover kthread, clamp 1000-60000 |
-| `линукс\out\linux-r102\src\xdesktop_linux.go` | 28, 78-102, 104-194, 212-233, 238-299, 303-354, 356-557 | damage-протокол, render, verify-before-mount, assemble, mount, X-ожидание, camera-menu |
-| `линукс\out\linux-r102\src\main_linux.go` | 393-409, 546-583 | троттлинг fps, порядок старта PID 1 |
-| `линукс\out\linux-r102\src\exmcu_linux.go` | 135, 452-453, 454-563 | 250-мкс цикл и что он ждёт |
-| `линукс\out\linux-r102\src\panel_touch_linux.go` | 34-46, 112-133 | 32-мс опрос, busy-wait |
-| `линукс\out\linux-r102\src\usb_recovery_linux.go` | 19-45 | 1-с опрос UDC |
-| `линукс\out\linux-r102\src\lcd_linux.go` | 30-64, 133-138, 224-238 | O_SYNC-маппинг LCD, async lcd-init |
-| `линукс\out\linux-r102\src\lcd_diagnostic_linux.go` | 20-83, 85-135 | режимы presentCamera, rgba-конфигурация GRCH0 |
-| `линукс\out\linux-r102\src\menu_render_linux.go` | 28-33, 99-112, 139-211 | copyLCDRect, /run/lcd-mode только в меню, pageLine-рендер |
-| `линукс\out\linux-r102\src\ui.go` | 104-145, 180-201 | страницы камеры-меню, табы, «Open desktop» |
-| `линукс\out\linux-r102\src\debugshell_linux.go` | 93-114, 116-268, 270-294 | текущие команды консоли, паттерн child-exec |
-| `линукс\out\linux-r102\src-desktop\session.sh` | 3-33 | состав X-фазы, xfconf, XSETTINGS-ожидание |
-| `линукс\out\linux-r102\src-desktop\input.py` | 32-43, 61-73, 77-93 | damage-счётчик, XSETTINGS-wait, задержки 12/65 |
-| `линукс\out\linux-r102\src-desktop\launch.sh` | 4-11, 23, 30-64 | warm/cold пути, settings→manager, flock |
-| `линукс\out\linux-r102\src-desktop\mount.sh` | 8-19, 21-33, 44-71, 72-117 | tmpfs, два squashfs, overlay, jwmrc-ветки, VLC |
+| [`линукс\out\linux-r102\src\xdesktop_linux.go`](../linux-r1-r102/out/linux-r102/src/xdesktop_linux.go) | 28, 78-102, 104-194, 212-233, 238-299, 303-354, 356-557 | damage-протокол, render, verify-before-mount, assemble, mount, X-ожидание, camera-menu |
+| [`линукс\out\linux-r102\src\main_linux.go`](../linux-r1-r102/out/linux-r102/src/main_linux.go) | 393-409, 546-583 | троттлинг fps, порядок старта PID 1 |
+| [`линукс\out\linux-r102\src\exmcu_linux.go`](../linux-r1-r102/out/linux-r102/src/exmcu_linux.go) | 135, 452-453, 454-563 | 250-мкс цикл и что он ждёт |
+| [`линукс\out\linux-r102\src\panel_touch_linux.go`](../linux-r1-r102/out/linux-r102/src/panel_touch_linux.go) | 34-46, 112-133 | 32-мс опрос, busy-wait |
+| [`линукс\out\linux-r102\src\usb_recovery_linux.go`](../linux-r1-r102/out/linux-r102/src/usb_recovery_linux.go) | 19-45 | 1-с опрос UDC |
+| [`линукс\out\linux-r102\src\lcd_linux.go`](../linux-r1-r102/out/linux-r102/src/lcd_linux.go) | 30-64, 133-138, 224-238 | O_SYNC-маппинг LCD, async lcd-init |
+| [`линукс\out\linux-r102\src\lcd_diagnostic_linux.go`](../linux-r1-r102/out/linux-r102/src/lcd_diagnostic_linux.go) | 20-83, 85-135 | режимы presentCamera, rgba-конфигурация GRCH0 |
+| [`линукс\out\linux-r102\src\menu_render_linux.go`](../linux-r1-r102/out/linux-r102/src/menu_render_linux.go) | 28-33, 99-112, 139-211 | copyLCDRect, /run/lcd-mode только в меню, pageLine-рендер |
+| [`линукс\out\linux-r102\src\ui.go`](../linux-r1-r102/out/linux-r102/src/ui.go) | 104-145, 180-201 | страницы камеры-меню, табы, «Open desktop» |
+| [`линукс\out\linux-r102\src\debugshell_linux.go`](../linux-r1-r102/out/linux-r102/src/debugshell_linux.go) | 93-114, 116-268, 270-294 | текущие команды консоли, паттерн child-exec |
+| [`линукс\out\linux-r102\src-desktop\session.sh`](../linux-r1-r102/out/linux-r102/src-desktop/session.sh) | 3-33 | состав X-фазы, xfconf, XSETTINGS-ожидание |
+| [`линукс\out\linux-r102\src-desktop\input.py`](../linux-r1-r102/out/linux-r102/src-desktop/input.py) | 32-43, 61-73, 77-93 | damage-счётчик, XSETTINGS-wait, задержки 12/65 |
+| [`линукс\out\linux-r102\src-desktop\launch.sh`](../linux-r1-r102/out/linux-r102/src-desktop/launch.sh) | 4-11, 23, 30-64 | warm/cold пути, settings→manager, flock |
+| [`линукс\out\linux-r102\src-desktop\mount.sh`](../linux-r1-r102/out/linux-r102/src-desktop/mount.sh) | 8-19, 21-33, 44-71, 72-117 | tmpfs, два squashfs, overlay, jwmrc-ветки, VLC |
 | `линукс\out\linux-r102\src-desktop\jwmrc` | 3-15, 20-33 | RootMenu, Camera controls, tray-кнопки |
-| `линукс\out\linux-r102\src-desktop\focus.py` | 51-60 | словарь open (web/settings) |
+| [`линукс\out\linux-r102\src-desktop\focus.py`](../linux-r1-r102/out/linux-r102/src-desktop/focus.py) | 51-60 | словарь open (web/settings) |
 | `линукс\out\camera-runs\r100-live-focus.txt` | 14-15, 34-39 | cold Settings 18,1 с; тёплый фокус 0,55-1,06 с |
-| `isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md` | 88-104, 159-222, 254-282, 1280-1506 | что уже сделано/спланировано (L1-L8, U1-U10), GEVG-карта |
-| `isledovania\2026-12-04-perf-overclock\ui-perf\REPORT-RU.md` | 45-141, 193-283, 287-345, 348-387 | хронология r98, кто ест CPU, ranked, C1-C4, план измерений |
+| [`isledovania\2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md`](2026-12-06-LINUX-GEVG-ACCEL-ITOGI-RU.md) | 88-104, 159-222, 254-282, 1280-1506 | что уже сделано/спланировано (L1-L8, U1-U10), GEVG-карта |
+| [`isledovania\2026-12-04-perf-overclock\ui-perf\REPORT-RU.md`](2026-12-04-perf-overclock/ui-perf/REPORT-RU.md) | 45-141, 193-283, 287-345, 348-387 | хронология r98, кто ест CPU, ranked, C1-C4, план измерений |
 

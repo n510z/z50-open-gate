@@ -2,9 +2,9 @@
 
 Дата: 2026-12-04. Агент UI (плавность интерфейса и время загрузки). Замечания-параллели: OC — такты/разгон,
 HW — аппаратные ускорители SDK, PB — методики опытов и HDMI. Смежные материалы, на которые я опираюсь без повторения:
-`Z:\proshivka\isledovania\2026-12-04-linux-plan\L1-local-audit-RU.md` (§1-§2),
-`Z:\proshivka\isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md` (§0-§2),
-браузерные альтернативы — `Z:\proshivka\isledovania\2026-12-04-linux-plan\L2-research-RU.md` (§2-§3).
+[`Z:\proshivka\isledovania\2026-12-04-linux-plan\L1-local-audit-RU.md`](../../2026-12-04-linux-plan/L1-local-audit-RU.md) (§1-§2),
+[`Z:\proshivka\isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](../../2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md) (§0-§2),
+браузерные альтернативы — [`Z:\proshivka\isledovania\2026-12-04-linux-plan\L2-research-RU.md`](../../2026-12-04-linux-plan/L2-research-RU.md) (§2-§3).
 
 Классы доказательств: **[К]** — журналы камеры (список ниже), **[S]** — наш код/конфиги r98
 (`Z:\proshivka\линукс\out\linux-r98-responsive\`), **[SDK]** — вендорские исходники, **[W]** — веб (URL), **[Г]** —
@@ -251,7 +251,7 @@ exmcu_linux.go:701, panel_touch_linux.go:145, lcd_linux.go:50], получают
 
 Что реально, а что нет: статические текстовые страницы после прогрева кэша WebKit — единицы-десятки секунд;
 тяжёлые JS-сайты — 1-3 мин, как google.com [К]. YouTube в браузере — нет (L2 §3; декодер — отдельный отчёт,
-`2026-12-04-Z50-H264-PLAYBACK-RU.md`). 48.9 % + 40.8 % + 11.5 % «поллеров» в момент сессии — прямая субсидия
+[`2026-12-04-Z50-H264-PLAYBACK-RU.md`](../../2026-12-04-Z50-H264-PLAYBACK-RU.md)). 48.9 % + 40.8 % + 11.5 % «поллеров» в момент сессии — прямая субсидия
 браузеру, которую можно отдать ему (§4 п.6-7).
 
 ---

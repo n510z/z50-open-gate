@@ -45,7 +45,7 @@
 - Итого «полный медиа-набор»: ≈ 60-80 МБ установленных; при скорости карты 3-5,5 МБ/с — 15-30 с на чтение слоя; разумно запечь в squashfs, а не ставить по месту.
 
 ## Порядок установки
-1. Ядро r99 с опциями V4L2 M2M + dma-buf + CMA (см. REPORT-RU.md §5).
+1. Ядро r99 с опциями V4L2 M2M + dma-buf + CMA (см. [REPORT-RU.md](REPORT-RU.md) §5).
 2. ffmpeg + mpv (проверка декодера: `ffmpeg -decoders | grep v4l2m2m`; `gst-inspect-1.0 v4l2h264dec`).
 3. GStreamer base/good (+bad для kmssink позже).
 4. Тест локального файла: `gst-launch-1.0 filesrc ! qtdemux ! h264parse ! v4l2h264dec ! видео-sink` / `mpv --hwdec=v4l2m2m-copy файл`.

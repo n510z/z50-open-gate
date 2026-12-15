@@ -49,8 +49,8 @@
 | **fs/ipcufs.c** | IPCU FS | CONFIG_IPCU_FS | «remote filesystem proxy» — файлы отдаёт RTOS |
 | drivers/snidsp/ (sni_dsp_ipcu_*) | DSP поверх IPCU | | CV-DSP (не аудио) |
 
-DTS: `arch/arm/boot/dts/milbeaut-m10v.dtsi` (compatible "socionext,sc2000a" — строка 11; IPCU-узлы строки 238-246), evb/evb-vbd/bsp_evb; arm64: `milbeaut-karine.dtsi`/m20v (Cortex-A53, GIC-v3) — HERO10; карта узлов — в `EXTRACT-m10v-dts-map.md`.
-defconfig: `arch/arm/configs/milbeaut_m10v_defconfig` строки 194-209 (MEDIA = UVC+vivid), 347 IPCU_FS, 374 SNI_IPCU; **FB=y без драйвера, SOUND нет** (полный разбор в `EXTRACT-defconfigs-media.md`).
+DTS: `arch/arm/boot/dts/milbeaut-m10v.dtsi` (compatible "socionext,sc2000a" — строка 11; IPCU-узлы строки 238-246), evb/evb-vbd/bsp_evb; arm64: `milbeaut-karine.dtsi`/m20v (Cortex-A53, GIC-v3) — HERO10; карта узлов — в [`EXTRACT-m10v-dts-map.md`](EXTRACT-m10v-dts-map.md).
+defconfig: `arch/arm/configs/milbeaut_m10v_defconfig` строки 194-209 (MEDIA = UVC+vivid), 347 IPCU_FS, 374 SNI_IPCU; **FB=y без драйвера, SOUND нет** (полный разбор в [`EXTRACT-defconfigs-media.md`](EXTRACT-defconfigs-media.md)).
 Bindings: `Documentation/devicetree/bindings/sniipcu/socionext,ipcu-device.txt` — протокол mailbox (dst-unit/dst-mb/src-int-ch/dst-int-ch/direction=send|recv).
 
 ### 1.2 `hypoxic_gopro-HERO7` (дампы, не ядро; 39 файлов)
@@ -75,7 +75,7 @@ Bindings: `Documentation/devicetree/bindings/sniipcu/socionext,ipcu-device.txt` 
 | drivers/video/fbdev/socionext/fdb.c | 479 | fdb «framebuffer display bridge» helper |
 | drivers/sniipcu/* + drivers/block/ipcu.c | ~1700 | IPCU (как в GP2) |
 
-DTS `arch/arm/boot/dts/sc2000.dtsi` (compatible "milbeaut,sc2000a"): fb_gr00/gr01 (LCD dcore 0x28905000, строки 1006-1097), fb_gr10/gr11 (HDMI dcore 0x28901000, строки 1091-1121); xdmac 0x1c250000 IRQ17-20 (строки 671-680); IPCU 0x1c251000/0x1c252000 + shmem 0x4fe90000 (строки 716-723). Полная карта — `EXTRACT-m10v-dts-map.md`.
+DTS `arch/arm/boot/dts/sc2000.dtsi` (compatible "milbeaut,sc2000a"): fb_gr00/gr01 (LCD dcore 0x28905000, строки 1006-1097), fb_gr10/gr11 (HDMI dcore 0x28901000, строки 1091-1121); xdmac 0x1c250000 IRQ17-20 (строки 671-680); IPCU 0x1c251000/0x1c252000 + shmem 0x4fe90000 (строки 716-723). Полная карта — [`EXTRACT-m10v-dts-map.md`](EXTRACT-m10v-dts-map.md).
 
 Приложения (`app/`):
 - `m10v_HDMI_UI` — Qt/Embedded (QWSServer, `main.cpp:17` прозрачный фон), **статичный UI из PNG-ресурсов** (камера/видео-иконки, SD-статус, GPS, подписи разрешений), сообщения приходят по ZeroMQ (`-lzmq -lsodium`, файл `qte-fthdmi.pro`); **видео оно не рисует**.
@@ -129,7 +129,7 @@ GR IV (5.15.182): ещё аскетичнее — drivers: `block clk dma i2c mm
 
 ## §2. Карта периферии M10V из вендорских DTS и сверка с Z50
 
-Полная таблица узлов — `EXTRACT-m10v-dts-map.md` (рядом с отчётом). Ключевое:
+Полная таблица узлов — [`EXTRACT-m10v-dts-map.md`](EXTRACT-m10v-dts-map.md) (рядом с отчётом). Ключевое:
 
 1. Все вендорские DTS: `compatible = "milbeaut,sc2000a"/"socionext,sc2000a"` — GoPro HERO6/7 Black, BSP, GR III, GR IV. Это подтверждает, что Z50-класс (EXPEED 6 = SC2000A) — тот же кристалл-семейство.
 2. **Абсолютные базы НЕ совпадают с нашей картой Z50**: GIC 0x1d001000 (у нас 0x04301000), UART 0x1e700010 (наш 0x2C090020), SD 0x1b000000-0x1b020000 (наши 0x2A100000/0x2A200000), USB 0x19c00000 (наш 0x2AA00000), DISP DCORE 0x28905000/0x28901000 (наши 0x20144000/0x20140000). => Вендорские DTS использовать как **структурную** карту (какие блоки, layout, свойства драйверов), а не как адресную. Возможные причины: другая ревизия интерконнекта/SKU M10V [Г].
@@ -197,8 +197,8 @@ GR IV (5.15.182): ещё аскетичнее — drivers: `block clk dma i2c mm
 
 ## Файлы
 - `Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\REPORT-RU.md` — этот отчёт
-- `Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\EXTRACT-m10v-dts-map.md` — полная карта периферии M10V по DTS + сверка с Z50
-- `Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\EXTRACT-defconfigs-media.md` — медиа-опции defconfig всех вендоров
+- [`Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\EXTRACT-m10v-dts-map.md`](EXTRACT-m10v-dts-map.md) — полная карта периферии M10V по DTS + сверка с Z50
+- [`Z:\proshivka\isledovania\2026-12-04-video-playback\d2-vendor-linux\EXTRACT-defconfigs-media.md`](EXTRACT-defconfigs-media.md) — медиа-опции defconfig всех вендоров
 
 ## Веб-источники [W]
 - https://lkml.rescloud.iu.edu/hypermail/linux/kernel/1903.0/01378.html — [PATCH v4 00/10] Add basic support for Socionext Milbeaut M10V (только базовый SoC)

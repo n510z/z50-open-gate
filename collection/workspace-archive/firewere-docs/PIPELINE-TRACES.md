@@ -20,7 +20,7 @@ ROM вектор 0x10020000 (ARM)
 ```
 
 Порядок старта задач (кто первый — по приоритетам T_CTSK в init'ах, полная
-таблица 34 входов в BOOT-SEQUENCE.md). Группа 2 регистратора = PTP-операции
+таблица 34 входов в [BOOT-SEQUENCE.md](BOOT-SEQUENCE.md)). Группа 2 регистратора = PTP-операции
 `0x11387fe0` [S/Q v10].
 
 ## 2. Старт LiveView (StartLV = 0x3)
@@ -95,6 +95,6 @@ D1F0=1 → 0x920A/0x920B [К].
 
 ### Как проверять/обновлять трассы
 - полные графы: `build/callgraph.json` (классы доверия в рёбрах);
-- значения регистров: `docs/WRITERS-MAP.md` (кто пишет);
-- задачи/IRQ: `docs/BOOT-SEQUENCE.md`; сообщения: `docs/MESSAGES.md`;
+- значения регистров: [`docs/WRITERS-MAP.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/writers-map.md) (кто пишет);
+- задачи/IRQ: [`docs/BOOT-SEQUENCE.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/boot-sequence.md); сообщения: [`docs/MESSAGES.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/messages.md);
 - регресс после правок: `verify.cmd` (ALL PASS) + `check_tree` 47 052/0.

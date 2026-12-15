@@ -24,7 +24,7 @@ This directory holds release assets. [Build XZ](https://github.com/n510z/z50-sd-
 | linux/base-v32-full-20261215-162602/ | full v32 release (the base of the update chain) |
 | linux/updates/ | original incremental packages in order: 33A, 33B (DMA kernel), 33B.2, SEGA, SEGA2, RETRO3, with rollbacks |
 | linux/sources/ | SEGA, SEGA2, RETRO3 source archives |
-| linux/build-kit-stageB2/ | build kit for `z50-linux/src-linux4-stageB2` (compiler, Go, package sources, Windows QEMU, embedded Python) |
+| linux/build-kit-stageB2/ | build kit for [`z50-linux/src-linux4-stageB2`](https://github.com/n510z/z50-linux/tree/main/src-linux4-stageB2) (compiler, Go, package sources, Windows QEMU, embedded Python) |
 | [YA](firmware/EG1630YA-candidate/README.md) | Early Picture Control and full MODS kit, Unicorn-tested candidate |
 | [XZ](firmware/EG1630XZ/README.md) | Base release. 17 LUTs and two recording modes. [UNI] ZC3 and V5 |
 | [XM](firmware/EG1630XM-latest) | Historical folder name. [CAM] USB · DSC_0071 |

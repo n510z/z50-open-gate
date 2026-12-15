@@ -1,6 +1,6 @@
 # og-coverage · sensor coverage per mode
 
-[Русская версия](README.ru.md) · result — [../../GUIDE.md](../../GUIDE.md) `5
+[Русская версия](README.ru.md) · result — [../../GUIDE.md, §5](../../GUIDE.md#5-sensor-coverage-and-frame-geometry-measured-2026-12-16)
 
 Estimate the video field relative to a JPEG and inspect a single frame per clip. Requires Python 3.12, av, Pillow and NumPy. Run in a separate copy. The scripts overwrite local JSON reports and images.
 

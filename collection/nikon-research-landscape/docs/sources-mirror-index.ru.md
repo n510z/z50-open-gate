@@ -175,7 +175,7 @@
 | `cqkking_ricoh-gr4-4k-mod` | `pentax-ricoh` | 4K-мод GR IV (родня наших потолков) |
 | `cqkking_ricoh-gr4-ai-af-mod` | `pentax-ricoh` | AI-AF мод GR IV* |
 | `cqkking_ricoh-gr4-hlg-mod` | `pentax-ricoh` | HLG-мод GR IV* |
-| `cskx097986_nikon-d5300-firmware-patch` | `nikon-re` | D5300: выбор сжатия NEF + «Bypass RAW corrections» (star-eater off, пол 600→372); docs/pipeline.md — разбор RAW-пайплайна |
+| `cskx097986_nikon-d5300-firmware-patch` | `nikon-re` | D5300: выбор сжатия NEF + «Bypass RAW corrections» (star-eater off, пол 600→372); [docs/pipeline.md](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/docs/pipeline.md) — разбор RAW-пайплайна |
 | `daqwankoenig_nikon-coolpix-research` | `coolpix` | переименование/расширение p510-research: методология «цели-на-каждую-модель» |
 | `daqwankoenig_nikon-p510-research` | `coolpix` | исследование COOLPIX P510 (предшественник coolpix-research) |
 | `derrickyau9_--_Hasselblad-X2DII-ADB-Enable` | `hasselblad` | включение ADB на X2DII* |

@@ -2,17 +2,17 @@
 
 [English version](local-mirror-map.md)
 
-`Z:\proshivka\mv10` — рабочая папка «чип/внешний мир» проекта. Здесь — что где лежит, что скопировано в этот репозиторий, а что только индексируется. Источник истины — `mv10/DEV-GUIDE-RU.md` (копия: [guides/dev-guide.ru.md](guides/dev-guide.ru.md)).
+`Z:\proshivka\mv10` — рабочая папка «чип/внешний мир» проекта. Здесь — что где лежит, что скопировано в этот репозиторий, а что только индексируется. Источник истины — [`mv10/DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (копия: [guides/dev-guide.ru.md](guides/dev-guide.ru.md)).
 
 ## Верхний уровень: наши гайды (скопированы verbatim → [guides/](guides))
 
 | Файл в mv10 | Копия здесь | О чём |
 |---|---|---|
-| `DEV-GUIDE-RU.md` | [guides/dev-guide.ru.md](guides/dev-guide.ru.md) | Входная точка: чип, документы, «куда идти по задаче», открытые вопросы |
-| `GUIDE-NEW-FINDINGS-RU.md` | [guides/guide-new-findings.ru.md](guides/guide-new-findings.ru.md) | OpenVG/SMAPH-F, BT BCM43455 + iAnywhere Blue SDK, отсутствие HEVC, бюджет кодера Level 5.1, Linux-mainline не подходит, приёмы из чужих репо, LUT-механика ISP |
-| `REPORT-EXPEED6-HARDWARE-RU.md` | [guides/report-expeed6-hardware.ru.md](guides/report-expeed6-hardware.ru.md) | **ЧТО ТАКОЕ ЧИП**: не SC2000/M10V; 2×A7+ARM926; SYSCONF и стартовый код против SDK; таблицы прерываний Z50/Z6/Z30/Z8 |
-| `ARM926-BT-LAB-RU.md` | [guides/arm926-bt-lab.ru.md](guides/arm926-bt-lab.ru.md) | Unicorn-стенд ARM926: исполнение BT/REALOS-блока, журнал стека, GIC ARM926, план запуска BT |
-| `GAMEPAD-8BITDO-PRO2-RU.md` | [guides/gamepad-8bitdo-pro2.ru.md](guides/gamepad-8bitdo-pro2.ru.md) | Геймпад 8BitDo Pro 2: радио/стек в камере, HID-хост поверх L2CAP, план работ |
+| [`DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) | [guides/dev-guide.ru.md](guides/dev-guide.ru.md) | Входная точка: чип, документы, «куда идти по задаче», открытые вопросы |
+| [`GUIDE-NEW-FINDINGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/GUIDE-NEW-FINDINGS-RU.md) | [guides/guide-new-findings.ru.md](guides/guide-new-findings.ru.md) | OpenVG/SMAPH-F, BT BCM43455 + iAnywhere Blue SDK, отсутствие HEVC, бюджет кодера Level 5.1, Linux-mainline не подходит, приёмы из чужих репо, LUT-механика ISP |
+| [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) | [guides/report-expeed6-hardware.ru.md](guides/report-expeed6-hardware.ru.md) | **ЧТО ТАКОЕ ЧИП**: не SC2000/M10V; 2×A7+ARM926; SYSCONF и стартовый код против SDK; таблицы прерываний Z50/Z6/Z30/Z8 |
+| [`ARM926-BT-LAB-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/ARM926-BT-LAB-RU.md) | [guides/arm926-bt-lab.ru.md](guides/arm926-bt-lab.ru.md) | Unicorn-стенд ARM926: исполнение BT/REALOS-блока, журнал стека, GIC ARM926, план запуска BT |
+| [`GAMEPAD-8BITDO-PRO2-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/GAMEPAD-8BITDO-PRO2-RU.md) | [guides/gamepad-8bitdo-pro2.ru.md](guides/gamepad-8bitdo-pro2.ru.md) | Геймпад 8BitDo Pro 2: радио/стек в камере, HID-хост поверх L2CAP, план работ |
 
 ## `mv10/docs/` — 50 документов по темам (индексируется, не копируется)
 
@@ -54,7 +54,7 @@ PDF/extracts стандартов TRON: T-Kernel 2.0 (TEF071-W003, 7 ревиз�
 
 ## `mv10/notes/` — разборы чужих проектов (скопированы → [../external-notes/project-notes/](external-notes/project-notes))
 
-`pentax-k1ii-and-theta.md` (SOFTUNE REALOS/ARM — та же ОС, что в ARM926), `tkernel-api-from-sources.md` (API-справочник T-Kernel из исходников), `zhaoo-m10v.md` (разбор GR III-проекта: хуки, трамплины, отладка).
+[`pentax-k1ii-and-theta.md`](external-notes/project-notes/pentax-k1ii-and-theta.md) (SOFTUNE REALOS/ARM — та же ОС, что в ARM926), [`tkernel-api-from-sources.md`](external-notes/project-notes/tkernel-api-from-sources.md) (API-справочник T-Kernel из исходников), [`zhaoo-m10v.md`](external-notes/project-notes/zhaoo-m10v.md) (разбор GR III-проекта: хуки, трамплины, отладка).
 
 ## `mv10/tools/` — RE-мелочи (скопированы → [../re-toolbox/](re-toolbox))
 

@@ -12,10 +12,10 @@
 | `out/EG1630XW.BIN` | S148 `EG1630WI.BIN` + 9 перехватов USBTRACE2 + перехват 10 (RAM_PD 0x101d95d2) + журнал. Отличается от WI 84 байтами в местах перехватов и 1796 байтами в конце образа |
 | `out/EG1630XW.json` | манифест: SHA-256, все правки, раскладка журнала |
 | `out/v3/SNAKE.NKA` | сборщик: сохраняет журнал в первое свободное имя `A:\USBTR3A.BIN`, `B`, … `Z` (строка Apps в режиме видео) |
-| `read_usbtrace3.py` | расшифровка: `python read_usbtrace3.py E:\USBTR3A.BIN` → `.txt` и `.json` рядом |
-| `build_usbtrace3.py`, `usbtrace3.c` | сборщик прошивки (все проверки USBTRACE2) и код журнала |
-| `build_collector3.py`, `collector3.c` | сборщик NKA |
-| `test_usbtrace3.py`, `test_collector3.py`, `qemu_usbtrace3_probe.py` | проверки |
+| [`read_usbtrace3.py`](read_usbtrace3.py) | расшифровка: `python read_usbtrace3.py E:\USBTR3A.BIN` → `.txt` и `.json` рядом |
+| [`build_usbtrace3.py`](build_usbtrace3.py), [`usbtrace3.c`](usbtrace3.c) | сборщик прошивки (все проверки USBTRACE2) и код журнала |
+| [`build_collector3.py`](build_collector3.py), [`collector3.c`](collector3.c) | сборщик NKA |
+| [`test_usbtrace3.py`](test_usbtrace3.py), [`test_collector3.py`](test_collector3.py), [`qemu_usbtrace3_probe.py`](qemu_usbtrace3_probe.py) | проверки |
 
 Перехват 10: `0x101d95d2(r0 = номер бита, r1 = 1 поставить / 0 снять)`. Если (r0 >> 16) & 15 ≠ 0, пишется 0x0428105C,
 иначе 0x58. Сюда приходят только обёртки 0x101d9616 (поставить) и 0x101d961c (снять). Они переходят командой b, поэтому

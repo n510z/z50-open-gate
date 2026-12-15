@@ -1,8 +1,8 @@
 # CAMERA-PLAYBOOK — сценарии владельца камеры Z50 (отладочные сессии)
 
 Дата: 2026-11-07. Источники: output/install-safe/INSTALL-RU.md, output/*/INSTALL-RU.md,
-docs/S79-CAMERA-RU.md, docs/V11-CAMERA-AND-S78-RU.md, docs/research/USB-S70R-CAMERA-RU.md,
-docs/research/PTP-DEBUGGER-RU.md, AGENTS.md. Всё, что касается камеры, выполняет
+[docs/S79-CAMERA-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/S79-CAMERA-RU.md), [docs/V11-CAMERA-AND-S78-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/V11-CAMERA-AND-S78-RU.md), [docs/research/USB-S70R-CAMERA-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/USB-S70R-CAMERA-RU.md),
+[docs/research/PTP-DEBUGGER-RU.md](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/PTP-DEBUGGER-RU.md), AGENTS.md. Всё, что касается камеры, выполняет
 ТОЛЬКО владелец; ассистент готовит сборки, инструкции и анализирует артефакты.
 
 ---

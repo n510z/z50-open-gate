@@ -27,7 +27,7 @@
   смещение в EG = `addr − 0xc1000000 + 0x119ec030`. Модули названы по строкам
   драйверов: `arm926/drv/*`, `bt/*`, `net/*`, `wlan/*`, `ipcu/*`…; за кодом
   (0xc110c000+) — груз для чипа Wi-Fi/BT BCM43455, в дерево не входит.
-  Обмен с главным CPU — IPCU (ARM926-RU.md §8, `build/ipcu-map.md`); API Wi-Fi/BT
+  Обмен с главным CPU — IPCU ([ARM926-RU.md](ARM926-RU.md) §8, `build/ipcu-map.md`); API Wi-Fi/BT
   `CAM_*` — 115 команд сервиса 2 (§8.2, `build/cam-api.md`; на главном CPU — `Arm926Cam_*`).
   См. [ARM926-RU.md](ARM926-RU.md). Проверки: `Z50_TREE=arm926`.
 
@@ -74,21 +74,21 @@
 
 | Задача | Документ |
 |---|---|
-| Границы проекта, что невозможно | `README.md`, `docs/RECONSTRUCTION-STATUS.md` |
-| Пробелы + план улучшения | `docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md` (новый), `docs/ROADMAP-FULL-FIRMWARE.md` |
-| Карта адрес→модуль | `docs/TREE-MAP.md` |
+| Границы проекта, что невозможно | [`README.md`](../../../README.md), [`docs/RECONSTRUCTION-STATUS.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/reconstruction-status.md) |
+| Пробелы + план улучшения | [`docs/GAPS-AND-IMPROVEMENT-PLAN-RU.md`](GAPS-AND-IMPROVEMENT-PLAN-RU.md) (новый), [`docs/ROADMAP-FULL-FIRMWARE.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/roadmap-full-firmware.md) |
+| Карта адрес→модуль | [`docs/TREE-MAP.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/tree-map.md) |
 | MMIO-регистры | `include/hw/hw_map.h` + `hw/hw_map_ext.h` (новый: LCD/оверлей/MCU/IMP) |
-| Задачи и прерывания стока | `docs/TASK-ATLAS.md`, `docs/BOOT-SEQUENCE.md` |
-| Сообщения (0x41/0x42) | `docs/MESSAGES.md` |
-| Писатели T1/T2/ресайзер | `docs/WRITERS-MAP.md`, `docs/PIPELINE-TRACES.md` |
+| Задачи и прерывания стока | [`docs/TASK-ATLAS.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/task-atlas.md), [`docs/BOOT-SEQUENCE.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/boot-sequence.md) |
+| Сообщения (0x41/0x42) | [`docs/MESSAGES.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/messages.md) |
+| Писатели T1/T2/ресайзер | [`docs/WRITERS-MAP.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/writers-map.md), [`docs/PIPELINE-TRACES.md`](https://github.com/n510z/z50-firmware-reconstruction/blob/main/docs/pipeline-traces.md) |
 | Кнопки/MCU/ввод | `include/fw/exmcu.h` (новый) |
-| ОС камеры: вызовы ядра, SMP, грабли | `docs/TKERNEL2-MANUAL-RU.md` (§16 SMP, §18 уроки курсов), `docs/TKERNEL-Z50-SVC-MAP-RU.md` |
-| **Как писать приложения: что работает, что нет** | `docs/TKERNEL2-MANUAL-RU.md` §17, `emulator/docs/research/APPS-PLATFORM-RU.md` |
-| Библиотека TRON Forum (300 PDF, что прочитано) | `third_party/tron_forum/COVERAGE-2026-11-12.md`, `README.md` там же |
-| Загрузчик + Змейка (исходный проект) | `docs/LOADER-AND-APPS-RU.md`, `include/fw/app_api.h` |
-| Опыты эмулятора + адреса | `docs/EMU-EXPERIMENTS-RU.md` (новый) |
-| open gate 3:2 | `emulator/docs/TZ-S121-RU.md`, память `z50-open-gate-s122-facts` |
-| Полная хронология сборок S0–S122 | `emulator/docs/AGENTS.md` (190 КБ — искать по `Sxx`) |
+| ОС камеры: вызовы ядра, SMP, грабли | [`docs/TKERNEL2-MANUAL-RU.md`](TKERNEL2-MANUAL-RU.md) (§16 SMP, §18 уроки курсов), [`docs/TKERNEL-Z50-SVC-MAP-RU.md`](TKERNEL-Z50-SVC-MAP-RU.md) |
+| **Как писать приложения: что работает, что нет** | [`docs/TKERNEL2-MANUAL-RU.md`](TKERNEL2-MANUAL-RU.md) §17, [`emulator/docs/research/APPS-PLATFORM-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/research/APPS-PLATFORM-RU.md) |
+| Библиотека TRON Forum (300 PDF, что прочитано) | `third_party/tron_forum/COVERAGE-2026-11-12.md`, [`README.md`](../../../README.md) там же |
+| Загрузчик + Змейка (исходный проект) | [`docs/LOADER-AND-APPS-RU.md`](LOADER-AND-APPS-RU.md), `include/fw/app_api.h` |
+| Опыты эмулятора + адреса | [`docs/EMU-EXPERIMENTS-RU.md`](EMU-EXPERIMENTS-RU.md) (новый) |
+| open gate 3:2 | [`emulator/docs/TZ-S121-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/TZ-S121-RU.md), память `z50-open-gate-s122-facts` |
+| Полная хронология сборок S0–S122 | [`emulator/docs/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/AGENTS.md) (190 КБ — искать по `Sxx`) |
 
 ---
 

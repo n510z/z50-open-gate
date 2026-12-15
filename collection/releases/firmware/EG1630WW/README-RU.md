@@ -2,7 +2,7 @@
 
 > Архивная документация. Ссылки на неопубликованные сборки заменены именами файлов.
 
-Комплект WW (`out/WW-card.zip`) · Инструкция для проверки (`WW-TEST-RU.txt`) · Состав и SHA-256 (`out/release.json`) · Манифест образа (`out/EG1630WW.json`) · Отчёт о цвете (`../25-Z50-WW-LUT-COLOUR-RU.md`)
+Комплект WW (`out/WW-card.zip`) · Инструкция для проверки (`WW-TEST-RU.txt`) · Состав и SHA-256 (`out/release.json`) · Манифест образа (`out/EG1630WW.json`) · Отчёт о цвете ([`../25-Z50-WW-LUT-COLOUR-RU.md`](https://github.com/n510z/z50-sd-mods/blob/main/docs/25-Z50-WW-LUT-COLOUR-RU.md))
 
 WW = [WV](https://github.com/n510z/z50-sd-mods/blob/main/builds/sd-menu-wv/README-RU.md) с исправлением передачи цвета LUT в ISP. Причины найдены 15.12.2026 на физической Z50 с WV по USB, только чтением памяти. Загрузчик, меню и вкладки как в WV. WW на камере ещё не стояла. Сборка меняет исполняемый код: есть риск зависания камеры.
 

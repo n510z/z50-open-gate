@@ -6,7 +6,7 @@
 
 
 Дата: 14.11.2026. Дополняет `firewere/third_party/tron_forum/` (300 текстов + `COVERAGE-2026-11-12.md`)
-и `firewere/docs/TKERNEL2-MANUAL-RU.md`. Ничего вне `mv10` не менялось.
+и [`firewere/docs/TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md). Ничего вне `mv10` не менялось.
 
 Здесь лежат: недостающие PDF с tron.org (`pdf/`), текстовые выжимки (`extracts/`),
 инвентарь всего сайта (`../socionext-docs/downloads/tron_org_media_inventory.json`)
@@ -33,7 +33,7 @@ GET https://www.tron.org/ja/wp-json/wp/v2/media?per_page=100&page=N
 
 | Место | Состав |
 |---|---|
-| `firewere/third_party/tron_forum/` | `links.tsv` (300 URL), `pdf/` (258 PDF), `txt/`+`pdf_extra/` (300 текстов), `COVERAGE-2026-11-12.md` (полный разбор: 31 KERNEL, 15 COURSE, 3 DRIVER, 23 ITRON, 18 HW, 11 OTHER, 69 ORG, 41 UID, 3 UNREADABLE). Итог — в `firewere/docs/TKERNEL2-MANUAL-RU.md` |
+| `firewere/third_party/tron_forum/` | `links.tsv` (300 URL), `pdf/` (258 PDF), `txt/`+`pdf_extra/` (300 текстов), `COVERAGE-2026-11-12.md` (полный разбор: 31 KERNEL, 15 COURSE, 3 DRIVER, 23 ITRON, 18 HW, 11 OTHER, 69 ORG, 41 UID, 3 UNREADABLE). Итог — в [`firewere/docs/TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) |
 | `firewere/third_party/tkernel_2/` | Полное дерево T-Kernel 2.0 (tef_em1d). **`doc/en/`: `manual.html` (полная спека T-Kernel 2.0 в HTML), `tkernel-startup.html`, `tkernel-source.html`, `driver-source.html`, `tmonitor-source.html`, `impl-tef_em1d.txt`, правки Ver2.00.01–2.02.00** |
 | `mv10/sources/tron-forum_mtkernel_3`, `_tkernel_2`, `_t2ex` | Исходники (были) |
 | `mv10/sources/tron-forum_mtk3_bsp`, `_mtk3_bsp2`, `_mtk3bsp2_samples`, `_mtk3_ext_sec` | **Новое (14.11.2026)**: BSP-коллекции μT-Kernel 3.0. В `mtk3bsp2_samples` — `Device_Samples/ADC_Sample`, `Device_Samples/I2C_Sample`, примеры камера/LCD на STM32N6 и RA8D1. ⚠️ 289 МБ (там IDE/бинари) |
@@ -63,7 +63,7 @@ GET https://www.tron.org/ja/wp-json/wp/v2/media?per_page=100&page=N
 
 1. **DI/EI (запрет прерываний) НЕ даёт атомарности на SMP** — «запретили прерывания на своём ядре,
    второе ядро продолжает работать» (слайд 28). Для общих данных: атомики или спинлоки.
-   (Согласуется с `TKERNEL2-MANUAL-RU.md` §16.2–16.3 — тут появляется систематическое объяснение.)
+   (Согласуется с [`TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §16.2–16.3 — тут появляется систематическое объяснение.)
 2. **Атомарные функции MP T-Kernel** (готовый список): `atomic_inc/dec/add/sub/xchg/cmpxchg/bitset/bitclr`
    — реализуются через LL/SC (на Cortex-A7 — `ldrex/strex`), «несколько тактов, применимы везде».
 3. **Спинлоки**: `SpinLock/SpinUnlock`, `ISpinLock(&lock,&intsts)/ISpinUnlock` (с запретом прерываний
@@ -120,7 +120,7 @@ GET https://www.tron.org/ja/wp-json/wp/v2/media?per_page=100&page=N
 
 | Задача на Z50 | Документ |
 |---|---|
-| Написать свою задачу/синхронизацию | `TKERNEL2-MANUAL-RU.md` §5, §12.1–12.2; примеры в `TEF071-W003-171018_01` |
+| Написать свою задачу/синхронизацию | [`TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §5, §12.1–12.2; примеры в `TEF071-W003-171018_01` |
 | Данные между двумя ядрами | §16 мануала + **п. 4 этого файла** (атомики/спинлоки) |
 | Свой обработчик прерывания | §6 мануала; схемы в 171018_01 (главы (E)) |
 | Свой «драйвер» через tk_def_dev | §7.1 мануала + API-лист из п. 5; скелет — `mtk3bsp2_samples/Device_Samples/I2C_Sample` |

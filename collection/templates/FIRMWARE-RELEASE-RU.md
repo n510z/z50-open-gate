@@ -19,7 +19,7 @@
 3. MENU → SETUP → Firmware version → обновление. Не выключать до конца.
 
 Собрать этот же образ из официальной прошивки: `py z50fw.py build {{REV}} --package Z_50_0260.bin`
-(FIRMWARE-BUILD (`../../../z50-sd-mods/FIRMWARE-BUILD.ru.md`)).
+(FIRMWARE-BUILD ([`../../../z50-sd-mods/FIRMWARE-BUILD.ru.md`](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.ru.md))).
 
 ## Проверки
 
@@ -32,4 +32,4 @@
 ## Откат
 
 Предыдущая сборка: `py z50fw.py build {{PARENT}} --package Z_50_0260.bin`, установка тем же путём.
-Если камера не включается — z50-sapp/docs/rescue-guide.ru.md (`../../../z50-sapp/docs/rescue-guide.ru.md`).
+Если камера не включается — [z50-sapp/docs/rescue-guide.ru.md](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.ru.md) ([`../../../z50-sapp/docs/rescue-guide.ru.md`](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.ru.md)).

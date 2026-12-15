@@ -468,6 +468,6 @@ native runtime clicks and restart persistence remain unqualified.
 
 The optional `experimental_movie_selector10` field forwards the additional
 synthetic recording-preparation input and requires all five Movie options.
-Its current [Record/Stop replay](../docs/native-mcu.md#movie-recording-preparation-frontier)
+Its current [Record/Stop replay](../docs/native-mcu.md#movie-recording-and-saved-file-playback)
 qualifies input and preparation boundaries; saved-movie output and playback
 remain under development.

@@ -43,11 +43,11 @@ E2a по строкам кода, не по опыту), ещё 20–40 часо
 
 | Агент | Задача | Метод | Результат |
 |---|---|---|---|
-| E1 | сплошной учёт 247 папок | `git ls-files` каждой папки (только индекс, без обхода диска), 30 ключевых слов по именам файлов, README 58 папок | `e1-inventory\INVENTORY-RU.md`, `inventory.csv` (247 строк) |
-| E2a | abaeyens qemu-expeed против Z50 | чтение модели (519 строк), все 219 обращений драйвера Z50 к `0x24070000` по декомпиляции, дизассемблер обработчика прерывания; хост-стенд | `e2a-expeed6\REPORT-RU.md`, `tools\bench_z50.py`, `out\bench_run.txt` |
-| E2b | семейство Nikon-QEMU (WonderLantern и клоны) | чтение кода по спискам файлов | `e2b-nikon-qemu\REPORT-RU.md` |
-| E3 | Sony и семейство Milbeaut | чтение кода, копии малых папок | `e3-sony-milbeaut\REPORT-RU.md` |
-| E4 | поиск в сети | первоисточники (raw-файлы GitHub, API qemu.org) | `e4-web\REPORT-RU.md` (624 строки) |
+| E1 | сплошной учёт 247 папок | `git ls-files` каждой папки (только индекс, без обхода диска), 30 ключевых слов по именам файлов, README 58 папок | [`e1-inventory\INVENTORY-RU.md`](2026-12-04-emu-sources/e1-inventory/INVENTORY-RU.md), `inventory.csv` (247 строк) |
+| E2a | abaeyens qemu-expeed против Z50 | чтение модели (519 строк), все 219 обращений драйвера Z50 к `0x24070000` по декомпиляции, дизассемблер обработчика прерывания; хост-стенд | [`e2a-expeed6\REPORT-RU.md`](2026-12-04-emu-sources/e2a-expeed6/REPORT-RU.md), [`tools\bench_z50.py`](2026-12-04-emu-sources/e2a-expeed6/tools/bench_z50.py), `out\bench_run.txt` |
+| E2b | семейство Nikon-QEMU (WonderLantern и клоны) | чтение кода по спискам файлов | [`e2b-nikon-qemu\REPORT-RU.md`](2026-12-04-emu-sources/e2b-nikon-qemu/REPORT-RU.md) |
+| E3 | Sony и семейство Milbeaut | чтение кода, копии малых папок | [`e3-sony-milbeaut\REPORT-RU.md`](2026-12-04-emu-sources/e3-sony-milbeaut/REPORT-RU.md) |
+| E4 | поиск в сети | первоисточники (raw-файлы GitHub, API qemu.org) | [`e4-web\REPORT-RU.md`](2026-12-04-emu-sources/e4-web/REPORT-RU.md) (624 строки) |
 | координатор | сверка ключевых заявлений | чтение исходного C-файла модели, декомпиляции и дизассемблирование драйвера Z50, повторный запуск стенда E2a, проверка наличия файлов в сети | §3, §8 |
 
 ---
@@ -60,7 +60,7 @@ E2a по строкам кода, не по опыту), ещё 20–40 часо
 | ISP | `WonderLantern_z30-qemu`: `nikon-z30-isp.h` + `nikon-z30-isp-pixels.h` — читает RAW-буферы гостя по его дескрипторам, пишет NV12, ставит IRQ 99/102 | у нас ISP-модель уже есть (`emulator\emulator\qemu\nikon-z50-isp*.h`); у z30 можно взять саму транзакцию «дескриптор → NV12 → IRQ» | [Код, E2b] |
 | **Кодер: регистровый протокол** | **`abaeyens_qemu-expeed\qemu\expeed6_h264.c`** (EXPEED 6, окно `0x24070000`, IRQ 110) | готовые статус/ACK/маска, банки битстрима, кольца NAL, формат записи NAL — всё совпадает с драйвером Z50 | [Код] + [U] + [В] |
 | Кодер: настоящее кодирование | OpenIPC/qemu-bench (сеть): `hantro-h264.c` (53 КБ), `hantro-h264-inter.c.inc` (89 КБ), `hevc-enc.c` (74 КБ), каркас `hisi-vedu.c` (68 КБ) | настоящий H.264/H.265-энкодер без внешних библиотек, GPL-2.0+; каркас «регистры + DMA из ОЗУ гостя + кольцо + IRQ» | [Код, E4] + [В: файлы и вызовы на месте] |
-| Кодер → файл (архитектура) | `WonderLantern_zr-qemu` / `z9-qemu` / `z8-qemu` (EXPEED 7): `nikon-z9-wave5.h` + `nikon-wave5-codec.h`; заявлена запись 2×30 с (4K HEVC Main10, 6K R3D) | схема «снимок кадра из ОЗУ → кодек на хосте → битстрим в ОЗУ гостя → IRQ → файл пишет прошивка»; шаблон приёмки `recording-qualification221.json` | [Код] + [Док] |
+| Кодер → файл (архитектура) | `WonderLantern_zr-qemu` / `z9-qemu` / `z8-qemu` (EXPEED 7): `nikon-z9-wave5.h` + [`nikon-wave5-codec.h`](2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/qemu/nikon-wave5-codec.h); заявлена запись 2×30 с (4K HEVC Main10, 6K R3D) | схема «снимок кадра из ОЗУ → кодек на хосте → битстрим в ОЗУ гостя → IRQ → файл пишет прошивка»; шаблон приёмки `recording-qualification221.json` | [Код] + [Док] |
 | MOV | родной код прошивки — модель не нужна; `waiw18_video-to-camera-mov` — требования Nikon к воспроизводимому MOV | проверка результата | [Код] |
 
 Из 247 папок 36 — эмуляторы. Полная запись фильма реализована только у WonderLantern на EXPEED 7;
@@ -231,7 +231,7 @@ qemu-bench, но там кодирование настоящее и без вн
 | 1 | Стенд на Unicorn: настоящий код драйвера Z50 (старт `0x104d5f92` → кадры `0x104d6062` → обработчик `0x102bed12` → задача `0x104d5356`) против перенесённой модели | сняты вопросы §3.5 (первый кадр, `0x4FC`, биты 16/17) | 1 день |
 | 2 | Порт в наш стиль: новый `nikon-z50-h264.h` (около 500 строк), hook в `z50_v6_h264_access`, IRQ 110; кадр — из нашего ресайзера в плоскости кодера | в QEMU прошивка пишет MOV на виртуальную карту; PyAV декодирует; число кадров = секунды × частота | 1–2 дня (12–20 ч + 4–8 ч) [оценка E2a] |
 | 3 | По желанию: настоящий энкодер из qemu-bench вместо копии кадра | подвижная картинка, реалистичный размер кадра, без переполнения банков на 4K | 20–40 ч [Г, моя оценка] |
-| 4 | По желанию: воспроизведение записанного в эмуляторе (образец `nikon-wave5-decode.h` у z8) | проверка «камера играет свой файл» | не оценено |
+| 4 | По желанию: воспроизведение записанного в эмуляторе (образец [`nikon-wave5-decode.h`](2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/qemu/nikon-wave5-decode.h) у z8) | проверка «камера играет свой файл» | не оценено |
 
 Правила те же, что всегда: новые файлы вместо правки старых, сборка QEMU в `.build`, один экземпляр
 QEMU, результат эмулятора — не доказательство для камеры.
@@ -256,7 +256,7 @@ QEMU, результат эмулятора — не доказательств�
 | «Протокол кодера EXPEED 6 нигде публично не описан, у abaeyens сверка с Z50 не проводилась» | E4 (итог, п. 6), E3 (итог) — они работали параллельно с E2a и её результатов не видели | устранено E2a и перепроверено (§3): модель abaeyens реализует протокол нашего кодера, соответствие драйверу Z50 доказано по коду |
 | «Два вечных цикла, нужны биты в `0xC20` и `0xFC0`» | E2a, правка № 2 | **опровергнуто** координатором по декомпиляции (§3.3): циклы ждут сброса битов и с нулём заканчиваются |
 | «abaeyens: оболочка есть, потока нет» (E1) против «протокол совпадает» (E2a) | E1, E2a | оба верны: потока нет у abaeyens в его машине (кадры читаются только на опорных кадрах, P-пустые), а протокол — наш |
-| «RdWing: модель VPU на `0x16010000`» | E4 против E2b | E2b по коду: этой модели в чекаутах RdWing нет, она из WonderLantern zr/z9; вклад RdWing — декодер `nikon-wave5-decode.h` в z8 |
+| «RdWing: модель VPU на `0x16010000`» | E4 против E2b | E2b по коду: этой модели в чекаутах RdWing нет, она из WonderLantern zr/z9; вклад RdWing — декодер [`nikon-wave5-decode.h`](2026-11-24-socionext-lcd/a2-emulator/ext/RdWing_z8-qemu/qemu/nikon-wave5-decode.h) в z8 |
 | «Полный тракт доказан у zr-qemu» (E1) против «не квалифицировано» (E4) | E1, E4 | оба верны: запись подтверждена прогонами (2×30 с) на ZR-конфигурации устройств; «оригинальные алгоритмы кодека не реализованы» — заявлено у них самих |
 | «RIBERY — родственный кодер Z50» | E3 (как гипотеза) | не доказано; не закладывать в план |
 
@@ -267,7 +267,7 @@ QEMU, результат эмулятора — не доказательств�
 - Этот отчёт: `Z:\proshivka\isledovania\2026-12-04-EMULATOR-SOURCES-ITOGI-RU.md`.
 - Отчёты агентов: `2026-12-04-emu-sources\` — `e1-inventory\{INVENTORY-RU.md, inventory.csv, lists\}`,
   `e2a-expeed6\{REPORT-RU.md, tools\bench_z50.py, out\bench_run.txt, out\accessors_raw.json}`,
-  `e2b-nikon-qemu\REPORT-RU.md`, `e3-sony-milbeaut\REPORT-RU.md`, `e4-web\REPORT-RU.md`.
+  [`e2b-nikon-qemu\REPORT-RU.md`](2026-12-04-emu-sources/e2b-nikon-qemu/REPORT-RU.md), [`e3-sony-milbeaut\REPORT-RU.md`](2026-12-04-emu-sources/e3-sony-milbeaut/REPORT-RU.md), [`e4-web\REPORT-RU.md`](2026-12-04-emu-sources/e4-web/REPORT-RU.md).
 - Модель кодера: `Z:\proshivka\mv10\sources\abaeyens_qemu-expeed\qemu\expeed6_h264.c` (519 строк).
 - Наш hook кодера: `Z:\proshivka\emulator\emulator\qemu\nikon-z50-v6-models.h:1371-1410`,
   IRQ — `nikon-z50-display.c:387-398`.

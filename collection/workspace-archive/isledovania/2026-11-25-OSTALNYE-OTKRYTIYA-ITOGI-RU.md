@@ -2,14 +2,14 @@
 
 Дата: 2026-11-25 (раннее утро). Составил координатор по отчётам агентов раунда
 (`Z:\proshivka\isledovania\2026-11-24-socionext-lcd\`). Linux-ЖК вынесен отдельно:
-`2026-11-25-LINUX-Z50-ITOGI-RU.md`. Полные первоисточники: `Z:\proshivka\mv10\docs\47` (экосистема/open
+[`2026-11-25-LINUX-Z50-ITOGI-RU.md`](2026-11-25-LINUX-Z50-ITOGI-RU.md). Полные первоисточники: `Z:\proshivka\mv10\docs\47` (экосистема/open
 gate/эмулятор), `docs\49` (похожие процессоры), отчёты агентов в их папках.
 
 ---
 
 ## A. Open gate и разрешения видео (агент A2b, завершён)
 
-Полный план: `a2b-opengate\notes\OPEN-GATE-PLAN-RU.md` (85 КБ, финальный). Выжимка проверенного:
+Полный план: [`a2b-opengate\notes\OPEN-GATE-PLAN-RU.md`](2026-11-24-socionext-lcd/a2b-opengate/notes/OPEN-GATE-PLAN-RU.md) (85 КБ, финальный). Выжимка проверенного:
 
 ### Что доказано
 - **Потолок Z50 по видео уже достигнут на камере [К]: 3840×2560 (3:2) при 23,98/25 к/с** (живые правки RAM,
@@ -43,7 +43,7 @@ gate/эмулятор), `docs\49` (похожие процессоры), отч�
 - **На камере ничего не прошивалось.** Внедрение: патч — заготовка для будущего модуля EG; полный путь —
   идеи 1+2+3 плана §6 (геометрия тракта + битрейты ≥170/140 + меню по рецепту S136).
 
-## А-доп. Финал A1 (экосистема, 25.11): `a1-github\FINAL-RU.md` (27 КБ)
+## А-доп. Финал A1 (экосистема, 25.11): [`a1-github\FINAL-RU.md`](2026-11-24-socionext-lcd/a1-github/FINAL-RU.md) (27 КБ)
 
 - **Скачано всего: 70 папок в sources (итого 191), 36 PDF Socionext (~47 МБ), 25 веб-статей, die shot EXPEED 7.**
 - **Свежее GPL-окружание нашего кремния**: портал Ricoh OSS — **Stubby 1.00.1 + Linux 5.15.182 для GR IV**
@@ -64,7 +64,7 @@ gate/эмулятор), `docs\49` (похожие процессоры), отч�
 
 ## Б. Эмулятор и «рекордер видео» (агент A2a, завершён)
 
-Итоговый отчёт: `a2-emulator\notes\FINAL-RU.md` (v4).
+Итоговый отчёт: [`a2-emulator\notes\FINAL-RU.md`](2026-11-24-socionext-lcd/a2-emulator/notes/FINAL-RU.md) (v4).
 
 ### Работает (проверено, в т.ч. координатором)
 - **Съём экрана настоящего QEMU в MP4**: `a2-emulator\src\emu_watch.py` + `main\emu-video\emurec.py`;
@@ -107,7 +107,7 @@ Nikon Z 6II, прошивка 1.70, живой вид/меню/воспроиз�
 
 ## В. Экосистема Socionext/Milbeaut на GitHub (агент A1; промежуточные данные — финал см. «А-доп» выше)
 
-Промежуточный отчёт: `a1-github\INTERIM-RU.md` (91 КБ, v от 18:37).
+Промежуточный отчёт: [`a1-github\INTERIM-RU.md`](2026-11-24-socionext-lcd/a1-github/INTERIM-RU.md) (91 КБ, v от 18:37).
 
 ### Скачанное (всего 186 папок в `mv10\sources`, +69 за раунд)
 - **Nikon EXPEED 6**: `WonderLantern_z7-qemu` (модель 0x20140000–0x2014C000 с той же раскладкой блоков,
@@ -120,11 +120,11 @@ Nikon Z 6II, прошивка 1.70, живой вид/меню/воспроиз�
   preview/оверлеи — образец рисования на экране; дерево без чекаута), `Nielk74_ricoh-gr3-doom`,
   `radium-wang_ricoh-gr4-firmware-analysis…`, `yunhyok_pentax-k3iii…` («verified Socionext UART source»),
   моды GR IV: XPanUnlock (смена окна считывания — родня open gate), hlg-mod, GRKit-LUTSmith.
-- **Разбор содержимого (после возобновления)**: заметки `notes\snip-D1/D2D3/E1.md`, `web\ricoh_oss.md`
+- **Разбор содержимого (после возобновления)**: заметки `notes\snip-D1/D2D3/E1.md`, [`web\ricoh_oss.md`](2026-11-24-socionext-lcd/a1-github/web/ricoh_oss.md)
   (портал GPL Ricoh — версии ядер GR IIIx/GR IV/K-3 III), **полная карта регистров дисплея**
-  `LCD-JDS DISP-REGMAP-FOR-Z50-RU.md` (см. Linux-итог §4), `notes\regmap-sec8.md` (ревизия по z7-qemu:
+  [`LCD-JDS DISP-REGMAP-FOR-Z50-RU.md`](2026-11-24-socionext-lcd/a1-github/LCD-JDS%20DISP-REGMAP-FOR-Z50-RU.md) (см. Linux-итог §4), [`notes\regmap-sec8.md`](2026-11-24-socionext-lcd/a1-github/notes/regmap-sec8.md) (ревизия по z7-qemu:
   EXPEED 6 = M-10V; +0x100 у OUT = режим IFS).
-- **Даташиты (35 PDF в `a1-github\datasheets\`, с `DATASHEETS-RU.md`)**: Socionext_Milbeaut_Final_2015,
+- **Даташиты (35 PDF в `a1-github\datasheets\`, с [`DATASHEETS-RU.md`](2026-11-24-socionext-lcd/a1-github/datasheets/DATASHEETS-RU.md))**: Socionext_Milbeaut_Final_2015,
   flyer M6M2/M7M, 360_OmniView(+AppNote), MB86M24/25/26 (+Product/Low-delay Spec), FS_SC2M50_AD04-00117,
   SC2002-M11S-Factsheet, MB86M30 factsheet ×2, MB86M31 flyer, LSI-Line-up 2020, PlatformSoC_Catalog,
   booklet 2017, AD04-00078/85/86/87/129, SC1501A/SC1502A (8K демодуляторы), пресс-релизы GP1/MB86S27/
@@ -133,12 +133,12 @@ Nikon Z 6II, прошивка 1.70, живой вид/меню/воспроиз�
 - Неполные клоны: `Fly-beep-256_z62_qemu`, `He0xD4C0_Nikon_Z5_2-firmware-research`; tree-only:
   GRKit, OpenGoPro, PHDK, nikon-firmware-tools; ветки RdWing/Fenestra не склонированы.
 
-## Г. Документы и статьи (агент A6, ЗАВЕРШЁН; финальный отчёт `a6-docs\web-hunt\DOC-HUNT-REPORT-RU.md`, 26,6 КБ,
-журнал шагов `notes\DOC-HUNT-REPORT-journal-appendix.md`; всего 38 PDF + 38 текстов, 18 выжимок, 89 API-выгрузок)
+## Г. Документы и статьи (агент A6, ЗАВЕРШЁН; финальный отчёт [`a6-docs\web-hunt\DOC-HUNT-REPORT-RU.md`](2026-11-24-socionext-lcd/a6-docs/web-hunt/DOC-HUNT-REPORT-RU.md), 26,6 КБ,
+журнал шагов [`notes\DOC-HUNT-REPORT-journal-appendix.md`](2026-11-24-socionext-lcd/a6-docs/web-hunt/notes/DOC-HUNT-REPORT-journal-appendix.md); всего 38 PDF + 38 текстов, 18 выжимок, 89 API-выгрузок)
 
 ### Найдено и скачано (36 PDF в `a6-docs\web-hunt\pdf\`, тексты в `pdf\txt\`)
 - **ГЛАВНОЕ: Fujitsu FSTJ vol.49-1 (янв. 2013), спецвыпуск «Image Processing LSIs»** — 12 статей из кэша
-  Wayback (живой fujitsu.com = 429). Русская выжимка: `notes\fujitsu-FSTJ-49-1-Milbeaut-RU.md`.
+  Wayback (живой fujitsu.com = 429). Русская выжимка: [`notes\fujitsu-FSTJ-49-1-Milbeaut-RU.md`](2026-11-24-socionext-lcd/a6-docs/web-hunt/notes/fujitsu-FSTJ-49-1-Milbeaut-RU.md).
   Статья paper02 «Milbeaut ISP for Digital Cameras» (Kentaro Endo) — **та самая «ResearchGate 290606607»**:
   MB91696AM (M-6): 65 нм, **два ARM** (главный CPU + сопроцессор — прямое объяснение нашей AMP-схемы),
   288 МГц, 216 Мпикс/с, первый Milbeaut с H.264 1080p30, DDR2/DDR3, USB2.0+HDMI+SD, FBGA-385.
@@ -148,7 +148,7 @@ Nikon Z 6II, прошивка 1.70, живой вид/меню/воспроиз�
   спецвыпусков про image-LSI после выделения Socionext (2014) нет.
 - Ранее координатором: PR и product brief SC2000 (M10V), ITEJ 70(1) 2016 (Socionext BU, япон.),
   OSS NA 2020 (ISP-драйверы), Stanford cs231m, NXP FTF ADAS, фейсбук Milbeaut от KAGA FEI Europe.
-- e-con Systems: страницы сохранены (`pages\econ-socionext-cameras.md`), RDK с CX3+Milbeaut в архиве
+- e-con Systems: страницы сохранены ([`pages\econ-socionext-cameras.md`](2026-11-24-socionext-lcd/a6-docs/web-hunt/pages/econ-socionext-cameras.md)), RDK с CX3+Milbeaut в архиве
   отсутствует — ценность низкая. docs.amd.com: работает на Fluid Topics (`api\amd_khub_maps.json`, 17 МБ —
   карта документации; поиск по «m10v» ничего специфичного не даст). KAGA FEI Europe: техники Socionext нет
   («No products found»). ResearchGate/IEEE/manuals.plus — 403; BCM2835 — 404/503; linux-sunxi (A20/V3s) — 521.
@@ -183,7 +183,7 @@ Nikon Z 6II, прошивка 1.70, живой вид/меню/воспроиз�
 ## Д. Похожие процессоры как «словарь» блоков (координатор, по идее пользователя)
 
 Полный отчёт: `Z:\proshivka\mv10\docs\49-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`→ нет,
-`docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`. Главное:
+[`docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md). Главное:
 
 - **Официальные драйверы Socionext уже на диске** (`sources\hypoxic_GP2-linux-4.19.124`):
   GPIO = PDR(+маска в ст.16 битах)/DDR +0x100/EPCR +0x200/PUDER +0x300/PUDCR +0x400 — ровно Z50;
@@ -217,7 +217,7 @@ Nikon Z 6II, прошивка 1.70, живой вид/меню/воспроиз�
 
 - **Завершены с финальными отчётами:** A2b (open gate), A2a (эмулятор), A3 (питание ЖК).
 - **A6 (документы) завершился 25.11 финальным отчётом** (см. §Г).
-- **Завершились 25.11 с финальными отчётами:** A5 (дисплей: `a5-lcd-controller\INTERIM-RU.md` §0–19 — PWM-драйвер
+- **Завершились 25.11 с финальными отчётами:** A5 (дисплей: [`a5-lcd-controller\INTERIM-RU.md`](2026-11-24-socionext-lcd/a5-lcd-controller/INTERIM-RU.md) §0–19 — PWM-драйвер
   каналов по коду стока (таблица ROM 0x11D133D4), таблица 22 выводов пиксельной шины, план включения HDMI
   (домены 0x04281038 b17 / 0x04281040 b13 запаркованы — потому чтение висло), план «кадров по USB»
   (F_ECM+CONFIGFS к r48), QEMU-тест закрыт статически: модель не читает INTF/строб и причину не

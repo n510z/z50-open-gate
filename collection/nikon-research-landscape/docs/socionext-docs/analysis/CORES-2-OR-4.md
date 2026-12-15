@@ -4,7 +4,7 @@
 
 > Archival document. Original: Z:\proshivka\mv10\socionext-docs\analysis\CORES-2-OR-4-RU.md, 2026-11-13.
 
-Date: 2026-11-13. It complements `mv10/REPORT-EXPEED6-HARDWARE-RU.md` (sections 1–3).
+Date: 2026-11-13. It complements [`mv10/REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (sections 1–3).
 Method: static analysis of the decrypted Z50 image only
 (`emulator/firmware/extracted/z50-eg-stock.bin`, base 0x10020000) plus official Socionext documentation
 from `mv10/socionext-docs/`. The camera was not touched.
@@ -59,10 +59,10 @@ Key facts:
 
 | Limiter | Value | Source |
 |---|---|---|
-| T-Kernel SYSCONF | `TSysPrNum = 2`, `TKerPrNum = 2` | the SYSCONF table at `0x10552080`, see `REPORT-EXPEED6-HARDWARE-RU.md` §10.1; for comparison: the SC2000 SDK (`sources/m10v_ca7_rtos/config/kernel_cfg.cfg`) — `TSysPrNum 4` |
+| T-Kernel SYSCONF | `TSysPrNum = 2`, `TKerPrNum = 2` | the SYSCONF table at `0x10552080`, see [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §10.1; for comparison: the SC2000 SDK (`sources/m10v_ca7_rtos/config/kernel_cfg.cfg`) — `TSysPrNum 4` |
 | IRQ name table | only `CA7_CPU0_*`, `CA7_CPU1_*` — no `CA7_CPU2/3` | [`evidence/irq-name-table-z50-z6-z30.txt`](https://github.com/n510z/z50-firmware-re/blob/main/evidence/irq-name-table-z50-z6-z30.txt) |
-| Core composition | `2× Cortex-A7 + ARM926EJ-S` | [`evidence/z50-cp15-boot-disasm.txt`](https://github.com/n510z/z50-firmware-re/blob/main/evidence/z50-cp15-boot-disasm.txt) (the A7/A15 GIC layout, Generic Timer), `firewere/docs/ARM926-RU.md` |
-| The project emulator | models 2 cores (SMP T-Kernel, shared state on 2 CPUs) | `emulator/AGENTS.md` |
+| Core composition | `2× Cortex-A7 + ARM926EJ-S` | [`evidence/z50-cp15-boot-disasm.txt`](https://github.com/n510z/z50-firmware-re/blob/main/evidence/z50-cp15-boot-disasm.txt) (the A7/A15 GIC layout, Generic Timer), [`firewere/docs/ARM926-RU.md`](../../../../workspace-archive/firewere-docs/ARM926-RU.md) |
+| The project emulator | models 2 cores (SMP T-Kernel, shared state on 2 CPUs) | [`emulator/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) |
 
 A T-Kernel with TSysPrNum=2 creates per-CPU structures for 2 cores only. If 3–4 cores came out of reset,
 cores 2/3 would pass `0x100200ac` and land in per-CPU data that does not exist — the stock firmware cannot run
@@ -85,7 +85,7 @@ The new Socionext documentation (copies in `mv10/socionext-docs/pdf/`) and the w
 Bottom line: Socionext has both a 4-core camera chip (SC2000) and a **production 2-core platform
 (MB86S7x) with the same GIC base as the Z50**. The dual-core EXPEED 6 is a normal platform configuration,
 not a "lobotomised SC2000". By addresses/IRQs/codec EXPEED 6 matches no public chip
-(proven in `REPORT-EXPEED6-HARDWARE-RU.md` §2) — a custom variant: the MB86S7x platform + a camera
+(proven in [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) §2) — a custom variant: the MB86S7x platform + a camera
 ISP/codec of the M-8M generation + an ARM926 for connectivity.
 
 ## 5. Assessing the hypothesis "4 cores, 2 switched off" [CALC/HYP]

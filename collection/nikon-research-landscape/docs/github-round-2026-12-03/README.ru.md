@@ -18,14 +18,14 @@
 
 | Файл | Что это и как воспроизвести |
 |---|---|
-| `a1-arcanelantern-REPORT.ru.md` / `.md` | финальный отчёт A1: таблица 18 репо, 5-шаговая анатомия патча, инфраструктура качества, чек-лист 12 идей, списки на скачивание. Архивная копия; английский файл — полный перевод |
-| `a2-sony-REPORT.ru.md` / `.md` | финальный отчёт A2: карта SoC Sony (CXD4105…CXD90057 + MB8AC102), 30+ проектов, переносимость на Z50. Архивная копия; английский файл — полный перевод |
-| `a3-nikon-search-REPORT.ru.md` / `.md` | финальный отчёт A3: методика, топ-200 свод, детальный разбор ~25 репо, списки на скачивание + PULL-лист |
-| [a3-data-top200.ru.md](a3-data-top200.ru.md) / [.md](a3-data-top200.ru.md) | полная таблица 200 позиций (owner/name, язык, ★, pushed, описание, метки NEW/[STATIC]). Создана скриптом `build_table.py` из сырых ответов API |
-| `a3-new-and-updated.txt` | дифф против топ-100 от 2026-11-22: 141 новое + 57 обновившихся. Сырой вывод `build_table.py`, содержимое не редактировалось |
-| `download_a1_arcanelantern.sh` / `download_a2_sony.sh` / `download_a3_nikon.sh` | докачка зеркала по спискам отчётов (9 + 24 + 22 клона + 12 pull). Каталог назначения — обязательный первый аргумент или переменная окружения `Z50_SOURCES_DIR`; без него скрипт завершается с ошибкой. Шаблон запросов — [../methodology.ru.md](../methodology.ru.md) §2 |
-| `build_table.py` | воспроизводит таблицу топ-200 (`data-top200-ru.md`) и список `new-and-updated.txt` из сырых JSON (`raw/page1.json`, `raw/page2.json`), сравнивая со списком предыдущего скана. Запуск: `python build_table.py --base <папка скана> --old <list.txt от 2026-11-22> --sources <зеркало>` (или env `Z50_A3_BASE`, `Z50_A3_OLD_LIST`, `Z50_SOURCES_DIR`). Сырые JSON в репозиторий не входят |
-| `mk_table.py` | короткий фрагмент той же таблицы с пометками релевантности (`table-fragment.md`); те же аргументы. Тоже требует сырые JSON — в репозитории их нет |
+| [`a1-arcanelantern-REPORT.ru.md`](a1-arcanelantern-REPORT.ru.md) · [EN](a1-arcanelantern-REPORT.md) | финальный отчёт A1: таблица 18 репо, 5-шаговая анатомия патча, инфраструктура качества, чек-лист 12 идей, списки на скачивание. Архивная копия; английский файл — полный перевод |
+| [`a2-sony-REPORT.ru.md`](a2-sony-REPORT.ru.md) · [EN](a2-sony-REPORT.md) | финальный отчёт A2: карта SoC Sony (CXD4105…CXD90057 + MB8AC102), 30+ проектов, переносимость на Z50. Архивная копия; английский файл — полный перевод |
+| [`a3-nikon-search-REPORT.ru.md`](a3-nikon-search-REPORT.ru.md) · [EN](a3-nikon-search-REPORT.md) | финальный отчёт A3: методика, топ-200 свод, детальный разбор ~25 репо, списки на скачивание + PULL-лист |
+| [a3-data-top200.ru.md](a3-data-top200.ru.md) / [.md](a3-data-top200.ru.md) | полная таблица 200 позиций (owner/name, язык, ★, pushed, описание, метки NEW/[STATIC]). Создана скриптом [`build_table.py`](build_table.py) из сырых ответов API |
+| [`a3-new-and-updated.txt`](a3-new-and-updated.txt) | дифф против топ-100 от 2026-11-22: 141 новое + 57 обновившихся. Сырой вывод [`build_table.py`](build_table.py), содержимое не редактировалось |
+| [`download_a1_arcanelantern.sh`](download_a1_arcanelantern.sh) / [`download_a2_sony.sh`](download_a2_sony.sh) / [`download_a3_nikon.sh`](download_a3_nikon.sh) | докачка зеркала по спискам отчётов (9 + 24 + 22 клона + 12 pull). Каталог назначения — обязательный первый аргумент или переменная окружения `Z50_SOURCES_DIR`; без него скрипт завершается с ошибкой. Шаблон запросов — [../methodology.ru.md](../methodology.ru.md) §2 |
+| [`build_table.py`](build_table.py) | воспроизводит таблицу топ-200 (`data-top200-ru.md`) и список `new-and-updated.txt` из сырых JSON (`raw/page1.json`, `raw/page2.json`), сравнивая со списком предыдущего скана. Запуск: `python build_table.py --base <папка скана> --old <list.txt от 2026-11-22> --sources <зеркало>` (или env `Z50_A3_BASE`, `Z50_A3_OLD_LIST`, `Z50_SOURCES_DIR`). Сырые JSON в репозиторий не входят |
+| [`mk_table.py`](mk_table.py) | короткий фрагмент той же таблицы с пометками релевантности (`table-fragment.md`); те же аргументы. Тоже требует сырые JSON — в репозитории их нет |
 
 ## Результат серии одной строкой
 
@@ -41,5 +41,5 @@
 
 ## Первоисточники
 
-- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\ — папка серии в рабочем окружении (отсюда взяты архивные копии; под-папки `a1-arcanelantern/`, `a2-sony/`, `a3-nikon-search/`, 2026-12-03).
-- Не копировались (остались только в рабочей папке): `a1-arcanelantern/INTERIM-RU.md`, `a2-sony/INTERIM-RU.md`, `a3-nikon-search/INTERIM-RU.md` — промежуточные заметки, перекрыты финальными REPORT; `a3-nikon-search/raw/` (`page1.json`, `page2.json`, `readmes/`) — сырые ответы API и сохранённые README, воспроизводятся запросами из [../methodology.ru.md](../methodology.ru.md) §1; `a3-nikon-search/table-fragment.md` — фрагмент data-top200; `a2-sony/sources-list.txt` — дубликат, покрыт [../sources-mirror-index.ru.md](../sources-mirror-index.ru.md).
+- workspace: Z:\proshivka\isledovania\2026-12-03-github-round\ — папка серии в рабочем окружении (отсюда взяты архивные копии; под-папки `a1-arcanelantern/`, `a2-sony/`, [`a3-nikon-search/`](../../tools/a3-nikon-search/), 2026-12-03).
+- Не копировались (остались только в рабочей папке): [`a1-arcanelantern/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a1-arcanelantern/INTERIM-RU.md), [`a2-sony/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a2-sony/INTERIM-RU.md), [`a3-nikon-search/INTERIM-RU.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/INTERIM-RU.md) — промежуточные заметки, перекрыты финальными REPORT; `a3-nikon-search/raw/` (`page1.json`, `page2.json`, `readmes/`) — сырые ответы API и сохранённые README, воспроизводятся запросами из [../methodology.ru.md](../methodology.ru.md) §1; [`a3-nikon-search/table-fragment.md`](../../../workspace-archive/isledovania/2026-12-03-github-round/a3-nikon-search/table-fragment.md) — фрагмент data-top200; `a2-sony/sources-list.txt` — дубликат, покрыт [../sources-mirror-index.ru.md](../sources-mirror-index.ru.md).

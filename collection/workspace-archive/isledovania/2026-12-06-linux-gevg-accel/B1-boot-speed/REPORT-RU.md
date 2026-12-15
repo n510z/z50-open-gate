@@ -2,8 +2,8 @@
 
 **База фактов.** Дерево `Z:\proshivka\линукс\` на 6 декабря (kit r102, boot_id 60908bd3 у последней камеры-сессии),
 камерные логи `линукс\out\camera-runs\` (r99/r100 — 4–5 декабря, h264/gevg-пробы — 6 декабря), прежние анализы
-4 декабря (`2026-12-04-perf-overclock\COORD-SUMMARY-RU.md`, `ui-perf\REPORT-RU.md`,
-`2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`).
+4 декабря ([`2026-12-04-perf-overclock\COORD-SUMMARY-RU.md`](../../2026-12-04-perf-overclock/COORD-SUMMARY-RU.md), [`ui-perf\REPORT-RU.md`](../../2026-12-04-perf-overclock/ui-perf/REPORT-RU.md),
+[`2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](../../2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md)).
 
 **Метки:** [К] — проверено на камере (лог/консоль); [S] — из исходников дерева (файл:строка); [ОЦ] — оценка с
 арифметикой от измеренных чисел; [Г] — гипотеза. Только чтение; ничего на камере и в дереве не менялось.
@@ -266,4 +266,4 @@ r98-плана; часть его уже реализована п.1–2 таб�
   `линукс\main_linux.go`, `линукс\lcd_pixels.go`, `линукс\journal_linux.go`, `линукс\debugshell_linux.go`,
   `линукс\out\linux-r102\src-desktop\{session.sh,mount.sh,launch.sh,input.py,build-rootfs.sh}`.
 - Прошлый раунд: `isledovania\2026-12-04-perf-overclock\{COORD-SUMMARY-RU.md, ui-perf\REPORT-RU.md,
-  ui-perf\candidates\APPLY.txt}`, `isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md` (§0.3, §1).
+  ui-perf\candidates\APPLY.txt}`, [`isledovania\2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md`](../../2026-12-04-LINUX-BOOT-HDMI-BROWSER-SENSOR-ITOGI-RU.md) (§0.3, §1).

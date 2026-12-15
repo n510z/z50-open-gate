@@ -13,10 +13,10 @@
 | `out/EG1630XX.BIN` | S148 `EG1630WI.BIN` + 10 перехватов USBTRACE3 + 5 новых + журнал. sha256 `f3fa66cf1d610b2e…`, +2652 байта в конце образа, 128 байт в местах перехватов |
 | `out/EG1630XX.json` | манифест: SHA-256, все правки, раскладка журнала |
 | `out/v4/SNAKE.NKA` | сборщик: сохраняет журнал в `A:\USBTR4A.BIN`, `B`, … (строка Apps в режиме видео) |
-| `read_usbtrace4.py` | расшифровка: `python read_usbtrace4.py E:\USBTR4A.BIN` → `.txt` и `.json` |
-| `build_usbtrace4.py`, `usbtrace4.c` | сборщик прошивки (все проверки USBTRACE2/3) и код журнала |
-| `build_collector4.py`, `collector4.c` | сборщик NKA |
-| `test_usbtrace4.py`, `test_collector4.py`, `qemu_usbtrace4_probe.py` | проверки |
+| [`read_usbtrace4.py`](read_usbtrace4.py) | расшифровка: `python read_usbtrace4.py E:\USBTR4A.BIN` → `.txt` и `.json` |
+| [`build_usbtrace4.py`](build_usbtrace4.py), [`usbtrace4.c`](usbtrace4.c) | сборщик прошивки (все проверки USBTRACE2/3) и код журнала |
+| [`build_collector4.py`](build_collector4.py), [`collector4.c`](collector4.c) | сборщик NKA |
+| [`test_usbtrace4.py`](test_usbtrace4.py), [`test_collector4.py`](test_collector4.py), [`qemu_usbtrace4_probe.py`](qemu_usbtrace4_probe.py) | проверки |
 
 ## Новые перехваты (все — входы функций, окна 8–12 байт)
 

@@ -6,7 +6,7 @@
 
 
 Date: 14.11.2026. It complements `firewere/third_party/tron_forum/` (300 texts + `COVERAGE-2026-11-12.md`)
-and `firewere/docs/TKERNEL2-MANUAL-RU.md`. Nothing outside `mv10` was changed.
+and [`firewere/docs/TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md). Nothing outside `mv10` was changed.
 
 Lying here: the missing PDFs from tron.org (`pdf/`), the text extracts (`extracts/`),
 an inventory of the whole site (`../socionext-docs/downloads/tron_org_media_inventory.json`)
@@ -33,7 +33,7 @@ GET https://www.tron.org/ja/wp-json/wp/v2/media?per_page=100&page=N
 
 | Place | Contents |
 |---|---|
-| `firewere/third_party/tron_forum/` | `links.tsv` (300 URLs), `pdf/` (258 PDFs), `txt/`+`pdf_extra/` (300 texts), `COVERAGE-2026-11-12.md` (a full analysis: 31 KERNEL, 15 COURSE, 3 DRIVER, 23 ITRON, 18 HW, 11 OTHER, 69 ORG, 41 UID, 3 UNREADABLE). The outcome — in `firewere/docs/TKERNEL2-MANUAL-RU.md` |
+| `firewere/third_party/tron_forum/` | `links.tsv` (300 URLs), `pdf/` (258 PDFs), `txt/`+`pdf_extra/` (300 texts), `COVERAGE-2026-11-12.md` (a full analysis: 31 KERNEL, 15 COURSE, 3 DRIVER, 23 ITRON, 18 HW, 11 OTHER, 69 ORG, 41 UID, 3 UNREADABLE). The outcome — in [`firewere/docs/TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) |
 | `firewere/third_party/tkernel_2/` | The complete T-Kernel 2.0 tree (tef_em1d). **`doc/en/`: `manual.html` (the full T-Kernel 2.0 spec in HTML), `tkernel-startup.html`, `tkernel-source.html`, `driver-source.html`, `tmonitor-source.html`, `impl-tef_em1d.txt`, the revisions Ver2.00.01–2.02.00** |
 | `mv10/sources/tron-forum_mtkernel_3`, `_tkernel_2`, `_t2ex` | The sources (they were there) |
 | `mv10/sources/tron-forum_mtk3_bsp`, `_mtk3_bsp2`, `_mtk3bsp2_samples`, `_mtk3_ext_sec` | **New (14.11.2026)**: the μT-Kernel 3.0 BSP collections. In `mtk3bsp2_samples` — `Device_Samples/ADC_Sample`, `Device_Samples/I2C_Sample`, camera/LCD examples on the STM32N6 and RA8D1. ⚠️ 289 MB (there are IDE/binaries there) |
@@ -63,7 +63,7 @@ A comparison with the project: the Z50 = SMP T-Kernel 1.00.01, 2 cores; the Z50 
 
 1. **DI/EI (the prohibition of interrupts) does NOT give atomicity on SMP** — "you prohibited the interrupts on your own core,
    the second core keeps working" (slide 28). For shared data: atomics or spinlocks.
-   (It agrees with `TKERNEL2-MANUAL-RU.md` §16.2–16.3 — here a systematic explanation appears.)
+   (It agrees with [`TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §16.2–16.3 — here a systematic explanation appears.)
 2. **The atomic functions of MP T-Kernel** (a ready list): `atomic_inc/dec/add/sub/xchg/cmpxchg/bitset/bitclr`
    — they are implemented via LL/SC (on the Cortex-A7 — `ldrex/strex`), "a few cycles, applicable everywhere".
 3. **Spinlocks**: `SpinLock/SpinUnlock`, `ISpinLock(&lock,&intsts)/ISpinUnlock` (with a prohibition of interrupts
@@ -120,7 +120,7 @@ in terms of the structure of the ideas.
 
 | A task on the Z50 | The document |
 |---|---|
-| Writing one's own task/synchronization | `TKERNEL2-MANUAL-RU.md` §5, §12.1–12.2; the examples in `TEF071-W003-171018_01` |
+| Writing one's own task/synchronization | [`TKERNEL2-MANUAL-RU.md`](../../../workspace-archive/firewere-docs/TKERNEL2-MANUAL-RU.md) §5, §12.1–12.2; the examples in `TEF071-W003-171018_01` |
 | Data between the two cores | §16 of the manual + **item 4 of this file** (atomics/spinlocks) |
 | One's own interrupt handler | §6 of the manual; the diagrams in 171018_01 (chapters (E)) |
 | One's own "driver" via tk_def_dev | §7.1 of the manual + the API list from item 5; the skeleton — `mtk3bsp2_samples/Device_Samples/I2C_Sample` |

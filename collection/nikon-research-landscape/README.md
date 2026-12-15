@@ -76,12 +76,12 @@ Indexed but **not copied**: the ~240 clones themselves (a read-only sources mirr
 | Task | Where |
 |---|---|
 | "What is happening in the open-gate world?" | [landscape-map](docs/landscape-map.md) `1–2 |
-| "How to rebuild/flash a Z50 module?" | [landscape-map](docs/landscape-map.md) `3 + [z50-firmware-re](https://github.com/n510z/z50-firmware-re) |
-| "The camera is dead — now what?" | [landscape-map](docs/landscape-map.md) `4 + [z50-sapp](https://github.com/n510z/z50-sapp) |
-| "I want to emulate the camera" | [landscape-map](docs/landscape-map.md) `5 + [z50-qemu-emulator](https://github.com/n510z/z50-qemu-emulator) |
+| "How to rebuild/flash a Z50 module?" | [landscape-map, §3](docs/landscape-map.md#3-firmware-container-and-cryptography) + [z50-firmware-re](https://github.com/n510z/z50-firmware-re) |
+| "The camera is dead — now what?" | [landscape-map, §4](docs/landscape-map.md#4-sapp-the-card-path-and-brick-rescue) + [z50-sapp](https://github.com/n510z/z50-sapp) |
+| "I want to emulate the camera" | [landscape-map, §5](docs/landscape-map.md#5-qemu-emulators) + [z50-qemu-emulator](https://github.com/n510z/z50-qemu-emulator) |
 | "Find repo X in the mirror" | [sources-mirror-index](docs/sources-mirror-index.md) |
-| "How to check a repo is not fake" | [methodology](docs/methodology.md) `3 |
-| "Download new repos" | [methodology](docs/methodology.md) `2 + `docs/github-round-2026-12-03/download_*.sh` |
+| "How to check a repo is not fake" | [methodology, §3](docs/methodology.md#3-the-seo-fake-and-noise-filter-a-mandatory-trust-rule) |
+| "Download new repos" | [methodology, §2](docs/methodology.md#2-how-to-grow-the-mirror) + `docs/github-round-2026-12-03/download_*.sh` |
 
 ## Credits
 

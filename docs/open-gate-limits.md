@@ -15,7 +15,7 @@ does not prove hardware behaviour.
 | Sensor readout | 3780 rows (99.96 % of height); clean rows up to ≈3753, ≈3756 bright, black below | [CAM] | the full sensor height is already read in video |
 | Sensor phase rows | correction limit 3439.5 < L ≤ 3451.5 window rows; 12-row pitch | [CAM] | window start 26 is mandatory; the limit register is unknown |
 | Resizer T2 | width always 4000; height 2688 works | [CAM] | pipeline width cannot be changed via T2 |
-| IMP / pool `0x1B` | 2 × 3984×2688×2 after the live layout (stock 2240 rows) | [CAM] | the layout can be moved live (`live_layout.py`) |
+| IMP / pool `0x1B` | 2 × 3984×2688×2 after the live layout (stock 2240 rows) | [CAM] | the layout can be moved live ([`live_layout.py`](../tools/live/live_layout.py)) |
 | Final scaler | **width 3856 already kills recording within 0.5 s**; 3840 works | [CAM] | block not found; cause unknown; coefficients correct up to 5568 [UNI] |
 | H.264 encoder | ≈**1.28–1.31 M macroblocks/s**; ≥2688 rows; 3840×2560 = 38 400 MB/frame records and decodes | [CAM] | 4K50/60 impossible; 3:2 30p is marginal (1.151 M) |
 | Encoder level | 5.1 (`+0xE34 = 51`), 240 Mbps by spec | [UNI] | above 240 needs a level bump in the header |

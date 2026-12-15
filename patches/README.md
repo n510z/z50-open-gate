@@ -58,12 +58,12 @@ pending 0.
 
 ## 4. Building and verification
 
-- `tools/make_og_rows_b4q.py` — the parameterized builder (built K1/K1b):
+- [`tools/make_og_rows_b4q.py`](tools/make_og_rows_b4q.py) — the parameterized builder (built K1/K1b):
   ```
   python -I make_og_rows_b4q.py --source z50-eg-stock.bin --out-dir DIR --name K1.bi \
       --w 3840 --h 2560 --fps-hi 30000/1001 --gop-hi 15 --fps-lo 25000/1000 --gop-lo 12 --size-code 3
   ```
-- `tools/make_og_rows.py` — the original builder: it **hardcodes N=12 in rows 20/21** — it built the
+- [`tools/make_og_rows.py`](tools/make_og_rows.py) — the original builder: it **hardcodes N=12 in rows 20/21** — it built the
   hanging `og-rows-c`; kept as documentation of the mistake, do not use.
 - Requires the stock EG module C2.60 (`z50-eg-stock.bin`, SHA-256 `57e834fa…`) — **not published**;
   extract it from your own firmware (see z50-firmware-re).

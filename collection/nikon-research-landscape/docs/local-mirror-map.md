@@ -2,17 +2,17 @@
 
 [Русская версия](local-mirror-map.ru.md)
 
-`Z:\proshivka\mv10` is the project's "chip/external world" working folder. This document explains what lives where, what has been copied into this repository, and what is only indexed. The source of truth is `mv10/DEV-GUIDE-RU.md` (copy: [guides/dev-guide.md](guides/dev-guide.md)).
+`Z:\proshivka\mv10` is the project's "chip/external world" working folder. This document explains what lives where, what has been copied into this repository, and what is only indexed. The source of truth is [`mv10/DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) (copy: [guides/dev-guide.md](guides/dev-guide.md)).
 
 ## Top level: our guides (copied verbatim → [guides/](guides))
 
 | File in mv10 | Copy here | About |
 |---|---|---|
-| `DEV-GUIDE-RU.md` | [guides/dev-guide.md](guides/dev-guide.md) | The entry point: the chip, documents, "where to go by task", open questions |
-| `GUIDE-NEW-FINDINGS-RU.md` | [guides/guide-new-findings.md](guides/guide-new-findings.md) | OpenVG/SMAPH-F, BT BCM43455 + iAnywhere Blue SDK, the absence of HEVC, the Level 5.1 encoder budget, why mainline Linux does not fit, tricks from other repos, the ISP LUT mechanics |
-| `REPORT-EXPEED6-HARDWARE-RU.md` | [guides/report-expeed6-hardware.md](guides/report-expeed6-hardware.md) | **WHAT THE CHIP IS**: not SC2000/M10V; 2×A7+ARM926; SYSCONF and boot code against the SDK; IRQ tables of Z50/Z6/Z30/Z8 |
-| `ARM926-BT-LAB-RU.md` | [guides/arm926-bt-lab.md](guides/arm926-bt-lab.md) | The ARM926 Unicorn bench: executing the BT/REALOS block, the stack log, the ARM926 GIC, the BT bring-up plan |
-| `GAMEPAD-8BITDO-PRO2-RU.md` | [guides/gamepad-8bitdo-pro2.md](guides/gamepad-8bitdo-pro2.md) | The 8BitDo Pro 2 gamepad: radio/stack in the camera, an HID host over L2CAP, the work plan |
+| [`DEV-GUIDE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/DEV-GUIDE-RU.md) | [guides/dev-guide.md](guides/dev-guide.md) | The entry point: the chip, documents, "where to go by task", open questions |
+| [`GUIDE-NEW-FINDINGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/GUIDE-NEW-FINDINGS-RU.md) | [guides/guide-new-findings.md](guides/guide-new-findings.md) | OpenVG/SMAPH-F, BT BCM43455 + iAnywhere Blue SDK, the absence of HEVC, the Level 5.1 encoder budget, why mainline Linux does not fit, tricks from other repos, the ISP LUT mechanics |
+| [`REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) | [guides/report-expeed6-hardware.md](guides/report-expeed6-hardware.md) | **WHAT THE CHIP IS**: not SC2000/M10V; 2×A7+ARM926; SYSCONF and boot code against the SDK; IRQ tables of Z50/Z6/Z30/Z8 |
+| [`ARM926-BT-LAB-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/ARM926-BT-LAB-RU.md) | [guides/arm926-bt-lab.md](guides/arm926-bt-lab.md) | The ARM926 Unicorn bench: executing the BT/REALOS block, the stack log, the ARM926 GIC, the BT bring-up plan |
+| [`GAMEPAD-8BITDO-PRO2-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/GAMEPAD-8BITDO-PRO2-RU.md) | [guides/gamepad-8bitdo-pro2.md](guides/gamepad-8bitdo-pro2.md) | The 8BitDo Pro 2 gamepad: radio/stack in the camera, an HID host over L2CAP, the work plan |
 
 ## `mv10/docs/` — 50 topic documents (indexed, not copied)
 
@@ -54,7 +54,7 @@ PDF/extracts of TRON standards: T-Kernel 2.0 (TEF071-W003, 7 revisions), T-Kerne
 
 ## `mv10/notes/` — dissections of other projects (copied → [../external-notes/project-notes/](external-notes/project-notes))
 
-`pentax-k1ii-and-theta.md` (SOFTUNE REALOS/ARM — the same OS as in the ARM926), `tkernel-api-from-sources.md` (a T-Kernel API reference from sources), `zhaoo-m10v.md` (an analysis of the GR III project: hooks, trampolines, debugging).
+[`pentax-k1ii-and-theta.md`](external-notes/project-notes/pentax-k1ii-and-theta.md) (SOFTUNE REALOS/ARM — the same OS as in the ARM926), [`tkernel-api-from-sources.md`](external-notes/project-notes/tkernel-api-from-sources.md) (a T-Kernel API reference from sources), [`zhaoo-m10v.md`](external-notes/project-notes/zhaoo-m10v.md) (an analysis of the GR III project: hooks, trampolines, debugging).
 
 ## `mv10/tools/` — small RE scripts (copied → [../re-toolbox/](re-toolbox))
 

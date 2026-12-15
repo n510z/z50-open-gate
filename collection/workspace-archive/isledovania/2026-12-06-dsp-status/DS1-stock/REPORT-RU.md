@@ -15,7 +15,7 @@
 
 ## 1. Прерывания: есть ли обработчики DSP_0/1/2, TL4_0/1?
 
-**Источник таблицы имён IRQ** [К]: `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`, строки 1–3: таблица извлечена из **`eg1630_026000.bi.payload`** (Z50 C2.60), смещение 0x532296, записи по 0x20 байт. В файле три таблицы — Z50, Z6, Z30; состав одинаков, у Z6/Z30 добавлены только `TM` и `CD` → один кристалл на три камеры [S: REPORT-EXPEED6-HARDWARE-RU.md:29].
+**Источник таблицы имён IRQ** [К]: `Z:\proshivka\mv10\evidence\irq-name-table-z50-z6-z30.txt`, строки 1–3: таблица извлечена из **`eg1630_026000.bi.payload`** (Z50 C2.60), смещение 0x532296, записи по 0x20 байт. В файле три таблицы — Z50, Z6, Z30; состав одинаков, у Z6/Z30 добавлены только `TM` и `CD` → один кристалл на три камеры [S: [REPORT-EXPEED6-HARDWARE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md):29].
 - `195:DSP_0`, `196:DSP_1`, `197:DSP_2` — строки 165–167; те же в Z6 (348–350) и Z30 (531–533). [К]
 - `215:TL4_0`, `216:TL4_1` — строки 181–182; те же в Z6/Z30 (364–365, 547–548). [К]
 
@@ -51,7 +51,7 @@
 
 **Документы** (`Z:\proshivka\mv10\docs\`, шаблон + `neural|teak`) [К]:
 - `01-HARDWARE-LIMITS-RU.md:82–83,138`: DSP_0..2, TL4_0..1 — «назначение не разобрано». [S]
-- `31-AF-NEURAL-RESEARCH-RU.md`:
+- [`31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md):
   - §1.2:77 — в EG Z50 только «DSP-хвосты»: строка **`M3DSPEV1` @0x100DE648**, capability-строки **`CapIsDsp`/`CapIsTrk` @~0x10170B10**; **DspService/CEVA/CDNN — 0 находок**. [S]
   - §3:98–101 — grep CDNN/neural/infer/tensor/tflite/onnx по Z6II/Z7II/Z6/Z50/Z30 = **0**; энтропийный скан Z30/Z50 — мегабайтного блоба весов нет. [S]
   - §3:104–111 — **Pentax K-3 III = тот же M10V**: раздел `06_DSP.bin` = ядро **CEVA-CV 4 112 384 Б** (0x52100000) + CNN-веса 1 139 232 Б + DF_ID_S/DF_IP; **Ricoh GR4 (тоже M10V)** — DSP-кремний, окно **MMIO 0x41000000, 8 МБ**, в его прошивке есть DspService-загрузчик (но самого 06_DSP в фабричном образе нет — cqkking «оживил» DSP весами K-3 III). [S]
@@ -76,7 +76,7 @@
 
 **DSP-подобного окна нет ни в одной карте** [К]. **Claim (b) подтверждается**: базы DSP на Z50 нет нигде в наших материалах; кандидат **0x41000000/8 МБ** — только по аналогии с GR4/K-3 III [S: docs/31:108], на Z50 не проверен. H1-отчёт §2.12:206: DSP/TL4/MPO/PSPR/LLI/SFLT — «неизвестно/внутреннее, не тронуты» [S]; §2.12:170 «в EG Z50 кода на них не видно» — теперь подкреплено моими поисками §1–2 (раньше — голое утверждение).
 
-Атрибуция TL4: REPORT-EXPEED6-HARDWARE-RU.md:131 — «вероятно, звуковой DSP CEVA TeakLite-4 (догадка по имени)» [Г]; H1 §2.12:171 — «вспомогательные M-класс ядра [О]» — считаю слабее: параллель нейминга XM6→CEVA-XM6 делает TeakLite-4 более правдоподобным. [Г]
+Атрибуция TL4: [REPORT-EXPEED6-HARDWARE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md):131 — «вероятно, звуковой DSP CEVA TeakLite-4 (догадка по имени)» [Г]; H1 §2.12:171 — «вспомогательные M-класс ядра [О]» — считаю слабее: параллель нейминга XM6→CEVA-XM6 делает TeakLite-4 более правдоподобным. [Г]
 
 ## 4. Часы и питание
 
@@ -101,7 +101,7 @@
 
 ## 5. Образ прошивки: DSP-программа или загрузчик?
 
-`Z:\proshivka\firewere\` = реконструкция: `Makefile, README.md, build, docs, firmware, symbols, third_party, tools, verify.cmd`; `firmware\` = `INDEX-arm926.csv, INDEX.csv, auto, auto-arm926, auto.prev…, image, include, platform, protos, protos-arm926, src` [К]. `image\` — пересобираемый EG-RECON из своих исходников, не сток [К: README.md:23]. Сток — один декодированный EG-модуль (base 0x10020000), декомпилирован **целиком**: 47 052 функции [К: README.md:4–6].
+`Z:\proshivka\firewere\` = реконструкция: `Makefile, README.md, build, docs, firmware, symbols, third_party, tools, verify.cmd`; `firmware\` = `INDEX-arm926.csv, INDEX.csv, auto, auto-arm926, auto.prev…, image, include, platform, protos, protos-arm926, src` [К]. `image\` — пересобираемый EG-RECON из своих исходников, не сток [К: [README.md](../../../../../README.md):23]. Сток — один декодированный EG-модуль (base 0x10020000), декомпилирован **целиком**: 47 052 функции [К: [README.md](../../../../../README.md):4–6].
 
 Проверки:
 1. **Имена всех функций** (INDEX.csv 51 616 строк + INDEX-arm926.csv) — 0 DSP-функций (§2). [К]
@@ -149,10 +149,10 @@
 - `Z:\proshivka\firewere\firmware\auto\services\settings\101aeea6_int_register_helper.c` (обёртка, 42 вызывателя; note: 0x2016 → 0x84/0x85)
 - `Z:\proshivka\firewere\firmware\auto\services\capture\1020681a_FUN_1020681a.c` (CLKSTOP-механизм)
 - `Z:\proshivka\firewere\firmware\include\hw\hw_map.h`, `hw_map_ext.h` (карты без DSP)
-- `Z:\proshivka\mv10\REPORT-EXPEED6-HARDWARE-RU.md` (стр. 29, 121, 131)
-- `Z:\proshivka\isledovania\2026-12-06-linux-gevg-accel\H1-hw-blocks\REPORT-RU.md` (стр. 170–171, 175, 206)
-- `Z:\proshivka\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md` (стр. 77, 98–111, 143–145)
-- `Z:\proshivka\mv10\docs\01-HARDWARE-LIMITS-RU.md` (стр. 82–83, 138)
+- [`Z:\proshivka\mv10\REPORT-EXPEED6-HARDWARE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/REPORT-EXPEED6-HARDWARE-RU.md) (стр. 29, 121, 131)
+- [`Z:\proshivka\isledovania\2026-12-06-linux-gevg-accel\H1-hw-blocks\REPORT-RU.md`](../../2026-12-06-linux-gevg-accel/H1-hw-blocks/REPORT-RU.md) (стр. 170–171, 175, 206)
+- [`Z:\proshivka\mv10\docs\31-AF-NEURAL-RESEARCH-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/31-AF-NEURAL-RESEARCH-RU.md) (стр. 77, 98–111, 143–145)
+- [`Z:\proshivka\mv10\docs\01-HARDWARE-LIMITS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/01-HARDWARE-LIMITS-RU.md) (стр. 82–83, 138)
 - `Z:\proshivka\mv10\evidence\arm926-ipcu-command-map.txt`, `arm926-ipcu-handlers.txt` (BT-команды; DSP-грузчика нет)
 - `Z:\proshivka\isledovania\2026-12-06-dsp-status\DS1-stock\tk_def_int_files.txt`, `clk-callers.txt` (сырые результаты моих поисков)
 - `Z:\proshivka\firewere\README.md` (состав проекта, 47 052 функции)

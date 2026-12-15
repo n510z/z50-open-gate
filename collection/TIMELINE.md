@@ -117,8 +117,8 @@ These statuses apply to early versions. [The player later used GEVG](https://git
 
 ## Provenance
 
-- workspace: `Z:\proshivka\emulator\AGENTS.md` — the emulator session journal (S-series, dates).
-- workspace: `Z:\proshivka\линукс\README.md` and `Z:\proshivka\линукс\out\camera-runs\` — the r1–r102 history and the decoder logs of Dec 06–07.
+- workspace: [`Z:\proshivka\emulator\AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) — the emulator session journal (S-series, dates).
+- workspace: [`Z:\proshivka\линукс\README.md`](workspace-archive/linux-r1-r102/README.md) and `Z:\proshivka\линукс\out\camera-runs\` — the r1–r102 history and the decoder logs of Dec 06–07.
 - workspace: `Z:\proshivka\linux2\` — sources and documents of the r103-ui kit, the QEMU stand (Dec 06–07).
 - workspace: `Z:\proshivka\isledovania\` — the series summary documents of Nov 24–25, Dec 03, Dec 04.
 - workspace: `Z:\proshivka\firewere\` — the EG module reconstruction project (series of 2026-11-06…11-12).

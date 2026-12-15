@@ -2,7 +2,7 @@
 
 ## Запуск на ПК
 
-В PowerShell из этой папки выполните `./run-qemu.ps1`. Откроется окно ARM Linux. Скрипт находит QEMU в PATH либо использует копию, распакованную при проверке на этом ПК. Другой путь можно передать через `-Qemu C:/tools/qemu/qemu-system-arm.exe`.
+В PowerShell из этой папки выполните [`./run-qemu.ps1`](run-qemu.ps1). Откроется окно ARM Linux. Скрипт находит QEMU в PATH либо использует копию, распакованную при проверке на этом ПК. Другой путь можно передать через `-Qemu C:/tools/qemu/qemu-system-arm.exe`.
 
 Вкладка **System** читает реально доступные ядра, память и версию ядра из sysfs и procfs. **Input** показывает число устройств evdev. **Bluetooth** показывает число HCI-контроллеров Linux. Стрелки, крестовина или аналоговый стик перемещают указатель, удержание продолжает движение. Enter, OK, кнопка A или левая кнопка мыши выбирают вкладку. Tab переключает вкладку напрямую.
 
@@ -73,7 +73,7 @@ done
 
 ## Запуск на камере через SAPP (linux-r1)
 
-Готовый комплект: [out/linux-r1](out/linux-r1/README-RU.md). Подходит карта, отформатированная в камере, в том числе exFAT: загрузочное ПЗУ читает FAT12/16/32 и exFAT, нужны MBR и первый раздел (по дампу: 0x9a1c разбор MBR, 0xdf48 exFAT, 0xef40 NoFatChain). Подготовка — `out/linux-r1/prepare-card.ps1`; 2026-11-21 комплект поставлен на 64-ГБ exFAT-карту «NIKON Z 50». Загрузчик: [sapp/build_sapp_linux.py](sapp/build_sapp_linux.py), тесты [sapp/test_sapp_linux.py](sapp/test_sapp_linux.py). Ядро: Linux 6.1.176 + `milbeaut-smp-bounds.patch` + `kernel-stages.patch` + [kernel/z50-stage-led.patch](kernel/z50-stage-led.patch), конфиг kernel/z50-sapp.config (`kernel/z50-sapp.config`) (`make allnoconfig KCONFIG_ALLCONFIG=…`). Сборочная VM — [kernel/buildvm](kernel/buildvm). Журналы с камеры: `python sapp/read_z50_card.py E:\`. Ядро пишет свой журнал на карту само (консоль на карту через PIO SDHCI), диод — запасной канал.
+Готовый комплект: [out/linux-r1](out/linux-r1/README-RU.md). Подходит карта, отформатированная в камере, в том числе exFAT: загрузочное ПЗУ читает FAT12/16/32 и exFAT, нужны MBR и первый раздел (по дампу: 0x9a1c разбор MBR, 0xdf48 exFAT, 0xef40 NoFatChain). Подготовка — [`out/linux-r1/prepare-card.ps1`](out/linux-r1/prepare-card.ps1); 2026-11-21 комплект поставлен на 64-ГБ exFAT-карту «NIKON Z 50». Загрузчик: [sapp/build_sapp_linux.py](sapp/build_sapp_linux.py), тесты [sapp/test_sapp_linux.py](sapp/test_sapp_linux.py). Ядро: Linux 6.1.176 + `milbeaut-smp-bounds.patch` + `kernel-stages.patch` + [kernel/z50-stage-led.patch](kernel/z50-stage-led.patch), конфиг kernel/z50-sapp.config (`kernel/z50-sapp.config`) (`make allnoconfig KCONFIG_ALLCONFIG=…`). Сборочная VM — [kernel/buildvm](kernel/buildvm). Журналы с камеры: `python sapp/read_z50_card.py E:\`. Ядро пишет свой журнал на карту само (консоль на карту через PIO SDHCI), диод — запасной канал.
 
 ### linux-r2 (21.11.2026)
 
@@ -106,7 +106,7 @@ done
 
 ### linux-r78-bt-fix (30.11.2026) — после первого запуска R77 на камере
 
-Первый запуск R77: ядро и `ttyUSI0` в порядке, последовательность питания проходит, но запись в регистр данных GPIO без маски игнорировалась, `bt open` падал на ioctl `TCFLSH`, и чип молчал на HCI Reset. Уточнения по исходнику трассировщика `nka/bt_start_trace.c` (декодер его файлов — `btup_decode.py`, сами трассы — `out/camera-runs/stock-btup0*.bin`):
+Первый запуск R77: ядро и `ttyUSI0` в порядке, последовательность питания проходит, но запись в регистр данных GPIO без маски игнорировалась, `bt open` падал на ioctl `TCFLSH`, и чип молчал на HCI Reset. Уточнения по исходнику трассировщика [`nka/bt_start_trace.c`](nka/bt_start_trace.c) (декодер его файлов — `btup_decode.py`, сами трассы — `out/camera-runs/stock-btup0*.bin`):
 
 - Регистры данных портов (`0x04282000 + 4·порт`) меняют только пины, названные в старшей половине записанного слова: `0x00080008` ставит P11.3, `0x00000008` не делает ничего. Направление, мукс, подтяжка и `0x04280088` пишутся обычной записью.
 - Ресурсы стока: A0/B0 = P10.3/P11.3 (выходы); 8A = P8.13 и 8D = P9.0 — входы модуля с подтяжкой; 8B/8C = P8.14/P8.15 — UART (биты 14|15 EPCR8, значение `0xC11F`). При включённом BT P8.13 остаётся входом: запись 1 в его защёлку через 10 мс после prepare ничего не выводит.

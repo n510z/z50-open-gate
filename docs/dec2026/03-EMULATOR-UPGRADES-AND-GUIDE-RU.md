@@ -42,7 +42,7 @@
 
 ## 3. Все внедрённые подсистемы в `Z:\proshivka\emulator`
 
-Все новые устройства реализованы строго по `TZ-EMULATOR-RU.md` (**100 % opt-in через `Z50_*`**, без флагов поведение побайтно прежнее).
+Все новые устройства реализованы строго по [`TZ-EMULATOR-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/TZ-EMULATOR-RU.md) (**100 % opt-in через `Z50_*`**, без флагов поведение побайтно прежнее).
 
 1. **Кодер H.264 EXPEED 6 — `emulator/models/nikon-z50-h264.h` (`Z50_H264_MODEL=1`):**
    - База `0x24070000`, **исправлен GIC IRQ `106 → 110`** (`0x6E`).
@@ -112,4 +112,4 @@ python Z:\proshivka\emulator\emulator\record_mov_demo.py --preset opengate-s144 
 
 **Что честно остаётся следующим этапом (S170):**
 1. **Автономная запись `.MOV` физической кнопкой `REC` из Live View (`APPLV`):** сейчас реальные `.MOV` записываются прошивкой через вызов её нативных API записи (`0x1026e9b9`, `0x1026cf3f`, `0x102772ef`, `0x1026cf95`, `0x1026cf9f`, `0x1026cfb7`). Для автономного запуска по кнопке `REC` нужно переключить физический рычажок Photo/Movie в `KEY_STORE` и перевести `capture_frame_code (0xc18c05fb)` из фото-LV (`2`) в видео-LV с `movie_prepare_state (0xc18c0609) = 1`.
-2. **Подробный инженерный журнал (факты, адреса, опровергнутые гипотезы):** `Z:\proshivka\open+lut\05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md` и статус S169 `Z:\proshivka\emulator\S169-STATUS-RU.md`.
+2. **Подробный инженерный журнал (факты, адреса, опровергнутые гипотезы):** [`Z:\proshivka\open+lut\05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md`](05-EMULATOR-DEEP-KNOWLEDGE-LOG-RU.md) и статус S169 [`Z:\proshivka\emulator\S169-STATUS-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/S169-STATUS-RU.md).

@@ -4,10 +4,10 @@
 
 > Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\29-PDAF-ROW-LIMIT-DOSSIER-RU.md, 2026-11-20.
 
-Дата: 2026-11-20 (раннее утро). Отвечает на вопрос №1 из дока 28 «28-ITOG-20-11-I-VOPROSY-RU.md»
+Дата: 2026-11-20 (раннее утро). Отвечает на вопрос №1 из дока 28 «[28-ITOG-20-11-I-VOPROSY-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/28-ITOG-20-11-I-VOPROSY-RU.md)»
 (документ не входит в репозиторий).
-Сводит воедино: док 24 §3 «24-GITHUB-EMULATOR-OPENGATE-S161-RU.md», док 25
-«25-OPEN-GATE-TALL-CLEAN-RU.md» (оба не входят в репозиторий),
+Сводит воедино: док 24 §3 «[24-GITHUB-EMULATOR-OPENGATE-S161-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/24-GITHUB-EMULATOR-OPENGATE-S161-RU.md)», док 25
+«[25-OPEN-GATE-TALL-CLEAN-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/25-OPEN-GATE-TALL-CLEAN-RU.md)» (оба не входят в репозиторий),
 атлас Ghidra stock C2.60 (`emulator/reports/eg-atlas/57e834fac8f9.sqlite`), разборы sedirk (Z6),
 Socionext IQ SDK (`sources/m10v_ca7_rtos`), z6-qemu/z30-qemu/qemu-expeed, патенты Nikon/Sony.
 Метки: **[CAM]** подтверждено на камере, **[STATIC]** статика (атлас/дизассемблер), **[UNI]** Unicorn, **[QEMU]** исполнено в QEMU, **[CALC]** расчёт, **[HYP]** гипотеза, **[DOC]** внешний источник (чужие разборы/документация). Формы **[X: …]** — та же метка с уточнением источника, **[X+Y]** / **[X + Y]** — факты двух типов сразу; все адреса — из образа стока C2.60, если не сказано иное.
@@ -16,7 +16,7 @@ Socionext IQ SDK (`sources/m10v_ca7_rtos`), z6-qemu/z30-qemu/qemu-expeed, пат
 
 ## 0. Как пользоваться этим досье
 
-**Актуальный порядок: сначала §10.5 и док 34 «34-OPEN-GATE-PDAF-AUDIT-RU.md» (документ не входит
+**Актуальный порядок: сначала §10.5 и док 34 «[34-OPEN-GATE-PDAF-AUDIT-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/34-OPEN-GATE-PDAF-AUDIT-RU.md)» (документ не входит
 в репозиторий).**
 §1, §4.3, §6, §10 и §10.3 сохраняют исторические гипотезы: вывод о масштабе
 3780/88, подтверждение H2 и обязательная привязка охвата к моменту настройки отменены.
@@ -419,13 +419,13 @@ B384 = 0xAF0 (2800); B3A8..B3B8 — лесенка 0,3,6,…,0x1E,0x3F (шабл
 
 | Номер в тексте | Файл исходника |
 |---|---|
-| док 02 | `Z:\proshivka\mv10\docs\02-OPEN-GATE-RU.md` (§8 — восстановление после зависания) |
-| док 12 | `Z:\proshivka\mv10\docs\12-MEMORY-POOLS-RU.md` (пул 34; дифф регистров сток-4K ↔ OG) |
-| док 24 | `Z:\proshivka\mv10\docs\24-GITHUB-EMULATOR-OPENGATE-S161-RU.md` |
-| док 25 | `Z:\proshivka\mv10\docs\25-OPEN-GATE-TALL-CLEAN-RU.md` (§3 — охват; §6 — рабочий обход: старт окна 26) |
-| док 28 | `Z:\proshivka\mv10\docs\28-ITOG-20-11-I-VOPROSY-RU.md` (вопросы №1 и №7) |
-| док 29 | этот документ (`29-PDAF-ROW-LIMIT-DOSSIER-RU.md`) |
-| док 34 | `Z:\proshivka\mv10\docs\34-OPEN-GATE-PDAF-AUDIT-RU.md` (аудит, отменивший часть гипотез §1) |
+| док 02 | [`Z:\proshivka\mv10\docs\02-OPEN-GATE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/02-OPEN-GATE-RU.md) (§8 — восстановление после зависания) |
+| док 12 | [`Z:\proshivka\mv10\docs\12-MEMORY-POOLS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/12-MEMORY-POOLS-RU.md) (пул 34; дифф регистров сток-4K ↔ OG) |
+| док 24 | [`Z:\proshivka\mv10\docs\24-GITHUB-EMULATOR-OPENGATE-S161-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/24-GITHUB-EMULATOR-OPENGATE-S161-RU.md) |
+| док 25 | [`Z:\proshivka\mv10\docs\25-OPEN-GATE-TALL-CLEAN-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/25-OPEN-GATE-TALL-CLEAN-RU.md) (§3 — охват; §6 — рабочий обход: старт окна 26) |
+| док 28 | [`Z:\proshivka\mv10\docs\28-ITOG-20-11-I-VOPROSY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/28-ITOG-20-11-I-VOPROSY-RU.md) (вопросы №1 и №7) |
+| док 29 | этот документ ([`29-PDAF-ROW-LIMIT-DOSSIER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/29-PDAF-ROW-LIMIT-DOSSIER-RU.md)) |
+| док 34 | [`Z:\proshivka\mv10\docs\34-OPEN-GATE-PDAF-AUDIT-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/34-OPEN-GATE-PDAF-AUDIT-RU.md) (аудит, отменивший часть гипотез §1) |
 
 Доступ к patents.google.com с машины исследований — через SOCKS5; рецепт:
 `workspace: Z:\proshivka\mv10\tmp\patents-access-RU.md` (в репозиторий не входит).

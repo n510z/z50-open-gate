@@ -1,7 +1,7 @@
 # main — работа координатора в раунде 24.11.2026 (ЖК под Linux, эмулятор-рекордер, правки отчётов)
 
-Итоговые документы: `Z:\proshivka\mv10\docs\47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`,
-`Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`, `Z:\proshivka\mv10\docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`.
+Итоговые документы: [`Z:\proshivka\mv10\docs\47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/47-SOCIONEXT-ECOSYSTEM-DOCS-OPENGATE-EMU-RU.md),
+[`Z:\proshivka\mv10\docs\48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/48-LCD-LINUX-ROOT-CAUSE-AND-TESTS-RU.md), [`Z:\proshivka\mv10\docs\49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/49-SIMILAR-SOC-OPEN-DOCS-ANALOGS-RU.md).
 Правки отчётов вносились сценариями `patch_doc48_v2.py`, `patch_doc48_v3.py`, `patch_doc47_v2.py`,
 `patch_doc47_v3.py` (копии до правок — `_doc4x-before-*.md`).
 
@@ -11,8 +11,8 @@
 | `lcd\_v1-superseded-24-11\`, `lcd\_v2-superseded-24-11\` | устарело | прежние версии команд; во второй лежит снятый `t2-wake-strobe-restart.txt` («пробуждение блока» — такты движка 0x20070000, к дисплею не относится) |
 | `lcd\q1/q2, replay-13-spi8.txt` | не нужно | SPI ch8 (0x2C0A0800) — порт сенсора (`firewere\firmware\include\hw\hw_map.h:16`) |
 | `lcd\replay-12-exstop.txt` | запасной | запросы CLKSEL + `0x04280074 ← 0xC8` перед полным replay-10 |
-| `emu-video\` | проверено исполнением (v3) | `emurec.py` — кадры → MP4 (PyAV/libx264): selftest, watch (по содержимому файла), seq, pipe; `--idle`, `--segment`, `--frag`; `test_emurec.sh` + `out\TEST-LOG-v3-RU.txt`. На настоящем QEMU проверено агентом A2a (`a2-emulator\out\emu\watch-lcd-default.mp4`: 613 кадров) |
-| `clkstop\` | опровергнуто | гипотеза «остановлены такты дисплея» неверна (в снимке живого вида CLKSTOP2/3 = Linux); полезен только `decode_clkstop.py` (имена полей по SDK) |
+| `emu-video\` | проверено исполнением (v3) | [`emurec.py`](emu-video/emurec.py) — кадры → MP4 (PyAV/libx264): selftest, watch (по содержимому файла), seq, pipe; `--idle`, `--segment`, `--frag`; [`test_emurec.sh`](emu-video/test_emurec.sh) + `out\TEST-LOG-v3-RU.txt`. На настоящем QEMU проверено агентом A2a (`a2-emulator\out\emu\watch-lcd-default.mp4`: 613 кадров) |
+| `clkstop\` | опровергнуто | гипотеза «остановлены такты дисплея» неверна (в снимке живого вида CLKSTOP2/3 = Linux); полезен только [`decode_clkstop.py`](clkstop/decode_clkstop.py) (имена полей по SDK) |
 | `spi8\` | справка | таблица USIO-устройств прошивки, сканер ссылок |
 | `_replay10_structure.txt` | справка | структура replay-10 |
 

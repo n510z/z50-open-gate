@@ -2,7 +2,7 @@
 
 2026-11-22. Цель — увидеть, что стоковая прошивка делает с клоками, сбросами, доменами питания и DWC3,
 когда подключают USB-кабель. Это недостающее звено для Linux, который получает «код 43»: в r40 регистр
-GEVNTADR не принял ни один адрес, включая стоковый C95C8C00 (см. `mv10/docs/41-USB-HANDOFF-RU.md`, E:\R40-RESULT.md).
+GEVNTADR не принял ни один адрес, включая стоковый C95C8C00 (см. [`mv10/docs/41-USB-HANDOFF-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/41-USB-HANDOFF-RU.md), E:\R40-RESULT.md).
 
 ## Что внутри
 
@@ -11,11 +11,11 @@ GEVNTADR не принял ни один адрес, включая стоков
 | `out/EG1630XV.BIN` | S148 `EG1630WI.BIN` + 9 перехватов + журнал. Отличается от WI 74 байтами в местах перехватов и 1284 байтами в конце образа |
 | `out/EG1630XV.json` | манифест: SHA-256, все правки, адреса перехватов |
 | `out/SNAKE.NKA` | сборщик: сохраняет журнал из ОЗУ в `A:\USBTRC2.BIN` (строка Apps в режиме видео) |
-| `read_usbtrace.py` | расшифровка: `python read_usbtrace.py E:\USBTRC2.BIN` → `.txt` и `.json` рядом |
-| `build_usbtrace.py`, `usbtrace2.c` | сборщик прошивки и код журнала |
-| `build_collector.py`, `collector.c` | сборщик NKA |
-| `test_usbtrace.py`, `test_collector.py`, `qemu_usbtrace_probe.py` | проверки (ниже) |
-| `v1/`, `out/REJECTED-usbtrace1-ldrex/` | первая версия USBTRACE1 (EG1630XU) — **ОТКЛОНЕНА, не прошивать**: ldrex/strex, та самая причина кирпича WN 18.11 |
+| [`read_usbtrace.py`](read_usbtrace.py) | расшифровка: `python read_usbtrace.py E:\USBTRC2.BIN` → `.txt` и `.json` рядом |
+| [`build_usbtrace.py`](build_usbtrace.py), [`usbtrace2.c`](usbtrace2.c) | сборщик прошивки и код журнала |
+| [`build_collector.py`](build_collector.py), [`collector.c`](collector.c) | сборщик NKA |
+| [`test_usbtrace.py`](test_usbtrace.py), [`test_collector.py`](test_collector.py), [`qemu_usbtrace_probe.py`](qemu_usbtrace_probe.py) | проверки (ниже) |
+| [`v1/`](v1/), `out/REJECTED-usbtrace1-ldrex/` | первая версия USBTRACE1 (EG1630XU) — **ОТКЛОНЕНА, не прошивать**: ldrex/strex, та самая причина кирпича WN 18.11 |
 
 Перехваты (схема трамплинов S155/S156, проверена на камере прошивкой WO):
 

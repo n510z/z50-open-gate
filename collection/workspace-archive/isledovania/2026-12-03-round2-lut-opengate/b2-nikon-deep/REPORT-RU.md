@@ -426,6 +426,6 @@
 - Импорт NP3 с карты может отбрасывать кривую (Z30-факт; на Z50 проверить до релиза LUTLAB). [Ч]
 
 ## Файлы агента
-- `b2-nikon-deep/REPORT-RU.md` (этот), `b2-nikon-deep/INTERIM-RU.md`
+- `b2-nikon-deep/REPORT-RU.md` (этот), [`b2-nikon-deep/INTERIM-RU.md`](INTERIM-RU.md)
 - `b2-nikon-deep/src/sig_scan.py`, `b2-nikon-deep/out/sig_scan_report.json`
 - Локально: `C:\tmp\z50-r2\img\EG1630WO.BIN`, клоны `C:\tmp\z50-r2\dl\`
