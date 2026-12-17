@@ -2,6 +2,10 @@
 
 [Русская версия](README.ru.md)
 
+**[SENSOR PLUS results](sensor-tests/README.md) · [Build and 13 ARM tests](sensor-tests/ya/README.md) · [Future tests and other cameras](sensor-tests/NEXT.md) · [Z30 bench](https://github.com/n510z/z30-open-gate/blob/main/lab/bench30/README.md)**
+
+Two Z50 YA captures matched across 24 records and eight calibration blocks. The owner reported normal completion of SENSOR PLUS. Run `py -3.12 sensor-tests/compare.py` on Windows or `python3.12 sensor-tests/compare.py` on macOS without a camera or firmware.
+
 <!-- quick-start -->
 ## Nikon Z50 C2.60 · Open Gate + LUT · YA
 

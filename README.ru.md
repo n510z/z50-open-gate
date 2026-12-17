@@ -2,6 +2,10 @@
 
 [English version](README.md)
 
+**[Замеры SENSOR PLUS](sensor-tests/README.ru.md) · [13 тестов ARM и сборка](sensor-tests/ya/README.ru.md) · [Будущие опыты и другие камеры](sensor-tests/NEXT.ru.md) · [Стенд Z30](https://github.com/n510z/z30-open-gate/blob/main/lab/bench30/README-RU.md)**
+
+На Z50 YA два замера совпали по 24 записям режимов и 8 блокам калибровки. Владелец подтвердил штатное завершение SENSOR PLUS. Проверка на ПК без камеры и прошивки — `py -3.12 sensor-tests/compare.py` в Windows или `python3.12 sensor-tests/compare.py` на Mac.
+
 <!-- quick-start -->
 ## Nikon Z50 C2.60 · Open Gate + LUT · YA
 

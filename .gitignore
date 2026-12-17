@@ -26,3 +26,10 @@ Z_*.bin
 *.NKA
 z50-eg-stock.bin
 release/out/
+
+# Keep individual sensor logs, firmware inputs and local measurements private.
+private/
+*.LOG
+*.log
+*.fixture
+Z50-SNP1-*/
