@@ -46,7 +46,7 @@ short owner clips); files > 5 MB in source trees (> 2 MB in research folders).
 
 ## 4. Open as of Dec 16
 
-- [YA](https://github.com/n510z/z50-sd-mods/blob/main/experiments/ya-isp/README.md). XZ wait reproduced and late ISP recovery tested in Unicorn. Physical validation remains open.
+- [YA](https://github.com/n510z/z50-sd-mods/blob/main/experiments/ya-isp/README.md). XZ wait reproduced and late ISP recovery tested in Unicorn. The author confirmed testing YA on a Nikon Z50. This test did not measure physical cold-start timing.
 
 XZ still needs physical V5 and ZC3 tests, LCD badge checks and an OG30 row retest. Open Gate: early STOP at 4096×2560, 4176×2784
 and UHD 40p QEMU/LV only, no 10-minute takes, XZ has [two menu modes](https://github.com/n510z/z50-sd-mods/blob/main/docs/35-Z50-XZ.md) below 4096. Linux: RETRO3 and 33B.2 not

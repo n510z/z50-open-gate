@@ -12,9 +12,13 @@
 | **Для сборки скачайте только `z50-sd-mods` по ссылке выше.** Здесь, в `z50-open-gate`, лежат [замеры и инструкция по съёмке](GUIDE.ru.md). | **For the build, download just `z50-sd-mods` using the link above.** This `z50-open-gate` repository hosts [measurements and the shooting guide](GUIDE.md). |
 | **YA** — экспериментальная сборка на базе XZ с исправлением ожидания ISP в Picture Control. В комплекте Open Gate **3840×2560 25p** и **3216×2160 30p**, 17 LUT, 10 меню и 10 приложений, включая CAL, Snake и Dendy. [Linux скачивается отдельно](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). | **YA** builds on XZ and changes how Picture Control waits for the ISP. It includes Open Gate **3840×2560 25p** and **3216×2160 30p**, 17 LUTs, 10 menus and 10 apps including CAL, Snake and Dendy. [Linux is a separate download](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). |
 
-> **Только для оригинальной Nikon Z50 с C2.60.** YA проверена на стенде. На физической камере работа YA пока не подтверждена. Установка может нарушить загрузку камеры. Для сборки камера и карта не нужны.
+> **Только для оригинальной Nikon Z50, база C2.60.** Для сборки камера и карта не нужны.
 >
-> **Original Nikon Z50 with C2.60 only.** YA is experimental and bench-tested. Operation on a physical camera remains unverified. Installation can prevent the camera from booting. You can build without a camera or SD card.
+> **Автор проекта проверил YA на реальной Nikon Z50.** Прошивка остаётся экспериментальной. При обновлении возможен сбой, после которого камера перестанет загружаться. Если это произошло, сначала прочитайте [руководство по восстановлению Z50 через SAPP](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.ru.md). Восстановление не гарантировано.
+>
+> **Original Nikon Z50 only, based on C2.60.** You can build without a camera or SD card.
+>
+> **The project author tested YA on a physical Nikon Z50.** This firmware is still experimental. An update can fail and leave the camera unable to start. If that happens, read the [Z50 SAPP recovery guide](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.md) before attempting recovery. Recovery is not guaranteed.
 
 ### 1. Подготовка · Preparation
 

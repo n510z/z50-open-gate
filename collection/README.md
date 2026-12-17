@@ -16,7 +16,9 @@ All build inputs except your official Nikon Z 50 C2.60 package are in `z50-sd-mo
 
 `out-YA/YA-card.zip` contains `EG1630YA.BIN`, 98 MODS files and an empty LOGS folder. Extract its contents to the root of a prepared SD card. Keep just one `EG1630*.BIN` there. The `latest` command is pinned to XZ.
 
-**Experimental build.** YA retries LUT application on early Picture Control entry. [Unicorn tests](https://github.com/n510z/z50-sd-mods/blob/main/experiments/ya-isp/README.md). Physical camera validation is pending. Modified firmware can prevent the camera from booting.
+**Experimental build.** YA retries LUT application on early Picture Control entry. [Unicorn tests](https://github.com/n510z/z50-sd-mods/blob/main/experiments/ya-isp/README.md).
+
+> **The project author tested YA on a physical Nikon Z50.** This firmware is still experimental. An update can fail and leave the camera unable to start. If that happens, read the [Z50 SAPP recovery guide](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.md) before attempting recovery. Recovery is not guaranteed.
 
 **[Linux with desktop, 11 files](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2)**
 
