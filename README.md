@@ -3,33 +3,140 @@
 [Русская версия](README.ru.md)
 
 <!-- quick-start -->
-**RU**  На Nikon Z50 режим Open Gate сохраняет кадр 3840×2560 с пропорциями 3:2. Здесь собраны результаты съёмок и инструменты для подбора цвета. [Посмотреть режимы в видео](https://youtu.be/uACvmyoeXV8?t=189).
+## Nikon Z50 C2.60 · Open Gate + LUT · YA
 
-**EN**  Open Gate captures 3840×2560 video at a 3:2 aspect ratio on the Nikon Z50. Explore camera tests and colour tools. [See the modes in action](https://youtu.be/uACvmyoeXV8?t=189).
+[Скачать сборщик / Download builder](https://github.com/n510z/z50-sd-mods/archive/refs/heads/main.zip) · [Nikon C2.60](https://downloadcenter.nikonimglib.com/en/download/fw/555.html) · [Видео / Video · 03:09](https://youtu.be/uACvmyoeXV8?t=189)
 
-## Проверка на ПК · Check on your PC
+| English | Русский |
+| --- | --- |
+| **For the build, download just `z50-sd-mods` using the link above.** This `z50-open-gate` repository hosts [measurements and the shooting guide](GUIDE.md). | **Для сборки скачайте только `z50-sd-mods` по ссылке выше.** Здесь, в `z50-open-gate`, лежат [замеры и инструкция по съёмке](GUIDE.ru.md). |
+| **YA** builds on XZ and changes how Picture Control waits for the ISP. It includes Open Gate **3840×2560 25p** and **3216×2160 30p**, 17 LUTs, 10 menus and 10 apps including CAL, Snake and Dendy. [Linux is a separate download](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). | **YA** — экспериментальная сборка на базе XZ с исправлением ожидания ISP в Picture Control. В комплекте Open Gate **3840×2560 25p** и **3216×2160 30p**, 17 LUT, 10 меню и 10 приложений, включая CAL, Snake и Dendy. [Linux скачивается отдельно](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). |
 
-| Русский | English |
-|---|---|
-| Проверьте [геометрию кадра](tools/og-coverage/README.ru.md) по пяти замерам и обработайте LUT EMBER. Понадобятся Python 3.12 и NumPy. | Check [frame geometry](tools/og-coverage/README.md) from five recorded measurements and fit the EMBER LUT with Python 3.12 and NumPy. |
-| `EMBER-PASS` означает, что совпали цветовая матрица и контрольные значения ошибок на 35 937 точках. | `EMBER-PASS` confirms the RGB matrix and reference error ranges across 35,937 samples. |
+> **Только для оригинальной Nikon Z50 с C2.60.** YA проверена на стенде. На физической камере работа YA пока не подтверждена. Установка может нарушить загрузку камеры. Для сборки камера и карта не нужны.
+>
+> **Original Nikon Z50 with C2.60 only.** YA is experimental and bench-tested. Operation on a physical camera remains unverified. Installation can prevent the camera from booting. You can build without a camera or SD card.
 
-**Code → Download ZIP** · Распакуйте проект и откройте PowerShell в папке с [reproduce.py](reproduce.py). / Extract the project and open PowerShell in the folder containing [reproduce.py](reproduce.py).
+### 1. Подготовка · Preparation
+
+| English | Русский |
+| --- | --- |
+| **1.** Install [Python 3.12](https://www.python.org/downloads/release/python-31210/) for your system. On Windows include the `py` launcher. Building YA requires no Git, compiler or extra Python packages. | **1.** Установите [Python 3.12](https://www.python.org/downloads/release/python-31210/) для своей системы. На Windows установите также модуль запуска `py`. Git, компилятор и дополнительные пакеты Python для YA не нужны. |
+| **2.** Extract the [builder ZIP](https://github.com/n510z/z50-sd-mods/archive/refs/heads/main.zip) into Downloads. Open **`z50-sd-mods-main`**. Look for `build.py`, `tools` and `experiments`. | **2.** Распакуйте [ZIP сборщика](https://github.com/n510z/z50-sd-mods/archive/refs/heads/main.zip) в «Загрузки». Откройте **`z50-sd-mods-main`**. В ней должны быть `build.py`, `tools` и `experiments`. |
+| **3.** Get the original **`Z_50_0260.bin`** from [Nikon](https://downloadcenter.nikonimglib.com/en/download/fw/555.html). Place it next to **`build.py`**. The builder creates a modified copy locally. | **3.** Скачайте у [Nikon](https://downloadcenter.nikonimglib.com/en/download/fw/555.html) оригинальный **`Z_50_0260.bin`** и положите его рядом с **`build.py`**. Сборщик создаст локальную копию с изменениями. |
+
+### 2. Сборка · Build
+
+**Windows · PowerShell**
+
+Open the folder containing `build.py` in File Explorer, type `powershell` in the address bar and press Enter.
+
+Откройте папку с `build.py` в Проводнике, введите `powershell` в адресной строке и нажмите Enter.
+
+```powershell
+py -3.12 --version
+py -3.12 -I -S -B build.py
+```
+
+**macOS · Терминал / Terminal**
+
+Open Terminal. For a different location, type `cd` and a space, drag the folder from Finder and press Return.
+
+Откройте Терминал. Если папка в другом месте, введите `cd` и пробел, перетащите папку из Finder и нажмите Return.
+
+```sh
+cd "$HOME/Downloads/z50-sd-mods-main"
+python3.12 --version
+python3.12 -I -S -B build.py
+```
+
+| English | Русский |
+| --- | --- |
+| Wait for **`PASS YA 99/99`**. The builder creates XZ first, then YA. `PASS YA candidate` is an intermediate message. The separate `z50fw.py latest` command produces XZ. | Дождитесь **`PASS YA 99/99`**. Сначала собирается XZ, затем YA. Сообщение `PASS YA candidate` — промежуточное. Отдельная команда `z50fw.py latest` выдаёт XZ. |
+| If the Python command is missing, open a new terminal after installation. With the Python.org macOS installer, you can replace `python3.12` with `/Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12`. | Если команда Python не найдена, откройте новое окно после установки. На Mac с установщиком Python.org вместо `python3.12` можно указать `/Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12`. |
+
+### 3. Результат · Output
+
+```text
+out-YA/
+├── SD-card/
+│   ├── EG1630YA.BIN
+│   └── MODS/
+├── EG1630YA.BIN
+├── SD-card-SHA256.txt
+├── YA-card.zip
+└── YA-card.zip.sha256.json
+```
+
+| English | Русский |
+| --- | --- |
+| Open **`SD-card`** at the path printed next to `Folder`. It contains one BIN and 98 MODS files. `YA-card.zip` contains the same kit. Repeat builds use `out-YA-2`, then `out-YA-3`, and so on. | Откройте **`SD-card`** по пути из строки `Folder`. В комплекте 1 BIN и 98 файлов MODS. `YA-card.zip` содержит тот же комплект. Повторная сборка создаёт `out-YA-2`, затем `out-YA-3` и т. д. |
+| Stop if the build fails or a file hash differs. ZIP metadata can differ between macOS and Windows. Check the files inside and the BIN’s SHA-256. | При ошибке сборки или несовпадении контрольной суммы остановитесь. На Mac и Windows могут отличаться метаданные ZIP. Сравнивайте файлы внутри и SHA-256 самого BIN. |
+
+**SHA-256 · `EG1630YA.BIN`**
+
+```text
+9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139
+```
+
+<details>
+<summary>Проверить вручную · Verify manually</summary>
+
+Подставьте имя своей папки вывода. / Use your actual output directory.
+
+**Windows**
+
+```powershell
+(Get-FileHash .\out-YA\SD-card\EG1630YA.BIN -Algorithm SHA256).Hash.ToLower()
+```
+
+**macOS**
+
+```sh
+(cd out-YA/SD-card && shasum -a 256 -c ../SD-card-SHA256.txt)
+shasum -a 256 out-YA/SD-card/EG1630YA.BIN
+```
+
+Two runs of the separate local kit on macOS with Python 3.12.7 produced 99 identical files. The public `build.py` has been tested on Windows. Its macOS run still needs confirmation.
+
+На Mac два запуска отдельного локального комплекта на Python 3.12.7 дали одинаковые 99 файлов. Публичный `build.py` проверен на Windows. Его запуск на macOS ещё требует подтверждения.
+
+</details>
+
+### 4. Карта и меню · Card and menus
+
+| English | Русский |
+| --- | --- |
+| **Before installing**, read the [YA instructions](https://github.com/n510z/z50-sd-mods/blob/main/YA.md) and [precautions](docs/safety.md). Back up the card and settings to your computer. Use a separate empty card formatted by the camera. | **До установки** прочитайте [инструкцию YA](https://github.com/n510z/z50-sd-mods/blob/main/YA.ru.md) и [меры предосторожности](docs/safety.ru.md). Сохраните копию карты и настроек на ПК. Для эксперимента подготовьте отдельную чистую карту, отформатированную камерой. |
+| Copy the **contents** of `SD-card` to the card root. Check for `EG1630YA.BIN` and `MODS/MENU/MOD01.Z50`. Keep exactly one `EG1630*.BIN` in the root. Replacing MODS alone leaves XZ firmware unchanged. | Скопируйте **содержимое** `SD-card` в корень карты. Проверьте `EG1630YA.BIN` и `MODS/MENU/MOD01.Z50`. В корне должен быть ровно один `EG1630*.BIN`. Замена только MODS оставит прошивку XZ без изменений. |
+| If you choose to install YA, fully charge the battery and disconnect USB. Select **MENU → Setup → Firmware version → Update**. Leave the camera powered on until the update finishes. | Если решите установить YA, полностью зарядите батарею и отключите USB. Выберите **MENU → Настройка → Версия прошивки → Обновить**. Не выключайте камеру до завершения. |
+| In movie mode open **VIDEO PROFILES**, choose **OG25** or **OG30**, and check the size and frame rate before REC. For LUTs in **i → Picture Control**, wait for **YA ISP READY** and press OK. MENU cancels the wait. | В видеорежиме откройте **VIDEO PROFILES**, выберите **OG25** или **OG30**, проверьте размер и частоту перед REC. Для LUT в **i → Picture Control** дождитесь **YA ISP READY** и нажмите OK. MENU отменяет ожидание. |
+
+<details>
+<summary>Проверить геометрию и LUT без камеры · Check geometry and LUTs without a camera</summary>
+
+В папке **`z50-open-gate`** с [reproduce.py](reproduce.py) можно проверить пять [замеров кадра](tools/og-coverage/README.ru.md) и [подгонку LUT EMBER](docs/cube-fit.ru.md). Это отдельный тест с NumPy.
+
+In **`z50-open-gate`**, run [reproduce.py](reproduce.py) to check five [frame measurements](tools/og-coverage/README.md) and [fit the EMBER LUT](docs/cube-fit.md). This separate test uses NumPy.
+
+**Windows**
 
 ```powershell
 py -3.12 -m pip install numpy
 py -3.12 -B reproduce.py
 ```
 
-**RU**  **Сборка прошивки.** Скачайте [z50-sd-mods](https://github.com/n510z/z50-sd-mods) и откройте его папку. Для XZ нужен ваш пакет Nikon C2.60. [Подгонка LUT и экспорт NKC](docs/cube-fit.ru.md) описывают, где потребуется таблица LUTLAB.
+**macOS**
 
-**EN**  **Firmware.** Use [z50-sd-mods](https://github.com/n510z/z50-sd-mods) with your Nikon C2.60 package to build XZ. See [LUT fitting and NKC export](docs/cube-fit.md) for the LUTLAB table requirement.
+```sh
+python3.12 -m pip install numpy
+python3.12 -B reproduce.py
+```
 
-**RU** · [Режимы Open Gate](GUIDE.ru.md) · [Сборка](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.ru.md) · [Карта и меню](https://github.com/n510z/z50-sd-mods/blob/main/GUIDE.ru.md) · [Подгонка LUT](docs/cube-fit.ru.md)
+Ожидаемые сообщения / Expected messages — `GEOMETRY-PASS`, `EMBER-PASS` (35 937 точек / 35,937 samples).
 
-**EN** · [Open Gate modes](GUIDE.md) · [Build](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md) · [Card and menus](https://github.com/n510z/z50-sd-mods/blob/main/GUIDE.md) · [LUT fitting](docs/cube-fit.md)
+[Опыты по теме / Related tests (reports in Russian)](collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.ru.md) · [Все 12 серий / All 12 series](collection/workspace-archive/isledovania/README.ru.md)
 
-[Опыты по теме / Related tests (reports in Russian)](collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.md) · [Все 12 серий / All 12 series](collection/workspace-archive/isledovania/README.md)
+</details>
 
 <!-- /quick-start -->
 
@@ -107,8 +214,8 @@ Status legend (evidence tags used in the documents):
 | [docs/safety.md](docs/safety.md) | safety rules and the evidence matrix |
 | [docs/gallery-raw.md](docs/gallery-raw.md) | the raw-frame gallery by experiment: ENCTEST, grid/comb, PDAF ripple, full sensor, preview and the LCD during recording |
 | [docs/archive/](docs/archive/README.md) | archive of the original research reports: verbatim Russian originals and full English translations (addresses, experiment logs, probes) |
-| [patches/](patches/README.md) | the K1/K1b byte diffs (`.diff.json`), builders and checksums; the module files themselves are Release assets |
-| [release/](release/README.md) | the GitHub Release assets: K1/K1b module files (names, sizes, SHA-256, install), the assembler script |
+| [patches/](patches/README.md) | Historical K1/K1b patches, builders and checksums. YA does not require them. |
+| [release/](release/README.md) | Historical K1/K1b specifications and an assembly script for local inputs. |
 | [apps/lutlab/](apps/lutlab/README.md) | LUTLAB app sources (2.8 — working, v28 — fixed) |
 | [tools/](tools/README.md) | PC tools: the LUT converter, live USB edits, experimental module builders and clip analysis. Historical research scripts (the series of 2026-11…12-06); every builder patches the owner's own decoded stock module, no firmware files are in the tree |
 | [tools/sessions/](tools/sessions/README.md) | 231 builders/analysers of the S13…S144 experiments (October–November 2026): `build_open_gate_sNN*` (97), `build_diag_sNN*` (25), `verify_*`, analysis labs |
@@ -118,7 +225,9 @@ Status legend (evidence tags used in the documents):
 | [lut/](lut/README.md) | ready NKC files for the camera (14 files, which ones to use) |
 | [images/](images) | screenshots and diagrams (all embedded in the docs) |
 
-## In short: how it works
+## Research · early USB method
+
+The commands below document earlier experiments. Skip them when building and installing YA.
 
 **Open Gate (live recipe, camera-proven).** Over USB the camera is given: a sensor window starting
 at row 26 (sensor edit table, the `OGT1` latch at `0xD0395EC0`), a video mode switch D0A0 7→1, then
@@ -162,7 +271,7 @@ and matrix; a LUT file is NKC2 (1272 bytes: 3 curves + a 3×3 matrix). LUTLAB us
 
 ## Sibling repositories
 
-Full context lives in the collection:
+- [z50-sd-mods](https://github.com/n510z/z50-sd-mods) — YA builder, menus and SD add-ons.
 
 - [z50-firmware-re](https://github.com/n510z/z50-firmware-re/blob/main/README.md) — firmware RE, container, CRC pipeline;
 - [z50-qemu-emulator](https://github.com/n510z/z50-qemu-emulator/blob/main/README.md) — the emulator, module boot tests;
@@ -203,13 +312,9 @@ Files that carry another license keep it and are not relicensed:
 
 | Files | License | Origin |
 | --- | --- | --- |
-| [`tools/sessions/build_nor_partitions.py`](tools/sessions/build_nor_partitions.py), [`tools/sessions/fps_timing_analysis.py`](tools/sessions/fps_timing_analysis.py),
-[`tools/sessions/fps_timing_cross_mode.py`](tools/sessions/fps_timing_cross_mode.py), [`tools/sessions/pack_s111_changes.py`](tools/sessions/pack_s111_changes.py),
-[`tools/z50_usb/emu_camera.py`](tools/z50_usb/emu_camera.py) | GPL-2.0-or-later | own files of this repository, headers kept |
+| [`tools/sessions/build_nor_partitions.py`](tools/sessions/build_nor_partitions.py), [`tools/sessions/fps_timing_analysis.py`](tools/sessions/fps_timing_analysis.py), [`tools/sessions/fps_timing_cross_mode.py`](tools/sessions/fps_timing_cross_mode.py), [`tools/sessions/pack_s111_changes.py`](tools/sessions/pack_s111_changes.py), [`tools/z50_usb/emu_camera.py`](tools/z50_usb/emu_camera.py) | GPL-2.0-or-later | own files of this repository, headers kept |
 
-- **No stock Nikon firmware binaries are in the tree.** The boot-tested K1/K1b modules are stock
-  Nikon code (stock C2.60 + 28 changed bytes); they are not committed — they ship as GitHub Release
-  assets ([release/README.md](release/README.md)); © Nikon Corporation remains with Nikon.
+- **This repository contains no stock Nikon firmware images.** The early K1/K1b experiments modified 28 bytes of C2.60. The [K1/K1b notes](release/README.md) document those experiments. Nikon Corporation retains rights to its code.
 - The pictures and frames of this research (including the frames showing a room interior)
   are published under the repository license by the maintainers' decision of 2026-12-06.
 
@@ -218,14 +323,11 @@ repositories and projects listed in the Credits section.
 
 ## Provenance
 
-Workspace: the research series of 2026-11…12-04 ([`emulator`](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16),
-[`Z:\proshivka\isledovania\2026-12-03-round2-lut-opengate\`](collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.md)), which holds the extracted firmware
-images, the emulator, the build and test scratch folders; none of it is part of the repository.
-Details per document — in the "Provenance" sections at the end of each document.
+See the [Open Gate and LUT experiment archive](collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.md) and [emulator workspace](https://github.com/n510z/z50-qemu-emulator/tree/main/workspace-2026-12-16) for reports and examples. Extracted Nikon images are excluded.
 
 ## Update 2026-12-16
 
-What was added after Dec 07 and where (in Russian): [UPDATE-2026-12-16.ru.md](UPDATE-2026-12-16.ru.md). Collection-wide summary: [../GAPS-AUDIT.md](collection/GAPS-AUDIT.md).
+What was added after Dec 07 and where (in Russian): [UPDATE-2026-12-16.ru.md](UPDATE-2026-12-16.ru.md). Collection-wide summary: [GAPS-AUDIT.md](collection/GAPS-AUDIT.md).
 
 ## Guides and document catalogue (2026-12-16)
 
