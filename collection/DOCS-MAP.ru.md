@@ -12,7 +12,7 @@ YA · [Сборка из одного репозитория](https://github.com
 
 [Комплект XZ](releases/firmware/EG1630XZ/README.ru.md) · [Запись и PLAY](https://github.com/n510z/z50-sd-mods/blob/main/docs/33-Z50-PLAY-OG.ru.md) · [Замеры JPEG и MOV](https://github.com/n510z/z50-sd-mods/blob/main/docs/34-Z50-COLOR.ru.md) · [Меню и тесты CAL](https://github.com/n510z/z50-sd-mods/blob/main/docs/35-Z50-XZ.ru.md)
 
-**Сборка**. [SAPP на ПК](https://github.com/n510z/z50-sapp/blob/main/README.ru.md) · [Linux с NES, SNES и Sega](https://github.com/n510z/z50-linux/blob/main/README.ru.md) · [XZ из C2.60](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.ru.md) · [Проверка результатов](EVIDENCE.ru.md). Для подготовки Linux с двумя слоями выполните `py -3.12 -B z50-linux/build_retro3.py --restore`.
+**Сборка**. [SAPP на ПК](https://github.com/n510z/z50-sapp/blob/main/README.ru.md) · [Linux с NES, SNES и Sega](https://github.com/n510z/z50-linux/blob/main/README.ru.md) · [XZ из C2.60](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.ru.md) · [Проверка результатов](EVIDENCE.ru.md). Для подготовки Linux с двумя слоями выполните [Проверить 11 файлов](https://github.com/n510z/z50-linux/blob/main/README.ru.md).
 
 ## Я хочу…
 

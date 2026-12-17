@@ -28,7 +28,7 @@ Run paths starting with [`z50-linux/`](https://github.com/n510z/z50-linux) or [`
 |---|---|---|
 | Build your own SAPP application | [ARM example and PC test](https://github.com/n510z/z50-sapp/blob/main/README.md) | The 28-byte teaching example sets R0 to 42 in Unicorn. Keep it on the PC. See [NKA apps](https://github.com/n510z/z50-apps-menu/blob/main/docs/apps-platform.md) for the XZ menu. |
 | Prepare Linux 33B.2 + RETRO3 for a blank card | [Linux 33B.2 + RETRO3](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) | 11 files including desktop and media layers. The original ZIP labelled FULL contains only 9 files. |
-| Rebuild RETRO3 components on top of 33B.2 | `py -3.12 -B z50-linux/build_retro3.py` | [Linux build prerequisites](https://github.com/n510z/z50-linux/blob/main/README.md). Requires Zig 0.13.0 for Windows x64. Uses prebuilt 33B.2 base files. |
+| Rebuild RETRO3 on 33B.2 | [Clean checkout instructions](https://github.com/n510z/z50-linux/blob/main/README.md) | Menu, FCEUmm and PicoDrive. Validates 11 files. |
 | YA firmware and all MODS files | [Build from one repository](https://github.com/n510z/z50-sd-mods/blob/main/YA.md) | `BUILD-YA.cmd` → `out-YA/YA-card.zip`. [UNI] Early Picture Control entry |
 | Build XZ with menus, LUTs and Open Gate | Commands below or [full instructions](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md) | Patch-based image and card kit. [Source build comparisons](https://github.com/n510z/z50-sd-mods/blob/main/tools/z50fw/REBUILD-REPORT.md). |
 

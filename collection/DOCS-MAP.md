@@ -12,7 +12,7 @@ YA · [Build from one repository](https://github.com/n510z/z50-sd-mods/blob/main
 
 [XZ download](releases/firmware/EG1630XZ/README.md) · [Recording and PLAY](https://github.com/n510z/z50-sd-mods/blob/main/docs/33-Z50-PLAY-OG.md) · [JPEG and MOV measurements](https://github.com/n510z/z50-sd-mods/blob/main/docs/34-Z50-COLOR.md) · [Menu and CAL tests](https://github.com/n510z/z50-sd-mods/blob/main/docs/35-Z50-XZ.md)
 
-**Build guides**. [SAPP on a PC](https://github.com/n510z/z50-sapp/blob/main/README.md) · [Linux with NES, SNES and Sega](https://github.com/n510z/z50-linux/blob/main/README.md) · [XZ from C2.60](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md) · [Evidence](EVIDENCE.md). Run `py -3.12 -B z50-linux/build_retro3.py --restore` to include both Linux layers.
+**Build guides**. [SAPP on a PC](https://github.com/n510z/z50-sapp/blob/main/README.md) · [Linux with NES, SNES and Sega](https://github.com/n510z/z50-linux/blob/main/README.md) · [XZ from C2.60](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md) · [Evidence](EVIDENCE.md). Run [Verify all 11 files](https://github.com/n510z/z50-linux/blob/main/README.md) to include both Linux layers.
 
 ## I want to…
 

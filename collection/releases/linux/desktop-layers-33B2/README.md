@@ -4,11 +4,7 @@
 
 [Русский](README.ru.md) · [SHA-256](SHA256.txt) · [Installation](https://github.com/n510z/z50-linux/blob/main/GUIDE.md)
 
-Add these two files to the nine release files (`../Z50-Linux-33B2-RETRO3-FULL/card/`). To package all 11 files automatically, run this on Windows from the `github2` root.
-
-```powershell
-py -3.12 -B z50-linux/build_retro3.py --restore
-```
+[Full 11-file kit](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) · [Verification and rebuild](https://github.com/n510z/z50-linux/blob/main/README.md)
 
 Both files come from `linux4-stageB2/runs/v3d/release`. Sizes and SHA-256 values match `etc/z50-desktop/{image,media}.{bytes,sha256}` in INITRD.GZ and the [SDK manifest](../build-kit-stageB2/kit/sha256.json).
 

@@ -2,11 +2,7 @@
 
 > Архивная документация. Ссылки на неопубликованные сборки заменены именами файлов.
 
-**На пустой карте старого ZIP с пометкой FULL недостаточно.** В нём отсутствуют [DESK3D.SFS и MEDIA3D.SFS](../desktop-layers-33B2/README.ru.md). Первый нужен рабочему столу, второй содержит приложения. Для подготовки 11 файлов в PowerShell из корня `github2` выполните
-
-```powershell
-py -3.12 -B z50-linux/build_retro3.py --restore
-```
+[Готовый комплект из 11 файлов](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) · [Проверка и пересборка](https://github.com/n510z/z50-linux/blob/main/README.ru.md)
 
 [Инструкция по установке](https://github.com/n510z/z50-linux/blob/main/GUIDE.ru.md) · [English guide](https://github.com/n510z/z50-linux/blob/main/GUIDE.md)
 

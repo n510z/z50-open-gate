@@ -28,7 +28,7 @@
 |---|---|---|
 | Собственное приложение SAPP | [Пример на ARM, сборка и проверка на ПК](https://github.com/n510z/z50-sapp/blob/main/README.ru.md) | Учебный образ 28 байт. В Unicorn регистр R0 получает 42. Оставьте пример на ПК. Для запуска через меню XZ см. [приложения NKA](https://github.com/n510z/z50-apps-menu/blob/main/docs/apps-platform.ru.md). |
 | Подготовить Linux 33B.2 + RETRO3 для чистой карты | [Linux 33B.2 + RETRO3](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) | 11 файлов с рабочим столом и медиаслоем. В старом ZIP с пометкой FULL только 9 файлов. |
-| Пересобрать компоненты RETRO3 поверх 33B.2 | `py -3.12 -B z50-linux/build_retro3.py` | [Условия сборки Linux](https://github.com/n510z/z50-linux/blob/main/README.ru.md). Нужен Zig 0.13.0 для Windows x64. Базовые файлы 33B.2 используются готовыми. |
+| Пересобрать RETRO3 на готовой базе 33B.2 | [Инструкция из чистого клона](https://github.com/n510z/z50-linux/blob/main/README.ru.md) | Меню, FCEUmm и PicoDrive. Проверяются 11 файлов. |
 | Прошивка YA и все файлы MODS | [Сборка из одного репозитория](https://github.com/n510z/z50-sd-mods/blob/main/YA.ru.md) | `BUILD-YA.cmd` → `out-YA/YA-card.zip`. [UNI] Ранний вход в Picture Control |
 | Собрать XZ с меню, LUT и Open Gate | Команды ниже или [подробная инструкция](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.ru.md) | Образ из патчей и комплект карты. [Сверка сборок из исходников](https://github.com/n510z/z50-sd-mods/blob/main/tools/z50fw/REBUILD-REPORT.md). |
 

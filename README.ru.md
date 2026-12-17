@@ -1,36 +1,37 @@
 # z50-open-gate — Open Gate 3840×2560 и видео-LUT для Nikon Z50
 
+[English version](README.md)
+
 <!-- quick-start -->
-## Open Gate и LUT · Open Gate and LUTs
+**RU**  На Nikon Z50 режим Open Gate сохраняет кадр 3840×2560 с пропорциями 3:2. Здесь собраны результаты съёмок и инструменты для подбора цвета. [Посмотреть режимы в видео](https://youtu.be/uACvmyoeXV8?t=189).
+
+**EN**  Open Gate captures 3840×2560 video at a 3:2 aspect ratio on the Nikon Z50. Explore camera tests and colour tools. [See the modes in action](https://youtu.be/uACvmyoeXV8?t=189).
+
+## Проверка на ПК · Check on your PC
 
 | Русский | English |
 |---|---|
-| **XZ.** Скачайте [z50-sd-mods](https://github.com/n510z/z50-sd-mods) рядом с этой папкой под именем `z50-sd-mods`. Нужны Python 3.12 и свой пакет Nikon Z50 C2.60 `Z_50_0260.bin` в корне `z50-open-gate`. | **XZ.** Place [z50-sd-mods](https://github.com/n510z/z50-sd-mods) beside this folder as `z50-sd-mods`. You need Python 3.12 and your own Nikon Z50 C2.60 `Z_50_0260.bin` in the `z50-open-gate` root. |
-| `latest` собирает XZ. Ожидайте `PASS 99 files` для `out-XZ/XZ-card.zip`. Сборка на ПК не проверяет загрузку камеры. Изменённая прошивка может нарушить запуск. | `latest` builds XZ. Expect `PASS 99 files` for `out-XZ/XZ-card.zip`. A PC build does not test the camera. Modified firmware can prevent booting. |
-| **Только LUT.** Второй блок работает без прошивки и создаёт `out/EMBER-report.json`. Для экспорта NKC нужна исходная таблица LUTLAB. | **LUT only.** The second block works without firmware and writes `out/EMBER-report.json`. NKC export needs the original LUTLAB table. |
+| Проверьте [геометрию кадра](tools/og-coverage/README.ru.md) по пяти замерам и обработайте LUT EMBER. Понадобятся Python 3.12 и NumPy. | Check [frame geometry](tools/og-coverage/README.md) from five recorded measurements and fit the EMBER LUT with Python 3.12 and NumPy. |
+| `EMBER-PASS` означает, что совпали цветовая матрица и контрольные значения ошибок на 35 937 точках. | `EMBER-PASS` confirms the RGB matrix and reference error ranges across 35,937 samples. |
 
-**PowerShell · из корня проекта / from the repository root**
-
-```powershell
-py -3.12 -B ..\z50-sd-mods\tools\z50fw\z50fw.py latest --package .\Z_50_0260.bin -o .\out-XZ
-py -3.12 -B ..\z50-sd-mods\tools\z50fw\check_xz.py .\out-XZ\XZ-card.zip
-```
-
-**LUT · без камеры / offline**
+**Code → Download ZIP** · Распакуйте проект и откройте PowerShell в папке с [reproduce.py](reproduce.py). / Extract the project and open PowerShell in the folder containing [reproduce.py](reproduce.py).
 
 ```powershell
 py -3.12 -m pip install numpy
-py -3.12 tools/cube-fit/cube_fit.py collection/releases/luts-and-sd-addons/cube-sources/EMBER.cube --out out --no-png
+py -3.12 -B reproduce.py
 ```
+
+**RU**  **Сборка прошивки.** Скачайте [z50-sd-mods](https://github.com/n510z/z50-sd-mods) и откройте его папку. Для XZ нужен ваш пакет Nikon C2.60. [Подгонка LUT и экспорт NKC](docs/cube-fit.ru.md) описывают, где потребуется таблица LUTLAB.
+
+**EN**  **Firmware.** Use [z50-sd-mods](https://github.com/n510z/z50-sd-mods) with your Nikon C2.60 package to build XZ. See [LUT fitting and NKC export](docs/cube-fit.md) for the LUTLAB table requirement.
 
 **RU** · [Режимы Open Gate](GUIDE.ru.md) · [Сборка](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.ru.md) · [Карта и меню](https://github.com/n510z/z50-sd-mods/blob/main/GUIDE.ru.md) · [Подгонка LUT](docs/cube-fit.ru.md)
 
 **EN** · [Open Gate modes](GUIDE.md) · [Build](https://github.com/n510z/z50-sd-mods/blob/main/FIRMWARE-BUILD.md) · [Card and menus](https://github.com/n510z/z50-sd-mods/blob/main/GUIDE.md) · [LUT fitting](docs/cube-fit.md)
 
 [Опыты по теме / Related tests (reports in Russian)](collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.ru.md) · [Все 12 серий / All 12 series](collection/workspace-archive/isledovania/README.ru.md)
-<!-- /quick-start -->
 
-[English version](README.md)
+<!-- /quick-start -->
 
 [С чего начать](GUIDE.ru.md) · [Прошивка, приложения и LUT](https://github.com/n510z/z50-sd-mods/blob/main/YA.ru.md) · [Скачать Linux](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2) · [Все проекты](collection/README.ru.md)
 
